@@ -25,6 +25,7 @@ from research_analyst.safety.sanitize import clean_untrusted, sanitize_report_ma
 from research_analyst.retrieval.passages import tokenize
 
 _FACT_GROUP = re.compile(r"\[\s*(F\d+(?:\s*[,;]\s*F\d+)*)\s*\]")
+FACT_GROUP = _FACT_GROUP          # public: "[F2]" / "[F1, F3]" groups (group 1 = the ids)
 _SRC = re.compile(r"\[S:([0-9a-f]{6})\]")
 _NUM = re.compile(r"\[(\d+)\]")
 _SENT_SPLIT = re.compile(r"(?:(?<=[.!?])|(?<=\]))\s+(?=[A-Z\"'(])")

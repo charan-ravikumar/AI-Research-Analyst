@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import uuid
 
 from research_analyst.models import ResearchState
@@ -54,7 +55,6 @@ class FakeLLM:
                 "depth": "standard", "strategy_notes": "n",
             })
         return {
-            "reader": json.dumps({"facts": [{"source": 1, "content": "A fact.", "confidence": 0.9}]}),
             "synth": json.dumps({"synthesis": "A synthesis paragraph.", "contradictions": [], "gaps": []}),
             "critic": json.dumps({"objections": []}),
             "revise": json.dumps({"revised_sections": ["revised section"]}),
@@ -71,7 +71,12 @@ class FakeLLM:
         self.prompts.append((role, prompt))
         self.kwargs.append((role, {"json_mode": json_mode, "max_tokens": max_tokens, "schema": schema, "model": model, "tier": tier}))
         fn = self.overrides.get(role)
-        out = fn(prompt, self.calls[role]) if fn else self._default(role)
+        if fn:
+            out = fn(prompt, self.calls[role])
+        elif role == "reader":
+            out = reader_answer(prompt, ("A fact.", "P1"))
+        else:
+            out = self._default(role)
         if on_text is not None:
             on_text(out)
         usage = {"provider": "fake", "model": "fake", "prompt_tokens": 1, "completion_tokens": 1,
@@ -83,7 +88,29 @@ class FakeLLM:
         return sum(self.calls.values())
 
 
-def make_search(n_results: int = 3, snippet: str = "A snippet.", calls: list | None = None):
+_PASSAGE = re.compile(r'<passage id="(P\d+)"[^>]*>\n(.*?)\n</passage>', re.S)
+
+
+def passages_in(prompt) -> dict[str, str]:
+    """{label: text} of the passages a Reader prompt showed (P1, P2, ...)."""
+    user = prompt[1]["content"] if isinstance(prompt, list) else str(prompt)
+    return dict(_PASSAGE.findall(user))
+
+
+def reader_answer(prompt, *facts: tuple, confidence: float = 0.9) -> str:
+    """An honest quote-anchored Reader answer: each fact is (content, passage label[, quote]); without an explicit
+    quote, the fact quotes the first 200 characters of the passage it names, exactly as shown."""
+    shown = passages_in(prompt)
+    out = []
+    for fact in facts:
+        content, label = fact[0], fact[1]
+        quote = fact[2] if len(fact) > 2 else shown.get(label, "")[:200]
+        out.append({"passage_id": label, "quote": quote, "content": content, "confidence": confidence})
+    return json.dumps({"facts": out})
+
+
+def make_search(n_results: int = 3, snippet: str = "A snippet that states one finding about the topic.",
+                calls: list | None = None):
     async def _search(query, *, sub_question="", max_results=5):
         if calls is not None:
             calls.append(query)

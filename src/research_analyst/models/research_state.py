@@ -58,6 +58,10 @@ class ResearchState(TypedDict):
 
     # ── reader output ─────────────────────────────────────────────────────────
     extracted_facts: Annotated[list[Fact], operator.add]
+    # Per branch: {"sub_question", "quotes", "quotes_verified"} from the quote-anchored Reader.
+    quote_stats: Annotated[list[dict], operator.add]
+    # Passage ids of the facts the synthesizer actually cited with [F#] (what the grounding judge reads).
+    cited_passage_ids: Annotated[list[str], operator.add]
 
     # ── synthesizer output ────────────────────────────────────────────────────
     citations: Annotated[list[Citation], operator.add]
@@ -151,6 +155,6 @@ def new_research_state(session_id: str, query: str, *, review_rounds: int = 0,
     return ResearchState(
         session_id=session_id, query=query, research_plan=None, sub_questions=[], react_traces=[],
         search_results=[], failed_sub_questions=[], extracted_facts=[], citations=[], contradictions=[],
-        unresolved_gaps=[], gap_items=[], draft=[], final_report="", iteration=0, routing_history=[],
+        unresolved_gaps=[], gap_items=[], draft=[], quote_stats=[], cited_passage_ids=[], final_report="", iteration=0, routing_history=[],
         auto_approve_plan=auto_approve_plan, review_rounds=review_rounds,
     )

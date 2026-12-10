@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from typing import Any
 
 
@@ -7,6 +8,7 @@ from research_analyst.agents.base import BaseAgent, StateLike
 from research_analyst.observability.prompt_store import resolve
 from research_analyst.config import settings
 from research_analyst.grounding.citations import (
+    FACT_GROUP,
     build_evidence,
     convert_fact_markers,
     strip_fact_markers,
@@ -91,8 +93,9 @@ class SynthesizerAgent(BaseAgent):
         )
 
         # ── build synthesis via LLM ────────────────────────────────────────────
+        cited_passages: list[str] = []
         if my_facts:
-            synthesis, contradictions, gaps = await self._synthesize_with_facts(
+            synthesis, contradictions, gaps, cited_passages = await self._synthesize_with_facts(
                 sub_question, my_facts, state
             )
         else:
@@ -128,6 +131,7 @@ class SynthesizerAgent(BaseAgent):
             "contradictions": contradictions,
             "unresolved_gaps": all_gaps,
             "gap_items": gap_items,
+            "cited_passage_ids": cited_passages,
         }
 
     # ── revision mode helper ──────────────────────────────────────────────────
@@ -204,8 +208,11 @@ class SynthesizerAgent(BaseAgent):
         sub_question: str,
         facts: list[Fact],
         state: StateLike,
-    ) -> tuple[str, list[str], list[str]]:
-        """Run LLM synthesis when facts are available. Returns (synthesis, contradictions, gaps)."""
+    ) -> tuple[str, list[str], list[str], list[str]]:
+        """Run LLM synthesis when facts are available.
+
+        Returns (synthesis, contradictions, gaps, cited_passage_ids): the last is the passage of every fact the
+        synthesis cites with [F#] — what the grounding judge later reads for the sources those facts came from."""
         facts_block = "\n".join(
             f"F{i}. [{f.confidence:.0%} confidence] {clean_untrusted(f.content)}  (source: {clean_untrusted(f.source_title, 150)})"
             for i, f in enumerate(facts, 1)
@@ -223,7 +230,12 @@ class SynthesizerAgent(BaseAgent):
         ]
         synthesis, contradictions, gaps = await self._call_with_retry(messages, state)
         id_to_url = {f"F{i}": f.source_url for i, f in enumerate(facts, 1)}
-        synthesis, dropped = convert_fact_markers(_only_own_markers(synthesis), id_to_url)
+        synthesis = _only_own_markers(synthesis)
+        by_id = {f"F{i}": f for i, f in enumerate(facts, 1)}
+        cited_passages = list(dict.fromkeys(
+            by_id[fid].passage_id for group in FACT_GROUP.findall(synthesis) for fid in re.findall(r"F\d+", group)
+            if fid in by_id and by_id[fid].passage_id))
+        synthesis, dropped = convert_fact_markers(synthesis, id_to_url)
         if dropped:
             self.log.warning(
                 f"dropped {dropped} citation(s) to non-existent fact ids",
@@ -235,6 +247,7 @@ class SynthesizerAgent(BaseAgent):
             synthesis,
             [strip_fact_markers(_only_own_markers(c)) for c in contradictions],
             [strip_fact_markers(_only_own_markers(g)) for g in gaps],
+            cited_passages,
         )
 
     async def _synthesize_empty(
