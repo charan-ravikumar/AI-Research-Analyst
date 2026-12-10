@@ -63,13 +63,14 @@ Write the full research report now.\
 """
 
 RETRY = """\
-Your previous report was missing required sections or disclosures.
+Your previous report had problems.
 
 Issues found:
 {issues}
 
-Rewrite the complete report, ensuring every required section header is present and
-every contradiction and gap item is explicitly listed in the appropriate section.\
+Rewrite the complete report, ensuring every required section header is present,
+every contradiction and gap item is explicitly listed in the appropriate section, and
+every [n] stays on a claim that the draft supported with that same source number.\
 """
 
 

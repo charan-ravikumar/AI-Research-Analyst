@@ -230,3 +230,29 @@ never written here.
   Older saved runs keep the word-overlap highlight.
 - Tests: `tests/unit/test_quote_anchoring.py` (21) plus two graph tests; the fake Reader in `tests/helpers.py` now
   quotes the passage it names. pytest (545 passed, 92.7% coverage), ruff and mypy pass.
+
+## Step 13: Citation-drift detection
+
+**You**
+> Add citation-drift detection. While numbering citations, record for each draft sentence which [n] markers it
+> carries. After the Writer runs, check each final sentence that has an [n] against the draft sentences that cite the
+> same n, using BM25 or token overlap. If a sentence doesn't match, retry the Writer once with the list of problems,
+> then flag what is left. Add drift_rate to citation_stats. Also add a small script that deliberately swaps markers in
+> saved reports and reports what percent the detector catches. Add tests, then run uv run pytest, uv run ruff check .
+> and uv run mypy, and fix anything that fails.
+
+**Claude**
+- New `grounding/drift.py`: `sentence_citations` indexes every numbered draft sentence with its `[n]` markers (the
+  writer builds it right after `number_citations`); `check_drift` scores each cited final sentence, per `[n]`, by token
+  containment in the best draft sentence citing the same `n` (threshold 0.34; 0.2 per source when a sentence cites
+  several; a number the draft never cited always drifts; sentences under 3 content tokens are skipped).
+- Writer: drift problems join the validation issues, so a drifted report gets the one existing retry with the list
+  ("CITATION DRIFT: ... cites [n], but no draft sentence citing that source says this"). What is left is logged and
+  added to `citation_stats`: `drift_checked`, `drift_flagged`, `drift_rate`, `citation_drift` (the sentences).
+- New `evaluation/citation_drift_eval.py`: swaps one marker per cited sentence in saved gallery reports and counts what
+  the detector flags. Result: **149 of 154 swaps caught (97%)**, 0 of 155 untouched sentences flagged (a floor: the
+  report stands in for its own draft). Table written to `evaluation/RESULTS.md` (`--write`).
+- One existing test's fake writer cited `[1]` on filler sentences the draft never supported; its wording was changed to
+  match the cited claim (the assertions are unchanged).
+- Tests: `tests/unit/test_citation_drift.py` (7) and two writer retry / flag tests in `test_graph_offline.py`.
+  pytest (554 passed, 92.8% coverage), ruff and mypy pass.
