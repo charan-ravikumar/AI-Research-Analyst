@@ -287,8 +287,9 @@ def test_top_arxiv_papers_get_full_text_passages_instead_of_the_abstract(monkeyp
     out = _run_searcher(monkeypatch, search, rewrite="off", arxiv_results=papers)
     by_url = {r.url: r for r in out["search_results"]}
     assert len(fetched) == 2                                              # only the top-N papers are downloaded
-    full = [r for r in by_url.values() if "interface stability" in r.full_text]
-    assert len(full) == 2 and sum(1 for r in by_url.values() if r.full_text == "abstract text") == 1
+    full = [r for r in by_url.values() if any("interface stability" in p.text for p in r.passages)]
+    assert len(full) == 2 and sum(1 for r in by_url.values() if not r.passages and r.full_text == "abstract text") == 1
+    assert all(p.url == r.url and p.offset >= 0 and p.id for r in full for p in r.passages)
 
 
 def test_arxiv_full_text_failure_keeps_the_abstract(monkeypatch):

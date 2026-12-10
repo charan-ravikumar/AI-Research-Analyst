@@ -163,7 +163,16 @@ Reads  : state["draft"]  (List[str] — one synthesis section per sub-question),
             "invalid_markers_removed": removed,
             "sources_cited": len(cited),
             "sources_consulted": len({c.url for c in citations}),
+            **quote_verification(state.get("quote_stats", [])),
         }
+        self.log.info(
+            f"quote_verified_rate: {stats['quote_verified_rate']} "
+            f"({stats['quotes_verified']}/{stats['quotes']} Reader quotes found in their passage)",
+            step="quote_verified_rate",
+            session_id=session_id,
+            iteration=iteration,
+            quote_verified_rate=stats["quote_verified_rate"],
+        )
         self.log.info(
             f"citation check: {stats}",
             step="citation_check",
@@ -268,6 +277,14 @@ def _validate_report(
             )
 
     return issues
+
+
+def quote_verification(quote_stats: list[dict]) -> dict[str, Any]:
+    """Run-level quote check: of the facts the Reader anchored to a real passage, the share whose quote was found."""
+    quotes = sum(int(q.get("quotes", 0)) for q in quote_stats)
+    verified = sum(int(q.get("quotes_verified", 0)) for q in quote_stats)
+    return {"quotes": quotes, "quotes_verified": verified,
+            "quote_verified_rate": round(verified / quotes, 3) if quotes else None}
 
 
 def finalize_report(llm_report: str, refs: list[dict]) -> tuple[str, str, int, set[int]]:

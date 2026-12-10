@@ -21,7 +21,7 @@ from research_analyst.config import settings
 
 _CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f​-‏‪-‮⁠-⁤﻿]")
 _STRUCT_TAGS = re.compile(
-    r"</?\s*(?:source|text|title|url|facts?|evidence|draft|query|system|assistant|user|instructions?|tool|function)\b[^>]*>",
+    r"</?\s*(?:source|passage|text|title|url|facts?|evidence|draft|query|system|assistant|user|instructions?|tool|function)\b[^>]*>",
     re.IGNORECASE,
 )
 _FORGED_MARKERS = re.compile(r"\[\s*S:[0-9a-fA-F]{6}\s*\]|\[\s*F\d+(?:\s*[,;]\s*F\d+)*\s*\]")
