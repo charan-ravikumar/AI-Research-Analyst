@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What regulatory and ethical frameworks govern the deployment of large language models in clinical practice?",
+  "url": "https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence",
+  "title": "Ethics of artificial intelligence - Wikipedia",
+  "snippet": "The ethics of artificial intelligence covers a broad range of topics within AI that are considered to have particular ethical stakes.Empirical AI ethics investigates how values and moral conflicts take shape in the development, deployment and governance of artificial intelligence.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What regulatory and ethical frameworks govern the deployment of large language models in clinical practice?",
+  "url": "https://recordoflaw.in/regulating-the-machine-the-need-for-ethical-frameworks-governing-ai-use-in-legal-proceedings-2/",
+  "title": "Regulating the Machine: The Need for Ethical Frameworks...",
+  "snippet": "Regulatory approaches in law can serve as a model for other sectors, emphasizing accountability, transparency, and ethical responsibility in the deployment of AI technologies. Recommendations for Safe AI Integration. To mitigate risks, several recommendations emerge.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What regulatory and ethical frameworks govern the deployment of large language models in clinical practice?",
+  "url": "https://medium.com/@jzsurfing/debunking-the-myth-why-large-language-model-ais-are-not-a-threat-to-humanity-5beb8360ebad",
+  "title": "Debunking the Myth: Why Large Language Model AI\u2019s are... | Medium",
+  "snippet": "Large language model AI\u2019s have the potential to benefit society in various ways. They can assist in tasks such as language translation, content generation, and information retrieval, which can enhance productivity and efficiency in diverse domains (Brown et al., 2020).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What regulatory and ethical frameworks govern the deployment of large language models in clinical practice?",
+  "url": "https://aclanthology.org/2025.emnlp-industry.127.pdf",
+  "title": "CLARITY: Clinical Assistant for Routing, Inference, and Triage",
+  "snippet": "We report integration of our clinical assistant into a large-scale national interhospital plat-form, with more than 55,000 content-rich user dialogues completed within the two months of deployment, 2,500 of which were expert-annotated for subsequent validation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What regulatory and ethical frameworks govern the deployment of large language models in clinical practice?",
+  "url": "https://www.europarliament.net/exploring-the-ethical-implications-of-large-language-models",
+  "title": "Exploring The Ethical Implications Of Large Language Models?",
+  "snippet": "Regulation and ethical frameworks. As artificial intelligence rapidly evolves, large language models have become a focal point in the tech landscape. Their remarkable capabilities spark excitement, yet they also raise significant ethical questions that demand careful consideration.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What regulatory and ethical frameworks govern the deployment of large language models in clinical practice?",
+  "url": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+  "title": "Govern - AIRC | NIST SI Resource Center",
+  "snippet": "Discover practical AI governance guidelines addressing legal requirements, risk mapping, and best practices to ensure compliant AI systems.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What regulatory and ethical frameworks govern the deployment of large language models in clinical practice?",
+  "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1775464/full",
+  "title": "Frontiers | Artificial intelligence in the psychologist\u2019s toolkit: Psypilot as.....",
+  "snippet": "Clinical ethics frameworks traditionally emphasize reason-giving, informed consent, and shared decision-making; yet it is often difficult to provide intelligible explanations for complex model outputs, especially when systems are proprietary (Lee et al., 2021; Mello and Cohen, 2025).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What regulatory and ethical frameworks govern the deployment of large language models in clinical practice?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10941464/",
+  "title": "Generative AI in healthcare: an implementation science informed...",
+  "snippet": "Regulatory and ethical issues: The use of generative AI in clinical medicine raises several regulatory and ethical issues [14], including patient privacy, data ownership and accountability. Regulatory policies, ethical considerations and public opini...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What regulatory and ethical frameworks govern the deployment of large language models in clinical practice?",
+  "url": "https://www.ibm.com/think/topics/ai-ethics",
+  "title": "What is AI Ethics? | IBM",
+  "snippet": "AI ethics is all about establishing standards and guardrails around each of these phases of an AI system\u2019s lifecycle. Organizations, governments and researchers alike have drafted frameworks to address current AI ethical concerns and shape the future of AI.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What regulatory and ethical frameworks govern the deployment of large language models in clinical practice?",
+  "url": "https://www.johnsnowlabs.com/generative-ai-healthcare/",
+  "title": "Generative AI in Healthcare: Use Cases, Benefits, Challenges of GenAI...",
+  "snippet": "Enhanced Regulation and Ethical AI Governance While 2025 saw the introduction of AI regulations, 2026 will focus on refining these frameworks to ensure transparency, bias mitigation, and data security.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -76,6 +76,14 @@ class Settings(BaseSettings):
     # Gemini 3 models take a thinking LEVEL (thinking_budget=0 is rejected): "", "minimal", "low", "medium", "high".
     # Empty = the model default.  Thinking tokens count against max_tokens, so lower it if answers get truncated.
     gemini_thinking_level: str = ""
+    # Per-agent overrides, "agent=value" pairs separated by commas, e.g.
+    #   AGENT_MODELS="planner=gemini-3.1-flash-lite,reader=gemini-3.1-flash-lite"
+    #   AGENT_THINKING_LEVELS="planner=minimal,reader=minimal,query_rewrite=minimal"
+    # Agents: planner, query_rewrite (the searcher's rewrite call), searcher (ReAct search), reader, synthesizer,
+    # critic, writer.  A model here replaces the agent's tier model; a thinking level replaces
+    # GEMINI_THINKING_LEVEL for that agent's calls only.  The judges are configured by JUDGE_* instead.
+    agent_models: str = ""
+    agent_thinking_levels: str = ""
 
     # ── LLM — generation defaults ─────────────────────────────────────────────
     llm_temperature: float = 0.2
@@ -214,6 +222,14 @@ class Settings(BaseSettings):
         """Names of the agents that use the STRONG (reasoning) model; everyone else uses the fast model."""
         return frozenset(a.strip() for a in self.gemini_strong_agents.split(",") if a.strip())
 
+    def agent_model(self, agent: str) -> str | None:
+        """The model AGENT_MODELS sets for ``agent``, or None (use the tier's model)."""
+        return _pairs(self.agent_models).get(agent)
+
+    def agent_thinking(self, agent: str) -> str | None:
+        """The thinking level AGENT_THINKING_LEVELS sets for ``agent``, or None (use GEMINI_THINKING_LEVEL)."""
+        return _pairs(self.agent_thinking_levels).get(agent)
+
     @property
     def langfuse_url(self) -> str:
         return (self.langfuse_base_url or self.langfuse_host).rstrip("/")
@@ -264,6 +280,16 @@ class _SettingsProxy:
 
 
 settings: Settings = cast(Settings, _SettingsProxy())
+
+
+def _pairs(raw: str) -> dict[str, str]:
+    """"a=x, b=y" -> {"a": "x", "b": "y"}; entries without "=" or with an empty side are ignored."""
+    out: dict[str, str] = {}
+    for item in raw.split(","):
+        key, sep, value = item.partition("=")
+        if sep and key.strip() and value.strip():
+            out[key.strip().lower()] = value.strip()
+    return out
 
 
 @contextmanager

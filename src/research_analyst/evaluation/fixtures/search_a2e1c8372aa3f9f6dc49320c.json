@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://swirlaiconnect.com/blog/ai-intellectual-property-confidentiality-risks",
+  "title": "Keeping Data Safe in the Age of AI | SWIRL Blog",
+  "snippet": "Data Privacy and Security Concerns. AI models need enormous amounts of data to learn and generate accurate outputs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://trustible.ai/ai-risks/confidential-data-in-input/",
+  "title": "Confidential Data in Input | AI Risk Guide | Trustible",
+  "snippet": "AI Risk \u00b7 Privacy. Confidential Data in Input.If these inputs are stored, logged, or used for model retraining, they can resurface in outputs, leak through inference attacks, or create legal risks under data protection laws like GDPR, HIPAA, or IP statutes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://e-discovery.uk/blog/guidance-on-generative-ai-for-judges-and-confidentiality-risks",
+  "title": "Guidance on Generative AI for Judges and Confidentiality Risks",
+  "snippet": "Data security and confidentiality: The warning regarding public LLMs is critical. Practitioners must ensure that any LLM used for processing client or opponent documents adheres to strict confidentiality and data protection standards.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://www.technologyreview.com/2023/04/03/1070893/three-ways-ai-chatbots-are-a-security-disaster/",
+  "title": "Three ways AI chatbots are a security disaster | MIT Technology Review",
+  "snippet": "Large language models are full of security vulnerabilities, yet they\u2019re being embedded into tech products on a vast scale.Experts warn we are heading toward a security and privacy \u201cdisaster.\u201d Here are three ways that AI language models are open to abuse.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://www.grumbleslaw.com/blog/ai-in-business-confidentiality-risks-intellectual-property-considerations/",
+  "title": "AI IN BUSINESS: CONFIDENTIALITY RISKS... - Grumbles Law",
+  "snippet": "Risk of exposing internal confidential data if permissions aren\u2019t properly set within organizational data. See Microsoft\u2019s Data, Privacy, and Security for Microsoft 364 Copilot article for more details. Prompts, responses, and Microsoft Graph data are not used to train foundation LLMs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://www.racheloblak.com/post/three-confidentiality-risks-of-ai-in-therapy-why-patients-and-providers-should-care",
+  "title": "Why AI Puts Therapy Confidentiality at Risk",
+  "snippet": "AI is entering therapy\u2014but at what cost? Learn the three biggest confidentiality risks of AI in mental health care for patients and providers.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/integrity-and-confidentiality-security/",
+  "title": "Principle (f): Integrity and confidentiality (security) | ICO",
+  "snippet": "A guide to the data protection principles. Principle (f): Integrity and confidentiality (security).This is the \u2018integrity and confidentiality\u2019 principle of the GDPR \u2013 also known as the security principle.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://pupuweb.com/chatgpt-security-what-is-a-key-privacy-feature-offered-by-chatgpt-to-help-mitigate-confidentiality-risks/",
+  "title": "ChatGPT Security: What is a Key Privacy Feature Offered by...",
+  "snippet": "Discover how ChatGPT enhances privacy with its key feature to mitigate confidentiality risks. Learn about the ability to turn off conversation history and its impact on data security.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://aaronhall.com/confidentiality-risk-ai-training-client-data/",
+  "title": "Confidentiality Risk in AI Training Using Client Data",
+  "snippet": "How Do AI Models Handle Unintentional Data Memorization? What Are the Costs Associated With Implementing Data Protection Measures? Key Takeaways. Incorporating client data in AI training risks unauthorized use, exposing sensitive information and violating data ownership rights.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://www.ncbi.nlm.nih.gov/?ref=website-popularity",
+  "title": "National Center for Biotechnology Information",
+  "snippet": "Visit the Beta Homepage. Submit. Deposit data or manuscripts into NCBI databases.Genetics & Medicine. Genomes & Maps. Homology.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]
