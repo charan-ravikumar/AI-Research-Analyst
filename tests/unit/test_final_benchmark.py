@@ -102,3 +102,23 @@ def test_markdown_marks_worse_metrics() -> None:
     row = next(line for line in md.splitlines() if line.startswith("| P95 latency"))
     assert "**worse**" in row and "11s" in row and "21s" in row
     assert "| Quote-verified fact rate ↑ | n/a | n/a | n/a | – |" in md
+
+
+def test_markdown_custom_labels_title_and_skipped_metric() -> None:
+    qs = [f"q{i}" for i in range(4)]
+    before = _rows("before", {q: [0.5, 0.5] for q in qs}, "completeness")
+    after = _rows("after", {q: [0.6, 0.6] for q in qs}, "completeness")
+    meta = {"before_commit": "a", "after_commit": "b", "queries": 4, "repeats": 2, "judge_model": "j",
+            "n_before": 8, "n_after": 8, "errors_before": 0, "errors_after": 0, "title": "Ablation X",
+            "intro": "Custom intro.", "labels": ("with retry", "no retry"), "skip": {"wall_s": "not measured"}}
+    md = FB.markdown(FB.summarize(before, after, n_boot=50), meta)
+    assert md.startswith("## Ablation X\n\nCustom intro.")
+    assert "| metric | with retry [95% CI] | no retry [95% CI] | Δ (no retry − with retry) [95% CI] | |" in md
+    assert "| P95 latency ↓ | not measured | | | |" in md
+    assert "Reports scored: with retry 8" in md
+
+
+def test_no_drift_retry_patch_target_exists() -> None:
+    """--no-drift-retry patches the name the Writer calls; renaming it there must break this test, not the ablation."""
+    from research_analyst.agents import writer
+    assert callable(writer.drift_problems)

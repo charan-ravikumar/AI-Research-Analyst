@@ -399,3 +399,33 @@ never written here.
   broken on GitHub. The rule is now anchored to the repo root (`/ARCHITECTURE.md`), and the doc is committed with a
   Mermaid diagram and updated layout and failover notes.
 - Tests: `tests/unit/test_final_benchmark.py` (9). pytest (604 passed), ruff and mypy pass.
+
+## Step 18: Snowflake account check; citation-drift retry ablation
+
+**User**
+> check how much of the snowfake free credits are left
+
+> I have changed the snowflake reds, check now / check now
+
+> rerun the benchmark with the citation drift retry off
+
+**Claude**
+- Snowflake checks:
+  - The old account was suspended ("lack of payment method").
+  - The new account first needed a network policy for its PAT, then reported that AI functions are not available
+    for trial accounts. After the user's changes, all four models answer, both directly and through the project's
+    code paths.
+  - The remaining-balance view is still empty (usage views lag on a new account). Usage so far is about 0.30 credits.
+- `final_benchmark after --no-drift-retry`: an evaluation-side patch, so drift never triggers the Writer's retry.
+  Drift is still measured on the final report, and no pipeline code changed.
+  - The run replayed all LLM calls from the earlier after-run's cache (1048 hits, 0 misses, 0 new fixtures), so each
+    report is the Writer's first attempt on identical evidence: a clean pairing.
+- `score` now works for any two record files: roles come from argument order, and it takes `--labels`, `--section`,
+  `--title`, `--intro` and `--skip` (latency is skipped for cache replays).
+- Result: RESULTS.md sections `drift-retry-ablation` and `drift-retry-vs-main`.
+  - **The retry halves drift:** cited sentences flagged as drifted fall from 20.0% to 10.2%.
+  - **It costs:** +$0.0090 per report and −3.6 pp citation coverage, both with CIs that exclude 0.
+  - **Without the retry:** coverage and cost are within noise of `main`.
+  - **Completeness** stays 9.2 pp below `main` (CI excludes 0), so the retry does not explain that drop.
+- README and the final-benchmark notes were updated to match.
+- Tests: 2 new tests. pytest (606 passed), ruff and mypy pass.
