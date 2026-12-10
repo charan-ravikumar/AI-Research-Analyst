@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://arxiv.org/html/2106.06052",
+  "title": "Dynaboard: An Evaluation-As-A-Service Platform for Holistic...",
+  "snippet": "Under this paradigm, models are submitted to be evaluated in the cloud, circumventing the issues of reproducibility, accessibility, and backwards compatibility that often hinder benchmarking in NLP.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://liner.com/review/dynaboard-an-evaluationasaservice-platform-for-holistic-nextgeneration-benchmarking",
+  "title": "[Quick Review] Dynaboard: An Evaluation-As-A-Service Platform for...",
+  "snippet": "Regarding this NeurIPS 2021 paper, this review summarizes Dynaboard, an evaluation platform for holistic NLP model benchmarking and Dynascore.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://www.academia.edu/74401266/Dynaboard_An_Evaluation_As_A_Service_Platform_for_Holistic_Next_Generation_Benchmarking",
+  "title": "(PDF) Dynaboard: An Evaluation-As-A-Service Platform for Holistic...",
+  "snippet": "We introduce Dynaboard, an evaluation-as-a-service framework for hosting benchmarks and conducting holistic model comparison, integrated with the Dynabench platform. Our platform evaluates NLP models directly instead of relying on selfreported.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://www.researchgate.net/publication/397216808_DARG_Dynamic_Evaluation_of_Large_Language_Models_via_Adaptive_Reasoning_Graph",
+  "title": "DARG: Dynamic Evaluation of Large Language Models via Adaptive...",
+  "snippet": "To address these limitations, we propose a new math benchmark generation pipeline that uses AI-generated hypotheses to identify the specific math concepts and skills that LLMs struggle with, and then generates new benchmark problems targeting these weaknesses.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://www.linkedin.com/pulse/benchmarking-machine-psychology-pantaleon-fassbender-fcfpc",
+  "title": "Benchmarking Machine Psychology",
+  "snippet": "This review covers benchmarks and evaluation paradigms published between roughly 2019 and mid-2026 whose stated object of measurement is a psychological construct rather than a task competence.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://openreview.net/forum?id=CXPpYJpYXQ",
+  "title": "LOB-Bench: Benchmarking Generative AI for Finance... | OpenReview",
+  "snippet": "To address this, we present **LOB-Bench**, a benchmark, implemented in python, designed to evaluate the quality and realism of generative message-by-order data for limit order books (LOB) in the LOBSTER format.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://www.emergentmind.com/topics/anthropomorphic-evaluation-paradigm",
+  "title": "Anthropomorphic Evaluation Paradigm",
+  "snippet": "Anthropomorphic evaluation paradigm denotes, across current research, a heterogeneous family of assessment strategies for non-human systems, interfaces, and descriptions that operationalize human-likeness, personification, or human-centered standards in different ways.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://ntrs.nasa.gov/api/citations/20170005725/downloads/20170005725.pdf",
+  "title": "Model Benchmarking (ILAMB)",
+  "snippet": "Moreover, Benchmarking Approaches for addressing these challenges were identified and Enabling Capabilities needed to facilitate next generation benchmarking and model development were distilled from the white papers.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://deepgram.com/blog/humaneval-llm-benchmark",
+  "title": "HumanEval: LLM benchmark for code generation | Deepgram",
+  "snippet": "This article delves into the intricacies of the HumanEval dataset, the limitations of traditional evaluation methods, the workings of the pass@k metric, and the implications of this novel approach on the ongoing development of code generation models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://papers.nips.cc/paper/2021/file/55b1927fdafef39c48e5b73b5d61ea60-Paper.pdf",
+  "title": "NeurIPS_Dynaboard",
+  "snippet": "To begin to address these issues, we propose Dynaboard. Dynaboard\u2019s evaluation-as-a-service backend allows models to be submitted directly to be evaluated in the cloud, circumventing issues of reproducibility, accessibility, and backwards compatibility.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://www.freequantumcomputing.com/blog/quantum-error-decoding-bottleneck/",
+  "title": "The Real-Time Decoding Bottleneck: Quantum Error...",
+  "snippet": "Home/Quantum Computing News/The Real-Time Decoding Bottleneck: Quantum Error Correction's Classical Problem.Where the decoder physically lives. The honest state of things. Most explanations of quantum error correction end at the same place.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://www.nvidia.com/en-eu/solutions/quantum-computing/",
+  "title": "Accelerated Quantum Computing Solutions | NVIDIA",
+  "snippet": "Correcting Quantum Errors: Using GPU-accelerated decoding to make real-time quantum error correction feasible. Simulating New QPU Designs: Running comprehensive hardware simulations to rapidly iterate on better qubit designs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/building-the-classical-foundation-for-fault-tolerant-quantum-com.html",
+  "title": "Building the Classical Foundation for Fault-Tolerant Quantum Computing",
+  "snippet": "Quantum error correction is a key part of that path, connecting reliable quantum operations with the classical computing needed to support them. Delivering on the promise of quantum computing means building machines that can carry out long, reliable computations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+  "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum...",
+  "snippet": "Building on Quantinuum's pioneering real-time decoding work, first demonstrated on a quantum computer in 2021, this result brings GPU-accelerated decoding into one of the most computationally demanding fault-tolerant workflows demonstrated to date.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
+  "title": "New study improves error correction in quantum systems | MIT News",
+  "snippet": "MIT researchers developed SOGRAND, a scalable decoding technique for quantum error correction that reduced the error rate by three orders of magnitude, compared to traditional techniques, while accelerating the error correction process.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://interestingengineering.com/science/new-probabilistic-decoder-untangles-quantum-errors-without-touching-fragile-qubits",
+  "title": "MIT team cuts quantum computing errors using wireless decoding trick",
+  "snippet": "Usual decoders inspect quantum clues one at a time and lock in rigid yes-or-no guesses across a grid. Complex qubit connections frequently trap this inflexible process in mathematical dead ends called \u201ctrapping sets,\u201d stalling error correction before problems can be fixed.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://www.quantaneo.com/\u200bQuantinuum-closes-in-on-breakeven-point-in-quantum-error-correction_a666.html",
+  "title": "Quantinuum closes in on breakeven point in quantum error correction",
+  "snippet": "Quantinuum researchers have hit a significant milestone by entangling logical qubits in a fault-tolerant circuit using real-time quantum error correction. The research, published in a new scientifi...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://postquantum.com/industry-news/google-breakthrough-error-correction/",
+  "title": "Google Claims Breakthrough in Quantum Error Correction",
+  "snippet": "For today\u2019s quantum processors, errors are inevitable \u2013 qubits can randomly flip or lose their delicate quantum state due to noise. The idea of quantum error correction (QEC) is to counteract these errors by encoding one \u201clogical\u201d qubit of information across many physical qubits.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://investment-policy.com/building-a-scalable-quantum-future-modular-trapped-ions-take-center-stage/",
+  "title": "Building a Scalable Quantum Future: Modular Trapped Ions Take...",
+  "snippet": "Decoding and Implementation: From Theoretical Constructs to Practical Realities. Decoding algorithms are essential for translating the results of syndrome extraction into actionable error identification within a quantum error correction scheme.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://www.researchgate.net/publication/387912176_Magic_Mirror_on_the_Wall_How_to_Benchmark_Quantum_Error_Correction_Codes_Overall",
+  "title": "Magic Mirror on the Wall, How to Benchmark Quantum Error...",
+  "snippet": "Quantum error correction becomes practically realizable once the physical error rate is below a threshold value that depends on the choice of quantum code, syndrome measurement circuit and decoding algorithm\u2075.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

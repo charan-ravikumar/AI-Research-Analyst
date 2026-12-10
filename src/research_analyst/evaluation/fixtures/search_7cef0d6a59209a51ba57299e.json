@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How does human evaluation compare to automated evaluation metrics in assessing LLM performance, and what are its challenges?",
+  "url": "https://latitude.so/blog/human-feedback-vs-automated-metrics-llm-evaluation/",
+  "title": "Human Feedback vs. Automated Metrics in LLM Evaluation",
+  "snippet": "What Are Automated Metrics? Automated metrics are essentially algorithms designed to evaluate the quality of text produced by large language models (LLMs). Think of them as a performance report, providing scores that assess how well an LLM performs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does human evaluation compare to automated evaluation metrics in assessing LLM performance, and what are its challenges?",
+  "url": "https://www.analyticsvidhya.com/blog/2023/05/how-to-evaluate-a-large-language-model-llm/",
+  "title": "How Do We Evaluate LLMs Performance Effectively?",
+  "snippet": "How do we evaluate LLM? A. LLMs are evaluated based on metrics like perplexity, BLEU score, or human evaluation, assessing language model performance in generating coherent and contextually accurate text.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does human evaluation compare to automated evaluation metrics in assessing LLM performance, and what are its challenges?",
+  "url": "https://algoroq.io/compare-tech/llm-evaluation-benchmarks/",
+  "title": "Automated LLM Benchmarks vs Human Evaluation: What... | Algoroq",
+  "snippet": "Use human evaluation for deployment decisions, safety evaluation, and assessing subjective quality dimensions that automated metrics cannot reliably measure. Bottom Line. Automated benchmarks are necessary but insufficient.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does human evaluation compare to automated evaluation metrics in assessing LLM performance, and what are its challenges?",
+  "url": "https://dextralabs.com/blog/llm-evaluation/",
+  "title": "LLM Evaluation in 2026: Metrics, Methods & Best Practices",
+  "snippet": "What Role Does Human Evaluation Play in Assessing LLM Performance? Evaluating Large Language Models Using Metrics: How LLM-As-A-Judge Compares to Traditional Evaluation Methods? How Does Deepeval Compare to Other LLM Evaluation Frameworks?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does human evaluation compare to automated evaluation metrics in assessing LLM performance, and what are its challenges?",
+  "url": "https://www.daydreamsoft.com/blog/evaluating-llm-outputs-bleu-rouge-bertscore-and-human-evaluation-explained",
+  "title": "Evaluating LLM Outputs with BLEU, ROUGE & BERTScore",
+  "snippet": "Learn how to evaluate Large Language Model (LLM) outputs using BLEU, ROUGE, BERTScore, and human evaluation. Explore the strengths, limitations, and practical use cases of each evaluation method to build reliable, accurate, and high-performing AI applications.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does human evaluation compare to automated evaluation metrics in assessing LLM performance, and what are its challenges?",
+  "url": "https://beam.ai/agentic-insights/mastering-llm-evaluation-techniques-tools-and-best-practices",
+  "title": "LLM Evaluation: Human, Automated & Function-Based Approaches",
+  "snippet": "Evaluate LLMs with human, automated, and function-based methods. Learn best practices and how Beam AI ensures accurate, reliable AI performance.Reference-Based Evaluation: Evaluators compare the LLM\u2019s output to a criteria or ideal response.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does human evaluation compare to automated evaluation metrics in assessing LLM performance, and what are its challenges?",
+  "url": "https://hackernoon.com/toward-holistic-evaluation-of-llms-integrating-human-feedback-with-traditional-metrics",
+  "title": "Toward Holistic Evaluation of LLMs: Integrating Human... | HackerNoon",
+  "snippet": "Research findings demonstrate that automated evaluation metrics fail to accurately predict user satisfaction and model effectiveness. A complete evaluation framework requires the combination of human feedback with traditional metrics for assessment.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does human evaluation compare to automated evaluation metrics in assessing LLM performance, and what are its challenges?",
+  "url": "https://arxiv.org/pdf/2306.05685",
+  "title": "Judging LLM-as-a-Judge",
+  "snippet": "While human evaluation is the gold standard for assessing human preferences, it is exceptionally slow and costly. To automate the evaluation, we explore the use of state-of-the-art LLMs, such as GPT-4, as a surrogate for humans.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does human evaluation compare to automated evaluation metrics in assessing LLM performance, and what are its challenges?",
+  "url": "https://www.tecace.com/post/the-key-to-reliability-in-llm-technology-evaluating-llm-outcomes",
+  "title": "The Key to Reliability in LLM Technology: Evaluating LLM Outcomes",
+  "snippet": "Automated Evaluation: Utilizes automated metrics to evaluate LLM-generated outcomes, enabling rapid and consistent evaluation across large datasets. Common metrics include BLEU, ROUGE, Perplexity, and METEOR, each designed to measure different aspects of translation...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does human evaluation compare to automated evaluation metrics in assessing LLM performance, and what are its challenges?",
+  "url": "https://medium.com/@kamyashah2018/utilizing-human-in-the-loop-feedback-for-robust-ai-evaluation-a77c36050b8b",
+  "title": "Utilizing Human-in-the-Loop Feedback for Robust AI Evaluation",
+  "snippet": "Why Automated Evaluation Alone Is Insufficient. Automated evaluation methods form the backbone of AI quality assurance. LLM-as-a-judge evaluators, rule-based metrics, and statistical tests enable teams to assess system performance at scale.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How do physical qubit error rates and gate fidelities currently compare to the fault-tolerance thresholds required for practical quantum error correction?",
+  "url": "https://en.wikipedia.org/wiki/Quantum_error_correction",
+  "title": "Quantum error correction - Wikipedia",
+  "snippet": "A quantum error-correcting code makes quantum computation and quantum communication practical by providing a way for a sender and receiver to simulate a noiseless qubit channel given a noisy qubit channel whose noise conforms to a particular error model.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do physical qubit error rates and gate fidelities currently compare to the fault-tolerance thresholds required for practical quantum error correction?",
+  "url": "https://www.linkedin.com/pulse/quantum-computing-overcoming-error-correction-challenges-samer-salhi-c8xwe",
+  "title": "Quantum Computing: Overcoming Error Correction Challenges in...",
+  "snippet": "Quantum error correction has long been the central mechanism for building reliable quantum computers, but its efficacy depends on a pivotal threshold: the error rate of physical qubits must be low enough for adding more qubits to reduce logical errors.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do physical qubit error rates and gate fidelities currently compare to the fault-tolerance thresholds required for practical quantum error correction?",
+  "url": "https://anylearn.cc/lessons/quantum-error-correction",
+  "title": "Errors, syndromes, and the surface code \u2014 AnyLearn",
+  "snippet": "Quantum error correction has to detect and undo errors without copying the qubit's amplitudes. The solution is to encode the qubit into a larger system in a way that errors leave a detectable trace without exposing the encoded state itself.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do physical qubit error rates and gate fidelities currently compare to the fault-tolerance thresholds required for practical quantum error correction?",
+  "url": "https://www.academia.edu/145804235/Scalability_Challenges_in_Superconducting_Quantum_Systems_Pathways_to_Million_Qubit_Architectures",
+  "title": "(PDF) Scalability Challenges in Superconducting Quantum Systems...",
+  "snippet": "Fault-tolerant threshold: The physical error rate below which quantum error correction codes can suppress logical errors arbitrarily well given sufficient redundancy.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do physical qubit error rates and gate fidelities currently compare to the fault-tolerance thresholds required for practical quantum error correction?",
+  "url": "https://journals.aps.org/prxquantum/pdf/10.1103/PRXQuantum.2.020101",
+  "title": "Quantum Error Correction with the Gottesman-Kitaev-Preskill Code",
+  "snippet": "Fault-tolerant error correction with GKP-surface codes are being studied in the context of both gate-based [22\u201325] and measurement-based quantum computing [16,30,67\u201370].",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do physical qubit error rates and gate fidelities currently compare to the fault-tolerance thresholds required for practical quantum error correction?",
+  "url": "https://notes.suhaib.in/docs/tech/physics/how-schr\u00f6dingers-cat-explains-fault-tolerance-in-quantum-systems/",
+  "title": "Quantum Fault Tolerance Explained with Schr\u00f6dinger's Cat \u2013Notes",
+  "snippet": "Schr\u00f6dinger\u2019s Cat and Quantum Error Correction: The Indirect Check. The 3-Qubit Bit-Flip Code. Advanced Codes: Stabilizer Codes and Surface Codes. The Quantum Fault Tolerance Threshold.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do physical qubit error rates and gate fidelities currently compare to the fault-tolerance thresholds required for practical quantum error correction?",
+  "url": "https://quantumintel.tech/news/microsoft-quantinuum-quantum-error-correction-breakthrough/",
+  "title": "Microsoft Quantinuum Report 50% Error... \u2014 quantumintel.tech",
+  "snippet": "Below threshold means the logical qubit error rate is lower than the physical qubit error rate. This is the fundamental requirement for QEC to provide benefit\u2014without it, error correction actually makes things worse by adding complexity without reducing errors.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do physical qubit error rates and gate fidelities currently compare to the fault-tolerance thresholds required for practical quantum error correction?",
+  "url": "https://scienceshot.com/post/quantum-error-correction-threshold",
+  "title": "Quantum Error Correction Threshold Theorem Explained",
+  "snippet": "Below the threshold, quantum error correction inverts that rule \u2014 piling on more physical qubits per logical qubit makes the system exponentially more reliable, not less.Turner, A. (2026, August 22). Quantum Error Correction Threshold Theorem: Why Scale Helps.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do physical qubit error rates and gate fidelities currently compare to the fault-tolerance thresholds required for practical quantum error correction?",
+  "url": "https://canadiantechnologymagazine.com/quantum-computing-breakthroughs-can-quera-deliver-a-fault-tolerant-machine-by-2028/",
+  "title": "Quantum Computing Breakthroughs: Can QuEra Deliver...",
+  "snippet": "The Quest for Fault Tolerance. Current quantum processors suffer from decoherence, gate errors, and limited qubit counts.While impressive, fault tolerance demands logical error rates below 10-9, translating to effective physical fidelities above 99.99 % after error correction.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do physical qubit error rates and gate fidelities currently compare to the fault-tolerance thresholds required for practical quantum error correction?",
+  "url": "https://www.itechguides.com/a-new-ion-based-quantum-computer-makes-error-correction-simpler-but-not-easy/",
+  "title": "A New Ion-Based Quantum Computer Makes Error Correction Simpler",
+  "snippet": "Separate physical qubits, encoded qubits, error-detected qubits, and fully fault-tolerant qubits. What code and workload produced the result? A physical-to-logical ratio has meaning only with its code, circuit, error model, and benchmark.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

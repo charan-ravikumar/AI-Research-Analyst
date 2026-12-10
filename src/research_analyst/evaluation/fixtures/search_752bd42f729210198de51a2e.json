@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://arxiv.org/pdf/2507.22915",
+  "title": "Theoretical Foundations and Mitigation of Hallucination in ...",
+  "snippet": "In this paper, we undertake a comprehensive exploration of the theoretical foundations of hallucination in LLMs and the strategies to detect and mitigate it. We begin by providing formal definitions of hallucinations, distinguishing between intrinsic and extrinsic cases in mathematical terms. Building on these definitions, we introduce the notion of hallucination risk for a language model and ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://arxiv.org/html/2401.01313v2",
+  "title": "A Comprehensive Survey of Hallucination Mitigation Techniques ...",
+  "snippet": "Jan 3, 2024 \u00b7 Figure 1: Taxonomy of hallucination mitigation techniques in LLMs, focusing on prevalent methods that involve model development and prompting techniques. Model development branches into various approaches, including new decoding strategies, knowledge graph-based optimizations, the addition of novel loss function components, and supervised fine-tuning. Meanwhile, prompt engineering can involve ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://link.springer.com/article/10.1007/s10586-025-05891-z",
+  "title": "The rise of hallucination in large language models ... - Springer",
+  "snippet": "Feb 2, 2026 \u00b7 It stands out by comprehensively analysing techniques, datasets, and evaluation metrics used in experimenting with hallucinations. The findings of this SLR provide a roadmap for researchers and practitioners to enhance the reliability of LLMs and guide the development of robust, context-sensitive hallucination solutions.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0306457326003444",
+  "title": "Towards higher quality and fewer hallucinations: A multi ...",
+  "snippet": "Dec 1, 2026 \u00b7 These approaches compel a solitary LLM to simultaneously mitigate hallucinations and sustain high-quality generation, effectively creating a conflicting optimization objective. This dual mandate introduces an intrinsic trade-off, as the rigorous constraints required for factual precision often antagonize the model\u2019s generative expressiveness.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://www.mdpi.com/2073-431X/14/8/332",
+  "title": "Multi-Layered Framework for LLM Hallucination Mitigation in ...",
+  "snippet": "Aug 16, 2025 \u00b7 In Section 3, we introduce the multi-layered framework for LLM hallucination mitigation. In Section 5, we elaborate security risks and best practices when implementing the proposed framework for LLM hallucination mitigation. In Section 6, we report the experimental evaluation of an implementation of the proposed framework.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://www.researchgate.net/publication/404529430_Benchmarking_Hallucination_Mitigation_Techniques_in_Large_Language_Models_A_Comparative_Study",
+  "title": "(PDF) Benchmarking Hallucination Mitigation Techniques in ...",
+  "snippet": "May 4, 2026 \u00b7 This study contributes a standardized benchmarking framework and provides actionable insights into optimizing reliability\u2013efficiency trade-offs in LLM-based systems..",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://www.emergentmind.com/papers/2406.17642",
+  "title": "Rethinking LLM Generalization",
+  "snippet": "Banishing LLM Hallucinations Requires Rethinking Generalization. Published 25 Jun 2024 in cs.CL and cs.AI | (2406.17642v1).The paper shows that LLM hallucinations occur when training loss exceeds a threshold, revealing classic generalization approaches are insufficient.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://medium.com/@NSK.AI/why-llms-hallucinate-deep-dive-into-the-mechanisms-limits-and-advanced-mitigations-cbe4471428ab",
+  "title": "Why LLMs Hallucinate: Deep Dive into the Mechanisms... | Medium",
+  "snippet": "Taxonomy of Hallucinations. To briefly understand why LLMs hallucinate, categorizing them based on their relationship to the information provided to the LLM or the input data during inference helps to accurately diagnose the root cause of the factual error.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://arxiv.org/html/2510.24476",
+  "title": "Mitigating Hallucination in Large Language Models (LLMs): An...",
+  "snippet": "VIII-B Efficiency, Creativity Trade-offs, and Multi-modal Hallucinations. IX Conclusion. References.These strategies differ in applicability, model coupling, computational cost, and their effectiveness in mitigating hallucinations.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://www.youtube.com/watch?v=u1pNrsR1txA",
+  "title": "Mitigating LLM Hallucinations with a Metrics-First Evaluation...",
+  "snippet": "\u0421\u0438\u043d\u0445\u0440\u043e\u043d\u0438\u0437\u0443\u0458 \u043d\u0430 \u0432\u0440\u0435\u043c\u0435 \u0432\u0438\u0434\u0435\u0430. Mitigating LLM Hallucinations with a Metrics-First Evaluation Framework. DeepLearningAI.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

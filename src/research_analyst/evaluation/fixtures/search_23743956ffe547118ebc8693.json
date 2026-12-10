@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://sparkco.ai/blog/cutting-edge-techniques-to-reduce-llm-hallucinations-2025",
+  "title": "Cutting-edge Techniques to Reduce LLM Hallucinations 2025",
+  "snippet": "This article explores the latest state-of-the-art techniques, emphasizing their effectiveness and providing actionable strategies for researchers and industry professionals alike. Key strategies have focused on two main areas: data-centric and pre-training approaches.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://promptandlearn.com/understanding-ai-hallucinations-reduce-llm-errors/",
+  "title": "Why LLMs Hallucinate: Reduce AI Errors With Proven Techniques...",
+  "snippet": "Learn why AI language models hallucinate and discover five proven techniques to reduce errors in production. Includes real prompts, code examples, and implementation workflows for building reliable AI systems.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://www.preprints.org/manuscript/202504.1236/v1",
+  "title": "A Survey on Hallucination in Large Language and Foundation Models",
+  "snippet": "An analysis of state-of-the-art detection methods, including probabilistic, contrastive, and retrieval-based approaches. A detailed discussion on mitigation techniques, including reinforcement learning, prompt optimization, and adversarial fine-tuning.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://mljourney.com/hallucination-reduction-using-constraint-based-decoding/",
+  "title": "Hallucination Reduction Using Constraint-Based... - ML Journey",
+  "snippet": "The model generates fluent, coherent text (its strength) while satisfying external requirements (preventing hallucinations). Types of constraints for hallucination reduction: Several constraint types address different hallucination forms",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://huggingface.co/",
+  "title": "Hugging Face \u2013 The AI community building the future.",
+  "snippet": "The platform where the machine learning community collaborates on models, datasets, and applications.Host and collaborate on unlimited public models, datasets and applications. Hub activity feed. Move faster.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://arxiv.org/html/2604.06165",
+  "title": "HaloProbe: Bayesian Detection and Mitigation of Object...",
+  "snippet": "This behavior reduces the overall reliability of their outputs, limiting their trustworthiness in practical applications, and motivating research on hallucination detection, which identifies non-existent objects, and hallucination mitigation, which aims to prevent such errors.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://xelocorp.com/ai-hallucination-reduction-techniques-4/",
+  "title": "Cutting-edge AI Hallucination Reduction Techniques",
+  "snippet": "Understanding AI Hallucinations. In the burgeoning field of artificial intelligence, hallucinations represent a persistent challenge. These occurrences, where AI systems generate outputs not grounded in reality, present significant hurdles for developers seeking to create reliable applications.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://p4sc4l.beehiiv.com/p/asking-ai-the-question-is-not-when-agi-the-question-is-when-non-hallucinatory-non-biased-llm-and-ass",
+  "title": "Asking AI: The question is not \"When AGI?\". The question is...",
+  "snippet": "Current State of LLM Hallucinations and Bias. LLMs currently face several challenges: Hallucinations: LLMs can generate inaccurate or nonsensical text, with hallucination rates estimated at 15-20% for models like ChatGPT.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://paperglide.net/papers/why-language-models-hallucinate",
+  "title": "Why Language Models Hallucinate | Paperglide",
+  "snippet": "Why does the paper argue that current hallucination-specific benchmarks are insufficient? The authors contend that these benchmarks are drowned out by the vast majority of primary evaluations (like MMLU or SWE-bench) that use binary grading.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://furos.us/",
+  "title": "FUROS",
+  "snippet": "The reduction was observed only in internal AHT-Bench testing. Antares is marked external_holdout inside the benchmark suite, but its authorship and isolation have not been independently verified. No production or independently validated result is claimed.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

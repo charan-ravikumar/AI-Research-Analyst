@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://arxiv.org/abs/2604.20366v1",
+  "title": "[2604.20366v1] Mitigating Hallucinations in Large Vision-Language...",
+  "snippet": "Large Vision-Language Models (LVLMs) exhibit powerful generative capabilities but frequently produce hallucinations that compromise output reliability. Fine-tuning on annotated data devoid of hallucinations offers the most direct solution...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://liner.com/review/mitigating-object-hallucinations-via-sentencelevel-early-intervention",
+  "title": "Mitigating Object Hallucinations via Sentence-Level Early...",
+  "snippet": "Multimodal large language models (MLLMs) continue to struggle with hallucinations, generating fabricated content that contradicts visual inputs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://www.freecodecamp.org/news/retrieval-augmented-generation-rag-handbook/",
+  "title": "Next-Gen Large Language Models: The Retrieval-Augmented...",
+  "snippet": "Computational Cost. Generating responses can be computationally intensive, especially for large models. Retrieval can be faster, especially with efficient indexing and search algorithms. By combining the strengths of parametric and non-parametric memory...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://aclanthology.org/2026.acl-long.89/",
+  "title": "Mitigating Hallucinations in Large Vision-Language Models without...",
+  "snippet": "Cite (Informal): Mitigating Hallucinations in Large Vision-Language Models without Performance Degradation (Zhu et al., ACL 2026).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://www.researchgate.net/publication/384130113_Hallucination_Augmented_Contrastive_Learning_for_Multimodal_Large_Language_Model",
+  "title": "Hallucination Augmented Contrastive Learning for Multimodal Large...",
+  "snippet": "Large vision-language models can produce object hallucinations in image descriptions, highlighting the need for effective detection and mitigation strategies. Prior work commonly relies on the model's attention weights on visual tokens as a detection signal.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://www.themoonlight.io/en/review/a-comprehensive-survey-of-hallucination-mitigation-techniques-in-large-language-models",
+  "title": "[Literature Review] A Comprehensive Survey of Hallucination...",
+  "snippet": "Hallucination Mitigation Techniques. Large Language Models. Retrieval-Augmented Generation.Discussing the trade-offs between different approaches (e.g., accuracy vs. computational cost). Identifying areas where further research is needed.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1874603/full",
+  "title": "Frontiers | Trustworthy and efficient generative AI and large language...",
+  "snippet": "Performance\u2013 cost tradeoffs quantified.5.3 Computational cost and scalability. LLM inference is computationally expensive and a critical factor in enterprise usage, especially for latencycritical, high-throughput process automation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://link.springer.com/article/10.1007/s11263-025-02607-z",
+  "title": "Attention Reallocation: Towards Zero-cost and Controllable...",
+  "snippet": "Multi-Modal Large Language Models (MLLMs) stand out in various tasks but still struggle with hallucinations. While recent training-free mitigation methods mostly introduce additional inference overhead through a retrospection strategy and contrastive decoding, we propose...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://repositum.tuwien.at/bitstream/20.500.12708/230836/1/Dolci-2026-Reducing+LLM+Hallucinations+with+Knowledge+Graphs+A+Survey-ao.pdf",
+  "title": "Reducing LLM Hallucinations with Knowledge Graphs: A Survey",
+  "snippet": "Mitigating Geospatial Knowledge Hallucination in Large Language Models: Benchmarking and Dynamic Factuality Aligning. In Findings of the Association for Computational Linguistics: EMNLP 2025, pages 870\u2013888.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://github.com/showlab/Awesome-MLLM-Hallucination",
+  "title": "GitHub - showlab/Awesome-MLLM-Hallucination: A curated list of...",
+  "snippet": "IFCD Mitigating Hallucinations in Large Vision-Language Models with Internal Fact-based Contrastive Decoding (Feb. 03, 2025).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

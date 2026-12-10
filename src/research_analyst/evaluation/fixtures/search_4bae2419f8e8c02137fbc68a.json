@@ -1,0 +1,72 @@
+[
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0149291826002316",
+  "title": "Decoding Algorithmic Inequity: Reversing the Generative AI ...",
+  "snippet": "Aug 1, 2026 \u00b7 Generative systems are trained on large scale clinical narratives that may already encode disparities in clinician language, diagnostic framing, and assumptions regarding race, socioeconomic status, insurance coverage, and patient behavior. 28 Recent evidence has demonstrated sociodemographic bias within LLM driven clinical recommendations ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://www.nature.com/articles/s41591-025-03626-6",
+  "title": "Sociodemographic biases in medical decision making by large ...",
+  "snippet": "Apr 7, 2025 \u00b7 Discover the latest articles and news in related subjects. Biases can be explicit in a model\u2019s output when different treatment recommendations are clearly tied to a patient\u2019s sociodemographic ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://www.researchgate.net/publication/390545121_Bias_in_Large_Language_Models_Across_Clinical_Applications_A_Systematic_Review",
+  "title": "(PDF) Bias in Large Language Models Across Clinical ...",
+  "snippet": "Apr 3, 2025 \u00b7 Solutions to mitigate bias must be implemented with care, which include the collection of large and diverse data sets, statistical debiasing methods, thorough model evaluation, emphasis on model ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://arxiv.org/pdf/2504.02917",
+  "title": "Bias in Large Language Models Across Clinical Applications: A ...",
+  "snippet": "We extracted data on LLM type, bias source (data-related or model-related), bias manifestation (allocative harm, representational harm, or performance disparities), affected attributes, clinical task, evaluation methods, and outcomes. Risk of bias was assessed using a modified ROBINS-I tool.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13561442/",
+  "title": "Exploring Bias in Medical Applications of Large Language ...",
+  "snippet": "Large language models (LLMs) are increasingly applied in health care for clinical decision-making, education, and patient communication. However, bias in LLM outputs may exacerbate health care disparities and compromise trust. Despite rapid ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12086438/",
+  "title": "Large Language Models in Medicine: Clinical Applications ...",
+  "snippet": "Key technical challenges include model hallucination, lack of robust clinical validation, integration issues, and limited transparency. Ethical concerns involve algorithmic bias risking health inequities, threats to patient safety from inaccuracies, unclear accountability, data privacy, and impacts on clinician-patient interactions. Conclusions",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://www.nature.com/articles/s41746-025-01786-w",
+  "title": "Framework for bias evaluation in large language models in ...",
+  "snippet": "Jul 7, 2025 \u00b7 A critical gap in the adoption of large language models for AI-assisted clinical decisions is the lack of a standardized audit framework to evaluate models for accuracy and bias.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

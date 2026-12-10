@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://pulsegeek.com/articles/human-vs-automated-prompt-evaluation-cost-bias-and-speed-compared/",
+  "title": "Human vs Automated Prompt Evaluation Compared - PulseGeek",
+  "snippet": "Choosing between human and automated prompt evaluation shapes your roadmap, spend, and product risk profile. This comparison focuses on the practical tradeoffs that determine how quickly you can iterate and how much you can trust your results.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://arxiv.org/html/2510.19032",
+  "title": "When Can We Trust LLMs in Mental Health? Large-Scale Benchmarks...",
+  "snippet": "Our reliability analysis reveals that evaluation failures stem from distinct error patterns requiring different solutions. Systematic bias represents consistent differences between human and LLM ratings that can be addressed through calibration...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://aclanthology.org/2026.eacl-long.180.pdf",
+  "title": "When Can We Trust LLMs in Mental Health?",
+  "snippet": "comparable reliability to human experts in evalu-ation judgments? and (RQ3) What bias patterns exist across LLM judges compared to human ex-perts, and how do these biases vary by attribute type (cognitive vs. affective)?",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://www.linkedin.com/posts/alignx-ai_understanding-llm-performance-activity-7335971179100348416-Fkpi",
+  "title": "How to balance automated and human evaluation in AI... | LinkedIn",
+  "snippet": "Creating evaluation frameworks that combine scalable automated testing with meaningful human feedback loops. At AlignX AI, we've learned that the best LLM evaluation strategies blend both\u2014using metrics for consistency and humans for context, safety, and domain expertise.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://www.slideshare.net/slideshow/llm-testing-fundamentals-a-guide-for-modern-qa-engineers/286107858",
+  "title": "LLM Testing Fundamentals: A Guide for Modern QA Engineers | PPTX",
+  "snippet": "Automated vs. Human Evaluation A balanced approach combines the scale of automation with the nuance of human judgment. Automated Metrics Scalable, repeatable testing using semantic similarity scores and rule-based checks \u2014 essential for continuous integration pipelines.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://download.bibis.ir/Books/Artificial-Intelligence/LLM/2025/LLMs+in+Enterprise+Design+strategies,+patterns,+and+best+practices+for+large+language+model+development+(Ahmed+Menshawy,+Mahmoud+Fahmy)_bibis.ir.pdf",
+  "title": "LLMs in",
+  "snippet": "While automated metrics are essential for speed, human evaluation metrics are often necessary for a qualitative assessment. This involves human annotators rating responses based on relevance, fluency, and appropriateness.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://www.daydreamsoft.com/blog/evaluating-llm-outputs-bleu-rouge-bertscore-and-human-evaluation-explained",
+  "title": "Evaluating LLM Outputs with BLEU, ROUGE & BERTScore",
+  "snippet": "Combine automated metrics with human evaluation. Evaluate across diverse datasets and prompts. Measure factual accuracy separately from fluency. Test edge cases and adversarial inputs. Monitor performance after deployment. Compare multiple model versions consistently.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://pub.towardsai.net/how-do-you-know-if-an-llm-is-right-c0e68e4ec1a3",
+  "title": "How Do You Know If an LLM Is Right? | by Hamza Boulahia | Towards AI",
+  "snippet": "All of these eval tools and techniques are powerful, but they inherit the limitations of their evaluator models. If the LLM you use has biases or blind spots, those show up in your evaluations. When You Need Humans. Automated metrics are cheap and fast.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://cio.economictimes.indiatimes.com/news/corporate-news/the-abcs-of-llm-testing-a-practical-introduction/120929108",
+  "title": "The ABCs of LLM testing: A practical introduction, ETCIO",
+  "snippet": "A comprehensive testing strategy, balancing human evaluation, automated metrics, impact-driven analysis, and adversarial testing, helps teams identify hidden risks like hallucinations, bias, and inconsistency before users encounter them.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://notes.kodekloud.com/docs/NVIDIA-Generative-AI-LLMs-Associate-Certification/Experimentation/Ensuring-Validity-in-AB-Testing-LLM-Prompts/page",
+  "title": "Ensuring Validity in AB Testing LLM Prompts - KodeKloud",
+  "snippet": "Guidelines for valid A/B testing of LLM prompts emphasizing using the same model, controlling settings, randomization, consistent evaluation, power analysis, logging, and replication.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

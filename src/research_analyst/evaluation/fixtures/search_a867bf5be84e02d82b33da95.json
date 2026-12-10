@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing model hallucinations?",
+  "url": "https://arxiv.org/html/2601.09929v1",
+  "title": "Hallucination Detection and Mitigation in Large Language Models",
+  "snippet": "Jan 14, 2026 \u00b7 This paper introduces a comprehensive operational framework for hallucination management, built on a continuous improvement cycle driven by root cause awareness. We categorize hallucination sources into model, data, and context-related factors, allowing targeted interventions over generic fixes.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing model hallucinations?",
+  "url": "https://arxiv.org/abs/2502.06130",
+  "title": "[2502.06130] Self-Correcting Decoding with Generative ...SHICD: Self-Hallucination-Inducing Contrastive Decoding for ...CVPR 2026 Open Access RepositoryLarge language modeling of hallucinatory problem mitigation ...Hallucination detection, verification, and correction in ...The rise of hallucination in large language models ... - Springer",
+  "snippet": "Feb 10, 2025 \u00b7 Building on this insight, we introduce self-correcting Decoding with Generative Feedback (DeGF), a novel training-free algorithm that incorporates feedback from text-to-image generative models into the decoding process to effectively mitigate hallucinations in LVLMs. Abstract Hallucinations undermine the reliability of Large Language Models (LLMs) in real-world settings. Current contrastive decoding methods mitigate hallucinations by generating multiple responses based on an amateur model and an expert model or using the logit distribution across all layers, leading to considerable redundancy and computational inefficiency during inference. To address ... (2) Decoding-time query perturbations exhibit strong object hallucination mitigation capability by enhancing vision tokens' attention for those context tokens. Based on the above two observations, DPA adaptively perturbs the query using information loss as an on-the-fly indicator during model decoding. Jan 1, 2026 \u00b7 Based on this background, this paper proposes a new hallucination mitigation scheme, which relies on the theory of \u201cwheel of emotions\u201d to visualize the emotional signals inside the model and regulate them in real-time through visual emotion contrast decoding and emotion text symbolization. Sep 1, 2026 \u00b7 The records were included if they (i) were peer-reviewed journal articles, peer-reviewed conference papers, or official technical/model reports from major AI laboratories; (ii) were written in English; (iii) were directly addressing hallucination detection, verification, mitigation, or correction in generative AI or large language models, or ... Feb 2, 2026 \u00b7 Large language models (LLMs) have shown exceptional capabilities in Natural Language Processing (NLP) tasks. However, their tendency to generate inaccurate or fabricated information (commonly referred to as hallucinations) poses serious challenges to reliability and user trust. Despite growing research, comprehensive reviews on LLM hallucinations are scarce, creating a critical gap in the ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing model hallucinations?",
+  "url": "https://aclanthology.org/2026.emnlp-main.1519.pdf",
+  "title": "SHICD: Self-Hallucination-Inducing Contrastive Decoding for ...",
+  "snippet": "Abstract Hallucinations undermine the reliability of Large Language Models (LLMs) in real-world settings. Current contrastive decoding methods mitigate hallucinations by generating multiple responses based on an amateur model and an expert model or using the logit distribution across all layers, leading to considerable redundancy and computational inefficiency during inference. To address ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing model hallucinations?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0893608025008779",
+  "title": "Large language modeling of hallucinatory problem mitigation ...",
+  "snippet": "Jan 1, 2026 \u00b7 Based on this background, this paper proposes a new hallucination mitigation scheme, which relies on the theory of \u201cwheel of emotions\u201d to visualize the emotional signals inside the model and regulate them in real-time through visual emotion contrast decoding and emotion text symbolization.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing model hallucinations?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2949719126000361",
+  "title": "Hallucination detection, verification, and correction in ...",
+  "snippet": "Sep 1, 2026 \u00b7 The records were included if they (i) were peer-reviewed journal articles, peer-reviewed conference papers, or official technical/model reports from major AI laboratories; (ii) were written in English; (iii) were directly addressing hallucination detection, verification, mitigation, or correction in generative AI or large language models, or ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing model hallucinations?",
+  "url": "https://link.springer.com/article/10.1007/s10586-025-05891-z",
+  "title": "The rise of hallucination in large language models ... - Springer",
+  "snippet": "Feb 2, 2026 \u00b7 Large language models (LLMs) have shown exceptional capabilities in Natural Language Processing (NLP) tasks. However, their tendency to generate inaccurate or fabricated information (commonly referred to as hallucinations) poses serious challenges to reliability and user trust. Despite growing research, comprehensive reviews on LLM hallucinations are scarce, creating a critical gap in the ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing model hallucinations?",
+  "url": "https://arxiv.org/html/2604.25642v1",
+  "title": "Prefill-Time Intervention for Mitigating Hallucination in Large...",
+  "snippet": "Abstract. Large Vision-Language Models (LVLMs) have achieved remarkable progress in visual-textual understanding, yet their reliability is critically undermined by hallucinations, i.e., the generation of factually incorrect or inconsistent responses.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing model hallucinations?",
+  "url": "https://github.com/showlab/Awesome-MLLM-Hallucination",
+  "title": "GitHub - showlab/Awesome-MLLM-Hallucination: A curated list of...",
+  "snippet": "Dynamic Correction Decoding for Hallucination Mitigation (Oct.ICD Mitigating Hallucinations in Large Vision-Language Models with Instruction Contrastive Decoding (ACL 2024, Mar.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing model hallucinations?",
+  "url": "https://www.alphaxiv.org/overview/2604.25642",
+  "title": "Prefill-Time Intervention for Mitigating Hallucination in Large...",
+  "snippet": "Prefill-Time Intervention (PTI) is a new paradigm that mitigates hallucination in Large Vision-Language Models (LVLMs) by steering the Key-Value (KV) cache during the prefill stage.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing model hallucinations?",
+  "url": "https://www.preprints.org/manuscript/202510.0540",
+  "title": "A Survey on Hallucination in Large Language Models... | Preprints.org",
+  "snippet": "Advanced Decoding and Intervention: Modify the decoding process or directly intervene in the model\u2019s internal activations [135], including recent approaches that use internal-state signals to detect or suppress hallucination during generation [36,130].",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

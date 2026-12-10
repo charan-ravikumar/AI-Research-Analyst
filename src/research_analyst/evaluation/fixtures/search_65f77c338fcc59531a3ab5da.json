@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://blog.insightginie.com/physics-based-models-beat-ai-in-extreme-weather-forecasts/",
+  "title": "Physics-Based Models Beat AI in Extreme Weather... - Insight Ginie",
+  "snippet": "Operational Reliability: Operational centers prioritize reliability. Until AI models can consistently match the skill of physical models in extreme regimes, they will likely serve as complementary tools rather than replacements.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://www.geeksforgeeks.org/artificial-intelligence/black-box-problem-in-ai/",
+  "title": "Black Box Problem in AI - GeeksforGeeks",
+  "snippet": "The Black Box Problem refers to the difficulty in understanding and interpreting the internal workings of AI models, especially those that use deep learning. Deep learning models, particularly neural networks, are composed of multiple layers of interconnected nodes.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://hdsr.mitpress.mit.edu/pub/f9kuryi8/release/8",
+  "title": "Why Are We Using Black Box Models in AI When We Don\u2019t Need To?",
+  "snippet": "The goal of the competition was to create a complicated black box model for the dataset and explain how it worked. One team did not follow the rules. Instead of sending in a black box, they created a model that was fully interpretable.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://gist.science/paper/2604.20467",
+  "title": "Mechanistic Interpretability Tool for AI Weather Models...",
+  "snippet": "The Problem: The Magic Black Box. Traditional weather models are like a giant, complex instruction manual written by humans. We know every step: \"If the wind blows this way, move the cloud that way.\" AI weather models (like the one they tested, called GraphCast) are different.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://aixc.io/teaching-ai-agents-to-think/",
+  "title": "Art of Working with Black Boxes: Teaching AI Agents to Think",
+  "snippet": "Fine-Tuning and Interpretability: Taming the Black Box.The Path Forward: Rigor, Validation, and Trust. Moving from POC to production with agentic AI involves mastering a delicate balance between the potential of AI and the challenges posed by the black box problem.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://pratikdhanave.com/blog/posts/xai-01-why-interpretability-matters.html",
+  "title": "Why Interpretability Matters \u2014 The Black Box Problem",
+  "snippet": "Global interpretability \u2014 how does the model behave overall? What features matter most across all predictions, and what general patterns did it learn? (Posts 3, 5). Local interpretability \u2014 why did the model make this specific prediction for this input? Which features drove this decision?",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+  "title": "Interpretability team priorities update",
+  "snippet": "At present we rely most heavily on black-box interpretability techniques, like proposing relevant edits to the context and resampling from the model; however, we aim to use activation decoding and mechanistic localization approaches (see below) to inform these investigations as well.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://jon-ai.com/class/en/the-ai-black-box-problem-and-explainable-ai.html",
+  "title": "The Black Box Problem: Why We Don't Always know How AI Decides",
+  "snippet": "Solving the black box problem is one of the most fundamental challenges in creating responsible AI. Next up: We'll look at the phenomenon of \"deepfakes\" and AI-generated content, and learn how to spot them.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://www.anthropic.com/research",
+  "title": "Research \\ Anthropic",
+  "snippet": "As AI does more of the hands-on work, the hope is that experts still make the judgment calls, meaning the decisions with more than one defensible answer. We tested this with 50 professional analysts who did a statistical analysis with Claude Code.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://elvebredd.com/adopt-me-calculator",
+  "title": "Check if trades are fair in Roblox Adopt Me by using our value calculator",
+  "snippet": "Check if trades are fair in Roblox Adopt Me by using our value calculator...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://www.linkedin.com/posts/quantum-biospace_ai-is-transforming-the-way-we-design-gene-activity-7383373470102876160-uoMg",
+  "title": "AI is transforming the way we design gene therapies. That was the...",
+  "snippet": "These off-target effects raise safety concerns and limit which genetic diseases we can safely treat.How to Target Specific Organs With Mrna Therapies. How AI is Transforming Clinical Trials.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2023.1292452/full",
+  "title": "Frontiers | Current trends of clinical trials involving CRISPR/Cas...",
+  "snippet": "Among these CRISPR-based clinical trials, genetic disease and non-genetic disease account for 35 and 65%, respectively.Summary. Keywords. CRISPR, genome editing, clinical trials, cancer, hemoglobinopathies, COVID-19, HIV, gene therapy. Citation.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://news.stanford.edu/stories/2024/06/stanford-explainer-crispr-gene-editing-and-beyond",
+  "title": "What is CRISPR? A bioengineer explains | Stanford Report",
+  "snippet": "What are gene therapy and cell therapy, and how is CRISPR involved? How does it differ from other gene-editing tools? Why is it such a big deal? How far has CRISPR technology come since it was created?",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://app.cochat.ai/papers/10.1038/s41467-019-12449-2",
+  "title": "High levels of AAV vector integration into CRISPR-induced DNA breaks...",
+  "snippet": "Off-target effects in CRISPR/Cas9 gene editing.Precise CRISPR-Cas-mediated gene repair with minimal off-target and unintended on-target mutations in human hematopoietic stem cells.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://link.springer.com/article/10.1007/s10571-026-01703-z",
+  "title": "Recent Advances in the Non-viral Delivery of Genes to Central...",
+  "snippet": "CRISPR-Cas9 Genome Editing Integration. Although CRISPR-based genomic editing for CNS diseases is emerging, challenges remain, including precise targeting of the genetic locus, avoidance of off-target effects, and effective delivery.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://www.researchgate.net/publication/289495475_High-fidelity_CRISPR-Cas9_nucleases_with_no_detectable_genome-wide_off-target_effects",
+  "title": "High-fidelity CRISPR\u2013Cas9 nucleases with no detectable...",
+  "snippet": "CRISPR-Cas9 gene editing is constrained by unintended off-target effects (OTEs) and inefficient homology-directed repair (HDR).GUIDE-seq enables genome-wide profiling of off-target cleavage by CRISPR-Cas nucleases.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://www.synthego.com/learn/crispr/",
+  "title": "What is CRISPR: Your Ultimate Guide | Synthego",
+  "snippet": "In 2019, the first CRISPR clinical trials began, harvesting cells from patients with sickle cell disease (SCD) and editing them in vitro before infusing them back into the body - a method known as cell therapy.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://www.stemcellbiosci.com/posts/crisprengineered-stem-cells-from-disease-modeling-to-clinical-breakthroughs",
+  "title": "Stem Cell Insights: Advancing Regenerative Biology",
+  "snippet": "Safety Considerations and Off-Target Analysis. The clinical application of CRISPR-edited stem cells necessitates rigorous safety profiling. Key concerns include: Off-Target Effects: Unintended edits at genomic sites with sequence similarity to the target.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://www.synthbiosci.com/posts/strategies-for-minimizing-offtarget-effects-in-crispr-gene-insertion-a-comprehensive-guide-for-therapeutic-development",
+  "title": "SynBio Sphere",
+  "snippet": "Off-target effects in CRISPR editing encompass a range of unintended genetic alterations that occur at locations in the genome other than the intended target site. These include: Small insertions or deletions (indels) at sites with sequence similarity to your target.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://matscisci.com/posts/crispr-gene-editing-protocols-for-rare-genetic-disorders-from-foundational-concepts-to-clinical-applications",
+  "title": "Material Insights",
+  "snippet": "Clinical trials for CRISPR therapies progress through sequential phases designed to assess safety, dosage, efficacy, and long-term outcomes [7] [23]. The table below summarizes the key characteristics of each phase.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

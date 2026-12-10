@@ -356,3 +356,46 @@ never written here.
 - Tests: `tests/integration/test_branch_subgraph.py` (6): crash in read / synthesize resumes without repeating any
   search or reading; per-stage failure isolation; branch output carries only its own items; resume progress.
   pytest (595 passed), ruff and mypy pass.
+
+## Step 17: Final before/after benchmark; README and architecture doc
+
+**User**
+> Run the final benchmark measurement. Use exactly the same 15 queries, frozen fixtures and settings as the baseline
+> run in evaluation/results/, with 3 runs per config and 95% confidence intervals. Re-judge the saved baseline reports
+> with the same judge used now, so before and after are scored by one judge. Write a before/after table to
+> evaluation/RESULTS.md [...] and clearly flag any metric that got worse. Do not change pipeline code in this step.
+
+> (after a question about what "before" means) use 3.5 flash from snowflake and create the baseline again
+
+> Update README.md. Add the before/after results table [...] with confidence intervals, and a short 'what is measured
+> and what is not' section. Fix links to files that don't exist, and create docs/ARCHITECTURE.md with a Mermaid
+> diagram of the pipeline. Remove the old Groq-era numbers or label them as historical. [...]
+
+**Claude**
+- Before = `main` (f113031), run from a git worktree by `scripts/final_benchmark_before.py`. main's Gemini client is
+  pointed at Snowflake AI_COMPLETE, and it reads the same fixture files as the after side; no pipeline code changed.
+  After = this branch (49844f3), run by `evaluation/final_benchmark.py after`. Both sides use the same settings
+  (`cost_baseline`: no review loop, no grounding judge), with `gemini-3.5-flash` for the fast agents and
+  `gemini-3.8-flash` for the writer, both via Snowflake; 15 queries x 3 runs each; 0 failed runs.
+- Both sides are exported as portable records and scored by one module with one judge (`claude-haiku-5-5`).
+  95% CIs come from a cluster bootstrap; Δ CIs are paired by query.
+- Result (RESULTS.md `final-benchmark`), **worse**:
+  - citation coverage −4.3 pp [−7.4, −1.4];
+  - rubric completeness −11.6 pp [−19.8, −4.1];
+  - cost +$0.0126 per report [+0.0078, +0.0171];
+  - P95 latency +17 s, CI includes 0.
+
+  Unsupported claims and mis-attributed citations are lower, but within noise. Quote-verified rate (after only): 99.6%.
+- Likely causes (descriptive, not tested one at a time):
+  - the citation-drift retry makes the writer run twice on almost every report (writer tokens 3.8k → 9.0k);
+  - the quote-anchored Reader extracts fewer facts (19.1 versus 26.5).
+- Caveat: each run's LLM writes its own search queries, so most searches were new and recorded once in the shared
+  fixture store (500 new fixture files are committed). The two sides did not see identical evidence.
+- README:
+  - added the results table with CIs and a "what is measured and what is not" section;
+  - labelled the Groq-era numbers as historical;
+  - corrected "no fallback" (Snowflake failover now exists) and the crash-recovery rows.
+- `docs/ARCHITECTURE.md` was git-ignored: a bare `ARCHITECTURE.md` rule in `.gitignore`, so the README link was
+  broken on GitHub. The rule is now anchored to the repo root (`/ARCHITECTURE.md`), and the doc is committed with a
+  Mermaid diagram and updated layout and failover notes.
+- Tests: `tests/unit/test_final_benchmark.py` (9). pytest (604 passed), ruff and mypy pass.
