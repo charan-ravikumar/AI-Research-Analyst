@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including cellular uptake, translation, and immune response activation?",
+  "url": "https://en.wikipedia.org/wiki/MRNA_vaccine",
+  "title": "mRNA vaccine - Wikipedia",
+  "snippet": "mRNA in vitro transcription, innate and adaptive immunity activation.An illustration of the mechanism of action of a messenger RNA vaccine. The goal of a vaccine is to stimulate the adaptive immune system to create antibodies that precisely target that particular pathogen.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including cellular uptake, translation, and immune response activation?",
+  "url": "https://www.nature.com/articles/s41586-026-10599-0",
+  "title": "Immunological mechanisms of mRNA vaccines for infectious ...",
+  "snippet": "Jun 24, 2026 \u00b7 A Review of the immunological mechanisms of mRNA\u2013lipid-nanoparticle vaccines for infectious diseases discusses how the components of this vaccine platform can be modified to fine-tune immune ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including cellular uptake, translation, and immune response activation?",
+  "url": "https://www.nature.com/articles/s41573-021-00283-5",
+  "title": "mRNA vaccines for infectious diseases: principles, delivery ...",
+  "snippet": "Aug 25, 2021 \u00b7 The COVID-19 pandemic has established mRNA vaccines as a rapid, effective and safe approach for the protection of individuals from infectious disease. Here, Whitehead and colleagues review the ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including cellular uptake, translation, and immune response activation?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9641982/",
+  "title": "Innate immune mechanisms of mRNA vaccines - PMC",
+  "snippet": "Abstract The lipid nanoparticle (LNP)-encapsulated, nucleoside-modified mRNA platform has been used to generate safe and effective vaccines in record time against COVID-19. Here, we review the current understanding of the manner whereby mRNA vaccines induce innate immune activation and how this contributes to protective immunity.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including cellular uptake, translation, and immune response activation?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S1525001625007397",
+  "title": "Immunology of RNA-based vaccines: The critical interplay ...",
+  "snippet": "Dec 3, 2025 \u00b7 The immune response to vaccines, including RNA-based vaccines, can be defined in three phases: sensing by innate immune mechanisms, bridging by innate cells (shuttling and presenting antigen to adaptive immune cells), and the establishment of adaptive memory. However, a major difference between RNA and protein vaccine platforms is the requirement for endogenous expression of the encoded ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including cellular uptake, translation, and immune response activation?",
+  "url": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/full/10.1002/biot.202400596",
+  "title": "mRNA Vaccines: Design Principles, Mechanisms, and ...",
+  "snippet": "Feb 24, 2025 \u00b7 Mechanisms of immune activation by mRNA vaccines. mRNA delivered via lipid nanoparticles enters cells through endocytosis, followed by endosomal escape and subsequent translation into proteins. The r...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including cellular uptake, translation, and immune response activation?",
+  "url": "https://link.springer.com/chapter/10.1007/82_2020_230",
+  "title": "mRNA-Based Vaccines and Mode of Action - Springer",
+  "snippet": "Feb 17, 2021 \u00b7 Here, we give an overview of the mRNA vaccine design and factors for further optimization of this new promising technology and discuss current knowledge on the mode of action of mRNA vaccines interacting with the innate and adaptive immune system.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including cellular uptake, translation, and immune response activation?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0142961224001625",
+  "title": "mRNA vaccines contribute to innate and adaptive immunity to ...",
+  "snippet": "Oct 1, 2024 \u00b7 Also, the design of the mRNA sequence needs to adequately activate the innate immune system to initiate the adaptive immune response, averting the toxic over-activation that blocks mRNA translation and immune responses.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including cellular uptake, translation, and immune response activation?",
+  "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1852041/full",
+  "title": "Frontiers | mRNA cancer vaccines: delivery strategies, immune...",
+  "snippet": "Their mechanism of action involves delivering mRNA that encodes tumor antigens or immunomodulatory molecules into host cells, where intracellular translation produces target proteins that trigger antigen-specific humoral and cellular immune responses.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including cellular uptake, translation, and immune response activation?",
+  "url": "https://www.researchgate.net/publication/318404052_Mechanism_of_action_of_mRNA-based_vaccines",
+  "title": "Mechanism of action of mRNA-based vaccines",
+  "snippet": "The delivery mechanism is crucial for improving mRNA vaccine stability, biocompatibility, and targeting specific cells and tissues. By preventing mRNA degradation and increasing cellular uptake, nanocarriers significantly contribute to the stability and immunogenicity of mRNA vaccines.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

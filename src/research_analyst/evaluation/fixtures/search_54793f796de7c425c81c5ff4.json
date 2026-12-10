@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://arxiv.org/html/2504.17550",
+  "title": "HalluLens: LLM Hallucination Benchmark",
+  "snippet": "Evaluating the model\u2019s hallucination rate on short queries based on the knowledge from training data.The Hughes Hallucination Evaluation Model (HHEM) serves as a benchmark for assessing intrinsic hallucination within the context of text summarization.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://alopatenko.github.io/LLMEvaluation/",
+  "title": "Awesome LLM Evaluation | LLMEvaluation",
+  "snippet": "Generating Benchmarks for Factuality Evaluation of Language Models, Jul 2023, arxiv. AlignScore: Evaluating Factual Consistency with a Unified Alignment Function, May 2023, arxiv. ChatGPT as a Factual Inconsistency Evaluator for Text Summarization, Mar 2023, arxiv.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://www.researchgate.net/publication/390486356_Evaluation_of_Large_Language_Models_Review_of_Metrics_Applications_and_Methodologies",
+  "title": "(PDF) Evaluation of Large Language Models: Review of Metrics...",
+  "snippet": "evaluation metrics based on use case requirements, model characteristics, and desired outcomes. Keywords: large language models; LLM evaluation; generative AI; accuracy metrics; hallucination; bias; domain-speci\ufb01c benchmarks; evaluation metrics.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://benchlm.ai/benchmarks",
+  "title": "AI Benchmarks: 860 LLM Evaluations Ranked... | BenchLM.ai",
+  "snippet": "Explore 860 AI benchmarks across knowledge, coding, math, reasoning, decision models, agentic, and more. See leaderboards, methodology, and papers for each benchmark.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://aimultiple.com/ai-hallucination",
+  "title": "HALC-Bench: LLM Hallucination on Long-Context Retrieval Benchmark",
+  "snippet": "Hallucination rates across 26 top models range from 22% to 94% on this benchmark.23. The methodology drives this wide spread.Replaced the entire hallucination benchmark article with HALC-Bench long-context retrieval results, methodology, and nine benchmarked models.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://klu.ai/glossary/hallucination-evaluation",
+  "title": "Hallucination Evaluation in LLMs \u2014 Klu",
+  "snippet": "Hallucination evaluation encompasses the automated frameworks, benchmarks, and metrics used to detect, categorize, and quantify factual inaccuracies and ungrounded claims in AI outputs.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://www.turingpost.com/p/llm-hallucination-benchmarks",
+  "title": "LLM Hallucination Detection: 13 Benchmarks and Datasets",
+  "snippet": "13 LLM Hallucination Benchmarks for Detection and Evaluation.In this short article, we share hallucination benchmarks you can use to detect and evaluate hallucinations in your large language models.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://medium.com/@firstlinesoftware/audit-of-hallucinations-in-llm-based-models-and-solutions-694dde3fbb5e",
+  "title": "Audit of Hallucinations in LLM-based Models and Solutions | Medium",
+  "snippet": "One approach to evaluating hallucinations in models is to use benchmarks. These comprise a large pool of questions that test the model for the possibility of hallucinations or confirm that the model lacks the necessary data to answer.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Kaul_THRONE_An_Object-based_Hallucination_Benchmark_for_the_Free-form_Generations_of_CVPR_2024_paper.pdf",
+  "title": "THRONE: An Object-based Hallucination Benchmark for the...",
+  "snippet": "This paper proposes a benchmark to evaluate hallucinations by large vision-language models (LVLMs) when generat-ing free-form responses, specifically detailed descriptions, based on a given image.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://github.com/alopatenko/LLMEvaluation",
+  "title": "alopatenko/LLMEvaluation: A comprehensive guide to LLM evaluation...",
+  "snippet": "Benchmark^2: Systematic Evaluation of LLM Benchmarks, Jan 2026, arxiv. Toward an evaluation science for generative AI systems, Mar 2025, arxiv. Benchmark Evaluations, Applications, and Challenges of Large Vision Language Models: A Survey, UMD, Jan 2025, arxiv.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

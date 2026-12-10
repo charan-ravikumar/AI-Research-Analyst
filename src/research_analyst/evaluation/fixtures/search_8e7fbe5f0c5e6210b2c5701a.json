@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://arxiv.org/html/2403.00393",
+  "title": "TRUCE : Private Benchmarking to Prevent Contamination and...",
+  "snippet": "This raises serious concerns about the validity of benchmarking studies conducted so far and the future of evaluation using benchmarks. To solve this problem, we propose Private Benchmarking, a solution where test datasets are kept private and models are evaluated without revealing...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://www.researchgate.net/publication/384216107_Unveiling_the_Spectrum_of_Data_Contamination_in_Language_Model_A_Survey_from_Detection_to_Remediation",
+  "title": "Unveiling the Spectrum of Data Contamination in Language Model...",
+  "snippet": "Data contamination refers to the leakage of evaluation data into model training data, resulting in overfitting to supposedly held-out test sets and compromising test validity.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://wispaper.ai/en/research/llm-benchmark-gaming-contamination",
+  "title": "Why are large language model benchmarks vulnerable to gaming and...",
+  "snippet": "LLM benchmarks are vulnerable because models can memorize test data during training (contamination) and be optimized to cheat (gaming). Direct answer.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://icml.cc/virtual/2025/poster/45153",
+  "title": "ICML Poster The Emperor's New Clothes in Benchmarking?",
+  "snippet": "Benchmark Data Contamination (BDC)\u2014the inclusion of benchmark testing samples in the training set\u2014has raised increasing concerns in Large Language Model (LLM) evaluation, leading to falsely inflated performance estimates and undermining evaluation reliability.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://benchlm.ai/",
+  "title": "LLM Leaderboard & AI Model Benchmarks \u2014 Dec 2026 | BenchLM",
+  "snippet": "BenchLM is an LLM leaderboard built from other people\u2019s tests: it collects published benchmark results and labels who ran each one. As of December 9, 2026, the BenchLM leaderboard ranks 220 models.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://llm-stats.com/benchmarks",
+  "title": "AI & LLM Benchmarks 2026: Rankings, Scores & Results",
+  "snippet": "Explore live AI and LLM benchmark rankings across reasoning, coding, math, vision, agents, and tool use. Compare composite indexes first, then open individual evaluations for score provenance, coverage, and methodology.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://megagon.ai/faq/llm-research-benchmarks-data-contamination/",
+  "title": "How can LLM benchmarks avoid data contamination? - Megagon",
+  "snippet": "Data contamination inflates LLM benchmark scores. FuncBenchGen generates synthetic evaluation tasks at test time so no fixed test set can leak into training.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://gist.science/paper/rs/rs-10491036",
+  "title": "How Reliable Are Bengali LLM Benchmarks? | Gist.Science",
+  "snippet": "Benchmark Data Contamination (BDC): Evaluation items frequently leak into model training corpora. Crucially, this contamination is cross-lingual; models trained on English source texts can achieve inflated scores on their Bengali translations without ever seeing the translated text.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://livecodebench.github.io/",
+  "title": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large...",
+  "snippet": "LiveCodeBench is a holistic and contamination-free evaluation benchmark of LLMs for code that continuously collects new problems over time.We evaluate 29 LLMs on LiveCodeBench scenarios and present novel empirical findings not revealed in prior benchmarks.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://www.reddit.com/r/LocalLLaMA/comments/1n14xst/the_mismeasure_of_a_llm_why_modern_benchmarks/",
+  "title": "Link to reddit.com",
+  "snippet": "The site owner hides the web page description.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

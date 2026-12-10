@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://arxiv.org/abs/2604.20366",
+  "title": "[2604.20366] Mitigating Hallucinations in Large Vision-Language...",
+  "snippet": "Large Vision-Language Models (LVLMs) exhibit powerful generative capabilities but frequently produce hallucinations that compromise output reliability. Fine-tuning on annotated data devoid of hallucinations offers the most direct solution...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://liner.com/review/mitigating-object-hallucinations-via-sentencelevel-early-intervention",
+  "title": "Mitigating Object Hallucinations via Sentence-Level Early...",
+  "snippet": "Multimodal large language models (MLLMs) have revolutionized cross-modal understanding but continue to struggle with hallucinations - fabricated content contradicting visual inputs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://logiciel.io/blog/hallucination-mitigation-concepts-benefits-trade-offs",
+  "title": "Hallucination Mitigation: Concepts, Benefits, and Trade-offs",
+  "snippet": "The Trade-offs to Weigh. Mitigation costs: grounding adds retrieval cost and latency, guardrails and validation add processing, human oversight adds time and people, and detection adds monitoring.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://www.emergentmind.com/topics/language-model-noise",
+  "title": "Language Model Noise & Mitigation",
+  "snippet": "Noise Injection Systemically Degrades Large Language Model Safety Guardrails.What are the practical trade-offs when applying adversarial versus stochastic noise mitigation strategies in real-world applications? Find recent papers about noise mitigation in language models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://www.researchgate.net/publication/390722034_Detecting_and_Mitigating_Hallucination_in_Large_Vision_Language_Models_via_Fine-Grained_AI_Feedback",
+  "title": "Detecting and Mitigating Hallucination in Large Vision Language...",
+  "snippet": "Existing hallucination mitigation methods either incur prohibitive computational costs or introduce distribution mismatches between training data and model outputs.Analyzing and Mitigating Object Hallucination in Large Vision-Language Models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://aclanthology.org/2025.findings-acl.850/",
+  "title": "Mitigating Hallucination in Multimodal Large Language Model via...",
+  "snippet": "Multimodal Large Language Models (MLLMs) are known to hallucinate, which limits their practical applications. Recent works have attempted to apply Direct Preference Optimization (DPO) to enhance the performance of MLLMs...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://fjs.fudutsinma.edu.ng/index.php/fjs/article/view/5338",
+  "title": "Hallucinations in Multimodal Large Language Models...",
+  "snippet": "Multimodal large language models, hallucinations, vision-language models, object hallucination, factual grounding, hallucination detection, hallucination mitigation. Abstract.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://cris.vtt.fi/en/publications/large-language-model-hallucination-mitigation-in-three-industrial/",
+  "title": "Large Language Model hallucination mitigation in three industrial...",
+  "snippet": "keywords = \"Distributed Situation Awareness, Hallucinations, Large Language Model, distributed situation awareness, Large language model, hallucinations\", author = \"Petri Tikka and Jaakko Karjalainen and Andrea Alesani and Vladimir Goriachev\"",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://amatria.in/blog/images/Mitigating_Hallucinations.pdf",
+  "title": "M Easuring and M itigating h allucinations in L arge",
+  "snippet": "Mitigating hallucinations in Large Language Models (LLMs) commences at the foundational stage of use case and product design, necessitating a strategic approach that integrates user interaction considerations to minimize the oc-currence and impact of hallucinations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?",
+  "url": "https://huggingface.co/papers?q=hallucination+suppression",
+  "title": "Daily Papers - Hugging Face",
+  "snippet": "Multimodal Large Language Models (MLLMs) excel in numerous vision-language tasks yet suffer from hallucinations, producing content inconsistent with input visuals, that undermine reliability in precision-sensitive domains.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

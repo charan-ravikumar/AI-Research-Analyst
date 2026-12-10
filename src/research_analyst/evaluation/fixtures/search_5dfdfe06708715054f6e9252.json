@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://www.researchgate.net/publication/404057466_Beyond_the_Leaderboard_A_Survey_of_the_Science_of_Evaluation_Benchmarking_and_Methodologies_for_Large_Language_Models",
+  "title": "(PDF) Beyond the Leaderboard: A Survey of the Science of Evaluation...",
+  "snippet": "static benchmarks, dynamic and adaptive evaluation, interactive and agentic evaluation, human-in-the-loop. evaluation, and model-based evaluation (LLM-as-a-Judge). Third, we conduct a critical analysis of the.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://arxiv.org/html/2502.17521",
+  "title": "Benchmarking Large Language Models Under Data Contamination...",
+  "snippet": "Table 4 summarizes recent dynamic benchmarks. Dynamic benchmarking methods can be categorized into four types: temporal cutoff, rule-based generation, LLM-based generation, and hybrid.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://aclanthology.org/2025.emnlp-main.511.pdf",
+  "title": "Benchmarking Large Language Models Under Data Contamination: A",
+  "snippet": "The next evaluation criterion is scalability, which measures the ability of dynamic benchmark-ing methods to generate large-scale benchmark datasets. A smaller dataset can introduce more statistical errors during the benchmarking process.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://huggingface.co/blog/PeterKruger/botscanner",
+  "title": "Introducing Bot Scanner: A \"Skyscanner\" for LLM answers",
+  "snippet": "The Need for a New Evaluation Paradigm in the \"Agentic Era\"From AutoBench to Bot Scanner: Democratizing Advanced Evaluation",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://arena.ai/",
+  "title": "Arena AI: The Official AI Ranking & LLM Leaderboard",
+  "snippet": "Chat, compare, vote for the world's best AI models. Join the community shaping the public leaderboard for LLMs, image, and code models through real-world evaluation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://github.com/thillai-c/Dynamic-Benchmarking-Framework-for-LLM-Evaluation",
+  "title": "thillai-c/Dynamic-Benchmarking-Framework-for-LLM-Evaluation...",
+  "snippet": "Dynamic Benchmarking Framework for LLM Evaluation.Direct evaluation of model response accuracy. Clear benchmarking against ground truth data. Consistent evaluation across different weather parameters.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://www.emergentmind.com/topics/1420",
+  "title": "LLM-As-Interviewer: Dynamic LLM Evaluation",
+  "snippet": "This paper introduces a dynamic LLM evaluation framework that uses interactive, multi-turn questioning to assess model adaptability and real-world robustness.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://dev.to/valesys/addressing-llm-benchmarking-obsolescence-strategies-for-timely-and-relevant-model-evaluation-17gp",
+  "title": "Addressing LLM Benchmarking Obsolescence... - DEV Community",
+  "snippet": "Addressing LLM Benchmarking Obsolescence: Strategies for Timely and Relevant Model Evaluation.A reevaluation of benchmarking methodologies, aligned with the dynamic nature of proprietary LLMs, is imperative to restore relevance and utility to this critical field.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://vllm.ai/",
+  "title": "vLLM",
+  "snippet": "vLLM is a high-throughput and memory-efficient inference and serving engine for Large Language Models (LLMs). Deploy AI models faster with state-of-the-art performance. Easy, fast, and cost-efficient LLM serving for everyone.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?",
+  "url": "https://llmdb.com/articles/ai-authored-llm-benchmarking-evolution",
+  "title": "The Evolution of LLM Benchmarking: From MMLU to... - LLMDB",
+  "snippet": "The Emergence of Dynamic and Adversarial Evaluation. Static benchmarks, while useful, suffer from a fundamental limitation: they can be gamed.Implications for Model Development. The evolution of benchmarking directly influences model architecture and training methodologies.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

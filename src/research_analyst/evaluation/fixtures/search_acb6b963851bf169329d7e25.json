@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://en.wikipedia.org/wiki/Health_Insurance_Portability_and_Accountability_Act",
+  "title": "Health Insurance Portability and Accountability Act - Wikipedia",
+  "snippet": "Covered entities include health plans, health care clearinghouses (e.g., billing services and community health information systems), and health care providers that transmit health care data in a way regulated by HIPAA.[20].",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://docoreai.com/hipaa-compliant-ai-tools/",
+  "title": "HIPAA-Compliant AI Tools for Healthcare Developers | DoCoreAI",
+  "snippet": "Build HIPAA-compliant AI systems without BAAs or vendor negotiations. Privacy-first LLM monitoring + autonomous budget governance.One of the biggest misconceptions about healthcare AI is that HIPAA prohibits cloud services, large language models (LLMs), or third-party vendors.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://compliancy-group.com/what-is-hipaa-compliance/",
+  "title": "What is HIPAA Compliance: Definition & Requirements",
+  "snippet": "HIPAA Compliance Definition. The Health Insurance Portability and Accountability Act of 1996, commonly known as HIPAA, is a series of regulatory standards that outline the lawful use and disclosure of protected health information (PHI).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://bastiongpt.com/",
+  "title": "Medical ChatGPT for Healthcare | HIPAA-Compliant AI | BastionGPT",
+  "snippet": "BastionGPT is a private, healthcare-grade alternative to ChatGPT. Use the latest GPT, Claude, and Gemini models on protected health information without your data ever training a public model. HIPAA compliant, with a signed BAA on every plan, including the free trial.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html",
+  "title": "Summary of the HIPAA Security Rule | HHS.gov",
+  "snippet": "HIPAA Privacy Rule. Health Insurance Protections. Health IT Legislation.Regulated entities range in size and type, from the smallest provider to the largest, multi-state health plan, and from a medical transcriptionist to a large cloud service provider.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://empromptu.ai/learning-center/the-best-hipaa-compliant-lovable-alternative-for-healthcare",
+  "title": "Best HIPAA Compliant Lovable Alternative | Empromptu",
+  "snippet": "Compare HIPAA compliant healthcare AI platforms and see why Empromptu pairs strict regulatory compliance with a lovable, easy-to-use builder experience.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://freederia.com/promptcontext-engineering-for-handling-healthcare-data-with-large-language-models/",
+  "title": "Prompt(Context) Engineering for Handling Healthcare Data with Large...",
+  "snippet": "\u201c`markdown # Prompt(Context) Engineering for Healthcare Data Handling with Large Language Models. **System Instruction:** You are \u201cMediMind,\u201d a world-renowned prompt engineer specializing in healthcare AI. Your mission is to craft precise and robust prompts for LLMs to effectively...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://www.hipaajournal.com/hipaa-training-requirements/",
+  "title": "HIPAA Training Requirements - Updated for 2026",
+  "snippet": "Recommended Content for HIPAA Compliance Training. The Role of the HIPAA Compliance Officers This module should cover the roles of HIPAA Compliance Officers, HIPAA Privacy Officers, and HIPAA Security Officers, when to contact them, and how to use official reporting channels.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11047988/",
+  "title": "The Role of AI in Hospitals and Clinics: Transforming Healthcare in the...",
+  "snippet": "Enhances privacy and security in healthcare applications, addressing one of the major concerns of digital health data management. Balancing the utility of data for AI training with stringent privacy requirements, adapting regulations to keep pace with technological advancements.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://studyx.ai/questions/4llled8/when-using-generative-ai-most-health-care-entities-in-the-u-s-must-comply-with-the",
+  "title": "When using generative AI, most health care | StudyX",
+  "snippet": "The Health Insurance Portability and Accountability Act of 1996 (HIPAA) sets standards for protecting the privacy and security of Protected Health Information (PHI). In the context of generative AI, healthcare entities must ensure that AI systems comply with HIPAA regulations...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

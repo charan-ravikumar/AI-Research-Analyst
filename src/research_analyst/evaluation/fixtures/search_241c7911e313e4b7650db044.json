@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://e-hir.org/journal/view.php?number=1243",
+  "title": "Large Language Models in Medicine: Clinical Applications, Technical...",
+  "snippet": "Key clinical application areas, technical limitations (e.g., accuracy, validation, transparency), and ethical issues (e.g., bias, safety, accountability, privacy) were identified and analyzed. Results. LLMs have potential in clinical documentation assistance, decision support...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://www.medsci.org/v22p2792.htm",
+  "title": "Large Language Models in Medicine: Applications, Challenges, and...",
+  "snippet": "In the medicine field, LLMs may generate responses that include fictitious drug recommendations or cite non-existent clinical studies as supporting evidence. Such hallucinations may lead to misdiagnosis, inappropriate treatment, and incorrect medical management.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://www.paubox.com/blog/the-dangers-of-using-non-medical-llms-in-healthcare-communication",
+  "title": "The dangers of using non-medical LLMs in healthcare communication",
+  "snippet": "For use cases such as patient education or administrative drafting, LLMs can help with tone and structure, but they must be paired with verified, up-to-date clinical checks before the content is used with patients. Algorithmic bias.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://arxiv.org/html/2503.05777",
+  "title": "Medical Hallucination in Foundation Models and Their Impact on...",
+  "snippet": "Hallucinations in large language models (LLMs) can undermine the reliability of AI-generated medical information, particularly in clinical settings where inaccuracies may adversely affect patient outcomes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://digitalhealth.tu-dresden.de/safe-use-of-llms-in-medicine/",
+  "title": "Safe use of large language models in medicine - Else Kr\u00f6ner...",
+  "snippet": "Opportunities and risks of LLM-based healthcare applications. Applications based on artificial intelligence (AI) are already indispensable in medicine. LLMs such as GPT-4 offer a wide range of possibilities for supporting the diagnosis, treatment and care of patients.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://www.linkedin.com/pulse/managing-hallucinations-medical-llms-frameworks-techniques-alex-tazza-yayqf",
+  "title": "Managing Hallucinations in Medical LLMs: Frameworks, Techniques...",
+  "snippet": "This paper examines key frameworks, technical interventions, and clinical safeguards aimed at managing hallucinations in medical LLMs. We assess strategies such as retrieval-augmented generation, reinforcement learning with human feedback, domain-specific fine-tuning, and...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://jlgn.io/blog/llms-healthcare-current-applications-and-challenges-of-large-language-models",
+  "title": "LLMs-Healthcare : Current Applications and Challenges of Large...",
+  "snippet": "The paper highlights examples where models can support literature synthesis, clinical note generation, patient education, triage, and specialty-specific tasks. It calls out common challenges such as hallucination, data privacy, bias, and the need to handle diverse data modalities.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://ai-medicalcongress.com/news/health-ai-in-2026-cu-researchers-are-implementing-trustworthy-tools-to-support-clinicians/",
+  "title": "Health AI in 2026: CU Researchers are Implementing Trustworthy...",
+  "snippet": "Key challenges in using LLMs in healthcare. Despite their promise, LLMs face significant challenges when applied to clinical care. Uncertainty and trust: To be useful in medicine, LLMs must accurately process clinical evidence and clearly communicate both the reasoning behind their...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12296254/",
+  "title": "Harm Reduction Strategies for Thoughtful Use of Large Language...",
+  "snippet": "Accuracy issues and hallucinations: LLMs can generate incorrect information (\u201cmisinformation\u201d) or fabricate plausible-sounding but entirely false statements, citations, or data (\u201challucinations\u201d) [7]. This is particularly dangerous when providing medical advice or summarizing patient data.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://www.i-jmr.org/2025/1/e59823/PDF",
+  "title": "Untitled",
+  "snippet": "Namely, a significant risk associated with the use of LLMs is their potential to create hallucinations. Hallucinations (false information) generated by LLMs arise from a multitude of causes, including both factors related to the training dataset as well as their auto-regressive nature.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

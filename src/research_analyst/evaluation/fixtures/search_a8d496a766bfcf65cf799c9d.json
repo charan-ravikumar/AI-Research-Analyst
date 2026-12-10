@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://lumichats.com/glossary/llm-benchmarks-evaluation",
+  "title": "LLM Benchmark Scores: MMLU, HumanEval, GSM8K by... | LumiChats",
+  "snippet": "LLM benchmarks are standardized test suites measuring specific capabilities: MMLU (multitask knowledge), HumanEval (code generation), GSM8K (math reasoning), HellaSwag (commonsense), MATH (competition mathematics), and MT-Bench (instruction following).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://llm-stats.com/benchmarks",
+  "title": "AI & LLM Benchmarks 2026: Rankings, Scores & Results",
+  "snippet": "Explore live AI and LLM benchmark rankings across reasoning, coding, math, vision, agents, and tool use. Compare composite indexes first, then open individual evaluations for score provenance, coverage, and methodology.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://lambda.com/llm-benchmarks-leaderboard",
+  "title": "LLM Benchmarks Leaderboard: DeepSeek, Qwen, Llama | Lambda",
+  "snippet": "LLM performance benchmarks leaderboard.Standardized: These are benchmarks that are run using the same input parameters for each model. This allows us to get a fair comparison between different models, in a normalized manner.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://mljourney.com/llm-benchmarking-using-humaneval-mmlu-truthfulqa-and-big-bench/",
+  "title": "LLM Benchmarking Using HumanEval, MMLU... - ML Journey",
+  "snippet": "Standardized benchmarks address this by providing consistent evaluation protocols across diverse capability dimensions. They enable: Objective comparison: Compare different models using identical test sets and evaluation procedures...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://tokendyno.com/blog/llm-benchmark-tooling/",
+  "title": "LLM Benchmark Tooling: Run Your Own Tests \u2014 TokenDyno",
+  "snippet": "Which tools benchmark LLM speed and throughput? Four tools measure serving performance. The vLLM bench CLI ships with vLLM and benchmarks latency, online serving, and offline throughput.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://www.vectrix.ai/blog-post/are-llm-benchmarks-and-leaderboards-just-marketing-tools",
+  "title": "Are LLM Benchmarks Just Marketing Hype?",
+  "snippet": "Benchmarks are standardized tests that measure the performance of large language models (LLMs) on various tasks such as reading comprehension, text summarization, and question answering.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://www.analyticsvidhya.com/blog/2025/03/llm-benchmarks/",
+  "title": "14 Popular LLM Benchmarks to Know in 2025 | Analytics Vidhya",
+  "snippet": "What Are LLM Benchmarks?Key Features of LLM Benchmarks. Standardized Tests: Each benchmark consists of a set of tasks with known correct answers, allowing for consistent evaluation. Diverse Areas of Assessment: Benchmarks can focus on various skills, including",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://www.linkedin.com/pulse/llm-smell-test-evaluating-benchmarks-healthcare-ashish-sharma-aydnc",
+  "title": "LLM Smell Test: Evaluating LLM benchmarks for healthcare",
+  "snippet": "General LLM benchmarks assess core capabilities of LLMs such as language fluency and task comprehension. In addition, there are specific benchmarks designed to evaluate the ability of these models in specialized domains like healthcare, coding, finance etc.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://www.sudshekhar.com/blog/what-is-llm-benchmarking-an-essential-guide-to-evaluating-large-language-models",
+  "title": "What is LLM Benchmarking? An Essential Guide to Evaluating Large...",
+  "snippet": "We use standardized datasets and specific metrics to objectively measure a model's capabilities, pinpointing its strengths and weaknesses. Analogy: Benchmarking is like the Olympics for LLMs.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://artificialanalysis.ai/models",
+  "title": "Comparison of AI Models across Intelligence, Performance, and Price",
+  "snippet": "Capability Indexes. Measures the performance of models on specific capabilities and industries.Larger context windows are relevant to RAG (Retrieval Augmented Generation) LLM workflows which typically involve reasoning and information retrieval of large amounts of data.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

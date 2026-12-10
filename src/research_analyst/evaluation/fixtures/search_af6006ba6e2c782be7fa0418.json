@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://www.analyticsvidhya.com/blog/2025/03/llm-benchmarks/",
+  "title": "14 Popular LLM Benchmarks to Know in 2025 | Analytics Vidhya",
+  "snippet": "Comparative Consistency: Benchmarks facilitate direct comparisons among LLMs, ensuring evaluations are transparent and reproducible. Performance Snapshot: They offer a rapid assessment of a new LLM\u2019s capabilities relative to established models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://ijcai-07.org/language-models/evaluating-llms-benchmarks-and-limits/",
+  "title": "Evaluating LLMs: What Benchmarks Measure and Where They Fail",
+  "snippet": "The Benchmark Contamination Problem. Why Leaderboard Scores Mislead Practitioners. Human Evaluation: Expensive, Inconsistent, and Still Necessary. LLM-as-Judge: Useful, Biased, and Widely Misunderstood. Building Task-Specific Evaluations That Actually Work.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://liner.com/review/simbench-benchmarking-the-ability-of-large-language-models-to-simulate",
+  "title": "SimBench: Benchmarking the Ability of Large Language Models to...",
+  "snippet": "The research objective is to introduce a large-scale, standardized benchmark to rigorously measure and compare LLM simulation fidelity across diverse tasks, models, and populations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://www.annotera.ai/blog/benchmarking-domain-specific-llms-evaluation-datasets-healthcare-finance-legal-ai/",
+  "title": "Benchmarking Domain LLMs for Healthcare, Finance & Law",
+  "snippet": "Effective benchmarking domain-specific LLMs goes beyond measuring language fluency by evaluating factual accuracy, contextual reasoning, regulatory compliance, and decision-making quality using expert-validated datasets tailored to real-world enterprise applications.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://futureexplain.com/benchmarking-llms-what-metrics-really-matter-125",
+  "title": "Benchmarking LLMs: What Metrics Really Matter - FutureExplain",
+  "snippet": "Many widely-used benchmarks suffer from what researchers call \"benchmark contamination\" - where models have been trained on the exact test data they're being evaluated against, leading to artificially inflated scores.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://voronkin.com/news/benchmarking-llms-for-web-analytics-a-deep-dive-into-real-wo/",
+  "title": "Benchmarking LLMs for Web Analytics: A Deep Dive into",
+  "snippet": "Traditional public benchmarks for LLMs typically excel at measuring broad competencies: mathematical reasoning, code generation, or general knowledge recall. While invaluable for advancing the foundational capabilities of AI, these benchmarks often fall short when it comes to...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://premiseai.medium.com/how-do-we-measure-large-language-model-performance-the-ultimate-guide-to-benchmarking-llms-de989ec748f5",
+  "title": "How Do We Measure Large Language Model Performance? | Medium",
+  "snippet": "What Are Benchmarks, and Why Do They Matter? Think of benchmarks as exams that check a model\u2019s ability in different \u201csubjects.\u201d These tests might include reading comprehension, basic reasoning, storytelling, or even solving math problems.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://msandbu.org/benchmarking-llms-and-what-is-the-best-llm/",
+  "title": "Benchmarking LLMs and what is the best LLM? - msandbu.org",
+  "snippet": "So, what are the obvious benchmarks?The other obvious benchmark is the GPT4ALL which is a framework that supports running a wide range of different LLMs locally, which have its own benchmark which uses also HellaSwag and ARC but also includes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+  "title": "OpenAI\u2019s chief scientist: \u201cWe must establish...\u201d | MIT Technology Review",
+  "snippet": "Advances in AI are more typically characterized by leaps in its capabilities. Those capabilities are then assessed via a wide range of benchmarks, standard tests devised to check how well individual models perform at specific tasks such as coding or medical diagnosis.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://artificialanalysis.ai/evaluations/critpt",
+  "title": "CritPt Benchmark | Artificial Analysis",
+  "snippet": "CritPt Benchmark CritPt Benchmark. A benchmark designed to test LLMs on research-level physics reasoning tasks, featuring 71 composite research challenges.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

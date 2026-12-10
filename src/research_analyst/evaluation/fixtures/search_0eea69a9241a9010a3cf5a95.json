@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and prompt engineering?",
+  "url": "https://www.preprints.org/manuscript/202508.1942",
+  "title": "From Illusion to Insight: A Taxonomic Survey of Hallucination...",
+  "snippet": "Large Language Models (LLMs) exhibit remarkable generative capabilities but remain susceptible to hallucinations\u2014outputs that are fluent yet inaccurate, ungrounded, or in-consistent with source material. This paper presents a method-oriented taxonomy of hallucination mitigation...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and prompt engineering?",
+  "url": "https://ar5iv.labs.arxiv.org/html/2401.01313",
+  "title": "[2401.01313] A Comprehensive Survey of Hallucination Mitigation...",
+  "snippet": "Fine-tuning Language Models for Factuality: Tian et al. 2023 address hallucination by leveraging recent NLP innovations, employing automated fact-checking methods and preference-based learning through the Direct Preference Optimization algorithm.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and prompt engineering?",
+  "url": "https://blog.kore.ai/cobus-greyling/large-language-model-hallucination-mitigation-techniques-1",
+  "title": "Large Language Model Hallucination Mitigation Techniques",
+  "snippet": "Try for free. Large Language Model Hallucination Mitigation Techniques. Author: Cobus Greyling. Tweet.The techniques are broken down into two main streams, gradient and non-gradient approaches. Gradient approaches refers to fine-tuning the base LLM.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and prompt engineering?",
+  "url": "https://ouci.dntb.gov.ua/en/works/4NkVqKrO/",
+  "title": "From Illusion to Insight: A Taxonomic Survey of Hallucination...",
+  "snippet": "Mitigating Large Language Model Hallucination with Faithful Finetuning.Fine-Tuning Language Models for Factuality.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and prompt engineering?",
+  "url": "https://www.themoonlight.io/en/review/a-comprehensive-survey-of-hallucination-mitigation-techniques-in-large-language-models",
+  "title": "[Literature Review] A Comprehensive Survey of Hallucination...",
+  "snippet": "Hallucination Mitigation Techniques. Large Language Models.Model Development. Taxonomy. Factuality. Error Detection. Supervised Fine-tuning. Knowledge Graphs. Okay, let's break down this research paper in detail.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and prompt engineering?",
+  "url": "https://blog.gopenai.com/hallucination-mitigating-techniques-in-llms-c67a6fe8b46c",
+  "title": "Hallucination Mitigating Techniques in LLMs | by Arion Das | GoPenAI",
+  "snippet": "Supervised fine tuning (SFT) is a technique that adjusts the weights of a pre-trained large language model (LLM) based on labeled data for specific tasks. SFT helps the LLM follow human commands and increase the faithfulness of its outputs.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and prompt engineering?",
+  "url": "https://ssawant.github.io/posts/Comprehensive+Survey+of+Hallucination+Mitigation+Techniques+/Comprehensive+Survey+of+Hallucination+Mitigation+Techniques+.html",
+  "title": "Santosh Sawant - A Comprehensive Survey of Hallucination...",
+  "snippet": "A Comprehensive Survey of Hallucination Mitigation Techniques in Large Language Models. llm.Prompt tuning techniques like UPRISE which tune lightweight retrievers to automatically provide task-specific prompts that reduce hallucinations.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and prompt engineering?",
+  "url": "https://www.emergentmind.com/papers/2401.01313",
+  "title": "Mitigating Hallucinations in LLMs: A Survey",
+  "snippet": "Fine-tuning language models for factuality. Llama 2: Open foundation and fine-tuned chat models. A stitch in time saves nine: Detecting and mitigating hallucinations of llms by validating low-confidence generation.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and prompt engineering?",
+  "url": "https://www.researchgate.net/publication/388480431_An_Evolutionary_Large_Language_Model_for_Hallucination_Mitigation",
+  "title": "An Evolutionary Large Language Model for Hallucination Mitigation",
+  "snippet": "This paper reviews negative rejection, analyzing three approaches: fine-tuned LLMs, Retrieval-Augmented Generation (RAG), and Retrieval-Augmented Fine-Tuning (RAFT).R Papadopoulos. L Benningfield. Mitigating large language model hallucination with faithful finetuning.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and prompt engineering?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1622292/full",
+  "title": "Frontiers | Survey and analysis of hallucinations in large language...",
+  "snippet": "Hallucination in Large Language Models (LLMs) refers to outputs that appear fluent and coherent but are factually incorrect, logically inconsistent, or entirely fabricated.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

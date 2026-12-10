@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.linkedin.com/posts/soranoai_weatherforecasting-artificialintelligence-activity-7353863806424412160-quPK",
+  "title": "AI vs NWP: Can AI Predict Extreme Weather? | SoranoAI... | LinkedIn",
+  "snippet": "Predicting Extreme Weather - AI vs NWP (Numerical Weather Predictions) Here's what energy traders and meteorologists are actually telling us: At SoranoAI, our extensive interviews reveal a critical distinction that cuts through the AI hype...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.futurity.org/extreme-weather-artificial-intelligence-2273862/",
+  "title": "AI learns to predict extreme weather the old-school way - Futurity",
+  "snippet": "artificial intelligence. machine learning. prediction. weather.Predicting weather patterns. The accuracy of day-to-day weather forecasts has improved steadily since the advent of computer-based numerical weather prediction (NWP) in the 1950s.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2023/rise-machine-learning-weather-forecasting",
+  "title": "The rise of machine learning in weather forecasting | ECMWF",
+  "snippet": "Pangu-Weather and the IFS produce comparably accurate forecasts and share a forecast \u201cbust\u201d near the end of January. However, scores can be optimised, and ML models are trained to do exactly this. Pangu-Weather and FourCastNet were trained to minimise RMSE.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://blog.insightginie.com/physics-based-models-beat-ai-in-extreme-weather-forecasts/",
+  "title": "Physics-Based Models Beat AI in Extreme Weather Forecasts",
+  "snippet": "However, when it comes to predicting extreme weather events, recent studies and real-world applications have demonstrated that physics-based numerical weather prediction (NWP) models often outperform their AI counterparts.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.smithsonianmag.com/science-nature/just-how-much-can-we-trust-ai-to-predict-extreme-weather-180985117/",
+  "title": "Just How Much Can We Trust A.I. to Predict Extreme Weather?",
+  "snippet": "For decades we have gotten our forecasts thanks to numerical weather prediction. Satellites, weather stations and buoys collect data\u2014like temperature, humidity and other variables\u2014that is fed into giant supercomputers.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.academia.edu/165979338/AI_Driven_Meteorology_for_Weather_Detection_Classification_Nowcasting_and_Forecasting_1991_2025_A_Comprehensive_Review_of_Deep_Learning_and_Machine_Learning_Approaches",
+  "title": "(PDF) AI-Driven Meteorology for Weather Detection, Classification...",
+  "snippet": "Numerical Weather Prediction focuses on taking current observations of weather and processing these data with computer models to forecast the future state of weather and is used to produce short-and medium-range weather forecasts from 10-15 days of the state of the atmosphere.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/machine-learning-technology-boosts-analog-weather-forecasting",
+  "title": "Machine learning technology boosts analog weather forecasting",
+  "snippet": "Analog forecasting is an alternative to numerical weathering prediction (NWP), which uses computer models to simulate how initial weather conditions will evolve in the days or weeks ahead.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://notyouraverageshop.com/blogs/tech/the-ai-forecast-dilemma-why-50-of-us-still-dont-trust-machine-learning-weather",
+  "title": "The AI Forecast Dilemma: Why 50% of Us Still Don't Trust Machine...",
+  "snippet": "Numerical Weather Prediction (NWP).If a machine learning model predicts a flash flood, but the public perceives it as \"unreliable AI,\" they may fail to take the necessary precautions.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://jua.ai/articles/ai-weather-vs-gfs/",
+  "title": "AI Weather vs GFS: Why EPT-2 Wins on Energy Variables",
+  "snippet": "AI weather models vs GFS \u2014 see why Jua's EPT-2 beats ECMWF HRES on wind, temperature & solar at every lead time.Precipitation and extreme-event forecasting remain the hardest ground in the AI versus NWP debate.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://arxiv.org/abs/2402.06542",
+  "title": "[2402.06542] Improving forecasts of precipitation extremes over...",
+  "snippet": "Numerical weather prediction models have improved continuously over time, providing uncertainty estimation with dynamical ensembles. However, direct precipitation forecasting is still challenging.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

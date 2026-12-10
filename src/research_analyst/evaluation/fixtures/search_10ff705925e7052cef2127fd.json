@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://arxiv.org/html/2504.18114",
+  "title": "Evaluating Evaluation Metrics \u2013 The Mirage of Hallucination ...",
+  "snippet": "Oct 9, 2025 \u00b7 Encouragingly, LLM-based evaluation, particularly with GPT-4, yields the best overall results, and mode-seeking decoding methods seem to reduce hallucinations, especially in knowledge-grounded settings. These findings underscore the need for more robust metrics to understand and quantify hallucinations, and better strategies to mitigate them.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://aclanthology.org/2025.acl-long.1176.pdf",
+  "title": "HalluLens: LLM Hallucination Benchmark - ACL Anthology",
+  "snippet": "This paper introduces a comprehensive hallucination benchmark HalluLens, incorporating both extrinsic and intrinsic evaluation tasks, built upon a clear taxonomy of hallucination. A major challenge in benchmarking hallucinations is the lack of a unified framework due to inconsistent definitions and categorizations.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://arxiv.org/html/2504.17550v1",
+  "title": "HalluLens: LLM Hallucination Benchmark - arXiv.org",
+  "snippet": "Apr 24, 2025 \u00b7 This paper introduces a comprehensive hallucination benchmark, incorporating both new extrinsic and existing intrinsic evaluation tasks, built upon clear taxonomy of hallucination. A major challenge in benchmarking hallucinations is the lack of a unified framework due to inconsistent definitions and categorizations.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://gts.ai/dataset-download/llm-hallucination-benchmark-dataset/",
+  "title": "LLM Hallucination Benchmark Dataset | AI Evaluation",
+  "snippet": "The LLM Hallucination Benchmark Dataset contains annotated AI responses with hallucination labels, categories, severity levels, and verified corrections. It can help researchers and developers evaluate LLM reliability, compare models, and study methods for reducing hallucinations.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://aclanthology.org/2025.findings-emnlp.1035.pdf",
+  "title": "Evaluating Evaluation Metrics TheMirageof Hallucination ...",
+  "snippet": "of the problem, and show inconsistent gains with parameter scaling. Encouragingly, LLM-based evaluation, particularly with GPT-4, yields the best overall results, and mode-seeking decoding methods seem o reduce hallucinations, especially in knowledge-grounded settings. These findings underscore the need for more robust metrics to understand",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://ieeexplore.ieee.org/document/11252341",
+  "title": "Evaluating Hallucinations in Large Language Models (LLM ...",
+  "snippet": "Through a thorough approach that incorporates quantitative measures and visualization techniques, this study seeks to assess hallucinations in LLMs. The overall objective is to establish robust methods for identifying, quantifying, and comparing hallucination patterns across different models and applications.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://link.springer.com/chapter/10.1007/978-3-032-10486-1_35",
+  "title": "Automatic Evaluation of Hallucinations in Large Language ...",
+  "snippet": "Nov 6, 2025 \u00b7 Experimental results show substantial differences in hallucination behavior across models and benchmarks. Sentence-level analysis yields higher precision than full-response evaluation. Furthermore, hallucinated outputs exhibit longer lengths and greater verbal density, suggesting consistent linguistic markers.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://arxiv.org/html/2607.28840",
+  "title": "Benchmarks Are Not Validation: A System-Level View of Financial...",
+  "snippet": "First, it clarifies why benchmark-centric evaluation is insufficient for deployed financial LLM systems. Second, it proposes a system-level validation view covering data, model design, performance, agent behavior, governance, and implementation.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://www.scribd.com/document/931129172/Meta-Research-Hallucination-Factuality",
+  "title": "HalluLens: Benchmarking LLM Hallucinations | PDF | Learning",
+  "snippet": "The document presents the HalluLens benchmark for evaluating hallucinations in large language models (LLMs), distinguishing between intrinsic and extrinsic hallucinations.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://arize.com/blog/evaluate-rag-with-llm-evals-and-benchmarking/",
+  "title": "LLM Benchmarks and Evals for Retrieval Augmented Generation",
+  "snippet": "Learn the essentials of LLM benchmarks and LLM evals by creating a RAG pipeline and evaluating retrieval and response using open source tools.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

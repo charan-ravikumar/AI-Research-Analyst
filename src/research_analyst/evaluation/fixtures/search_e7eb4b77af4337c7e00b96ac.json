@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How do the classical decoding speed and computational overhead of quantum error correction algorithms impact real-time fault tolerance at scale?",
+  "url": "https://arxiv.org/html/2410.05202v1",
+  "title": "Demonstrating real-time and low-latency quantum error correction...",
+  "snippet": "For practical fault-tolerant computation, we will need lower physical error rates to achieve much lower logical error rates. Lower physical error will lead to lower defect rates and therefore significantly reduce the decoding times.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do the classical decoding speed and computational overhead of quantum error correction algorithms impact real-time fault tolerance at scale?",
+  "url": "https://www.cloudspress.com/heres-a-blueprint-for-a-practical-quantum-computer/",
+  "title": "Here\u2019s a Blueprint for a Practical Quantum Computer: Logical Qubits...",
+  "snippet": "Build the fault-tolerant control loop. Integrate syndrome extraction, real-time decoding, correction application or tracking, calibration, leakage handling, and fault-tolerant scheduling.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do the classical decoding speed and computational overhead of quantum error correction algorithms impact real-time fault tolerance at scale?",
+  "url": "https://elib.dlr.de/216993/1/2508.07879v1.pdf",
+  "title": "GPU-Accelerated Syndrome Decoding for Quantum LDPC Codes...",
+  "snippet": "Keywords Quantum Error Correction \u00b7 Quantum LDPC codes \u00b7 GPU Acceleration \u00b7 Belief Propagation Decoding \u00b7 Low-Latency Decoding \u00b7 Fault-Tolerant Quantum Computation.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do the classical decoding speed and computational overhead of quantum error correction algorithms impact real-time fault tolerance at scale?",
+  "url": "https://www.nvidia.com/en-eu/solutions/quantum-computing/",
+  "title": "Accelerated Quantum Computing Solutions | NVIDIA",
+  "snippet": "Correcting Quantum Errors: Using GPU-accelerated decoding to make real-time quantum error correction feasible. Simulating New QPU Designs: Running comprehensive hardware simulations to rapidly iterate on better qubit designs.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do the classical decoding speed and computational overhead of quantum error correction algorithms impact real-time fault tolerance at scale?",
+  "url": "https://www.researchgate.net/publication/397596205_Impacts_of_Decoder_Latency_on_Utility-Scale_Quantum_Computer_Architectures",
+  "title": "(PDF) Impacts of Decoder Latency on Utility-Scale Quantum...",
+  "snippet": "Real-time decoding for fault-tolerant quantum computing: Progress, challenges and outlook.Reaching fault-tolerant quantum computation relies on the successful implementation of non-Clifford circuits with quantum error correction (QEC).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do the classical decoding speed and computational overhead of quantum error correction algorithms impact real-time fault tolerance at scale?",
+  "url": "https://www.freequantumcomputing.com/blog/quantum-error-decoding-bottleneck/",
+  "title": "The Real-Time Decoding Bottleneck: Quantum Error...",
+  "snippet": "Home/Quantum Computing News/The Real-Time Decoding Bottleneck: Quantum Error Correction's Classical Problem.Working that out is decoding, and if your classical decoder can't keep pace with the syndrome stream, the whole error-correction scheme collapses.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do the classical decoding speed and computational overhead of quantum error correction algorithms impact real-time fault tolerance at scale?",
+  "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+  "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum...",
+  "snippet": "As quantum computations become more sophisticated and error-correction codes more efficient, the computational burden placed on the decoder increases dramatically, making fast, scalable decoding one of the critical challenges on the road to large-scale fault tolerance.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do the classical decoding speed and computational overhead of quantum error correction algorithms impact real-time fault tolerance at scale?",
+  "url": "https://inspirehep.net/literature/3152547",
+  "title": "Triage: An Adaptive Parallel Window Decoding Scheduler for...",
+  "snippet": "Fault-tolerant quantum computation (FTQC) critically depends on real-time classical decoding, which is rapidly emerging as a system bottleneck.Demonstrating real-time and low-latency quantum error correction with superconducting qubits.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do the classical decoding speed and computational overhead of quantum error correction algorithms impact real-time fault tolerance at scale?",
+  "url": "https://www.linkedin.com/posts/sumit-chongder_latency-constrained-hardware-aware-quantum-activity-7480479282964860928-i0QH",
+  "title": "Quantum Error Correction: Adaptive Confidence-Gated... | LinkedIn",
+  "snippet": "Latency-Constrained Hardware-Aware Quantum Error Correction Co-Design with Adaptive Confidence-Gated Neural Decoding for the Rotated Surface Code.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do the classical decoding speed and computational overhead of quantum error correction algorithms impact real-time fault tolerance at scale?",
+  "url": "https://smartqbits.com/quantum-error-correction-in-practice-why-latency-matters-mor",
+  "title": "Quantum Error Correction: Why Latency Wins",
+  "snippet": "But in real fault-tolerant systems, raw qubit count is only one piece of the puzzle. The practical bottleneck is often latency\u2014the time it takes to measure, decode, decide, and feed a correction back into the hardware before the next error accumulates.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

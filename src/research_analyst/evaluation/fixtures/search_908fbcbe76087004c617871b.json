@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary technological and thermodynamic efficiency limitations of current water electrolysis methods?",
+  "url": "https://en.wikipedia.org/wiki/Electrolysis_of_water",
+  "title": "Electrolysis of water - Wikipedia",
+  "snippet": "6.4 Alkaline water electrolysis. 6.5 Proton exchange membrane.Alkaline water electrolysis is a type of electrolysis that is characterized by having two electrodes operating in a liquid alkaline electrolyte.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary technological and thermodynamic efficiency limitations of current water electrolysis methods?",
+  "url": "https://www.researchgate.net/publication/273125977_Hydrogen_Production_by_Water_Electrolysis_A_Review_of_Alkaline_Water_Electrolysis_PEM_Water_Electrolysis_and_High_Temperature_Water_Electrolysis",
+  "title": "(PDF) Hydrogen Production by Water Electrolysis: A Review of...",
+  "snippet": "Review of Alkaline Water Electrolysis, PEM Water. Electrolysis and High Temperature Water.At STP the thermodynamic decomposition voltage of water. in theoretical condition is 1.23V and the current efficiency is. 100%. Therefore, the theoretical consumption of energy.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary technological and thermodynamic efficiency limitations of current water electrolysis methods?",
+  "url": "https://www.academia.edu/67369858/Hydrogen_Production_by_Water_Electrolysis_A_Review_of_Alkaline_Water_Electrolysis_PEM_Water_Electrolysis_and_High_Temperature_Water_Electrolysis",
+  "title": "(PDF) Hydrogen Production by Water Electrolysis: A Review of...",
+  "snippet": "Alkaline water electrolysis, polymer electrolysis membrane (PEM) and High temperature electrolysis are reviewed and compared. Low share of water electrolysis for hydrogen production is due to cost ineffective, high maintenance, low durability and stability and low efficiency...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary technological and thermodynamic efficiency limitations of current water electrolysis methods?",
+  "url": "https://hal.science/hal-03488771/document",
+  "title": "A critical review on the definitions used to calculate the energy...",
+  "snippet": "The accurate knowledge of the energy efficiency coefficient of near ambient temperature water electrolysis (Alkaline, PEM or AEM Electrolyzer) is a critical-point to estimate the total cost of electrolytic hydrogen.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary technological and thermodynamic efficiency limitations of current water electrolysis methods?",
+  "url": "https://iieta.org/journals/jnmes/paper/10.14447/jnmes.v27i2.a04",
+  "title": "A Critical Review of the Techno-Economic Analysis of the... | IIETA",
+  "snippet": "A proton exchange membrane (PEM) electrolysis stack is a key component in producing hydrogen by splitting water into hydrogen and oxygen using electricity. The stack comprises several repeating units, called cells, that are electrically connected in series...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary technological and thermodynamic efficiency limitations of current water electrolysis methods?",
+  "url": "https://www.chem.gla.ac.uk/cronin/images/pubs/Chisholm-Chapter_16_2016.pdf",
+  "title": "Chapter 16 - Hydrogen From Water Electrolysis",
+  "snippet": "Solid oxide electrolysis differs from both alkaline and PEM systems in that the operating temperature is typically an order of magnitude greater in a solid. Hydrogen From Water Electrolysis Chapter | 16 325. SCHEME 16.4 Solid oxide electrolyzer water electrolysis.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary technological and thermodynamic efficiency limitations of current water electrolysis methods?",
+  "url": "https://link.springer.com/article/10.1007/s44371-026-00572-1",
+  "title": "Progress and challenges in alkaline water electrolysis for sustainable...",
+  "snippet": "While alkaline water electrolysis pursues to progress, it is examined a well-developed technology with comparable efficiency to modern water electrolysis technology. Even if PEM electrolyzers achieve high efficiencies...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary technological and thermodynamic efficiency limitations of current water electrolysis methods?",
+  "url": "https://eureka.patsnap.com/report/electrolyzer-reaction-heat-vs-water-electrolysis-losses",
+  "title": "Electrolyzer Reaction Heat vs Water Electrolysis Losses",
+  "snippet": "Current industrial electrolyzers, including alkaline, proton exchange membrane (PEM), and solid oxide electrolysis cells (SOEC), typically operate at system efficiencies ranging from 60% to 80% based on lower heating value.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary technological and thermodynamic efficiency limitations of current water electrolysis methods?",
+  "url": "https://blog.madhavuniversity.edu.in/alkaline-water-electrolysis/",
+  "title": "Alkaline water electrolysis - Latest Madhav University Blogs",
+  "snippet": "PEM fuel cells use a solid polymer membrane (a thin plastic film) that is permeable to protons when saturated with water, but does not conduct electrons. Proton-exchange membranes are primarily characterized by proton conductivity (\u03c3), methanol permeability (P), and thermal stability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary technological and thermodynamic efficiency limitations of current water electrolysis methods?",
+  "url": "https://www.oreaco.com/news/english/virferrox/green-hydrogen-electrolysis-technologies-pem-alkaline-solid-oxide-renewable-energy",
+  "title": "Hydrogen's Hegemonic Hope: Harnessing H\u2082's Potential | OREACO",
+  "snippet": "PEM Prowess: Profiling Proton-Permeable Paradigms. Proton Exchange Membrane electrolysis employs solid polymer electrolyte membranes selectively conducting protons while blocking electron passage & gas crossover, enabling compact, efficient hydrogen production systems.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

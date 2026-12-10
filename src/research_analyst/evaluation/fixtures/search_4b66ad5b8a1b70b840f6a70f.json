@@ -1,0 +1,65 @@
+[
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11808533/",
+  "title": "Bridging the gap: a practical step-by-step approach to ...",
+  "snippet": "A large language model-based clinical decision support system for syncope recognition in the emergency department: a framework for clinical workflow integration.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11700560/",
+  "title": "Guidelines and standard frameworks for artificial ...",
+  "snippet": "Here, we performed a systematic review of available guidelines for ML model development and reporting in health care. We assessed the quality of the guidelines and summarize the ethical frameworks, checklists, best practices, and recommendations.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2589750025001396",
+  "title": "A practical framework for operationalising responsible and ...",
+  "snippet": "Mar 1, 2026 \u00b7 In this Viewpoint, we present a community-based, actionable framework for responsible and ethical development, deployment, and integration of AI-based solutions in health care, emphasising bias mitigation and clinical evidence generation.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models",
+  "title": "WHO releases AI ethics and governance guidance for large ...",
+  "snippet": "Jan 18, 2024 \u00b7 WHO new guidance on the ethics and governance of large multi-modal models (LMMs) \u2013 a type of fast growing generative artificial intelligence (AI) technology with applications across health care.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1955958/full",
+  "title": "Frontiers | A framework for safe, ethical, and trustworthy AI ...",
+  "snippet": "Oct 14, 2026 \u00b7 A framework for safe, ethical, and trustworthy AI deployment and integration in hospitals: a systematic review and regulatory gap analysis with emphasis on the U.S. regulatory context",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0923753425046988",
+  "title": "ESMO guidance on the use of Large Language Models in Clinical ...",
+  "snippet": "Dec 1, 2025 \u00b7 Large language models (LLMs) are rapidly being integrated into health care, with substantial implications for oncology practice. The European Society for Medical Oncology (ESMO) developed the ESMO guidance on the use of Large Language Models in Clinical Practice (ELCAP) to provide a structured framework and basic guidance for their safe and effective application in oncology.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://informatics.bmj.com/content/33/1/e101921",
+  "title": "Self-regulating the use of large language models in clinical ...",
+  "snippet": "The rapid integration of large language models (LLMs) into clinical practice offers promising benefits, including assistance with documentation, decision support and patient communication. However, these advantages are tempered by concerns around model accuracy, data privacy, clinician trust and regulatory responsibility. In this comment, we propose a clinician-led, risk-stratified framework ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

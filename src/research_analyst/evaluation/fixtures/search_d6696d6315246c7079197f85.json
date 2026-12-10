@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://arxiv.org/abs/2401.01313",
+  "title": "[2401.01313] A Comprehensive Survey of Hallucination ...The Unintended Trade-off of AI Alignment: Balancing ...Hallucination Detection and Mitigation in Large Language ModelsAre Hallucination and Creativity Coupled? A Systematic ...Are you hallucinated? Insights into large language modelsLLM Accuracy vs. Hallucination: Understanding the Trade-offsThe Unintended Trade-off of AI Alignment: Balancing ...",
+  "snippet": "Jan 2, 2024 \u00b7 As Large Language Models (LLMs) continue to advance in their ability to write human-like text, a key challenge remains around their tendency to hallucinate generating content that appears factual but is ungrounded. This issue of hallucination is arguably the biggest hindrance to safely deploying these powerful LLMs into real-world production systems that impact people's lives. The journey ... 3 days ago \u00b7 Hallucination in large language models (LLMs) has been widely studied in recent years, with progress in both detection and mitigation aimed at improving truthfulness. Yet, a critical side effect remains largely overlooked: enhancing truthfulness can negatively impact safety alignment. In this paper, we investigate this trade-off and show that increasing factual accuracy often comes at the cost ... The trade-off lies between diagnostic power and operational simplicity. This is because detection signals by themselves indicate the presence of hallucinations; diagnosis interprets these signals to maintain awareness of potential root causes. Specifically, we meticulously selected various representative hallucination mitigation methods, including data-related, inferenceregulated, and training-related hallucination mitigation methods, and investigated on a hierarchy of creativity evaluation aspects varying from cognitive science and LLM-context NLP. Apr 1, 2026 \u00b7 The analysis introduces the Generalization\u2013Hallucination Trade-off, demonstrating that minimizing hallucination limits the model\u2019s ability to generalize and handle novel situations. It also identifies the self-correction blind spot, where LLMs can detect errors but lack the pathways to correct them autonomously. Jul 11, 2026 \u00b7 Understand the accuracy and hallucination tradeoffs in LLMs. Covers why hallucination happens, which tasks are highest risk, measurement techniques, and mitigation strategies for production use. The Unintended Trade-off of AI Alignment: Balancing Hallucination Mitigation and Safety in LLMs The Unintended Trade-off of AI Alignment: Balancing Hallucination Mitigation and Safety in LLMs This paper contains text that might be offensive.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://aclanthology.org/2026.findings-eacl.53/",
+  "title": "The Unintended Trade-off of AI Alignment: Balancing ...",
+  "snippet": "3 days ago \u00b7 Hallucination in large language models (LLMs) has been widely studied in recent years, with progress in both detection and mitigation aimed at improving truthfulness. Yet, a critical side effect remains largely overlooked: enhancing truthfulness can negatively impact safety alignment. In this paper, we investigate this trade-off and show that increasing factual accuracy often comes at the cost ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://arxiv.org/pdf/2601.09929",
+  "title": "Hallucination Detection and Mitigation in Large Language Models",
+  "snippet": "The trade-off lies between diagnostic power and operational simplicity. This is because detection signals by themselves indicate the presence of hallucinations; diagnosis interprets these signals to maintain awareness of potential root causes.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://openreview.net/pdf?id=WLxwPQ3wTz",
+  "title": "Are Hallucination and Creativity Coupled? A Systematic ...",
+  "snippet": "Specifically, we meticulously selected various representative hallucination mitigation methods, including data-related, inferenceregulated, and training-related hallucination mitigation methods, and investigated on a hierarchy of creativity evaluation aspects varying from cognitive science and LLM-context NLP.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://mljourney.com/llm-accuracy-vs-hallucination-understanding-the-trade-offs/",
+  "title": "LLM Accuracy vs. Hallucination: Understanding the Trade-offs",
+  "snippet": "Jul 11, 2026 \u00b7 Understand the accuracy and hallucination tradeoffs in LLMs. Covers why hallucination happens, which tasks are highest risk, measurement techniques, and mitigation strategies for production use.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://aclanthology.org/2026.findings-eacl.53.pdf",
+  "title": "The Unintended Trade-off of AI Alignment: Balancing ...",
+  "snippet": "The Unintended Trade-off of AI Alignment: Balancing Hallucination Mitigation and Safety in LLMs The Unintended Trade-off of AI Alignment: Balancing Hallucination Mitigation and Safety in LLMs This paper contains text that might be offensive.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://arxiv.org/html/2503.02851",
+  "title": "Shakespearean Sparks: The Dance of Hallucination and Creativity in...",
+  "snippet": "Technically, we propose a new evaluation framework, namely, HCL, to analyze the layer-wise evolution of creativity and hallucination in LLM\u2019s responses and the trade-offs between the two concepts.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://www.themoonlight.io/en/review/mitigating-hallucination-in-large-language-models-llms-an-application-oriented-survey-on-rag-reasoning-and-agentic-systems",
+  "title": "[Literature Review] Mitigating Hallucination in Large Language...",
+  "snippet": "Mitigating Entity-Level Hallucination in Large Language Models. Boost LLM trust: This paper presents a novel, SOTA method to dynamically detect and correct entity-level hallucinations.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://myengineeringpath.dev/genai-engineer/hallucination-mitigation/",
+  "title": "Hallucination Mitigation \u2014 5 LLM Prevention... | MyEngineeringPath",
+  "snippet": "This hallucination mitigation guide covers 5 concrete techniques to prevent LLMs from generating false information in production. You will get Python code for each technique, a visual pipeline diagram, and the latency trade-offs that determine which combinations to use.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://www.verax.ai/blog/llm-hallucinations-101-how-they-affect-your-business",
+  "title": "How LLM hallucinations affect your business",
+  "snippet": "How to Mitigate Against LLM Hallucinations. Hallucinations are a fundamental part of LLMs making complete mitigations, to a degree, imperfect. However there are comprehensive strategies organizations should consider adopting including",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

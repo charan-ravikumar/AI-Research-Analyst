@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://lumichats.com/glossary/llm-benchmarks-evaluation",
+  "title": "LLM Benchmark Scores: MMLU, HumanEval, GSM8K by... | LumiChats",
+  "snippet": "LLM benchmarks are standardized test suites measuring specific capabilities: MMLU (multitask knowledge), HumanEval (code generation), GSM8K (math reasoning), HellaSwag (commonsense), MATH (competition mathematics), and MT-Bench (instruction following).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://www.ibm.com/think/topics/llm-benchmarks",
+  "title": "What Are LLM Benchmarks? | IBM",
+  "snippet": "LLM benchmarks are standardized frameworks for assessing the performance of large language models (LLMs). These benchmarks consist of sample data, a set of questions or tasks to test LLMs on specific skills, metrics for evaluating performance and a scoring mechanism.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://obot.ai/resources/learning-center/llm-leaderboards/",
+  "title": "LLM Leaderboard Insights for Developers and Researchers | Obot AI",
+  "snippet": "Evaluation benchmarks: ARC, HellaSwag, MMLU, TruthfulQA, Winogrande, GSM8K.Evaluation benchmarks: HumanEval, The Big Code Models Leaderboard focuses on evaluating the performance of models intended for programming language processing.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://www.vellum.ai/blog/llm-benchmarks-overview-limits-and-model-comparison",
+  "title": "LLM Benchmarks in 2024: Overview, Limits and Model Comparison",
+  "snippet": "Model Performance Across Key LLM Benchmarks. Benchmarking LLMs for Reasoning. QA and Truthfulness Benchmarks.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://evalsml.com/posts/llm-benchmarks-explained-mmlu-humaneval-gsm8k/",
+  "title": "LLM Benchmarks Explained: MMLU, HumanEval, GSM8K \u2014 Evals ML",
+  "snippet": "What MMLU, HumanEval and GSM8K actually contain, how each score is computed, and the point where a headline benchmark number stops being useful.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://myengineeringpath.dev/genai-engineer/llm-benchmarks/",
+  "title": "LLM Benchmarks Explained \u2014 MMLU... | MyEngineeringPath",
+  "snippet": "Understand LLM benchmarks: MMLU, HumanEval, GPQA, MT-Bench, and arena rankings. Learn which benchmarks predict real-world performance and which to ignore.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://agentskills.codes/skills/evaluating-llms-harness",
+  "title": "evaluating-llms-harness by davila7 \u2014 Agent Skill \u00b7 Agent Skills",
+  "snippet": "Standardizes LLM evaluation across 60+ benchmarks to measure model performance and quality.Evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://claudewave.com/en/skills/orchestra-research-ai-research-skills-evaluating-llms-harness",
+  "title": "evaluating-llms-harness \u00b7 Claude Code Skill from...",
+  "snippet": "lm-evaluation-harness is a standardized benchmarking tool that evaluates language models across 60+ academic datasets including MMLU, GSM8K, HumanEval, TruthfulQA, and HellaSwag using consistent prompts and metrics.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://sentryml.com/posts/llm-benchmarks/",
+  "title": "LLM Benchmarks Explained: What the Numbers Mean and Miss",
+  "snippet": "What the major LLM benchmarks actually test. The benchmark landscape has fragmented into roughly four categories: knowledge, reasoning, coding, and agentic capability.LLM Benchmarks Explained: MMLU, HumanEval, GSM8K \u2014 evalsml.com.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?",
+  "url": "https://arxiv.org/pdf/2406.12644",
+  "title": "Hierarchical Prompting Taxonomy: A Universal Evaluation Framework...",
+  "snippet": "Figure 4: Performance Comparison of HPT-based Evaluation vs. Standard Evaluation: Performance improvements (in %) when using HPT-based evaluation compared to standard evaluation across three benchmarks: MMLU, GSM8k, and HumanEval.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

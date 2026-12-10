@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://reveneau.com/guides/ai-benchmarks-vs-your-own-evals/benchmark-saturation-and-goodharts-law",
+  "title": "Benchmark Saturation and Goodhart's Law in AI | Reveneau",
+  "snippet": "Sep 30, 2026 \u00b7 Why AI benchmark scores stop separating models, what Goodhart's law says and who wrote it, and how to keep your own eval set from being overfitted.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://benchlm.ai/stats/benchmarks",
+  "title": "LLM Benchmark Statistics (2026): Coverage & Saturation Data",
+  "snippet": "1 day ago \u00b7 How many LLM benchmarks exist, how many are saturated, which models lead current coding evaluations, and how many models receive a BenchAlign score. Data from 860 tracked benchmarks. Catalog count reviewed December 8, 2026; score and ranking data dated December 9, 2026.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://lmmarketcap.com/trackers/benchmark-saturation",
+  "title": "Benchmark Saturation Tracker | LM Market Cap",
+  "snippet": "2 days ago \u00b7 LMC Benchmark Saturation Tracker. See which LLM benchmarks have hit ceiling effects (MMLU, HumanEval, GSM8K) and which still discriminate frontier models (SWE-bench Verified, GPQA Diamond, HLE).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://hub.stabilarity.com/the-measurement-crisis-saturation-goodharts-law-and-the-end-of-ai-leaderboards/",
+  "title": "The Measurement Crisis: Saturation, Goodhart's Law, and the ...",
+  "snippet": "Mar 13, 2026 \u00b7 The diagnosis is clear: benchmark saturation, Goodhart\u2019s Law, data contamination, and construct invalidity have collectively rendered the current AI evaluation paradigm uninformative.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://github.com/sanzgiri/patterns/blob/main/reference-llm/qua/eval-saturation.md",
+  "title": "patterns/reference-llm/qua/eval-saturation.md at main ...",
+  "snippet": "Eval Saturation (and Eval Awareness) Aliases: benchmark saturation, ceiling effect, eval staleness, Goodhart's law for AI, eval-aware models Category: Quality & Evals Sources: Anthropic \u2014 Demystifying evals for AI agents (Jan 2026) \u00b7 Anthropic \u2014 Sonnet 4.5 system card (Sept 2025) \u00b7 Apollo Research \u2014 Evaluations of LLM Situational Awareness (2024) \u00b7 Goodhart's Law (1975) \u00b7 historical ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://mbrenndoerfer.com/writing/benchmark-saturation-ai-evaluation-metrics/goodhart-s-law-and-teaching-to-the-test",
+  "title": "Goodhart's Law and Teaching to the Test \u2014 Benchmark ...",
+  "snippet": "Mar 6, 2026 \u00b7 It is amplified by a force that social scientists and economists recognized long before machine learning existed: Goodhart's Law. ... Once the benchmark becomes the target, research incentives shift.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://arxiv.org/html/2412.01020v1",
+  "title": "AI Benchmarks and Datasets for LLM Evaluation - arXiv.org",
+  "snippet": "Dec 2, 2024 \u00b7 This open-source, compliance-centered evaluation framework for generative AI models provides the first comprehensive technical interpretation of the EU AI Act [6] in the context of LLMs. By proposing the first LLM benchmarking suite based on the EU requirements for Trustworthy AI [7], COMPL-AI highlights the significant gap in LLM compliance.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://www.youtube.com/watch?v=a_-50fiIT90",
+  "title": "How Do We Know If AI Is Actually Good? (LLM Evals...) - YouTube",
+  "snippet": "Benchmark contamination and saturation \u2014 why static test sets quietly stop meaning anything. The real mechanism behind LLM-as-judge: rubrics, reference answers, and how it actually scores an answer.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://chat.drux.space/have-llms-plateaued-ohmbm",
+  "title": "Have LLMs Plateaued? \u2014 Drux",
+  "snippet": "\u00b7Evaluation Gaps: Static benchmarks are obsolete; dynamic evaluations (e.g., AutoGPT-Eval) must measure real-world utility.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://aiwiki.ai/wiki/llm_evaluation",
+  "title": "LLM Evaluation | AI Wiki",
+  "snippet": "Related: Model Evaluation\u00b7Data contamination\u00b7LLM-as-a-judge\u00b7Chatbot Arena. The distinction between evaluation and benchmarks matters. A benchmark such as MMLU or SWE-bench is an instrument: a fixed set of items with a defined scoring rule.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

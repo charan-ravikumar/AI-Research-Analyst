@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What alternative quantum error correction paradigms, such as bosonic codes or LDPC codes, are being developed to reduce the physical-to-logical qubit ratio?",
+  "url": "https://en.wikipedia.org/wiki/Quantum_error_correction",
+  "title": "Quantum error correction - Wikipedia",
+  "snippet": "Quantum error correction can be applied to quantum metrology. Thus, a logical qubit is stored in several physical qubits. In the case of a linear interferometer, there is not interaction between the logical qubits.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative quantum error correction paradigms, such as bosonic codes or LDPC codes, are being developed to reduce the physical-to-logical qubit ratio?",
+  "url": "https://arxiv.org/pdf/2010.08699",
+  "title": "Bosonic quantum error correction codes in superconducting...",
+  "snippet": "Discussions and outlook. References. Bosonic quantum error correction codes in superconducting quantum circuits.Therefore, quantum error correction (QEC) that can protect quantum information against noise is vital for universal and scalable quantum compu-tation.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative quantum error correction paradigms, such as bosonic codes or LDPC codes, are being developed to reduce the physical-to-logical qubit ratio?",
+  "url": "https://www.linkedin.com/pulse/cat-bosonic-qubits-error-correction-baked-hardware-esparcia-cantos-licif",
+  "title": "Cat and Bosonic Qubits: Error Correction Baked Into the Hardware",
+  "snippet": "It is two-qubit gate performance under the noise bias \u2014 whether a bias-preserving CNOT runs at high fidelity through a full error-correction cycle while the overhead really does beat the surface code. That, not the memory record, is where the bosonic bet is won or lost.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative quantum error correction paradigms, such as bosonic codes or LDPC codes, are being developed to reduce the physical-to-logical qubit ratio?",
+  "url": "https://www.itechguides.com/nord-quantique-claims-error-correcting-quantum-physics-breakthrough-what-it-actually-demonstrated/",
+  "title": "Nord Quantique Claims Error-Correcting Quantum Physics...",
+  "snippet": "Is bosonic error correction better than surface-code-style correction? Neither architecture can be declared universally better from this result.Nord Quantique appears to be developing specialized hardware rather than offering a public consumer service. The Bottom Line.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative quantum error correction paradigms, such as bosonic codes or LDPC codes, are being developed to reduce the physical-to-logical qubit ratio?",
+  "url": "https://www.nordquantique.com/articles/early-fault-tolerance-with-bosonic-codes/",
+  "title": "Early Fault Tolerance with Bosonic Codes - Nord Quantique",
+  "snippet": "While various bosonic codes can be utilized, such as cat qubits and binomial codes, the team at Nord Quantique has chosen to focus on grid codes. With the appropriate control protocols, grid codes can autonomously correct both bit and phase flips...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative quantum error correction paradigms, such as bosonic codes or LDPC codes, are being developed to reduce the physical-to-logical qubit ratio?",
+  "url": "https://www.quantumway.org/post/nord-quantique-explained-1-4b-quantum-unicorn-bosonic-qubits-error-correction-breakthroughs-20",
+  "title": "Nord Quantique Explained: $1.4B Quantum Unicorn, Bosonic Qubits...",
+  "snippet": "2023: First industry demonstration of quantum error correction using bosonic codes. 2024: Publication in Physical Review Letters demonstrating 1:1 physical-to-logical qubit encoding with GKP codes described as the world\u2019s best encoding ratio for this class of systems.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative quantum error correction paradigms, such as bosonic codes or LDPC codes, are being developed to reduce the physical-to-logical qubit ratio?",
+  "url": "https://eztoolset.com/error-correction-breakthroughs-bring-quantum-computing-a-step-closer-but-no-single-winner-yet/",
+  "title": "Quantum Error Correction Advances: What Nord Quantique, QuEra...",
+  "snippet": "Why quantum computers need error correction. A physical qubit is a hardware element that stores quantum information. It can be an atom, a superconducting circuit or a photonic mode, but it is vulnerable to noise, control imperfections and unwanted interactions.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative quantum error correction paradigms, such as bosonic codes or LDPC codes, are being developed to reduce the physical-to-logical qubit ratio?",
+  "url": "https://quantumzeitgeist.com/viterbi-quantum-ldpc-codes-clinr-unlock/",
+  "title": "IonQ Quantum LDPC Codes Unlock 3\u00d7 Faster Joint Logical...",
+  "snippet": "Quantum LDPC Codes and Logical Qubit Encoding.Unlike the substantial qubit overhead of surface codes, LDPC codes encode multiple logical qubits within the same physical block, a characteristic that previously presented challenges to operational speed.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative quantum error correction paradigms, such as bosonic codes or LDPC codes, are being developed to reduce the physical-to-logical qubit ratio?",
+  "url": "https://www.tsinghua.edu.cn/en/info/1245/12790.htm",
+  "title": "Protecting entanglement between logical qubits via quantum error...",
+  "snippet": "This breakthrough extends bosonic quantum error correction codes to multiple logical qubits and confirms the feasibility of protecting entangled logical qubits through quantum error correction.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative quantum error correction paradigms, such as bosonic codes or LDPC codes, are being developed to reduce the physical-to-logical qubit ratio?",
+  "url": "https://www.businesswire.com/news/home/20260713953398/en/Nord-Quantique-Achieves-Breakthrough-in-Quantum-Error-Correction-with-SPAM-Errors-Reduced-to-Below-0.1",
+  "title": "Nord Quantique Achieves Breakthrough in Quantum Error Correction...",
+  "snippet": "By embedding quantum error correction directly into each qubit using superconducting bosonic codes, the company enables a 1:1 logical-to-physical qubit ratio.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

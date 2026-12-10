@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+  "title": "Retrieval-augmented generation - Wikipedia",
+  "snippet": "Retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources. With RAG, LLMs first refer to a specified set of documents, then respond to user queries.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+  "title": "What is RAG (Retrieval Augmented Generation)? | IBM",
+  "snippet": "Retrieval augmented generation, or RAG, is an architecture for optimizing the performance of an artificial intelligence (AI) model by connecting it with external knowledge bases. RAG helps large language models (LLMs) deliver more relevant responses at a higher quality.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://medium.com/@PriyaSingh325/fine-tuning-vs-rag-what-i-learned-injecting-knowledge-into-llms-the-hard-way-0202347d7128",
+  "title": "Fine-Tuning vs. RAG: What I Learned Injecting Knowledge... | Medium",
+  "snippet": "Supervised fine-tuning (SFT): Labeled input-output pairs. Unsupervised fine-tuning: Continued pretraining on domain documents.Retrieval-Augmented Generation (RAG) avoids changing the model. Instead, it feeds relevant context documents into the model at inference time.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://diogoribeiro7.github.io/machine-learning/rag_lora_and_fine_tuning_llms/",
+  "title": "RAG, LoRA, and Fine-Tuning Solve Different LLM Problems",
+  "snippet": "RAG and fine-tuning solve different failure modes. Fine-tuning knowledge is harder to govern than retrieving it. RAG has a context budget, fine-tuning has a capacity budget. Evaluation should match the intervention. Latency, cost and maintenance are system properties.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://growai.in/rag-vs-fine-tuning-llm-2026/",
+  "title": "RAG vs Fine-Tuning 2026: When to Use Each for LLM... | GrowAI",
+  "snippet": "RAG (Retrieval-Augmented Generation) retrieves relevant documents from an external knowledge base and injects them into the LLM\u2019s prompt at query time \u2014 the model itself is unchanged.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://runpod.ghost.io/rag-vs-fine-tuning-which-method-is-best-for-large-language-models-llms/",
+  "title": "RAG vs. Fine-Tuning: Which Method is Best for Large Language...",
+  "snippet": "Enter Retrieval-Augmented Generation (RAG) and fine-tuning. Both are valuable but operate very differentlySupervised Fine-Tuning (SFT): This method uses labeled input-output pairs to teach the model how to perform specific tasks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://www.youtube.com/watch?v=ybSIuP1I5_E",
+  "title": "RAG Explained in 5 Minutes | Retrieval-Augmented Generation...",
+  "snippet": "Retrieval-Augmented Generation (RAG) is one of the most powerful techniques in modern Artificial Intelligence, combining the strengths of information retrieval and large language models to produce accurate, reliable, and context-aware responses.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://guidedagenticai.com/blog/how-does-rag-compare-to-fine-tuning",
+  "title": "How Does RAG Compare to Fine-Tuning? \u2014 Guided Agentic AI",
+  "snippet": "Among these, Retrieval-Augmented Generation (RAG) and fine-tuning are two prominent techniques. While both aim to improve a mod. How Does RAG Compare to Fine-Tuning?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://github.com/cognitivetech/llm-research-summaries/blob/main/retrieval-augmented-rag/Self-Improving-Retrieval-Augmented-Generation-for-Adapting-Large-Language-Models-to-Specialized-Domains_2410.17952v1.md",
+  "title": "github.com/cognitivetech/llm-research-summaries/blob/main/retrieval...",
+  "snippet": "Retrieval-augmented generation (RAG). Powerful tool in knowledge-intensive NLP tasks: language modeling [^8], question answering [^36]. Integrate retriever with LLM generator and fine-tune to align capabilities.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://www.themoonlight.io/en/review/fine-tuning-vs-rag-for-multi-hop-question-answering-with-novel-knowledge",
+  "title": "[Literature Review] Fine-Tuning vs. RAG for Multi-Hop Question...",
+  "snippet": "Retrieval-Augmented Generation (RAG) provided substantial and consistent improvements.Supervised Fine-tuning achieved the highest overall accuracy across all models and datasets, underscoring the powerful impact of task-specific labeled data and supervision.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

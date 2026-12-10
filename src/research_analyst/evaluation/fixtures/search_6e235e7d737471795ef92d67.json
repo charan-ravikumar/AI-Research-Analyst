@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://gaper.io/ethical-implications-llm-in-healthtech",
+  "title": "The Ethical Implications of Using Large Language Models in...",
+  "snippet": "Understand the ethical risks of deploying large language models in HealthTech, with insights on privacy, accountability, and AI-driven decision-making.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://databeauty.com/blog/tutorial/2026/07/25/guidance-on-using-large-language-models-for-medical-research.html",
+  "title": "From Bench to Bedside: A Practical Guide to Using Large Language...",
+  "snippet": "Ensure HIPAA/GDPR compliance when processing sensitive patient data. Align your choice of LLM with the required data modalities and context window. Screen models using expert clinical evaluations in literature rather than automatic benchmarks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://www.linkedin.com/posts/cybersigma1_hipaa-hipaacompliance-hipaasecurity-activity-7400145119934464000-O1SO",
+  "title": "#hipaa #hipaacompliance #hipaasecurity #hipaaprivacy #hipaalaws...",
+  "snippet": "The rising concerns around patient data privacy have made HIPAA Compliance more crucial than ever. As healthcare organisations increasingly rely on digital platforms, electronic health records, telemedicine, and cloud-based systems, protecting PHI (Protected Health Information) is...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://bastiongpt.com/",
+  "title": "Medical ChatGPT for Healthcare | HIPAA-Compliant AI | BastionGPT",
+  "snippet": "HIPAA BAA included on every plan. The AI built for clinical work. BastionGPT is a private, healthcare-grade alternative to ChatGPT. Use the latest GPT, Claude, and Gemini models on protected health information without your data ever training a public model.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://www.hipaatraining.com/",
+  "title": "HIPAA Training, Certification, and Compliance",
+  "snippet": "Health Insurance Portability and Accountability Act. We are experts in HIPAA and our mission is to make HIPAA training and compliance fast, easy, and painless. Watch Explainer Video.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://app.cochat.ai/papers/10.1093/jamia/ocaf005",
+  "title": "Development of secure infrastructure for advancing generative artificial...",
+  "snippet": "generative AI, large language models, HIPAA compliance, patient data privacy, API access, fall detection, electronic health records, mental health prediction, algorithmic bias, algorithmic fairness, academic medical centers.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://dev.to/beck_moulton/ditch-the-cloud-running-70b-medical-llms-locally-on-your-macbook-with-mlx-5eof",
+  "title": "Ditch the Cloud: Running 70B Medical LLMs Locally... - DEV Community",
+  "snippet": "Moving patient data to the cloud for processing often triggers a nightmare of compliance hurdles. But what if you could run a 70B parameter Medical Large Language Model (LLM) directly on your laptop?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://music.youtube.com/podcast/Qa0ZdRUXa9k",
+  "title": "YouTube Music",
+  "snippet": "Compliance depends on the specific service, applicable BAA coverage, configuration, and how the organization uses it. ABOUT COMPLIANCE UNFILTERED Compliance Unfiltered is HIPAA Vault's weekly live show for healthcare organizations, digital health founders, and IT teams.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://www.hipaajournal.com/change-healthcare-responding-to-cyberattack/",
+  "title": "Nebraska AG\u2019s Lawsuit Against Change Healthcare Survives Motion to...",
+  "snippet": "HIPAA Security Risk Assessment. HIPAA Audit Checklist.That makes the Change healthcare data breach the largest ever known breach of protected health information at a HIPAA-regulated entity, beating the previous record set by Anthem Inc. in 2015 of 78.8 million individuals.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://www.sciencedirect.com/science/article/am/pii/S0963868717302196",
+  "title": "Link to sciencedirect.com",
+  "snippet": "The site owner hides the web page description.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

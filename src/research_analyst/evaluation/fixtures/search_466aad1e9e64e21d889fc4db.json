@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://link.springer.com/article/10.1186/s43067-026-00327-z",
+  "title": "A detailed review of large language models in the healthcare sector",
+  "snippet": "Large Language Models (LLMs) are advanced systems designed to process and generate human-like language by leveraging vast data. LLMs are increasingly used in healthcare, performing tasks such as question-answer generation, medical image analysis, and translation.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1565938/full",
+  "title": "Frontiers | Ethical and regulatory challenges of Generative AI in...",
+  "snippet": "2 Theoretical framework: legal foundations and ethical challenges in educational GenAI.Addressing these ethical challenges requires not only robust regulatory frameworks but also empowering educators and researchers to use GenAI ethically and effectively.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://www.academia.edu/165397124/The_End_of_Survival_The_Beginning_of_Integration_Toward_an_Integrative_Ethical_Framework_in_Medicine_and_Psychology",
+  "title": "(PDF) The End of Survival, The Beginning of Integration: Toward an...",
+  "snippet": "In response, the paper develops the Integrative Ethics Framework (IEF) organized around six dimensions: identity, meaning, language, cognition, narrative, and systems. The central argument is that stabilization and integration are not synonymous.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://europeanposts.com/from-phishing-to-bias-study-maps-the-hidden-threats-behind-large-language-models/",
+  "title": "From phishing to bias: Study maps the hidden threats behind large...",
+  "snippet": "Large language models (LLMs) such as generative pre-trained transformer (GPT), bidirectional encoder representations from transformers (BERT), and T5 have transformed sectors ranging from education and healthcare to digital governance.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://theblacksheepguide.com/tbst-speaker-page",
+  "title": "Dr. Tina Vitolo | Speaker on Ethical Integration in Mental Health",
+  "snippet": "Ethical Integration: Beyond \"Evidence-Based vs. Woo\". A grounded look at how clinicians can integrate unconventional practices without abandoning ethics, scope, or professionalism, and why the field's fear often comes from misinterpretation, not prohibition.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://researchoutput.csu.edu.au/en/publications/ethical-legal-and-regulatory-landscape-of-artificial-intelligence",
+  "title": "Ethical, legal, and regulatory landscape of artificial intelligence in...",
+  "snippet": "This approach will guide Australia in creating a more inclusive and ethically sound legal framework for AI in healthcare, ensuring its ethical and beneficial integration into radiography. Original language. English. Article number.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://docs.langchain.com/oss/python/langchain/models",
+  "title": "Models - Docs by LangChain",
+  "snippet": "Initialize and configure chat models, the reasoning engine of LangChain agents, with support for tool calling, structured output, and multimodal inputs.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10941464/",
+  "title": "Generative AI in healthcare: an implementation science informed...",
+  "snippet": "Ethics of large language models in medicine and medical research. Lancet Digit Health.Evaluation framework to guide implementation of AI systems into healthcare settings.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://www.jmir.org/2026/1/e95162",
+  "title": "Journal of Medical Internet Research - Evaluating...",
+  "snippet": "Evaluating a Guideline-Integrated Clinical Interaction Framework Vs a Standard Large Language Model Interaction for Dietary Recommendations in Recurrent Urolithiasis: In Silico Study.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What frameworks or guidelines currently exist for the ethical and safe integration of large language models in clinical workflows?",
+  "url": "https://bionanoresearch.com/posts/navigating-the-ethical-landscape-of-biomimetic-research-principles-applications-and-governance-for-scientists",
+  "title": "Bionano Research Insights",
+  "snippet": "This framework integrates ethical reasoning into the standard R&D workflow. Stage 1: Deconstruction and Contextual Analysis of the Biological Model.Implementation Guidelines and Best Practices. Integration with Existing Research Ethics Frameworks.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

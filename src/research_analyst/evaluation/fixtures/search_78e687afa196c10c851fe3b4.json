@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://www.researchgate.net/publication/391793835_Evaluating_Large_Language_Models_Frameworks_and_Methodologies_for_AIML_System_Testing",
+  "title": "Evaluating Large Language Models: Frameworks and ...",
+  "snippet": "Sep 30, 2024 \u00b7 As Large Language Models (LLMs) such as GPT-4, Claude, and LLaMA continue to redefine the frontiers of artificial intelligence, the challenge of evaluating these models has become increasingly ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://services.google.com/fh/files/blogs/neurips_evaluation.pdf",
+  "title": "Evaluating Large Language Models \u2014Principles, Approaches, and ...",
+  "snippet": "The rapid advancement of Large Language Models (LLMs) has revolutionized various fields, yet their deployment presents unique evaluation challenges. This whitepaper details the principles, approaches, and applications of evaluating LLMs, focusing on how to move from a Minimum Viable Product (MVP) to production-ready systems.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://www.databricks.com/blog/best-practices-and-methods-llm-evaluation",
+  "title": "Best Practices and Methods for LLM Evaluation - Databricks",
+  "snippet": "Oct 28, 2025 \u00b7 Learn the fundamentals of large language model (LLM) evaluation, including key metrics and frameworks used to measure model performance, safety, and reliability. Explore practical evaluation techniques, such as automated tools, LLM judges, and human assessments tailored for domain-specific use cases.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://datasciencedojo.com/blog/large-language-models-evaluations/",
+  "title": "6 key methods of large language models evaluationSystematic Survey of Large Language Model Evaluation: Methods ...LLM Evaluation: Metrics, Scoring Methods & FrameworksLarge language models (LLMs): survey, technical frameworks ...",
+  "snippet": "Jan 2, 2024 \u00b7 Explore how large language models evaluation methods help in refining LLMs, ensuring they are efficient in language understanding and generation. Jul 31, 2026 \u00b7 On the basis of this literature, we propose a three-dimensional framework that groups evaluation methods by methodology (intrinsic, extrinsic, and human-based), by scope (task-specific, general-purpose, and domain-specific), and by the Evaluation Framework Approach employed (automated metrics, benchmark suites, and interactive/hybrid assessment). Jan 2, 2026 \u00b7 LLM evaluation is the process of measuring how these models behave in practice, using metrics designed for generative systems. In this article, we\u2019ll explain what LLM evaluation is, how it works, and how teams evaluate large language models to find the right fit for their use case. Aug 18, 2024 \u00b7 Additionally, it assesses the limitations of current approaches and highlights the need for new methodologies and potential directions for significant advancements in this field.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://link.springer.com/article/10.1007/s44196-026-01490-x",
+  "title": "Systematic Survey of Large Language Model Evaluation: Methods ...",
+  "snippet": "Jul 31, 2026 \u00b7 On the basis of this literature, we propose a three-dimensional framework that groups evaluation methods by methodology (intrinsic, extrinsic, and human-based), by scope (task-specific, general-purpose, and domain-specific), and by the Evaluation Framework Approach employed (automated metrics, benchmark suites, and interactive/hybrid assessment).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://nexos.ai/blog/llm-evaluation/",
+  "title": "LLM Evaluation: Metrics, Scoring Methods & Frameworks",
+  "snippet": "Jan 2, 2026 \u00b7 LLM evaluation is the process of measuring how these models behave in practice, using metrics designed for generative systems. In this article, we\u2019ll explain what LLM evaluation is, how it works, and how teams evaluate large language models to find the right fit for their use case.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://www.researchgate.net/publication/383213013_Large_language_models_LLMs_survey_technical_frameworks_and_future_challenges",
+  "title": "Large language models (LLMs): survey, technical frameworks ...",
+  "snippet": "Aug 18, 2024 \u00b7 Additionally, it assesses the limitations of current approaches and highlights the need for new methodologies and potential directions for significant advancements in this field.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://galiusha.medium.com/testing-isnt-enough-how-to-really-evaluate-large-language-models-72a87591852e",
+  "title": "Testing Isn\u2019t Enough: How to Really Evaluate Large Language Models",
+  "snippet": "Benchmarks are usually the starting point for evaluating large language models. They\u2019re primarily used to compare base models \u2014 for example, deciding whether GPT-4o performs better than a lighter version like GPT-4o-mini. Early benchmarks focused heavily on accuracy.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1874603/full",
+  "title": "Frontiers | Trustworthy and efficient generative AI and large language...",
+  "snippet": "Evaluating large language models on business process modeling: framework, benchmark, and self-improvement analysis. Softw. Syst.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://www.themoonlight.io/en/review/evaluating-monolingual-and-multilingual-large-language-models-for-greek-question-answering-the-demosqa-benchmark",
+  "title": "[Literature Review] Evaluating Monolingual and Multilingual Large...",
+  "snippet": "Evaluation Framework Methodology: The study evaluated 11 LLMs (Table 2), including Greek-adapted models like Llama Krikri 8B and Meltemi 7B, and multilingual models such as Gemma 2 9B, Llama 3.1 8B, EuroLLM 9B, Ministral 8B, Mistral NeMo 12B, Aya Expanse 8B...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

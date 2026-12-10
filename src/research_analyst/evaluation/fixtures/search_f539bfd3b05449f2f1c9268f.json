@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://en.wikipedia.org/wiki/Language_model_benchmark",
+  "title": "Language model benchmark - Wikipedia",
+  "snippet": "Benchmarks generally consist of a dataset and corresponding evaluation metrics. The dataset provides text samples and annotations, while the metrics measure a model's performance on tasks like answering questions, text classification, and machine translation.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://github.com/ElromEvedElElyon/judge-lab",
+  "title": "ElromEvedElElyon/judge-lab: Pre-registered, brutally honest LLM...",
+  "snippet": "Pre-registered, brutally honest LLM evaluation. Bradley-Terry pairwise audits, conformal abstention bands, judge bias detection, and execution-based eval. Free, open-source, use at your own risk \u2014 this tool will expose your eval pipeline weaknesses.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "title": "Measuring model capabilities for pacing the frontier \\ Anthropic",
+  "snippet": "As Goodhart\u2019s Law states, when a metric becomes the target of optimization, it ceases to be a good metric.For example, external evaluators who are embedded within a lab (and not subject to the same incentives) could run short finetunes to get the best loss they can from a model.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://understandingmachine.com/wiki/benchmark-overfitting/",
+  "title": "Benchmark Overfitting: When the Model... \u2014 Understanding Machine",
+  "snippet": "Core theory: Goodhart\u2019s Law, Adaptive Data Analysis, Measurement Validity, Proxy Objectives, Specification Gaming, Reward Hacking, Distribution Shift. LLM evaluation: Train-Test Contamination, Benchmark Saturation, Dynamic Benchmarking, Contamination Detection...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://duet.chat/blog/how-we-benchmark-ai-models-on-real-work",
+  "title": "How to Benchmark AI Models on Real Work (Not Leaderboards)",
+  "snippet": "Gameable; rewards length/formatting; Goodhart pressure. Standardized suite. Performance on a fixed test set. Ground-truth graded exams. Saturation and contamination; clean-room conditions only. Real-work observation.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://benchlm.ai/benchmarks",
+  "title": "AI Benchmarks: 860 LLM Evaluations Ranked... | BenchLM.ai",
+  "snippet": "Explore 860 AI benchmarks across knowledge, coding, math, reasoning, decision models, agentic, and more. See leaderboards, methodology, and papers for each benchmark.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://applied-llms.org/",
+  "title": "What We\u2019ve Learned From A Year of Building with LLMs \u2013 Applied LLMs",
+  "snippet": "\u2014 Goodhart\u2019s Law. An example of this is the Needle-in-a-Haystack (NIAH) eval. The original eval helped quantify model recall as context sizes grew, as well as how recall is affected by needle position.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://lmstudio.ai/download",
+  "title": "Download LM Studio and Bionic",
+  "snippet": "Release notes v0.4.30. Available under the terms of use.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://manus.im/",
+  "title": "Manus: Hands On AI",
+  "snippet": "Team plan SSO API. Company. About us Careers For media Terms of service Privacy policy.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?",
+  "url": "https://arxiv.org/pdf/2411.16594",
+  "title": "From Generation to Judgment: Opportunities and Challenges of...",
+  "snippet": "\u2022 Benchmark: How to evaluate LLM-as-a-judge? We categorize existing benchmarks for LLM-as-a-judge into four types: for general per-formance, bias quantification, challenging tasks, and domain-specific performance.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

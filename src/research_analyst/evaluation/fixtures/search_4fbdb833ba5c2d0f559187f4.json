@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://paperswithcode.co/paper/2307.10128",
+  "title": "The rise of data-driven weather forecasting... | Papers with Code",
+  "snippet": "ML models trained on high-quality datasets outperform traditional NWP systems in terms of computational efficiency and accuracy, showing promise as a future forecasting paradigm.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://ijsred.com/volume8/issue3/IJSRED-V8I3P156.pdf",
+  "title": "Optimizing Numerical Weather Prediction Model Performance Using...",
+  "snippet": "Weather forecasting primarily uses numerical weather prediction models that use weather observation data, including temperature and humidity, to predict future weather.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://www.ida.liu.se/~732A64/info/2024/projects/Joel+Oskarsson/mt_proposals_ml_for_weather.pdf",
+  "title": "Master Thesis Project Proposals: Machine Learning for",
+  "snippet": "How does machine learning based data assimilation compare to traditional methods in terms of accuracy of estimation and computational cost? \u2022 What are the benefits in using machine learning forecasting models over traditional NWP...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://salivity.github.io/ai/article/how-gnn-models-outperform-traditional-weather-prediction",
+  "title": "How GNN Models Outperform Traditional Weather Prediction - ai",
+  "snippet": "Traditional Numerical Weather Prediction relies on solving complex partial differential equations that govern fluid dynamics and thermodynamics in the atmosphere. Running these simulations requires massive supercomputers that take hours to generate a single forecast.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://www.linkedin.com/pulse/machine-learning-weather-forecasting-from-neural-earth-v-thomas-sc9kc",
+  "title": "Machine Learning for Weather Forecasting: From Neural Surrogates...",
+  "snippet": "How does machine learning improve numerical weather prediction (NWP)? Machine learning can act as a fast \u201cneural surrogate\u201d for parts of the forecast system, or as a post\u2011processor that corrects and downscales traditional NWP output.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.1787965/pdf",
+  "title": "Advances in deep learning",
+  "snippet": "A critical advantage of NowcastNet and similar DL-based nowcasting systems over traditional Numerical Weather Prediction (NWP) methods lies in their computational efficiency (Zheng et al., 2024).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://theconversation.com/ai-and-machine-learning-are-improving-weather-forecasts-but-they-wont-replace-human-experts-182498",
+  "title": "AI and machine learning are improving weather forecasts, but they...",
+  "snippet": "Today, weather forecasters\u2019 primary tools are numerical weather prediction models. These models use observations of the current state of the atmosphere from sources such as weather stations, weather balloons and satellites, and solve equations that govern the motion of air.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://arxiv.org/html/2605.28153",
+  "title": "Skillful high-resolution weather forecasting independent of physical...",
+  "snippet": "Machine-learning-based weather prediction is emerging as an alternative for producing initial conditions, forecasts, and even both in end-to-end systems. These methods deliver predictions faster and often with higher skill than traditional numerical weather prediction (NWP).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S266659212400091X",
+  "title": "Artificial intelligence and numerical weather prediction ...",
+  "snippet": "Jun 1, 2025 \u00b7 Can artificial intelligence (AI) models beat traditional numerical weather prediction (NWP) models based on physical principles? The rapid advancement of AI, inherent computational limitations of NWP models, and the lack of access to big data drive this question in terms of resolution and complexity. This survey offers a systematic review of studies that integrate AI with NWP models at various ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2950630126000098",
+  "title": "Weather forecasting in a changing climate: the rise of AI and ...",
+  "snippet": "Jun 1, 2026 \u00b7 Here we show that the integration of machine learning into operational weather prediction, as pioneered by the European Centre for Medium-Range Weather Forecasts, not only matches but regularly surpasses traditional physics-based methods in many metrics.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

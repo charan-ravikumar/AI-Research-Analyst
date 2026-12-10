@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://databeauty.com/blog/tutorial/2026/07/25/guidance-on-using-large-language-models-for-medical-research.html",
+  "title": "From Bench to Bedside: A Practical Guide to Using Large Language...",
+  "snippet": "Applications: Clinical decision support, medical question answering, diagnostic differential generator. Format: Instances consist of a clinical scenario/question (Input), a detailed rationale or explanation (Context Output), and a final short answer (Output).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://app.cochat.ai/papers/10.1016/j.ero.2025.04.007",
+  "title": "Comparative analysis of large language models and traditional...",
+  "snippet": "large language models, diagnostic decision support systems, disease identification, clinical vignettes, diagnostic accuracy, diagnostic efficiency, Claude 3.5 Sonnet, GPT-4o, Gemini 1.5 Pro, Llama 3.3, Ada. About these checks.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://www.linkedin.com/pulse/large-language-models-healthcare-context-words-matter-oppenheim-ept2e",
+  "title": "Large Language Models in Healthcare: (Context of) Words Matter",
+  "snippet": "Two recent papers on use of large language models in healthcare, specifically in focused in the diagnostic decision support area, provide excellent insights into what are, in my opinion, some key considerations around application of Generative AI and LLMs in the clinical sphere.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://arkangel.ai/resources/blog/large-language-models-in-healthcare-navigating-promise-and-l",
+  "title": "Large Language Models in Healthcare: Navigating... - Arkangel AI",
+  "snippet": "2) Diagnostic support and clinical decision-making assistance. LLMs are increasingly explored for decision support\u2014summarizing differential diagnoses, suggesting next steps, and synthesizing patient history with guideline-based recommendations. Examples include",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://link.springer.com/article/10.1186/s12909-026-09079-w",
+  "title": "Large language models enhance diagnostic reasoning of medical...",
+  "snippet": "Comparative analysis of large language models and traditional diagnostic decision support systems for rare rheumatic disease identification.Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Netw Open.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41579527/",
+  "title": "Empowering front-line physicians with AI: Evaluating large language...",
+  "snippet": "Large language models demonstrated comparable diagnostic and management accuracy with higher referral appropriateness.Keywords: Artificial intelligence; Clinical decision support; Diagnostic accuracy; Large language models; Otolaryngology; Referral patterns.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://oscholar.cn/paper/537928",
+  "title": "Leveraging Medical Knowledge Graphs Into Large Language Models...",
+  "snippet": "Electronic Health Records (EHRs) and routine documentation practices play a vital role in patients\u2019 daily care, providing a holistic record of health, diagnoses, and treatment. However, complex and verbose EHR narratives overload healthcare providers, risking diagnostic inaccuracies.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://theaireport.net/news/three-new-studies-examine-limitations-and-risks-of-large-lan/",
+  "title": "Three New Studies Examine Limitations and Risks of Large...",
+  "snippet": "Clinical Decision-Making Vulnerabilities. Researchers developed SycoEval-EM (arXiv:2601.16529v1), \u201ca multi-agent simulation framework evaluating LLM robustness through adversarial patient\u201d interactions in emergency care scenarios.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://arxiv.org/html/2411.04962",
+  "title": "Position Paper On Diagnostic Uncertainty Estimation from Large...",
+  "snippet": "Large language models (LLMs) are being explored for diagnostic decision support, yet their ability to estimate pre-test probabilities, vital for clinical decision-making, remains limited.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://www.jmir.org/2025/1/e71618",
+  "title": "Journal of Medical Internet Research - Large Language Models Could...",
+  "snippet": "large language model; LLMs; digital health; medical diagnosis; treatment; multimodal data integration; technological fairness; artificial intelligence; AI; natural language processing; NLP.An evolving diagnostic decision-support system.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

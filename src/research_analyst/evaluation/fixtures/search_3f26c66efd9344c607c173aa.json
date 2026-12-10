@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://lumichats.com/glossary/llm-benchmarks-evaluation",
+  "title": "LLM Benchmark Scores: MMLU, HumanEval, GSM8K by... | LumiChats",
+  "snippet": "LLM benchmarks are standardized test suites measuring specific capabilities: MMLU (multitask knowledge), HumanEval (code generation), GSM8K (math reasoning), HellaSwag (commonsense), MATH (competition mathematics), and MT-Bench (instruction following).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://onegen.ai/project/eleutherai-lm-evaluation-harness-standardizing-llm-benchmarking/",
+  "title": "EleutherAI LM Evaluation Harness: Standardizing LLM Benchmarking",
+  "snippet": "LM Evaluation Harness is a standardized framework for evaluating language models across over 200 tasks. It solves the problem of inconsistent benchmarking by providing versioned tasks and a unified evaluation logic, ensuring that model comparisons are fair and reproducible.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://tokendyno.com/blog/what-is-an-llm-benchmark/",
+  "title": "What Is an LLM Benchmark? Definition, Types, and How They Work",
+  "snippet": "An LLM benchmark is a standardized test that scores how well language models reason, code, and answer. Learn the types, real examples, and how they work.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://claudewave.com/en/skills/orchestra-research-ai-research-skills-evaluating-llms-harness",
+  "title": "evaluating-llms-harness \u00b7 Claude Code Skill from...",
+  "snippet": "lm-evaluation-harness is a standardized benchmarking tool that evaluates language models across 60+ academic datasets including MMLU, GSM8K, HumanEval, TruthfulQA, and HellaSwag using consistent prompts and metrics.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://www.skills.sh/ovachiever/droid-tings/evaluating-llms-harness",
+  "title": "evaluating-llms-harness \u2014 ovachiever/droid-tings",
+  "snippet": "Evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag). Use when benchmarking model quality, comparing models, reporting\u2026lm-evaluation-harness - LLM Benchmarking. Quick start.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://engineersofai.com/docs/llms/llm-evaluation/benchmarks-mmlu-humaneval-helm",
+  "title": "Benchmarks: MMLU, HumanEval, and HELM | EngineersOfAI...",
+  "snippet": "Human Evaluation. LLM-as-Judge. Benchmarks: MMLU, HumanEval, and HELM.It evaluates models across multiple scenarios, each measured by multiple metrics. The goal is to reveal a complete capability profile, not a single number.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://clawcases.io/en/use-cases/benchmark-llms-with-lm-evaluation-harness-149",
+  "title": "Benchmark LLMs with lm-evaluation-harness... | ClawCases",
+  "snippet": "Benchmark large language models with lm-evaluation-harness, which evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag) using standardized prompts and metrics.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://sentryml.com/posts/llm-benchmarks/",
+  "title": "LLM Benchmarks Explained: What the Numbers Mean and Miss",
+  "snippet": "What the major LLM benchmarks actually test. The benchmark landscape has fragmented into roughly four categories: knowledge, reasoning, coding, and agentic capability.LLM Benchmarks Explained: MMLU, HumanEval, GSM8K \u2014 evalsml.com.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://agentlearn.dev/learn/evals/benchmark-map",
+  "title": "MMLU, GSM8K, HumanEval & beyond | AgentLearn",
+  "snippet": "MMLU, GSM8K, HumanEval & beyond \u2014 A benchmark is a lens on a capability, not a universal intelligence score. Contamination, saturation & leakage \u2014 A system that has seen the answers may look capable without demonstrating generalization.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most widely used standardized benchmarks for LLMs, and what specific capabilities do they measure?",
+  "url": "https://mljourney.com/how-to-evaluate-llms-with-lm-evaluation-harness/",
+  "title": "How to Evaluate LLMs with lm-evaluation-harness - ML Journey",
+  "snippet": "May 4, 2026 by mljourney. lm-evaluation-harness, maintained by EleutherAI, is the standard tool for benchmarking language models against a comprehensive suite of tasks \u2014 MMLU, HellaSwag, ARC, TruthfulQA, GSM8K, and hundreds more.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

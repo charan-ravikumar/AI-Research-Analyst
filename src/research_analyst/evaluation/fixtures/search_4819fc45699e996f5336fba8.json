@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+  "title": "Extrinsic Hallucinations in LLMs | Lil'Log",
+  "snippet": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. As a term, hallucination has been somewhat generalized to cases when the model makes mistakes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1622292/full",
+  "title": "Frontiers | Survey and analysis of hallucinations in large language...",
+  "snippet": "It uses evaluation tools (QAFactEval, hallucination rate) to compute attribution metrics (PS, MV), facilitating a comparative analysis to clearly identify prompt-induced vs. model-intrinsic hallucinations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://masterofcode.com/blog/hallucinations-in-llms-what-you-need-to-know-before-integration",
+  "title": "Stop LLM Hallucinations: Reduce Errors by 60\u201380%",
+  "snippet": "Hallucinations cannot be eliminated, but you can contain them. Discover how multi-agent verification and RAG ensure verifiable outputs.Can LLM Hallucinations Be Completely Eliminated? Types of Hallucinations in LLMs: Understanding the Spectrum.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://www.linkedin.com/pulse/hallucinations-llms-can-you-even-measure-theproblem-sewak-ph-d--ysaxc",
+  "title": "LLM Truthfulness:Detect, Measure, and Quantify Hallucination",
+  "snippet": "Learn how to detect, measure, and manage hallucinations in LLMs. This comprehensive guide provides practical techniques to measure Hallucination in LLMs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://medium.com/@yotamabraham/quote-replication-to-evaluate-llms-hallucinations-b47f182cf7c2",
+  "title": "Quote Replication to Evaluate LLMs\u2019 Hallucinations | Medium",
+  "snippet": "Additional metrics, including fluency, coherence, and user satisfaction, are included to gain a more holistic view of performance. Cross-Model Benchmarks: Testing multiple LLMs at varying price points and capacities to identify best-fit solutions for different use cases.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://elsaifoundry.ai/arms/blogs/quantifying-hallucinations-metrics-benchmarks-and-real-world-reduction-strategies",
+  "title": "Quantifying hallucinations: metrics, benchmarks, and real-world...",
+  "snippet": "Setting Industry Benchmarks. Leading companies establish hallucination rate benchmarks based on use case sensitivity: Low-risk (e.g., creative content): Acceptable hallucination rates might be 5\u201310%. Medium-risk (e.g., customer support): Target rates are typically 1\u20132%.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://www.alphaxiv.org/abs/2504.12691",
+  "title": "Why and How LLMs Hallucinate: Connecting the Dots with... | alphaXiv",
+  "snippet": "Large language models (LLMs) frequently generate hallucinations-content that deviates from factual accuracy or provided context-posing challenges for diagnosis due to the complex interplay of underlying causes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://ginno.net/how-to-evaluate-llms-human-ratings-benchmarks-and-real-world-tests",
+  "title": "How to Evaluate LLMs: Human Ratings, Benchmarks, and...",
+  "snippet": "Learn how to evaluate Large Language Models in 2026 using a mix of automated benchmarks like MMLU, human ratings from Chatbot Arena, and real-world task simulations to ensure accuracy and safety.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://www.researchgate.net/publication/375912647_Insights_into_Classifying_and_Mitigating_LLMs'_Hallucinations",
+  "title": "(PDF) Insights into Classifying and Mitigating LLMs' Hallucinations",
+  "snippet": "We define seven evaluation metrics to measure fact extraction performance, ontology conformance, and hallucinations by LLMs. Furthermore, we provide results for two baseline models, Vicuna-13B and Alpaca-LoRA-13B using automatic prompt generation from test cases.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://arxiv.org/pdf/2410.13961",
+  "title": "From Single to Multi",
+  "snippet": "Hallucination evaluation benchmarks have been proposed for single-document NLP tasks with the purpose of evaluating models\u2019 propensity to gener-ate hallucinated content (Huang et al., 2025).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

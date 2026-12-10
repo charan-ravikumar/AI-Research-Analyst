@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://aimultiple.com/ai-hallucination",
+  "title": "HALC-Bench: LLM Hallucination on Long-Context Retrieval Benchmark",
+  "snippet": "Hallucination rates across 26 top models range from 22% to 94% on this benchmark.23. The methodology drives this wide spread.Replaced the entire hallucination benchmark article with HALC-Bench long-context retrieval results, methodology, and nine benchmarked models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://arxiv.org/pdf/2509.04664",
+  "title": "Why Language Models Hallucinate",
+  "snippet": "Many language-model benchmarks mirror standardized human exams, using binary metrics such as accuracy or pass-rate. Optimizing models for these benchmarks may therefore foster hallucinations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12518350/",
+  "title": "Survey and analysis of hallucinations in large language models...",
+  "snippet": "Keywords: Large Language Models, hallucination, prompt engineering, model behavior, GPT-4, LLaMA, DeepSeek, attribution framework. 1 Introduction. Large Language Models (LLMs) have become foundational tools in modern natural language processing (NLP) recently.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://medium.com/@bhaskar.kollu_48942/hallucinations-and-increasing-accuracy-comparing-openai-gemini-ollama-qwen-and-other-popular-9eeb51e1eef1",
+  "title": "Hallucinations and increasing accuracy: Comparing OpenAI... | Medium",
+  "snippet": "Benchmarking and Evaluation Strategies. Standardized Benchmarks: TruthfulQA, HallucinationEval, and domain-specific tests (e.g., PersonQA) provide objective measures to compare factuality and hallucination rates.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://mbrenndoerfer.com/writing/hallucination-types",
+  "title": "Hallucination Types in Language Models - Interactive",
+  "snippet": "Explains how language models hallucinate: intrinsic and extrinsic hallucination, factual errors, fabrication, and inconsistency with NLI-based detection.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://benchlm.ai/benchmarks",
+  "title": "AI Benchmarks: 860 LLM Evaluations Ranked... | BenchLM.ai",
+  "snippet": "Explore 860 AI benchmarks across knowledge, coding, math, reasoning, decision models, agentic, and more. See leaderboards, methodology, and papers for each benchmark.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://suprmind.ai/hub/ai-hallucination-rates-and-benchmarks/",
+  "title": "Latest AI Hallucination Rates, Benchmarks and Leaderboards 2026",
+  "snippet": "AI Hallucination Rates, Statistics & Benchmarks in 2026. Short answer: among models that answer at least 45% of questions correctly, Gemini 4 Carbon (medium) hallucinates least, at 4.2% (not yet publicly available). The best public model is Gemini 4 Argon at 4.3%.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://www.linkedin.com/posts/jeffmullican_why-language-models-hallucinate-activity-7371275967115403264-sX5R",
+  "title": "Why Large Language Models Hallucinate: Insights from... | LinkedIn",
+  "snippet": "From the paper: \"Many language-model benchmarks mirror standardized human exams, using binary metrics such as accuracy or pass-rate. Optimizing models for these benchmarks may therefore foster hallucinations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://aclanthology.org/2024.findings-emnlp.685.pdf",
+  "title": "A Comprehensive Survey of Hallucination in Large Language, Image",
+  "snippet": "Halueval: A large-scale hallucination evaluation benchmark for large language models.2023. Evaluation and analysis of hallucination in large vision-language models. arXiv preprint arXiv:2308.15126. Xintong Wang, Jingheng Pan, Liang Ding, and Chris Biemann. 2024b.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?",
+  "url": "https://hub.stabilarity.com/citation-hallucination-rates-in-llm-generated-research-a-2025-benchmark-across-10-models-2/",
+  "title": "Citation Hallucination Rates in LLM-Generated... - Stabilarity Hub",
+  "snippet": "This article benchmarks citation hallucination rates across ten leading LLMs released between 2023 and 2025, measuring the prevalence of fabricated citations in response to standardized research\u2011question prompts.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]
