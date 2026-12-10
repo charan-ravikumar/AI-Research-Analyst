@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary delivery mechanisms being used for in vivo and ex vivo CRISPR therapies in clinical applications?",
+  "url": "https://www.aldevron.com/blog/delivering-promise-of-crispr",
+  "title": "Delivering on the Promise of CRISPR",
+  "snippet": "CRISPR therapy success depends on delivery. Ex vivo leads today, while in vivo delivery still faces challenges for safe, precise, scalable gene editing.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary delivery mechanisms being used for in vivo and ex vivo CRISPR therapies in clinical applications?",
+  "url": "https://www.synthego.com/blog/delivery-crispr-cas9/",
+  "title": "CRISPR Delivery Methods: Cargo, Vehicles, and Challenges",
+  "snippet": "The in vivo, ex vivo, or in vitro status of the experiment will also determine the type of cargo and delivery system that can be used, as will the cell type that is being targeted.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary delivery mechanisms being used for in vivo and ex vivo CRISPR therapies in clinical applications?",
+  "url": "https://www.linkedin.com/pulse/crispr-ex-vivo-therapeutic-approach-alvaro-eguileor-gin\u00e9-ph-d",
+  "title": "CRISPR as an Ex-vivo Therapeutic Approach",
+  "snippet": "Current ex-vivo CRISPR clinical trials. Bioinformatic tools used in CRISPR gene editing.R and/or Python or C++ can be used for the statistical data analysis resulted from the CRISPR application onto the target cells.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary delivery mechanisms being used for in vivo and ex vivo CRISPR therapies in clinical applications?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5801045/",
+  "title": "Engineering the Delivery System for CRISPR-based Genome Editing...",
+  "snippet": "This study is an ex vivo CRISPR anticancer therapeutic\u2014the patient\u2019s T cells are isolated and edited with Cas9 in the lab, and then the engineered cells are re-introduced into the patient.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary delivery mechanisms being used for in vivo and ex vivo CRISPR therapies in clinical applications?",
+  "url": "https://www.genengnews.com/topics/genome-editing/why-crispr-rd-needs-to-think-about-data-workflows/",
+  "title": "Why CRISPR R&D Needs to Think About Data Workflows",
+  "snippet": "Ex vivo CRISPR therapies are the first kind of CRISPR cures to have reached patients, most notably with the approval of Casgevy for sickle cell anemia in late 2023. To treat the disease, patient-derived cells are genetically modified in a laboratory, and then reintroduced back into the patient.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary delivery mechanisms being used for in vivo and ex vivo CRISPR therapies in clinical applications?",
+  "url": "https://www.frontiersin.org/journals/genome-editing/articles/10.3389/fgeed.2025.1565387/full",
+  "title": "Frontiers | Unraveling the future of genomics: CRISPR, single-cell...",
+  "snippet": "In vivo, CRISPR therapies require efficient delivery systems to transport CRISPR components into target cells within the body. These methods can be broadly categorized into viral and non-viral approaches.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary delivery mechanisms being used for in vivo and ex vivo CRISPR therapies in clinical applications?",
+  "url": "https://www.casss.org/docs/default-source/wcbp/2023-speaker-presentations/sepp-lorenzino-laura-intellia-therapeutics-2023.pdf?sfvrsn=a793f131_6",
+  "title": "Realizing the Promise",
+  "snippet": "Applies to in vivo or ex vivo application. Capable of achieving any editing strategy - Knockouts, insertions, corrections or deletions - Multiplicity of edits.In Vivo: CRISPR is the therapy. NTLA-2001: Transthyretin Amyloidosis Knockout.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary delivery mechanisms being used for in vivo and ex vivo CRISPR therapies in clinical applications?",
+  "url": "https://www.researchgate.net/publication/282392356_Advances_in_therapeutic_CRISPRCas9_genome_editing",
+  "title": "(PDF) Advances in therapeutic CRISPR/Cas9 genome editing",
+  "snippet": "In vivo and ex vivo strategies for CRISPR/Cas9-based gene therapies.disease-causing alleles in vivo in animal models and ex vivo in somatic and induced. pluripotent stem cells, raising hope for therapeutic genome editing in the clinics.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary delivery mechanisms being used for in vivo and ex vivo CRISPR therapies in clinical applications?",
+  "url": "https://gwern.net/doc/genetics/editing/2023-wang.pdf",
+  "title": "CRISPR technology: A decade of genome editing is only the beginning",
+  "snippet": "In vivo approaches expand CRISPR editing to cell types where ex vivo approaches are not possible, allowing CRISPR to treat a wider range of genetic diseases. Two notable examples where in vivo delivery has had some success in humans are the treatment of transthyretin amyloidosis...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary delivery mechanisms being used for in vivo and ex vivo CRISPR therapies in clinical applications?",
+  "url": "https://www.matscisci.com/posts/ex-vivo-vs-in-vivo-crispr-delivery-a-strategic-guide-for-therapeutic-development",
+  "title": "Material Insights",
+  "snippet": "Ex Vivo vs. In Vivo CRISPR Delivery: A Strategic Guide for Therapeutic Development.This article provides a comprehensive analysis of ex vivo and in vivo CRISPR-Cas9 delivery strategies for therapeutic applications.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

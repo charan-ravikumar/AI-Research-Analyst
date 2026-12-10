@@ -1,0 +1,65 @@
+[
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://www.nature.com/articles/s41586-024-08449-y",
+  "title": "Quantum error correction below the surface code threshold",
+  "snippet": "Dec 9, 2024 \u00b7 Discover the latest articles and news in related subjects. In this work, we realize surface codes operating below the threshold on two Willow processors. Using a 72-qubit processor, we implement a ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://research.google/blog/dynamic-surface-codes-open-new-avenues-for-quantum-error-correction/",
+  "title": "Dynamic surface codes open new avenues for quantum error ...",
+  "snippet": "Jan 13, 2026 \u00b7 Today in \u201c Demonstration of dynamic surface codes\u201d, recently published in Nature Physics, we are excited to report the experimental demonstration of a surface code operating with dynamic circuits. Unlike their static counterparts, these dynamic circuits detect errors by alternating between different circuit constructions, which provides greater flexibility in our choice of the types of ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://research.google/blog/a-colorful-quantum-future/",
+  "title": "A colorful quantum future - Google Research",
+  "snippet": "Jun 23, 2025 \u00b7 We present results showing the implementation of \u201ccolor codes\u201d for quantum error correction on a superconducting qubit platform.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://www.nature.com/articles/s41586-024-08449-y.pdf",
+  "title": "Quantum error correction below the surface code threshold",
+  "snippet": "In this work, we realize surface codes operating below the threshold on two Willow processors. Using a 72-qubit processor, we implement a distance-5 surface code operating with an integrated real ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://www.preprints.org/manuscript/202509.1037/v1",
+  "title": "A Comprehensive Review of Recent Progress in Quantum Error ...",
+  "snippet": "Inspired by pioneering codes like those from Shor and Steane, this work discusses the most promising QEC approaches today, particularly topological codes such as surface codes and low-density parity-check (LDPC) codes.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://physicsworld.com/a/advances-in-quantum-error-correction-showcased-at-q2b25/",
+  "title": "Advances in quantum error correction showcased at Q2B25",
+  "snippet": "Oct 7, 2025 \u00b7 These leverage native transmon qubit logic gates \u2013 for example, iSWAP gates \u2013 and could potentially outperform surface codes in some aspects. The panellists then described bivariate bicycle codes, being developed by IBM, which offer better encoding rates than surface codes.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://entangledfuture.com/quantum-error-correction/qec-codes/",
+  "title": "QEC Codes: Surface, Color, Iceberg, GKP, qLDPC and Topological",
+  "snippet": "Topological quantum codes like the toric code are surface codes with periodic boundary conditions. However, \"topological qubits\" in the Microsoft sense refers to a distinct hardware approach: encoding logical qubits in the non-local quantum state of pairs of Majorana zero modes (MZMs), exotic quasiparticles that appear at the ends of ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

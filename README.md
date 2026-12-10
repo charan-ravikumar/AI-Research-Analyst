@@ -15,7 +15,8 @@ review loop) — not an autonomous agent swarm. Read [Limitations](#limitations)
 
 - **Sample reports tab** — five real, pre-generated reports with their cost and grounding stats and the
   claim-verification panel. Uses no API quota.
-- **Research tab** — type a question or click an example. Typical run: about 2–3 minutes, ~22k tokens (measured below).
+- **Research tab** — type a question or click an example. In the final benchmark ([Results](#results-before--after)), a
+  report used about 32k tokens on average, and the P95 time was 97 s. Your settings and models may differ.
 - **Locally** — see [Run it](#run-it).
 
 ## What it does
@@ -33,10 +34,70 @@ Around the pipeline: progress bar with live activity, **the report streaming ont
 (problems the system detected) separate from **suggested follow-up research** (one click starts a new run),
 Langfuse tracing with quality scores, **versioned prompts (Langfuse Prompt Management; the repo text is the fallback)**, a token budget, and a start-page check that a configured model still exists.
 
-## Cost and speed (measured)
+## Results (before / after)
 
-Five sample reports, one run each, **on the earlier Groq setup** (free-tier `openai/gpt-oss-20b` for reading, `-120b` for the
-rest) — these numbers predate the move to Gemini-only and have not been re-measured; default settings:
+The final benchmark ([src/research_analyst/evaluation/RESULTS.md](src/research_analyst/evaluation/RESULTS.md), section `final-benchmark`) compares two versions of the pipeline:
+- **before:** the pipeline on `main` (f113031);
+- **after:** the current pipeline (49844f3), which adds quote-anchored facts, the citation-drift check and retry,
+  the retry and backoff changes, and per-stage checkpointing of each branch.
+
+Both sides ran the same 15 golden queries, 3 times each, with the same settings and models:
+- `gemini-3.5-flash` for the fast agents and `gemini-3.8-flash` for the writer, both through Snowflake Cortex;
+- no review loop.
+
+One judge (`claude-haiku-5-5`) scored the reports of both sides. Ranges are 95% bootstrap CIs; Δ is paired by query.
+
+| metric | before [95% CI] | after [95% CI] | Δ (after − before) [95% CI] | |
+|---|---|---|---|---|
+| Unsupported claim rate ↓ | 0.7% [0.0%, 1.8%] | 0.2% [0.0%, 0.9%] | -0.4 pp [-1.6 pp, +0.4 pp] | better (within noise) |
+| Quote-verified fact rate ↑ | n/a | 99.6% [98.8%, 100.0%] | n/a | – |
+| Mis-attributed citation rate ↓ | 4.1% [2.8%, 5.6%] | 2.9% [1.5%, 4.4%] | -1.2 pp [-2.5 pp, +0.2 pp] | better (within noise) |
+| Citation coverage ↑ | 98.9% [97.8%, 99.7%] | 94.6% [91.7%, 97.0%] | -4.3 pp [-7.4 pp, -1.4 pp] | **worse** (CI excludes 0) |
+| Rubric completeness ↑ | 64.4% [54.6%, 73.9%] | 52.8% [45.6%, 60.3%] | -11.6 pp [-19.8 pp, -4.1 pp] | **worse** (CI excludes 0) |
+| Cost per report ↓ | $0.0662 [$0.0640, $0.0680] | $0.0788 [$0.0750, $0.0830] | +0.0126 $ [+0.0078 $, +0.0171 $] | **worse** (CI excludes 0) |
+| P95 latency ↓ | 80s [66s, 180s] | 97s [68s, 102s] | +17s [-99s, +32s] | **worse** (within noise) |
+
+Three metrics are worse, and their CIs exclude zero:
+
+- **Citation coverage:** down 4.3 pp. The cause is not diagnosed.
+- **Rubric completeness:** down 11.6 pp. A likely cause is that the quote-anchored Reader extracts fewer facts:
+  19.1 per report, against 26.5 before.
+- **Cost per report:** up about 19%. A likely cause is that the citation-drift retry makes the writer run twice on
+  almost every report: 2.0 writer calls on average, and writer tokens rose from 3.8k to 9.0k.
+
+The likely causes come from descriptive counts in RESULTS.md. The run did not test them as causes. Two metrics
+improved, but within noise: unsupported claims and mis-attributed citations. Neither is a demonstrated improvement.
+
+## What is measured and what is not
+
+**Measured** (definitions in [`final_benchmark.py`](src/research_analyst/evaluation/final_benchmark.py)):
+- **Unsupported claim rate:** the share of judged cited claims, up to 10 per report, that the judge rates
+  unsupported by the facts extracted from their cited sources.
+- **Quote-verified fact rate:** the share of Reader facts whose verbatim quote is found in the passage the fact
+  names.
+- **Mis-attributed citation rate:** the share of (claim, cited source) pairs where the cited source barely matches
+  the claim's terms but another cited source matches them strongly. This is a lexical BM25 heuristic, not a judge.
+- **Citation coverage:** the share of claim-section sentences that carry a citation marker.
+- **Rubric completeness:** the share of each question's 4–6 must-cover points that the judge finds in the report.
+- **Cost:** list prices applied to the token counts.
+- **P95 latency:** the 95th percentile of wall time per report.
+
+**Not measured:**
+- **Truth.** The judge checks claims against the evidence the pipeline gathered, not the live web. Neither the
+  judge nor the rubric has been calibrated against human labels.
+- **Quote-verified rate before the change.** The old Reader produced no quotes, so there is no before value.
+- **Identical evidence on both sides.** Search and page reads go through one shared fixture store, but each run's
+  LLM writes its own search queries, so most searches were recorded live once.
+- **Latency in isolation.** Both sides ran at the same time against Snowflake, so they shared its load.
+- **The app's default setup:** `gemini-3.5-flash-lite` on the Gemini API, the grounding judge on, and ReAct mode.
+  The benchmark ran none of these.
+- **Each change on its own.** The benchmark compares the whole branch against `main`, not each change separately.
+
+## Historical: cost and speed on the earlier Groq setup
+
+**Historical, not comparable with the results above.** These are five sample reports, one run each, from the
+earlier Groq setup: free-tier `openai/gpt-oss-20b` for reading and `-120b` for everything else, with the default
+settings of the time. They predate the move to Gemini.
 
 | Report | Time | Tokens | LLM calls | Sources cited | Claims cited (final report) | Coverage warnings |
 |---|---|---|---|---|---|---|
@@ -47,8 +108,8 @@ rest) — these numbers predate the move to Gemini-only and have not been re-mea
 | Quantum error correction | 2:16 | 24,226 | 22 | 17 (8 arXiv) | 36/41 (88%) | 0 |
 | **Median / mean** | **2:16** (median) | **21,547** (median) | **22** (median) | | **88%** (mean) | |
 
-Cost is **$0 on free tiers**; set `LLM_PRICE_PER_1M_TOKENS` to see a paid-rate estimate in the UI. Time is
-dominated by search and by the 8,000 tokens/minute free-tier limit, not by compute.
+On those free tiers the cost was $0. Most of the time went to search and to the free tier's limit of 8,000 tokens
+per minute, not to compute. Set `LLM_PRICE_PER_1M_TOKENS` to see a paid-rate estimate in the UI.
 "Claims cited" counts sentences in the Executive Summary, Key Findings and Detailed Analysis that carry a citation
 marker in the **final report** (the disclosure sections are legitimately uncited). It measures coverage of
 citations, **not** that the claims are true.
@@ -60,7 +121,10 @@ Each item below is covered by offline tests; where a live run exposed the proble
 
 - A failing sub-question does not abort the run: it becomes a coverage warning and the report is marked partial.
   The run only fails if every branch fails.
-- **Gemini only, no fallback provider.** One retry policy: jittered backoff honouring `Retry-After`, a per-model circuit
+- **Gemini models only.** They are served by the Gemini API, or by Snowflake Cortex `AI_COMPLETE` for the models
+  listed in `SNOWFLAKE_MODELS`. When Snowflake credentials are set, a Gemini API call that still fails after its
+  retries is retried on the same model through Snowflake (`SNOWFLAKE_FAILOVER`). One retry policy: jittered
+  exponential backoff (1 s doubling up to 60 s) honouring `Retry-After`, a per-model circuit
   breaker that fails fast, request timeouts, and free-tier limits enforced in code per model (requests/minute and
   tokens/minute are waited for; the requests/day budget is counted, persisted and raises a clear error instead of
   burning retries). A fast model (`gemini-3.5-flash-lite`) serves most agents; the stronger `gemini-3.8-flash` (only 20
@@ -78,15 +142,24 @@ Each item below is covered by offline tests; where a live run exposed the proble
 
 ## Evaluation
 
+The before/after table above comes from `python -m research_analyst.evaluation.final_benchmark`, with the before
+side produced by `scripts/final_benchmark_before.py`. Other measurements are in
+[RESULTS.md](src/research_analyst/evaluation/RESULTS.md): judge stress test, citation drift, cost and latency, and
+retry cooldown.
+
 `uv run python -m research_analyst.evaluation.run_eval --queries 3 --configs no_debate,debate` records web search
 results, fetched pages, arXiv results and arXiv paper text as fixtures, and caches LLM calls, so both configurations
 see identical evidence (`--replay-only` refuses to record anything new). Each config is applied per run, without
 touching the global settings. `--repeats 3` runs each config three times per query and reports the mean with a
 bootstrap 95% CI. The golden set has 15 public questions; completeness is the fraction of each question's 4–6
-must-cover points that the full report covers. Token counts and cost include Gemini thinking tokens. Results below were produced on the earlier Groq setup (generator Groq `gpt-oss`;
-judge `qwen/qwen3.8-27b`, a different model family); the judge now defaults to the same Gemini family as the generator, so
-self-preference bias is possible. It scored up to 10 cited claims per report against the facts
-extracted from their cited sources. Raw results: `src/research_analyst/evaluation/results/`.
+must-cover points that the full report covers. Token counts and cost include Gemini thinking tokens. Raw results:
+`src/research_analyst/evaluation/results/`. By default the judge is the generator's fast Gemini model, so
+self-preference bias is possible. `JUDGE_PROVIDER=anthropic` uses Claude (`JUDGE_MODEL`) instead, which is what
+the final benchmark used.
+
+**Historical (Groq era).** The table below was produced on the earlier Groq setup: generator Groq `gpt-oss`, judge
+`qwen/qwen3.8-27b`. The judge scored up to 10 cited claims per report against the facts extracted from their cited
+sources.
 
 | 3 queries, 1 run each | no review loop | review loop (2 rounds) |
 |---|---|---|
@@ -101,7 +174,7 @@ tokens, so it is **off by default** (a checkbox on the start page, or `DEBATE_MA
 is statistically meaningful, and the judge only sees extracted facts — it measures "supported by the gathered
 evidence", not truth.
 
-**Not yet measured:** the review-loop numbers above predate query rewriting, source ranking, arXiv full text,
+**Historical notes.** The review-loop numbers above predate query rewriting, source ranking, arXiv full text,
 early-stop reading and the Writer prompt change, so the end-to-end effect of those features on answer quality is
 unmeasured. One thing I did observe: the first five sample reports had only **66%** of claim-section sentences
 cited in the final text (the draft was ~81%) because the Writer was told to "expand … exhaustive, elaborate" and
@@ -119,10 +192,10 @@ first run).
   passages back the claim, not that the claim is true; the judge can be wrong and has **not yet been validated
   against human labels** (nor were the ReAct mode's effect on quality or cost measured). Facts are LLM-extracted. Search results vary between runs, so the same question can yield different
   conclusions.
-- **Free-tier limits bite, and there is no fallback:** `gemini-3.8-flash` allows 5 requests/minute and 20/day,
+- **Free-tier limits bite.** `gemini-3.8-flash` allows 5 requests/minute and 20/day,
   `gemini-3.5-flash-lite` 15/minute and 500/day (about 25 calls per run, so roughly 20 runs/day; more in ReAct mode). If a
-  model is overloaded (503/504, seen on `gemini-3.8-flash`) retries are exhausted and the run fails — set
-  `GEMINI_STRONG_AGENTS=` (empty) to run everything on the fast model. arXiv rate-limits by IP (the client backs off).
+  model stays overloaded (503/504, seen on `gemini-3.8-flash`), the retries run out and the call fails, unless
+  Snowflake failover is configured. Set `GEMINI_STRONG_AGENTS=` (empty) to run everything on the fast model. arXiv rate-limits by IP (the client backs off).
 - In the default `inline` mode: in-memory LangGraph checkpoints (paused plans are lost on restart) and in-process
   progress; [queue mode](#durable-runs-execution_modequeue) removes both. No authentication or multi-user isolation. "Cross-run memory" is keyword matching over past reports; it is
   shown to the human and does not influence generation.
@@ -135,7 +208,7 @@ first run).
 src/research_analyst/
   agents/  pipeline/  jobs/  llm/  retrieval/  grounding/  safety/  observability/  memory/  models/  evaluation/  ui/
 app/main.py     Streamlit entry point (thin shim)
-scripts/        run_demo.py, generate_gallery.py
+scripts/        run_demo.py, generate_gallery.py, sync_prompts.py, final_benchmark_before.py
 tests/          unit/  integration/  ui/  (offline)  and  manual/  (live)
 docs/           ARCHITECTURE.md, STORY.md
 ```
@@ -176,17 +249,17 @@ uv run python -m research_analyst.jobs.worker                        # terminal 
 |---|---|
 | Job queue | Redis Stream + consumer group; every state change and its stream operation happen in one Lua script |
 | Checkpoints | Own LangGraph saver on core Redis commands (no modules needed); passes LangGraph's conformance suite |
-| Crash recovery | Heartbeats; a silent job is taken over with `XAUTOCLAIM` after `JOB_LEASE_SECONDS` and **resumes**: finished sub-questions are not re-run |
+| Crash recovery | Heartbeats; a silent job is taken over with `XAUTOCLAIM` after `JOB_LEASE_SECONDS` and **resumes**: each sub-question is a subgraph (search → read → synthesize), and finished stages are not re-run |
 | Fencing | A per-run lease token: a worker that lost it cannot update the run |
 | Poison jobs | Failed and dead-lettered after `JOB_MAX_DELIVERIES` |
 | Stop / deploys | Cancel flag seen by the heartbeat; `SIGTERM` hands the job back at once |
 | Reload | The run id is in the URL (`?run=…`), so a reload or UI restart reattaches |
 
-Checked live once (2026-11-25, real Gemini and web search): a worker was `kill -9`ed with 2 of 4 sub-questions done;
+Checked live once, before branches were checkpointed per stage (2026-11-25, real Gemini and web search): a worker was `kill -9`ed with 2 of 4 sub-questions done;
 a second one took over about 11 s later (10 s lease), re-ran only the 2 unfinished ones, and completed the report
 (24 LLM calls in total). One run used about 340 KB of Redis memory.
 
-Limits: delivery is **at-least-once** (an interrupted sub-question is paid for again); the lease does not fence
+Limits: delivery is **at-least-once** (an interrupted stage of a sub-question is paid for again); the lease does not fence
 checkpoint writes; the LLM rate limiter is still per process, so **run one worker process** (a restarted worker does
 not know what the dead one just spent and can hit 429s); records expire after `RUN_TTL_SECONDS` (7 days), which can
 fill a small (30 MB) Redis after roughly 80 runs, and with `noeviction` new writes then fail, so lower the TTL there.

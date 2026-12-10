@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the data requirements, training costs, and dependency challenges associated with implementing global machine learning weather models?",
+  "url": "https://www.nature.com/articles/s41598-025-32366-3",
+  "title": "Understanding machine learning weather prediction by ... - Nature",
+  "snippet": "Dec 15, 2025 \u00b7 However, training these models with high-resolution global weather data requires massive computational resources, making it difficult to conduct extensive experiments to understand the model ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data requirements, training costs, and dependency challenges associated with implementing global machine learning weather models?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S1674283426000577",
+  "title": "Breaking the computational barrier in high-resolution weather ...",
+  "snippet": "Mar 20, 2026 \u00b7 In this study, we present the DeTI framework, which removes a major computational barrier to training global high-resolution weather models. DeTI achieves a strong balance between forecast accuracy and efficiency, matching the performance of leading systems while using only a small fraction of their computational resources.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data requirements, training costs, and dependency challenges associated with implementing global machine learning weather models?",
+  "url": "https://arxiv.org/pdf/2602.22962",
+  "title": "Scaling Laws of Global Weather Models - arXiv.org",
+  "snippet": "1. Introduction Few scientific problems possess the immediate global impact and computational complexity of weather prediction. Traditional numerical weather prediction relies on physics-based models that simulate atmospheric dynamics through partial differential equations. With the emergence of data-driven forecasting approaches, machine learning-based methods have been growing rapidly (Lam ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data requirements, training costs, and dependency challenges associated with implementing global machine learning weather models?",
+  "url": "https://arxiv.org/abs/2403.10555",
+  "title": "[2403.10555] KARINA: An Efficient Deep Learning Model for ...",
+  "snippet": "Mar 13, 2024 \u00b7 Deep learning-based, data-driven models are gaining prevalence in climate research, particularly for global weather prediction. However, training the global weather data at high resolution requires massive computational resources. Therefore, we present a new model named KARINA to overcome the substantial computational demands typical of this field. This model achieves forecasting accuracy ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data requirements, training costs, and dependency challenges associated with implementing global machine learning weather models?",
+  "url": "https://www.nature.com/articles/s41586-025-08897-0",
+  "title": "End-to-end data-driven weather prediction - Nature",
+  "snippet": "Mar 20, 2025 \u00b7 Aardvark Weather, an end-to-end machine learning model, replaces the entire numerical weather prediction pipeline with a machine learning model, by producing accurate global and local forecasts ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data requirements, training costs, and dependency challenges associated with implementing global machine learning weather models?",
+  "url": "https://dl.acm.org/doi/10.1145/3788731.3788761",
+  "title": "Artificial Intelligence-Based Large Weather Models: Advances ...",
+  "snippet": "Feb 14, 2026 \u00b7 Weather forecasting is critical to industrial production, disaster prevention and mitigation, and the support of major societal activities. Traditional numerical weather prediction (NWP) relies on physics-based atmospheric models and large-scale computation, yet it faces inherent limitations such as prohibitive computational costs and errors from parameterization schemes. In recent years, the ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data requirements, training costs, and dependency challenges associated with implementing global machine learning weather models?",
+  "url": "https://arxiv.org/pdf/1906.05433",
+  "title": "Tackling Climate Change with Machine Learning",
+  "snippet": "We call on the machine learning community to join the global effort against climate change.While these models can simulate interactions between many variables in great detail, this comes at the cost of computational complexity and presents opportunities for machine learning.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data requirements, training costs, and dependency challenges associated with implementing global machine learning weather models?",
+  "url": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2025.1670380/full",
+  "title": "Frontiers | Integrating UAVs, satellite remote sensing, and machine...",
+  "snippet": "The computational demands of integrating heterogeneous data sources and training advanced machine learning models hinder real-time applications and scalability.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data requirements, training costs, and dependency challenges associated with implementing global machine learning weather models?",
+  "url": "https://ml-playground.com/",
+  "title": "Machine Learning Playground",
+  "snippet": "Picks the k closest points from training data, then decides prediction via popular vote. Parameters. k (\u2265 1): number of closest neighbors to select.The Bad. Non-Parametric - size of model grows as training data grows.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data requirements, training costs, and dependency challenges associated with implementing global machine learning weather models?",
+  "url": "https://www.zdnet.com/article/what-is-machine-learning-everything-you-need-to-know/",
+  "title": "What is machine learning? Everything you need to know - ZDNET",
+  "snippet": "Basically, the training process involves the machine-learning model automatically tweaking how it functions until it can make accurate predictions from data, in the Google example, correctly labeling a drink as beer or wine when the model is given a drink\u2019s color and ABV.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S266659212400091X",
+  "title": "Artificial intelligence and numerical weather prediction ...",
+  "snippet": "Jun 1, 2025 \u00b7 Can artificial intelligence (AI) models beat traditional numerical weather prediction (NWP) models based on physical principles? The rapid advancement of AI, inherent computational limitations of NWP models, and the lack of access to big data drive this question in terms of resolution and complexity. This survey offers a systematic review of studies that integrate AI with NWP models at various ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2950630126000098",
+  "title": "Weather forecasting in a changing climate: the rise of AI and ...",
+  "snippet": "Jun 1, 2026 \u00b7 Here we show that the integration of machine learning into operational weather prediction, as pioneered by the European Centre for Medium-Range Weather Forecasts, not only matches but regularly surpasses traditional physics-based methods in many metrics.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://www.nature.com/articles/s41612-024-00834-8",
+  "title": "Hybrid physics-AI outperforms numerical weather prediction ...",
+  "snippet": "Nov 18, 2024 \u00b7 Earth system prediction problems vary depending on these scales, and challenges in weather and hydrological forecasting cannot be directly compared across different space-time scales 30.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://www.researchgate.net/publication/388194816_Developing_a_Hybrid_Weather_Forecasting_Model_Using_Machine_Learning_and_Traditional_Approaches",
+  "title": "Developing a Hybrid Weather Forecasting Model Using Machine ...",
+  "snippet": "Jan 20, 2025 \u00b7 To address these challenges, we propose a hybrid weather forecasting model that synergizes machine learning techniques with conventional forecasting approaches.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://www.nature.com/articles/s41612-026-01374-z",
+  "title": "A hybrid framework for global weather forecasting via low ...",
+  "snippet": "Mar 20, 2026 \u00b7 Here, we bridge physics-based and AI-based models through a novel, efficient hybrid framework that integrates a low-resolution atmospheric dynamical core with a neural operator in the multigrid ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://link.springer.com/chapter/10.1007/978-3-032-25949-3_26",
+  "title": "Weather Prediction Using Hybrid Machine Learning Models: ML ...",
+  "snippet": "Jun 3, 2026 \u00b7 When deep learning methods unite with boosting approaches, there is a substantial enhancement in the predictive ability of extreme weather forecasting. The presented research investigates more effective machine-learning algorithms for climate modeling and disaster readiness.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://arxiv.org/html/2603.05570v1",
+  "title": "Hybrid ensemble forecasting combining physics-based and ...",
+  "snippet": "Mar 5, 2026 \u00b7 Hence, the results highlight the potential of this hybrid approach to combine machine-learned and physics-based models for improved forecast skill. Nudging provides larger benefits in the summer hemisphere compared to the winter hemisphere.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://www.ojobit.com/updates/the-ai-horizon:-how-machine-learning-is-reshaping-the-future-of-weather-forecasting",
+  "title": "The AI Horizon: How Machine Learning is Reshaping the... | OJOBIT",
+  "snippet": "Unlike traditional numerical weather prediction (NWP) models that rely on explicitly programmed physical equations to simulate atmospheric processes, AI models learn complex relationships directly from historical data.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://hiro.solutions/harnessing-ai-for-weather-forecasting-improving-accuracy-wit",
+  "title": "AI for Weather Forecasting: Boosting Accuracy with ML",
+  "snippet": "Harnessing AI for Weather Forecasting: Improving Accuracy with Machine Learning. How machine learning amplifies traditional numerical weather prediction (NWP), reduces uncertainty for real-time operations, and delivers interpretable, auditable forecasts for consumers and businesses.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://www.ecmwf.int/en/about/media-centre/news/2024/machine-learning-play-growing-role-weather-forecasting-says-dg",
+  "title": "Machine learning to play growing role in weather... | ECMWF",
+  "snippet": "Machine learning has entered the field of numerical weather prediction in recent years. Why does machine learning matter to ECMWF?How does the hybrid approach work? Machine learning can be used to better estimate some components of NWP, and to estimate model error.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

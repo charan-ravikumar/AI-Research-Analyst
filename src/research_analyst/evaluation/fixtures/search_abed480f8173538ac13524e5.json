@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://blog.insightginie.com/physics-based-models-beat-ai-in-extreme-weather-forecasts/",
+  "title": "Physics-Based Models Beat AI in Extreme Weather Forecasts",
+  "snippet": "Operational Reliability: Operational centers prioritize reliability.The dominance of physics-based models in extreme weather forecasting is also a testament to the power of high-performance computing.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://hub.valency.io/works/W_a5tpxpqn",
+  "title": "Tianmu-TC: Physics-constraints Generative Artificial... \u2014 Valency Hub",
+  "snippet": "Here, we present Tianmu-TC, a physics-constraints generative framework for global TC forecasting. Trained on Western North Pacific data, Tianmu-TC leverages physics-constraints to generate controllable outputs with reduced uncertainty thus improving forecast reliability.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://canadiantechnologymagazine.com/deepminds-breakthrough-in-cyclone-forecasting-what-an-extra-day-really-means/",
+  "title": "DeepMind\u2019s Breakthrough in Cyclone Forecasting: What an Extra Day",
+  "snippet": "DeepMind leverages a deep-learning architecture known as a neural weather model. In contrast to physics-based solvers, the AI ingests historical weather observations, satellite imagery, and reanalysis data to learn statistical relationships directly. Key technical points include",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://jua.ai/articles/physics-informed-weather-analytics/",
+  "title": "Physics-Informed Weather Analytics: Hybrid AI Guide",
+  "snippet": "Physics-informed weather analytics embeds conservation laws directly into forecasting models, so outputs respect physical constraints by design, not by later correction. Hybrid AI weather models combine neural network speed with governing equations like Navier-Stokes...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1908848/full",
+  "title": "Frontiers | Deep learning techniques for extreme rainfall prediction...",
+  "snippet": "Physics-informed learning offers a promising approach by embedding atmospheric constraints directly into model development. Rather than relying solely on statistical optimization, these methods enforce physically meaningful relationships during training.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://anthonywest.co.uk/research/ai-weather-climate-prediction",
+  "title": "AI in Weather and Climate Prediction | Anthony West",
+  "snippet": "Weather forecasting in a changing climate: the rise of AI and Machine learning?May 2026 peer-reviewed synthesis documenting AIFS operational performance against IFS, physical-interpretability advances, and the democratisation argument for smaller meteorological services. f22.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://www.weathercompany.com/blog/microscale-weather-forecasting/",
+  "title": "Microscale weather forecasting: How... | The Weather Company",
+  "snippet": "Microscale weather forecasting: How Proximity\u2122 delivers hyperlocal resolution. Discover how Proximity\u2122 uses AI and atmospheric physics to deliver 90-meter microscale forecasts across complex terrain, coastlines, and communities.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://medium.com/@shwetabhoyar04/can-googles-ai-forecast-model-predict-the-weather-better-than-models-using-math-formulas-b000b87232cd",
+  "title": "Can Google\u2019s AI forecast model predict the weather better... | Medium",
+  "snippet": "Interpretability: Unlike physics-based models that explain weather phenomena through equations, GenCast\u2019s deep learning approach can sometimes function as a black box, making it harder to interpret predictions. The Future of AI in Weather Forecasting.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://www.emergentmind.com/topics/latent-and-feature-level-consistency-constraints",
+  "title": "Latent & Feature-level Consistency Constraints",
+  "snippet": "Multivariate weather forecasting. Latent-space (autoencoder) consistency constraints.L1 6pp AutoAttack gains), more physically realistic weather rollouts, and reproducible feature bases with marked improvements in ordering and stability.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the lack of physical constraints and interpretability (the 'black box' problem) impact the reliability and operational adoption of AI weather models?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13095027/",
+  "title": "Enhancing flood prediction through physics-driven typhoon feature...",
+  "snippet": "Physics-Informed Machine Learning (PIML) offers promising solutions by embedding physical constraints into model architectures.Flood forecasting with machine learning models in an operational framework. Hydrol Earth Syst Sci.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

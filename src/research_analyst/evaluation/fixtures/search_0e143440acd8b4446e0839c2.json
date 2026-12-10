@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1622292/full",
+  "title": "Frontiers | Survey and analysis of hallucinations in large language...",
+  "snippet": "It uses evaluation tools (QAFactEval, hallucination rate) to compute attribution metrics (PS, MV), facilitating a comparative analysis to clearly identify prompt-induced vs. model-intrinsic hallucinations.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://www.indium.tech/hallucination-factor-metrics-llms/",
+  "title": "The hallucination factor: Why metrics matter in the age of large...",
+  "snippet": "Explore the hallucination problem in Large Language Models (LLMs), understand why metrics matter, and learn strategies to mitigate hallucinations.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+  "title": "Extrinsic Hallucinations in LLMs | Lil'Log",
+  "snippet": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. As a term, hallucination has been somewhat generalized to cases when the model makes mistakes.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://www.emergentmind.com/papers/2309.01219",
+  "title": "Survey on Hallucinations in LLMs",
+  "snippet": "This survey examines hallucinations in LLMs, classifying input, context, and fact conflicts, benchmarking evaluation methods, and proposing mitigation strategies.The paper reviews several benchmarks and metrics used to evaluate hallucination.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://galiusha.medium.com/testing-isnt-enough-how-to-really-evaluate-large-language-models-72a87591852e",
+  "title": "Testing Isn\u2019t Enough: How to Really Evaluate Large... | Medium",
+  "snippet": "Benchmarks are usually the starting point for evaluating large language models. They\u2019re primarily used to compare base models \u2014 for example, deciding whether GPT-4o performs better than a lighter version like GPT-4o-mini. Early benchmarks focused heavily on accuracy.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://www.linkedin.com/posts/vaibhav-shankar-sharma_what-are-hallucinations-in-llms-and-6-effective-activity-7271782723248164864-giN7",
+  "title": "What are Hallucinations in LLMs and 6 Effective Strategies to...",
+  "snippet": "Metrics That Catch Hallucinations Early Modern benchmarks such as RAGAS and RAGAS++ evaluate hallucination risk using two primary scores: \u2022 Faithfulness: how accurately each generated claim reflects the retrieved context. \u2022",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://amatria.in/blog/hallucinations",
+  "title": "Mitigating LLM Hallucinations: a multifaceted approach - AI, software...",
+  "snippet": "How to Measure Hallucinations in Large Language ModelsPermalink. Understanding hallucinations is one thing, but quantifying them? That\u2019s where things get really interesting. Quantitative metrics are essential for assessing the effectiveness of mitigation strategies.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://stephenweber.io/blog/2024-12-04_Mastering-LLM-Accuracy--How-to-Test--Detect--and-Fix-Hallucinations-in-AI-Models-ae5f69111379",
+  "title": "Mastering LLM Accuracy: How to Test, Detect, and Fix Hallucinations...",
+  "snippet": "Why Do Hallucinations Happen? LLMs generate responses based on patterns in their training data, but they lack \u201cground truth\u201d verification. Hallucinations often arise when: Insufficient grounding: The model generates answers from incomplete or ambiguous context.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://elsaifoundry.ai/arms/blogs/quantifying-hallucinations-metrics-benchmarks-and-real-world-reduction-strategies",
+  "title": "Quantifying hallucinations: metrics, benchmarks, and real-world...",
+  "snippet": "Setting Industry Benchmarks. Leading companies establish hallucination rate benchmarks based on use case sensitivity: Low-risk (e.g., creative content): Acceptable hallucination rates might be 5\u201310%. Medium-risk (e.g., customer support): Target rates are typically 1\u20132%.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard benchmarks and metrics used to quantitatively evaluate the rate of hallucinations in LLMs?",
+  "url": "https://www.the-algo.com/insights/llm-hallucination-regulated-environments-error-rate",
+  "title": "The LLM Hallucination Problem in Regulated E\u2026 | The Algorithm",
+  "snippet": "The benchmark accuracy metrics used to evaluate LLMs \u00e2\u20ac\u201d measured on population averages \u00e2\u20ac\u201d are the wrong evaluation frame for regulated-industry deployment.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including how they enter cells and trigger an immune response?",
+  "url": "https://web.archive.org/web/20210614140319/https://en.wikipedia.org/wiki/RNA_vaccine",
+  "title": "RNA vaccine - Wikipedia",
+  "snippet": "A ribonucleic acid vaccine or messenger RNA vaccine is a type of vaccine that uses a copy of a natural molecule called messenger RNA to produce an immune response. The vaccine transfects molecules of synthetic RNA into immunity cells.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including how they enter cells and trigger an immune response?",
+  "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1852041/full",
+  "title": "Frontiers | mRNA cancer vaccines: delivery strategies, immune...",
+  "snippet": "Their mechanism of action involves delivering mRNA that encodes tumor antigens or immunomodulatory molecules into host cells, where intracellular translation produces target proteins that trigger antigen-specific humoral and cellular immune responses.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including how they enter cells and trigger an immune response?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7831080/",
+  "title": "Immune Responses Induced by mRNA Vaccination in Mice...",
+  "snippet": "Vaccine Uptake, Translation and Biodistribution after mRNA Vaccination. Many of the fundamental mechanisms by which mRNA vaccines induce strong responses are incompletely understood. Which cell specific activation contributes the most to vaccine efficacy?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including how they enter cells and trigger an immune response?",
+  "url": "https://wjbphs.com/sites/default/files/fulltext_pdf/WJBPHS-2024-0911.pdf",
+  "title": "Innovations in mRNA-based cancer immunotherapy: Challenges and...",
+  "snippet": "2.1. Cellular Uptake and Translation Upon administration, mRNA cancer vaccines are typically delivered through lipid nanoparticle (LNP) systems to protect the fragile mRNA from enzymatic degradation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including how they enter cells and trigger an immune response?",
+  "url": "https://www.science.org/doi/10.1126/sciadv.abq3500?doi=10.1126/sciadv.abq3500",
+  "title": "Manganese-coordinated mRNA vaccines with... | Science Advances",
+  "snippet": "Efficient antigen presentation by antigen-presenting cells (APCs), such as dendritic cells (DCs), a prerequisite for the high efficacy of mRNA vaccines, requires sufficient protein translation and APCs maturation (9\u201311).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including how they enter cells and trigger an immune response?",
+  "url": "https://app.cochat.ai/papers/10.1016/j.molmed.2019.10.002",
+  "title": "Tailoring mRNA Vaccine to Balance Innate/Adaptive Immune...",
+  "snippet": "mRNA vaccines, innate immune response, adaptive immune response, pattern recognition receptors, antigen-presenting cells, 5' cap, poly(A) tail, mRNA translation inhibition, vaccine formulation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including how they enter cells and trigger an immune response?",
+  "url": "https://www.nature.com/articles/s41423-025-01316-4?error=cookies_not_supported&code=4b1ab5ee-11ed-4982-a6c9-2530c47b3ae4",
+  "title": "Eliciting antitumor immunity via therapeutic cancer vaccines | Cellular...",
+  "snippet": "Antigen-presenting cells (APCs) take up SLPs, process them via cross-presentation pathways, and present peptide\u2012MHC complexes to T cells.The innate immune responses triggered by mRNA vaccines are crucial for eliciting robust antigen-specific adaptive immune responses.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including how they enter cells and trigger an immune response?",
+  "url": "https://www.researchgate.net/publication/299482625_RNA_Vaccination_Therapy_Advances_in_an_Emerging_Field",
+  "title": "(PDF) RNA Vaccination Therapy: Advances in an Emerging Field",
+  "snippet": "RNA vaccine antigens can be presented by major histocompatibility complex (MHC) class I molecules to CD8+ T cells, but they cannot affect MHC class II-related pathways to induce CD4+ T helper cell-mediated responses [119].",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including how they enter cells and trigger an immune response?",
+  "url": "https://www.regenmedsci.com/posts/decoding-the-innate-immune-response-to-exogenous-mrna-delivery-mechanisms-challenges-and-therapeutic-optimization",
+  "title": "RegenMed Frontier",
+  "snippet": "Bridging to Adaptive Immunity. Orchestrating Humoral and Cellular Responses. The innate immune activation triggered by mRNA-LNP vaccination directly shapes the quality, magnitude, and persistence of adaptive immune responses through multiple mechanisms.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the biological mechanism of action for mRNA vaccines, including how they enter cells and trigger an immune response?",
+  "url": "https://www.biochemicalsci.com/posts/mrna-vs-protein-subunit-immunogens-mechanisms-and-efficacy-in-b-cell-priming-for-nextgeneration-vaccines",
+  "title": "BiochemSphere",
+  "snippet": "Antigen Presentation and Innate Immune Activation: mRNA vaccines induce the most potent IFN responses and associated antigen presentation, linked to robust B-cell priming.Antigen protein translated and released from host cells or presented on cell surface [58].",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the primary hardware-specific bottlenecks, such as crosstalk, wiring, and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://quantumnews.in/article/quantum-computing/wiring-density-limits-qubit-control-bluefors-research-shows",
+  "title": "Wiring density limits qubit control, Bluefors research... | Quantum News",
+  "snippet": "Cryogenic Wiring Becomes Limiting at 0.23mm Pitch The point at which cryogenic wiring restricts quantum computer scaling has been pinpointed at a 0.23mm pitch, according to new analysis from Bluefors Research.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware-specific bottlenecks, such as crosstalk, wiring, and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://wireunwired.com/isentroniq-secures-e7-5m-to-tackle-quantum-computing/",
+  "title": "Isentroniq Secures \u20ac7.5M To Break Quantum Computing\u2019s Cryogenic...",
+  "snippet": "Quantum Computing Bottleneck: Cryogenic Wiring.Isentroniq\u2019s wiring innovation is projected to allow quantum computers to scale up from thousands to potentially millions of qubits, with the cost of a 1 million\u2013qubit system estimated at just \u20ac50 million.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware-specific bottlenecks, such as crosstalk, wiring, and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://bluefors.com/stories/modularity-at-scale-cryogenic-infrastructure-for-the-next-stage-of-quantum-computing/",
+  "title": "Modularity at Scale: Cryogenic Infrastructure for the... - Bluefors.com",
+  "snippet": "Physical architecture. As quantum processors and associated hardware develop, payload requirements will change. Larger or more complex assemblies may require additional space, different mounting arrangements, greater integration flexibility, or new approaches to shielding.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware-specific bottlenecks, such as crosstalk, wiring, and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://eureka.patsnap.com/report/how-to-reduce-qpu-readout-errors-under-cryogenic-wiring-limits",
+  "title": "How to reduce QPU readout errors under cryogenic wiring limits",
+  "snippet": "Current QPU Readout Challenges Under Cryogenic Constraints. Quantum Processing Units operating at cryogenic temperatures face fundamental constraints in readout fidelity that stem from the limited thermal budget and restricted wiring capacity of dilution refrigerators.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware-specific bottlenecks, such as crosstalk, wiring, and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://xonoai.com/cryogenic-interconnect-bottlenecks-quantum-classical-hybrid/",
+  "title": "Cryogenic Interconnect Bottlenecks in 1,000-Qubit... - XonoAI",
+  "snippet": "Dr. Elena Vance examines the thermal dissipation and wiring limits scaling cryogenic control electronics in exascale quantum-classical supercomputers.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware-specific bottlenecks, such as crosstalk, wiring, and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://webiano.digital/knowledge-base/quantum-computing/quantum-hardware/dilution-refrigerator/",
+  "title": "Dilution refrigerator \u2013 Quantum computing",
+  "snippet": "Wiring, heat load and scaling limits. Wiring is the main practical bottleneck for scaling quantum processors inside a dilution refrigerator.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware-specific bottlenecks, such as crosstalk, wiring, and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://www.linkedin.com/posts/informaq-quantum-insights_lifting-connectivity-bottlenecks-in-superconducting-activity-7498245780546428928-nPXg",
+  "title": "AshN Control Boosts Quantum Processor Connectivity | LinkedIn",
+  "snippet": "Scaling quantum processors isn't just about qubit count anymore.Cryogenic Interface: Provides the connection between the quantum processor and the ultra-low-temperature environment required for superconducting qubit operation.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware-specific bottlenecks, such as crosstalk, wiring, and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://eztoolset.com/the-quantum-race-exploring-alternative-qubit-modalities-in-2026/",
+  "title": "Quantum Qubit Modalities Compared: Which Hardware Will Win?",
+  "snippet": "Control-line density: the wiring and electronics required to operate the processor. Modularity and networking: whether separate processors can be joined. Infrastructure: cryogenics, vacuum systems, lasers, detectors, packaging, and classical compute.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware-specific bottlenecks, such as crosstalk, wiring, and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://www.youtube.com/watch?v=cc5UUSRmeAs",
+  "title": "Below the Threshold - YouTube",
+  "snippet": "Witness quantum error correction cross the line that matters most.The authors also expect the frequency-multiplexing capability of the all-microwave approach to reduce wiring complexity in the cryogenic environment. The true achievement lies in the scaling.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware-specific bottlenecks, such as crosstalk, wiring, and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://captajitvadakayil.in/2026/11/30/there-is-no-need-for-colden-chandelier-helium-to-cool-quantum-computers-this-is-nonsense-the-refrigerator-is-merely-an-accommodation-made-for-one-particular-kind-of-quantum-computer-confusing-t/",
+  "title": "There is no need for colden chandelier ( helium ) to...",
+  "snippet": "Thermal excitations, coherence, wiring, crosstalk, readout, scaling.Hybrid quantum-classical algorithms frequently require the quantum processor to wait while classical hardware calculates subsequent parameters.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the main limitations of machine learning models in handling extreme, unprecedented weather events and out-of-distribution data?",
+  "url": "https://arxiv.org/html/2508.15724",
+  "title": "Numerical models outperform AI weather forecasts of record-breaking...",
+  "snippet": "\u201cValidating Deep Learning Weather Forecast Models on Recent High-Impact Extreme Events\u201d In Artificial Intelligence for the Earth Systems 4.1 American Meteorological Society, 2025, pp. e240033 DOI: 10.1175/aies-d-24-0033.1.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning models in handling extreme, unprecedented weather events and out-of-distribution data?",
+  "url": "https://research.mental-momentum.ai/r/machine-learning-weather-forecasting-ijl0v7",
+  "title": "Machine Learning for Weather Forecasting and Climate Modeling",
+  "snippet": "Machine learning weather models now match or exceed the accuracy of traditional physics-based models for medium-range forecasts while operating thousands of times faster. Pure AI models are not replacing physics-based systems...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning models in handling extreme, unprecedented weather events and out-of-distribution data?",
+  "url": "https://humancenteredforecasts.climate.uchicago.edu/news/ai-is-good-at-weather-forecasting-can-it-predict-freak-weather-events/",
+  "title": "AI is good at weather forecasting. Can it predict freak weather events?",
+  "snippet": "In the case of weather forecasts, scientists train neural networks by feeding them decades\u2019 worth of weather data. Then a user can input data about the current weather conditions and ask the model to predict the weather for the next several days.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning models in handling extreme, unprecedented weather events and out-of-distribution data?",
+  "url": "https://www.emergentmind.com/topics/pangu-weather-operational",
+  "title": "Pangu-Weather Operational Insights",
+  "snippet": "Pangu-Weather Operational is a real-time deep learning weather forecasting system employing a 3D Earth-Specific Transformer to model global and regional dynamics.Extreme event representation. Systematic intensity/frequency underestimation. Limitation in high-stakes contexts.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning models in handling extreme, unprecedented weather events and out-of-distribution data?",
+  "url": "https://grist.org/extreme-weather/how-ai-could-help-predict-climate-fueled-extreme-weather/",
+  "title": "Traditional weather forecasting is slow and expensive. | Grist",
+  "snippet": "Forecasts powered by machine learning are proving to be faster and cheaper to produce than conventional methods \u2014 and more accurate, too. A woman wades through flood waters that inundated a residential area in Garissa, Kenya, following torrential rains in May, 2024.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning models in handling extreme, unprecedented weather events and out-of-distribution data?",
+  "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2023/rise-machine-learning-weather-forecasting",
+  "title": "The rise of machine learning in weather forecasting | ECMWF",
+  "snippet": "Pangu-Weather and FourCastNet were trained to minimise RMSE. Training towards this type of objective can smooth out predictions and it penalises forecasts of extremes. But of course, weather forecasts are at their most valuable for extreme events where lives are at stake.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning models in handling extreme, unprecedented weather events and out-of-distribution data?",
+  "url": "https://www.frontiersin.org/research-topics/71064/leveraging-ai-and-machine-learning-for-enhanced-extreme-weather-forecasting/magazine",
+  "title": "Leveraging AI and machine learning for enhanced extreme weather...",
+  "snippet": "Extreme weather events become increasingly intense and frequent, leading to significant economic and social impacts. Forecasting extreme weather remains particularly challenging due to its low baseline frequency, but accurate forecasts could be highly beneficial.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning models in handling extreme, unprecedented weather events and out-of-distribution data?",
+  "url": "https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014",
+  "title": "Researchers improve weather forecasts looking two to six weeks out",
+  "snippet": "The researchers developed a machine-learning model that learns to correct errors in existing forecasting models to improve their output over the two-to-six-week time frame, including for extreme weather events.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning models in handling extreme, unprecedented weather events and out-of-distribution data?",
+  "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/machine-learning-technology-boosts-analog-weather-forecasting",
+  "title": "Machine learning technology boosts analog weather forecasting",
+  "snippet": "The machine learning technique takes all the weather variables \u2014 like temperature, pressure and humidity \u2014 and transforms them into a latent space, or a clustered pattern that is helpful for selecting the ideal forecasts and analogs, the scientists said.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning models in handling extreme, unprecedented weather events and out-of-distribution data?",
+  "url": "https://disconfirmai.com/en/reading/oxford-ai-models-face-fundamental-difficulties-predicting-1ubj",
+  "title": "Oxford Professor Philip Stier: AI Models Face... | DisconfirmAI",
+  "snippet": "Stier points out that most AI weather models currently rely on reanalysis data for training\u2014a combination of historical observations and outputs from traditional physical models.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

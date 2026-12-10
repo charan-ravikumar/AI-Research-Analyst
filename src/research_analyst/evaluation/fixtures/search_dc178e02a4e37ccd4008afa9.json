@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://news.skrew.ai/5-llm-benchmarking-methods-measure-ai-quality/",
+  "title": "5 LLM Benchmarking Methods That Go Beyond Subjective Quality",
+  "snippet": "Discover 5 systematic LLM benchmarking methods to measure AI quality objectively, from standardized tests to human evaluation frameworks.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://awesome-repositories.com/q/benchmark-suite-for-comparing-open-llms.md",
+  "title": "awesome-repositories.com/q/benchmark-suite-for-comparing-open...",
+  "snippet": "Evals is a framework designed for automating, managing, and executing repeatable benchmarking suites to analyze the quality and performance of language models. It provides a platform for running standardized tests to measure model accuracy and track behavioral changes over time.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://paperswithcode.co/paper/2407.21072",
+  "title": "Beyond Metrics: A Critical Analysis of the Variability in Large...",
+  "snippet": "An exploration of evaluation methodologies for large language models highlights their strengths, limitations, and impact on natural language processing.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://uplatz.com/blog/a-comprehensive-analysis-of-evaluation-and-benchmarking-methodologies-for-fine-tuned-large-language-model-llm/",
+  "title": "A Comprehensive Analysis of Evaluation and Benchmarking...",
+  "snippet": "It is an intrinsic evaluation of the model\u2019s language modeling capabilities. A lower perplexity score indicates that the model is less \u201csurprised\u201d by the text, which correlates with higher fluency and coherence.18. BERTScore & Cosine Similarity: These are embedding-based metrics.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://en.papernotes.org/ICLR2026/llm_evaluation/train-before-test_harmonizes_language_model_rankings/",
+  "title": "[Paper Note] Train-before-Test Harmonizes Language Model Rankings",
+  "snippet": "AlphaBench: Benchmarking Large Language Models in Formulaic Alpha Factor Mining. An Open-Ended Benchmark and Formal Framework for Adjuvant Research with MLLM. AnesSuite: A Comprehensive Benchmark and Dataset Suite for Anesthesiology Reasoning.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+  "title": "Intelligence Benchmarking | Artificial Analysis",
+  "snippet": "Detailed intelligence benchmarking methodology for LLM quality evaluations.Our methodology emphasizes fairness and real-world applicability. The Artificial Analysis Intelligence Index is a primarily text-based, English-language evaluation suite.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://llm-stats.com/benchmarks",
+  "title": "AI & LLM Benchmarks 2026: Rankings, Scores & Results",
+  "snippet": "Explore live AI and LLM benchmark rankings across reasoning, coding, math, vision, agents, and tool use. Compare composite indexes first, then open individual evaluations for score provenance, coverage, and methodology.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://github.com/Hannibal046/Awesome-LLM",
+  "title": "Hannibal046/Awesome-LLM: Awesome-LLM: a curated list of Large...",
+  "snippet": "DreamBench++ - a benchmark for evaluating the performance of large language models (LLMs) in various tasks related to both textual and visual imagination. FELM - a meta-benchmark that evaluates how well factuality evaluators assess the outputs of large language models (LLMs).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://ai.plainenglish.io/evaluating-large-language-model-chatbots-for-decision-support-b02c85dba699",
+  "title": "Evaluating Large Language Model Chatbots for Decision Support",
+  "snippet": "Evaluating Large Language Models. Fine-tuning and Training LLMs.Evaluating complex applications like decision-support chatbots has no shortcuts. But methodical evaluation frameworks provide confidence that AI systems behave reliably, ethically and helpfully.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies and frameworks currently used to evaluate large language models?",
+  "url": "https://arxiv.org/abs/2312.10997",
+  "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+  "snippet": "Large Language Models (LLMs) showcase impressive capabilities but encounter challenges like hallucination, outdated knowledge, and non-transparent, untraceable reasoning processes.Furthermore, this paper introduces up-to-date evaluation framework and benchmark.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

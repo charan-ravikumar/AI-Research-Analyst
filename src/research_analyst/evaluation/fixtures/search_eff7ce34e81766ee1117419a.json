@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://ieeexplore.ieee.org/document/10490397",
+  "title": "A Hybrid Machine Learning - Numerical Weather Prediction ...",
+  "snippet": "Accurate rainfall predictions are extremely important to make informed decisions e.g., to adapt to floods, droughts and to manage water resources, plan agriculture etc. However, rainfall predicted by conventional numerical weather prediction (NWP) models frequently falls short of the required accuracy for many of these applications. In this paper, we propose a novel Machine Learning (ML) based ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S266659212400091X",
+  "title": "Artificial intelligence and numerical weather prediction ...",
+  "snippet": "Jun 1, 2025 \u00b7 This survey also presents state-of-the-art AI-based hybrid models and assesses their applicability to weather data. It highlights the promise of AI in potentially replacing traditional NWP models but emphasizes the need for further advancements in model development and application.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://ieeexplore.ieee.org/document/10718271",
+  "title": "A Hybrid Machine Learning - Numerical Weather Prediction ...",
+  "snippet": "Jul 31, 2024 \u00b7 Accurate solar energy prediction is vital for its seamless integration with existing power grids. In this paper, we propose and test a novel hybrid Numerical Weather Prediction (NWP)-Machine Learning (ML) approach that uses a broad range of atmospheric variables from Global Forecast System (GFS) operational forecasts to accurately predict the Global Horizontal Irradiance (GHI) up to one day in ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://www.nature.com/articles/s41612-024-00834-8",
+  "title": "Hybrid physics-AI outperforms numerical weather prediction ...",
+  "snippet": "Nov 18, 2024 \u00b7 In recent years, machine learning has emerged as a promising tool for precipitation nowcasting, offering solutions to limitations in traditional methods like optical flow and numerical weather ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://arxiv.org/html/2604.22522v1",
+  "title": "Hybrid weather prediction using spectral nudging toward ...",
+  "snippet": "Apr 24, 2026 \u00b7 Abstract A hybrid approach to numerical weather prediction is investigated, in which the unperturbed physics-based ECMWF Integrated Forecasting System (IFS) is spectrally nudged toward forecasts from a machine-learned weather forecast model, trained to forecast on model levels.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://journals.ametsoc.org/view/journals/wefo/40/1/WAF-D-24-0097.1.xml",
+  "title": "Hybrid Numerical Weather Prediction: Downscaling GraphCast AI ...",
+  "snippet": "Jan 14, 2025 \u00b7 This paper examines methods of downscaling coarse synoptic-scale forecasts using the downslope windstorm associated with the 2021 Marshall Fire as our case study. A novel aspect of this work is the incorporation of machine learning weather prediction models and downscaling their forecasts using a high-resolution numerical model.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://www.researchgate.net/publication/356919401_Model-Agnostic_Hybrid_Numerical_Weather_Prediction_and_Machine_Learning_Paradigm_for_Solar_Forecasting_in_the_Tropics",
+  "title": "(PDF) Model-Agnostic Hybrid Numerical Weather Prediction and...",
+  "snippet": "Numerical weather prediction (NWP) and machine learning (ML) methods are popular for solar forecasting. How-. ever, NWP models have multiple possible physical parameterizations, which requires site-speci\ufb01c NWP optimization.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2023/rise-machine-learning-weather-forecasting",
+  "title": "The rise of machine learning in weather forecasting | ECMWF",
+  "snippet": "ML models are becoming competitive with numerical weather prediction models.If ML can learn to predict the weather, then it could be deployed in a hybrid sense with physical models to verify, augment and improve the system.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://www.emergentmind.com/papers/2407.06100",
+  "title": "Hybrid NWP: Data-Driven Spectral Nudging",
+  "snippet": "Numerical Weather Prediction and AI Models. Traditional NWP models utilize a dynamic core to solve nonlinear equations related to atmospheric processes.Continue Learning. How does spectral nudging improve the integration of AI and physics-based models in weather prediction?",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?",
+  "url": "https://arxiv.org/abs/2407.06100",
+  "title": "[2407.06100] Leveraging data-driven weather models for improving...",
+  "snippet": "View a PDF of the paper titled Leveraging data-driven weather models for improving numerical weather prediction skill through large-scale spectral nudging, by Syed Zahid Husain and 11 other authors.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

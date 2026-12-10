@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://arxiv.org/html/2606.11166v1",
+  "title": "Flaws in the LLM Automation Narrative",
+  "snippet": "Through a novel LLM benchmarking task that requires writing computer code to complete a data analysis task, we compare the performance of a frontier LLM against submissions from human experts and explicitly measure the variance of responses and the magnitude of errors.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://medium.com/@wasowski.jarek/mmlu-85-simpleqa-3-how-to-actually-evaluate-ai-models-in-2026-9dff2fba494f",
+  "title": "Is AI Cheating on the Test: Data Contamination, Gaming... | Medium",
+  "snippet": "Data contamination occurs when benchmark data ends up in a model\u2019s training data. Models trained on terabytes of web-scraped data (Common Crawl, Reddit, arXiv, GitHub) inevitably absorb public benchmarks \u2014 because benchmarks have existed on the internet for years.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://huggingface.co/datasets/rl-llm-wiki/knowledge-base/blob/main/topics/evaluation/judging-bias-and-contamination.md",
+  "title": "topics/evaluation/judging-bias-and-contamination.md...",
+  "snippet": "The second is benchmark / data contamination \u2014 eval items (or close paraphrases) leaking into training data, so a high score reflects memorization rather than capability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://leapnonprofit.org/benchmarking-scaling-outcomes-measuring-returns-on-bigger-llms",
+  "title": "Benchmarking Scaling Outcomes: Measuring Returns on Bigger LLMs",
+  "snippet": "Current benchmarks face three major issues: data contamination, where training data overlaps with test sets, inflating scores; cultural biases in design that lead to unfair evaluation; and reproducibility problems due to varying implementation methodologies.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://llm-stats.com/benchmarks",
+  "title": "AI & LLM Benchmarks 2026: Rankings, Scores & Results",
+  "snippet": "Explore live AI and LLM benchmark rankings across reasoning, coding, math, vision, agents, and tool use. Compare composite indexes first, then open individual evaluations for score provenance, coverage, and methodology.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://www.researchgate.net/publication/391724064_Inadequacies_of_Large_Language_Model_Benchmarks_in_the_Era_of_Generative_Artificial_Intelligence",
+  "title": "Inadequacies of Large Language Model Benchmarks in the Era of...",
+  "snippet": "The rapid rise in popularity of Large Language Models (LLMs) with emerging capabilities has spurred public curiosity to evaluate and compare different LLMs, leading many researchers to propose their own LLM benchmarks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://benchlm.ai/",
+  "title": "LLM Leaderboard & AI Model Benchmarks \u2014 Dec 2026 | BenchLM",
+  "snippet": "BenchLM is an LLM leaderboard built from other people\u2019s tests: it collects published benchmark results and labels who ran each one. As of December 9, 2026, the BenchLM leaderboard ranks 220 models. Claude Fable 5.2 and Gemini 4 Neon tie under the 90% interval rule.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://lumichats.com/glossary/llm-benchmarks-evaluation",
+  "title": "LLM Benchmark Scores: MMLU, HumanEval, GSM8K by... | LumiChats",
+  "snippet": "LLM benchmarks are standardized test suites measuring specific capabilities: MMLU (multitask knowledge), HumanEval (code generation), GSM8K (math reasoning), HellaSwag (commonsense), MATH (competition mathematics), and MT-Bench (instruction following).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://tmroreport.com/en/article/benchmirt-llm-benchmarks-measuring",
+  "title": "BenchMIRT: What are LLM benchmarks actually measuring? | TMRO",
+  "snippet": "By questioning what LLM benchmarks actually measure, it aims to expose potential flaws in current evaluation practices.The AI community has long debated the limitations of benchmarks, such as data contamination and overfitting.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://research.mental-momentum.ai/r/benchmark-contamination-large-language-ureujs",
+  "title": "Benchmark contamination in large language models",
+  "snippet": "Learn how benchmark contamination and training data leakage in large language models inflate AI test scores, masking the difference between memory and logic.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

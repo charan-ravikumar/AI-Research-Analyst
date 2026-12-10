@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://factlen.com/news/the-evidence-behind-ai-weather-forecasting-how-machine-learning-is-outperforming-14380-2ce111e3",
+  "title": "AI Weather Models Outperform Traditional Physics Simulations in",
+  "snippet": "Machine learning models like Google's GenCast now outperform traditional supercomputer weather simulations in both speed and accuracy. AI models can generate a 15-day global probabilistic forecast in minutes, compared to the hours required by physics-based models.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://phys.org/news/2026-08-expert-comment-extreme-weather-ai.html",
+  "title": "Expert Comment: More extreme weather is coming\u2014AI may help us...",
+  "snippet": "Unlike traditional forecasting systems, which produce a forecast by integrating complex physical equations, AI models learn a direct statistical approximation that links current weather conditions to the future.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://research.mental-momentum.ai/r/machine-learning-weather-forecasting-ijl0v7",
+  "title": "Machine Learning for Weather Forecasting and Climate Modeling",
+  "snippet": "Discover how AI models like GraphCast and Pangu-Weather are transforming weather forecasting and climate modeling through machine learning breakthroughs.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.linkedin.com/pulse/ai-climate-weather-graphcast-10-day-forecasts-beat-charan-panthangi-6ymrc",
+  "title": "AI for Climate and Weather \u2014 GraphCast and 10-Day Forecasts That...",
+  "snippet": "Issue #41: How a graph neural network trained on historical weather data produces forecasts that match or exceed traditional physics-based numerical weather prediction \u2014 at a tiny fraction of the computational cost.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.ft.com/content/b4fd60f2-ea5c-4dd0-8116-2d5e0d01e0ef?syn-25a6b1a6=1",
+  "title": "The science of forecasting ever more extreme weather",
+  "snippet": "How forecasters observe the weather. Meteorologists bring together observation data from scores of sources and use computer models and supercomputers to make predictions hours, days, weeks and seasons ahead.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://humancenteredforecasts.climate.uchicago.edu/news/ai-is-good-at-weather-forecasting-can-it-predict-freak-weather-events/",
+  "title": "AI is good at weather forecasting. Can it predict freak weather events?",
+  "snippet": "The AI models are very good at this. Generally, they can achieve the same accuracy as a top-of-the-line, supercomputer-based weather model that uses 10,000 to 100,000 times more time and energy, Hassanzadeh said. \u201cThese models do really, really well for day-to-day weather,\u201d he said.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://windbornesystems.com/blog/weathermesh-4-technical-blog",
+  "title": "WeatherMesh-4 Technical Blog",
+  "snippet": "When comparing traditional physics-based models like GFS and IFS HRES against each other, validation against their respective analyses made sense, particularly since ERA-5 is produced with an older cycle of the IFS model.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.carbonbrief.org/traditional-models-still-outperform-ai-for-extreme-weather-forecasts",
+  "title": "Traditional models still 'outperform AI' for extreme weather forecasts",
+  "snippet": "AI weather forecasts. Extreme weather events, such as floods, heatwaves and storms, drive hundreds of billions of dollars in damages every year through the destruction of cropland, impacts on infrastructure and the loss of human life.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://medium.com/@shwetabhoyar04/can-googles-ai-forecast-model-predict-the-weather-better-than-models-using-math-formulas-b000b87232cd",
+  "title": "Can Google\u2019s AI forecast model predict the weather better... | Medium",
+  "snippet": "Interpretability: Unlike physics-based models that explain weather phenomena through equations, GenCast\u2019s deep learning approach can sometimes function as a black box, making it harder to interpret predictions. The Future of AI in Weather Forecasting.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.theweather.com/news/science/what-type-of-weather-model-is-better-at-predicting-extreme-weather-events-a-new-study-has-the-answer.html",
+  "title": "What Type of Weather Model is Better at Predicting Extreme Weather...",
+  "snippet": "Scientists compared leading AI models against HRES (High Resolution Forecast), which is one of the world\u2019s leading physics-based weather prediction systems. They built a large database of record-breaking heat, cold and wind events from 2018 and 2020.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]
