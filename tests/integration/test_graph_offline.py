@@ -420,3 +420,40 @@ def test_writer_prompt_forbids_unsourced_elaboration_and_requires_markers(run_gr
     system = [p for r, p in fake.prompts if r == "writer"][0][0]["content"]
     assert "ONLY facts that are in the draft" in system and "[n] marker" in system
     assert "exhaustive" not in system and "elaborate breakdown" not in system         # the old instruction to pad
+
+
+
+# ── regression: bare [n] from web text or the synthesizer never becomes a citation ──
+
+def test_web_footnote_numbers_never_reach_the_reader_prompt(run_graph):
+    fake = FakeLLM(N)
+    run_graph(fake, make_search(2, snippet="Screening got 40% faster.[2] See also [1, 3]."))
+    reader_user = [p for r, p in fake.prompts if r == "reader"][0][1]["content"]
+    assert "faster." in reader_user and "[2]" not in reader_user and "[1, 3]" not in reader_user
+
+
+def test_synthesizer_drops_bare_numbers_and_keeps_bracketed_years(run_graph):
+    def synth(prompt, n):
+        return json.dumps({"synthesis": "Machine learning shortens drug screening [2] over [2021, 2022] cycles. [F1]",
+                           "contradictions": ["Sources disagree [3]."], "gaps": ["Unclear cost [1, 2]."]})
+
+    res = run_graph(FakeLLM(N, {"reader": _reader_facts, "synth": synth}), make_search(2))
+    assert all("[2]" not in d and "[2021, 2022]" in d and "[S:" in d for d in res["draft"])
+    assert "[2021][2022]" not in "".join(res["draft"])
+    assert not any("[3]" in c for c in res["contradictions"])
+    assert not any("[1, 2]" in g or "[1]" in g for g in res["unresolved_gaps"])
+
+
+def test_revision_sections_drop_bare_numbers_but_keep_source_markers():
+    from research_analyst.agents.synthesizer import _parse_revision
+    out = _parse_revision(json.dumps({"revised_sections": ["Claim [2] in [2021, 2022]. [S:ab12cd]"]}))
+    assert out == ["Claim in [2021, 2022]. [S:ab12cd]"]
+
+
+def test_final_report_lists_only_cited_references_after_sanitising():
+    from research_analyst.agents.writer import finalize_report
+    refs = [{"n": 1, "url": "https://a.example", "title": "A"}, {"n": 2, "url": "https://b.example", "title": "B"}]
+    # the only [1] sits in a javascript: link that sanitising removes, so reference 1 must not be listed
+    report, body, removed, cited = finalize_report("## Executive Summary\nClaim [1](javascript:alert) and [2] [9].", refs)
+    assert cited == {2} and removed == 1
+    assert "[1]" not in report and "[2] B — https://b.example" in report
