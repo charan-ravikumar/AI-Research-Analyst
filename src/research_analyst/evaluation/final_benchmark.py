@@ -33,6 +33,7 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import contextlib
 import json
 import math
 import random
@@ -43,6 +44,7 @@ from collections.abc import Mapping, Sequence
 from pathlib import Path
 from types import SimpleNamespace
 from typing import Any
+from unittest import mock
 
 from research_analyst.evaluation import harness as H
 from research_analyst.evaluation.cost_latency import LIST_PRICES
@@ -296,20 +298,26 @@ def context_rows(before: list[dict], after: list[dict]) -> list[tuple[str, float
 
 
 def markdown(summary: list[dict], meta: dict) -> str:
+    lb, la = meta.get("labels") or ("before", "after")
+    skip: dict[str, str] = meta.get("skip") or {}       # metric key -> why it is not reported
     lines = [
-        "## Final benchmark: before vs after",
+        f"## {meta.get('title') or 'Final benchmark: before vs after'}",
         "",
-        f"**Before** = the pipeline on `main` ({meta['before_commit']}); **after** = the current pipeline "
-        f"({meta['after_commit']}). Same {meta['queries']} golden queries x {meta['repeats']} runs per side, same "
-        "settings (the `cost_baseline` eval config: no review loop, no grounding judge, LLM query rewrite), the fast "
-        f"agents on `{FAST_MODEL}` and the writer on `{STRONG_MODEL}`, both through Snowflake Cortex; one shared "
-        "search / page fixture store. Every report of both sides is scored by the same code and the same judge "
-        f"(`{meta['judge_model']}`). 95% CIs: bootstrap over queries and their runs; Δ CI: paired by query.",
+        meta.get("intro") or (
+            f"**Before** = the pipeline on `main` ({meta['before_commit']}); **after** = the current pipeline "
+            f"({meta['after_commit']}). Same {meta['queries']} golden queries x {meta['repeats']} runs per side, same "
+            "settings (the `cost_baseline` eval config: no review loop, no grounding judge, LLM query rewrite), the "
+            f"fast agents on `{FAST_MODEL}` and the writer on `{STRONG_MODEL}`, both through Snowflake Cortex; one "
+            "shared search / page fixture store. Every report of both sides is scored by the same code and the same "
+            f"judge (`{meta['judge_model']}`). 95% CIs: bootstrap over queries and their runs; Δ CI: paired by query."),
         "",
-        "| metric | before [95% CI] | after [95% CI] | Δ (after − before) [95% CI] | |",
+        f"| metric | {lb} [95% CI] | {la} [95% CI] | Δ ({la} − {lb}) [95% CI] | |",
         "|---|---|---|---|---|",
     ]
     for s in summary:
+        if s["key"] in skip:
+            lines.append(f"| {s['label']} {'↑' if s['higher_better'] else '↓'} | {skip[s['key']]} | | | |")
+            continue
         flag = ("**worse**" + (" (CI excludes 0)" if s["significant"] else " (within noise)") if s["worse"]
                 else "better" + (" (CI excludes 0)" if s["significant"] else " (within noise)") if s["worse"] is False
                 else "–")
@@ -321,11 +329,11 @@ def markdown(summary: list[dict], meta: dict) -> str:
         lines.append(f"| {s['label']} {'↑' if s['higher_better'] else '↓'} | {_fmt(s['before'], s['unit'])}"
                      f"{_fmt_ci(s['before_ci'], s['unit'])} | {_fmt(s['after'], s['unit'])}"
                      f"{_fmt_ci(s['after_ci'], s['unit'])} | {delta} | {flag} |")
-    lines += ["", f"Reports scored: before {meta['n_before']} ({meta['errors_before']} failed runs), "
-              f"after {meta['n_after']} ({meta['errors_after']} failed runs). ↑ / ↓ = higher / lower is better."]
+    lines += ["", f"Reports scored: {lb} {meta['n_before']} ({meta['errors_before']} failed runs), "
+              f"{la} {meta['n_after']} ({meta['errors_after']} failed runs). ↑ / ↓ = higher / lower is better."]
     if meta.get("context"):
         lines += ["", "Context (means per report, descriptive only, no CIs):", "",
-                  "| | before | after |", "|---|---|---|"]
+                  f"| | {lb} | {la} |", "|---|---|---|"]
         lines += [f"| {label} | {b:,.1f} | {a:,.1f} |" for label, b, a in meta["context"]]
     if meta.get("notes"):
         lines += ["", meta["notes"]]
@@ -344,7 +352,9 @@ def _append(out: Path, rec: dict) -> None:
         fh.write(json.dumps(rec, default=str) + "\n")
 
 
-async def run_after(out: Path, queries: list[dict], samples: Sequence[int]) -> None:
+async def run_after(out: Path, queries: list[dict], samples: Sequence[int], *, drift_retry: bool = True) -> None:
+    """Run the current pipeline.  ``drift_retry=False`` is an ablation: the Writer is told about no citation drift, so
+    drift never triggers its retry (drift is still measured on the final report).  The pipeline code is unchanged."""
     from research_analyst import llm
     from research_analyst.config import override_settings, settings
     from research_analyst.pipeline.graph import app
@@ -359,7 +369,11 @@ async def run_after(out: Path, queries: list[dict], samples: Sequence[int]) -> N
     cached = H.CachedLLM(llm.generate)
     llm.generate = cached
     done = _done(out)
-    with store.install(), override_settings(gemini_fast_model=FAST_MODEL, gemini_strong_model=STRONG_MODEL, **SETTINGS):
+    side = "after" if drift_retry else "after_no_drift_retry"
+    no_drift: contextlib.AbstractContextManager[Any] = (mock.patch("research_analyst.agents.writer.drift_problems", lambda *a, **k: [])
+                if not drift_retry else contextlib.nullcontext())
+    with store.install(), no_drift, \
+            override_settings(gemini_fast_model=FAST_MODEL, gemini_strong_model=STRONG_MODEL, **SETTINGS):
         for sample in samples:
             for q in queries:
                 if (q["id"], sample) in done:
@@ -372,14 +386,15 @@ async def run_after(out: Path, queries: list[dict], samples: Sequence[int]) -> N
                         st["session_id"] = sid
                         state = await asyncio.wait_for(app.ainvoke(st, config={"configurable": {"thread_id": sid}}),
                                                        settings.run_timeout_seconds)
-                        rec = record_from_state(state, side="after", query_id=q["id"], query=q["query"],
+                        rec = record_from_state(state, side=side, query_id=q["id"], query=q["query"],
                                                 sample=sample, wall_s=time.time() - t0)
                     except Exception as exc:  # noqa: BLE001 — record the failure, keep going
-                        rec = {"side": "after", "query_id": q["id"], "query": q["query"], "sample": sample,
+                        rec = {"side": side, "query_id": q["id"], "query": q["query"], "sample": sample,
                                "wall_s": round(time.time() - t0, 2), "error": f"{type(exc).__name__}: {str(exc)[:300]}"}
                 _append(out, rec)
-                print(f"[after {q['id']} r{sample}] {rec['wall_s']:.0f}s {rec['error'] or 'ok'} "
-                      f"| fixtures {store.recorded} recorded / {store.replayed} replayed", flush=True)
+                print(f"[{side} {q['id']} r{sample}] {rec['wall_s']:.0f}s {rec['error'] or 'ok'} "
+                      f"| fixtures {store.recorded} recorded / {store.replayed} replayed "
+                      f"| llm cache {cached.hits} hits / {cached.misses} misses", flush=True)
 
 
 # ── scoring ──────────────────────────────────────────────────────────────────
@@ -391,14 +406,14 @@ def score(before_path: Path, after_path: Path, n_boot: int = 2000) -> tuple[list
     rows: list[dict] = []
     errors = {"before": 0, "after": 0}
     ok: dict[str, list[dict]] = {"before": [], "after": []}
-    for path in (before_path, after_path):
+    for role, path in (("before", before_path), ("after", after_path)):   # the role is the argument position
         for rec in load_records(path):
             if rec.get("error") or not rec.get("final_report"):
-                errors[rec["side"]] += 1
+                errors[role] += 1
                 continue
-            ok[rec["side"]].append(rec)
+            ok[role].append(rec)
             verdict = judge_record(rec, golden[rec["query_id"]].get("must_cover", ()), judge)
-            rows.append({"side": rec["side"], "query_id": rec["query_id"], "sample": rec["sample"],
+            rows.append({"side": role, "run": rec["side"], "query_id": rec["query_id"], "sample": rec["sample"],
                          "metrics": metrics_for(rec, verdict)})
             print(f"scored {rec['side']} {rec['query_id']} r{rec['sample']}", flush=True)
     before = [r for r in rows if r["side"] == "before"]
@@ -419,6 +434,8 @@ def main(argv: list[str] | None = None) -> int:
     a_.add_argument("--queries", type=int, default=0, help="first N golden queries (0 = all)")
     a_.add_argument("--repeats", type=int, default=REPEATS)
     a_.add_argument("--sample-offset", type=int, default=SAMPLE_OFFSET)
+    a_.add_argument("--no-drift-retry", action="store_true", help="ablation: citation drift does not trigger the "
+                    "Writer's retry")
     s_ = sub.add_parser("score", help="score both sides with one judge and write the table")
     s_.add_argument("before", type=Path)
     s_.add_argument("after", type=Path)
@@ -427,21 +444,30 @@ def main(argv: list[str] | None = None) -> int:
     s_.add_argument("--bootstrap", type=int, default=2000)
     s_.add_argument("--write", action="store_true")
     s_.add_argument("--notes", type=Path, help="a Markdown file appended under the table (the reading of the results)")
+    s_.add_argument("--section", default="final-benchmark", help="RESULTS.md section to write")
+    s_.add_argument("--title", default="", help="section heading (default: the before/after benchmark)")
+    s_.add_argument("--intro", type=Path, help="a Markdown file replacing the description above the table")
+    s_.add_argument("--labels", default="before,after", help="column names for the two record files")
+    s_.add_argument("--skip", action="append", default=[], metavar="KEY=REASON",
+                    help="report a metric as not measured, e.g. wall_s='cache replay'")
     a = ap.parse_args(argv)
     if a.cmd == "after":
         golden = H.load_golden()
         queries = golden[: a.queries] if a.queries else golden
-        asyncio.run(run_after(a.out, queries, range(a.sample_offset, a.sample_offset + a.repeats)))
+        asyncio.run(run_after(a.out, queries, range(a.sample_offset, a.sample_offset + a.repeats),
+                              drift_retry=not a.no_drift_retry))
         return 0
     summary, meta, rows = score(a.before, a.after, a.bootstrap)
     meta.update(before_commit=a.before_commit, after_commit=a.after_commit,
-                notes=a.notes.read_text("utf-8").strip() if a.notes else "")
+                notes=a.notes.read_text("utf-8").strip() if a.notes else "",
+                title=a.title, intro=a.intro.read_text("utf-8").strip() if a.intro else "",
+                labels=tuple(a.labels.split(",", 1)), skip=dict(x.split("=", 1) for x in a.skip))
     md = markdown(summary, meta)
     print(md)
     scored = a.after.with_name(a.after.stem + "_scored.json")
     scored.write_text(json.dumps({"meta": meta, "summary": summary, "rows": rows}, indent=1, default=str), "utf-8")
     if a.write:
-        H.write_results_section("final-benchmark", md, H.RESULTS_MD)
+        H.write_results_section(a.section, md, H.RESULTS_MD)
     return 0
 
 

@@ -3,15 +3,18 @@
 includes 0. Unsupported claim rate and mis-attributed citation rate are lower, but both CIs include 0, so neither
 is a demonstrated improvement.
 
-**Likely causes.** These come from the context table. The run did not test them by changing one factor at a time.
+**Likely causes.** These come from the context table. The drift-retry ablation below tests the retry on its own;
+the other causes are not tested.
 - *Cost:* the writer now runs twice on almost every report (2.0 calls versus 1.0). The second call is the
-  citation-drift retry, and the writer's tokens rose from 3.8k to 9.0k. Reader tokens rose by about 20%: the
+  citation-drift retry, and the writer's tokens rose from 3.8k to 9.0k. The ablation confirms it: without the retry,
+  cost is within noise of `main`. Reader tokens rose by about 20%: the
   prompts now carry passage ids and the answers carry verbatim quotes.
 - *Completeness:* the quote-anchored Reader extracts fewer facts (19.1 versus 26.5 per report), and reports cite
   fewer sources (15 versus 18). Almost all of its quotes verify (99.6%), so the drop is not caused by facts being
   discarded. The Reader proposes fewer facts in the first place, and the writer has less evidence to cover the
   rubric points with.
-- *Citation coverage:* not diagnosed.
+- *Citation coverage:* explained by the citation-drift retry. With the retry turned off, coverage is back within
+  noise of `main` (see the drift-retry ablation below).
 
 **Limits of this measurement.**
 - *Quote-verified rate:* has no before value, because main's Reader produces no quotes.
