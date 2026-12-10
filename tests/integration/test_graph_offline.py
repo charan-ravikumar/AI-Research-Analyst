@@ -372,7 +372,8 @@ def _writer_with(marker_style):
     def writer(prompt, n):
         body = {"ascii": "[1]", "fullwidth": "【1】", "dagger": "【1†source】", "list": "[1, 1]", "none": ""}[marker_style]
         return (f"## Executive Summary\nMachine learning shortens early drug screening cycles considerably {body}.\n"
-                f"## Key Findings\n- Faster screening for many teams {body}\\n## Detailed Analysis\nMore detail follows here {body}.\n"
+                f"## Key Findings\n- Machine learning shortens drug screening for many teams {body}\\n## Detailed Analysis\n"
+                f"Early drug screening cycles are considerably shorter with machine learning {body}.\n"
                 "## Contradictions and Conflicting Evidence\nNone.\n## Knowledge Gaps and Limitations\n- limits").replace("\\n", "\n")
     return writer
 
@@ -486,3 +487,30 @@ def test_grounding_judge_reads_the_cited_passages_not_the_extracted_facts(run_gr
     evidence = judge_user.split("<evidence>")[1]
     assert "Screening trials finished two months sooner" in evidence
     assert "Machine learning shortens early drug screening cycles" not in evidence     # the Reader's paraphrase
+
+
+# ── citation drift: the Writer moves a marker onto a claim the draft never tied to that source ──
+
+_DRIFTED = ("## Executive Summary\nMachine learning shortens early drug screening cycles considerably [1].\n"
+            "## Key Findings\n- Quantum annealers will replace every classical supercomputer within a decade [1].\n"
+            "## Detailed Analysis\nEarly drug screening cycles are considerably shorter with machine learning [1].\n"
+            "## Contradictions and Conflicting Evidence\nNone.\n## Knowledge Gaps and Limitations\n- limits")
+_FIXED = _DRIFTED.replace("- Quantum annealers will replace every classical supercomputer within a decade [1].",
+                          "- Machine learning shortens drug screening for many teams [1].")
+
+
+def test_drifted_citations_trigger_one_writer_retry_with_the_problems(run_graph):
+    fake, res = _cited_graph(run_graph, lambda p, n: _DRIFTED if n == 1 else _FIXED)
+    assert fake.calls["writer"] == 2
+    retry = [p for r, p in fake.prompts if r == "writer"][1][-1]["content"]
+    assert "CITATION DRIFT" in retry and "Quantum annealers" in retry
+    stats = res["citation_stats"]
+    assert stats["drift_rate"] == 0.0 and stats["drift_flagged"] == 0 and stats["drift_checked"] == 3
+
+
+def test_drift_left_after_the_retry_is_flagged_in_citation_stats(run_graph):
+    fake, res = _cited_graph(run_graph, lambda p, n: _DRIFTED)
+    assert fake.calls["writer"] == 2                                  # one retry, then accept and flag
+    stats = res["citation_stats"]
+    assert stats["drift_flagged"] == 1 and stats["drift_rate"] == round(1 / 3, 3)
+    assert "Quantum annealers" in stats["citation_drift"][0]["sentence"] and stats["citation_drift"][0]["refs"] == [1]

@@ -13,6 +13,7 @@ from research_analyst.grounding.citations import (
     analyze, cited_numbers, normalize_citation_brackets, number_citations, render_references, report_citation_stats,
     verify_numbered,
 )
+from research_analyst.grounding.drift import check_drift, drift_problems, sentence_citations
 from research_analyst.models.citation import Citation
 from research_analyst.agents.prompts import writer as prompts
 
@@ -68,6 +69,7 @@ Reads  : state["draft"]  (List[str] — one synthesis section per sub-question),
         facts = state.get("extracted_facts", [])
         grounding = analyze(sections, facts)            # computed on [S:key]-marked text
         numbered, refs, unknown_markers = number_citations(sections, citations)
+        draft_index = sentence_citations(numbered)          # which [n] each draft sentence carries (drift check)
         draft_text = "\n\n".join(numbered)
 
         # Append forced-resolution disclosure to gaps so the report discloses it.
@@ -128,6 +130,8 @@ Reads  : state["draft"]  (List[str] — one synthesis section per sub-question),
             last_report = normalize_citation_brackets(last_report, max_ref=len(refs))   # 【1】 / [1, 2] -> [1][2]
 
             last_issues = _validate_report(last_report, contradictions, gaps, expect_citations=bool(refs))
+            drift = _drift_of(last_report, refs, draft_index)
+            last_issues += drift_problems(drift)
             if not last_issues:
                 break
 
@@ -156,6 +160,13 @@ Reads  : state["draft"]  (List[str] — one synthesis section per sub-question),
         progress.advance(session_id, "writing", 1, "Checking citations…")
         # ── deterministic citation verification + references (code, not LLM) ──────
         report, body, removed, cited = finalize_report(last_report, refs)
+        drift = check_drift(body, draft_index)
+        if drift.drifted:
+            self.log.warning(
+                f"citation drift left after the retry: {len(drift.drifted)}/{drift.checked} cited sentence(s)",
+                step="citation_drift", session_id=session_id, iteration=iteration,
+                drifted=[d["sentence"][:120] for d in drift.drifted[:8]],
+            )
         stats = {
             **{k: v for k, v in grounding.items() if k != "problems"},
             **report_citation_stats(body),                      # coverage of the FINAL text (the line above is the draft)
@@ -164,6 +175,10 @@ Reads  : state["draft"]  (List[str] — one synthesis section per sub-question),
             "sources_cited": len(cited),
             "sources_consulted": len({c.url for c in citations}),
             **quote_verification(state.get("quote_stats", [])),
+            "drift_checked": drift.checked,
+            "drift_flagged": len(drift.drifted),
+            "drift_rate": drift.rate,
+            "citation_drift": drift.drifted[:20],
         }
         self.log.info(
             f"quote_verified_rate: {stats['quote_verified_rate']} "
@@ -277,6 +292,12 @@ def _validate_report(
             )
 
     return issues
+
+
+def _drift_of(report: str, refs: list[dict], draft_index: list) -> Any:
+    """Drift of one Writer attempt, on the body the reader would see (LLM References dropped, invalid [n] removed)."""
+    body, _ = verify_numbered(_strip_llm_references(report.strip()), {r["n"] for r in refs})
+    return check_drift(body, draft_index)
 
 
 def quote_verification(quote_stats: list[dict]) -> dict[str, Any]:
