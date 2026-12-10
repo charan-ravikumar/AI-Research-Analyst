@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1622292/full",
+  "title": "Survey and analysis of hallucinations in large language ...",
+  "snippet": "Sep 30, 2025 \u00b7 Our attribution framework defines metrics for Prompt Sensitivity (PS) and Model Variability (MV), which together quantify the contribution of prompts vs. model-internal factors to hallucinations. Through extensive experiments and comparative analyses, we identify distinct patterns in hallucination occurrence, severity, and mitigation across models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://arxiv.org/html/2601.09929v1",
+  "title": "Hallucination Detection and Mitigation in Large Language Models",
+  "snippet": "Jan 14, 2026 \u00b7 Abstract Large Language Models (LLMs) and Large Reasoning Models (LRMs) offer transformative potential for high-stakes domains like finance and law, but their tendency to hallucinate, generating factually incorrect or unsupported content, poses a critical reliability risk. This paper introduces a comprehensive operational framework for hallucination management, built on a continuous ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://link.springer.com/article/10.1007/s10586-025-05891-z",
+  "title": "The rise of hallucination in large language models ... - Springer",
+  "snippet": "Feb 2, 2026 \u00b7 It stands out by comprehensively analysing techniques, datasets, and evaluation metrics used in experimenting with hallucinations. The findings of this SLR provide a roadmap for researchers and practitioners to enhance the reliability of LLMs and guide the development of robust, context-sensitive hallucination solutions.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2949719126000361",
+  "title": "Hallucination detection, verification, and correction in ...",
+  "snippet": "Sep 1, 2026 \u00b7 In addition, enabling technologies such as transformer-based language models, dense retrieval systems, knowledge graphs, credibility assessment mechanisms, and truth-scoring frameworks are analyzed from the perspective of reliable content verification.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://ieeexplore.ieee.org/document/11252341",
+  "title": "Evaluating Hallucinations in Large Language Models (LLM ...",
+  "snippet": "Large Language Models\u2019 (LLMs\u2019) quick development has transformed natural language processing and made it possible to produce content that appears human in a variety of applications. One major issue that still exists, though, is the problem of hallucinations, in which LLMs generate information that is not supported by the incoming data or empirical knowledge. These hallucinations pose ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://link.springer.com/article/10.1007/s10579-026-09938-4",
+  "title": "Hallucinations in generative artificial intelligence and ...",
+  "snippet": "Aug 7, 2026 \u00b7 Generative Artificial Intelligence (GAI) and Large Language Models (LLMs) have demonstrated significant capabilities in generating human-like content; however, they exhibit a propensity to fabricate spurious information, a phenomenon often termed hallucination. This review paper provides a comprehensive overview of hallucinations in GAI and LLMs. More specifically, this review encompasses ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://aclanthology.org/2025.findings-emnlp.1035.pdf",
+  "title": "Evaluating Evaluation Metrics TheMirageof Hallucination ...",
+  "snippet": "Abstract Hallucinations pose a significant obstacle to the reliability and widespread adoption of language models, yet their accurate measurement remains a persistent challenge. While many task- and domain-specific metrics have been proposed to assess faithfulness and factuality concerns, the robustness and generalization of these metrics are still untested. In this paper, we conduct a large ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://arxiv.org/html/2510.06265",
+  "title": "Large Language Models Hallucination: A Comprehensive Survey",
+  "snippet": "\u2022 Hallucination mitigation discussion: The hallucination mitigation methods is classified in this survey into four main categories: prompt, retrieval, reasoning, and model-centric training and adaptation-based techniques.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://www.researchgate.net/publication/384085259_THaMES_An_End-to-End_Tool_for_Hallucination_Mitigation_and_Evaluation_in_Large_Language_Models",
+  "title": "(PDF) THaMES: An End-to-End Tool for Hallucination Mitigation and...",
+  "snippet": "Mitigation and Evaluation in Large Language Models. Mengfei Liang2\u2217.rising issue in the realm of Large Language Models (LLMs). While hallucination. detection and mitigation methods exist, they are largely isolated and often inade-. quate for domain-speci\ufb01c use cases.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://amatria.in/blog/images/Mitigating_Hallucinations.pdf",
+  "title": "M Easuring and M itigating h allucinations in L arge",
+  "snippet": "Model Selection and Configuration for Hallucination Mitigation. Mitigating Hallucination Through Alignment Techniques. Conclusions. Measuring and mitigating hallucinations in large language models: a multifaceted approach.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

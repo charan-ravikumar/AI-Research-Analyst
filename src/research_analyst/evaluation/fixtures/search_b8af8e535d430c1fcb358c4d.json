@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do algorithmic biases in large language models impact health equity and diagnostic accuracy?",
+  "url": "https://www.alphaxiv.org/overview/2401.13867",
+  "title": "Unmasking and Quantifying Racial Bias of Large Language Models...",
+  "snippet": "Large language models like GPT-3.5-turbo and GPT-4 hold promise for healthcare professionals, but they may inadvertently inherit biases during their training, potentially affecting their utility in medical applications.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic biases in large language models impact health equity and diagnostic accuracy?",
+  "url": "https://www.rhsmith.umd.edu/research/research-smith-looks-progress-and-prospects-large-language-models-and-synthetic-health-data",
+  "title": "Research from Smith Looks at Progress and Prospects with Large...",
+  "snippet": "In a JAMIA Open study, the Smith School\u2019s Margr\u00e9t Bjarnad\u00f3ttir explores how large language models can generate synthetic health data to improve predictive models while addressing algorithmic bias and advancing health equity.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic biases in large language models impact health equity and diagnostic accuracy?",
+  "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1643180/full",
+  "title": "Frontiers | Algorithmic bias in public health AI: a silent threat to...",
+  "snippet": "The impact of bias on drift detection in AI health software. In:JuarezJMMarcosMStiglicGTuckerA, editors.algorithmic bias, artificial intelligence in public health, health equity, low-resource settings, digital health disparities, inclusive AI.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic biases in large language models impact health equity and diagnostic accuracy?",
+  "url": "https://www.techtarget.com/healthtechanalytics/news/366590097/Framework-to-Address-Algorithmic-Bias-in-Healthcare-AI-Models?trk=article-ssr-frontend-pulse_little-text-block",
+  "title": "Framework to Address Algorithmic Bias in Healthcare AI Models",
+  "snippet": "An expert panel recently determined that mitigating algorithmic bias requires healthcare stakeholders to promote health equity, transparency, and accountability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic biases in large language models impact health equity and diagnostic accuracy?",
+  "url": "https://www.iheart.com/podcast/1323-medical-attention-198092657/",
+  "title": "Medical Attention | iHeart",
+  "snippet": "Medical attention is a podcast about artificial intelligence (AI) in medicine for busy people working in health.Difficulties of model evaluation. Concerns regarding bias and equity. Governance and monitoring of LLMs in a healthcare settings.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic biases in large language models impact health equity and diagnostic accuracy?",
+  "url": "https://www.bdo.com/getattachment/5aba7c99-40df-491c-81e4-60bc94050801/Addressing-AI-Bias-in-Healthcare-Final.pdf?lang=en-US",
+  "title": "Addressing AI Bias",
+  "snippet": "Demographic Bias in Medical Language Models Behavioral Science and Human Factors in Health AI Product Development Healthcare Regulatory Update.9 addressing ai bias in healthcare. Large Language Models Are Visibly Biased.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic biases in large language models impact health equity and diagnostic accuracy?",
+  "url": "https://medium.com/@agroplaza/addressing-algorithmic-bias-in-medical-ai-ensuring-equitable-healthcare-across-populations-960f452c4b43",
+  "title": "Addressing Algorithmic Bias in Medical AI: Ensuring... | Medium",
+  "snippet": "When Algorithms Decide: Life-Altering Impacts. When bias infiltrates healthcare algorithms, the consequences can be devastating. Consider the algorithm used by UnitedHealth to identify high-risk patients needing additional care.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic biases in large language models impact health equity and diagnostic accuracy?",
+  "url": "https://bmjdigitalhealth.bmj.com/content/2/1/e000113",
+  "title": "State of clinical AI in 2026 | BMJ Digital Health & AI",
+  "snippet": "Clinical artificial intelligence (AI) has advanced rapidly, with frontier large language models now matching or exceeding physician performance on simulated diagnostic reasoning and clinical decision-support tasks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic biases in large language models impact health equity and diagnostic accuracy?",
+  "url": "https://getcoai.com/news/algorithmic-bias-and-the-impact-of-ai-on-healthcare-across-demographics/",
+  "title": "Algorithmic bias and the impact of AI on healthcare across...",
+  "snippet": "Technical solutions and implementation: Ghassemi\u2019s research has identified potential approaches to address algorithmic bias in healthcare applications. Models can be specifically trained to account for demographic differences in their analysis.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic biases in large language models impact health equity and diagnostic accuracy?",
+  "url": "https://link.springer.com/article/10.1007/s11604-026-02021-6",
+  "title": "Assessing and mitigating demographic bias in large language models...",
+  "snippet": "Large language models (LLMs) are increasingly integrated into radiology workflows, but their demographic biases have not been evaluated in diagnostic radio.A toolbox for surfacing health equity harms and biases in large language models. Nat Med.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://ai-search.io/papers/a-survey-on-large-language-model-benchmarks",
+  "title": "A Survey on Large Language Model Benchmarks - AI for Dummies...",
+  "snippet": "Currently, the tests used to evaluate large language models aren't perfect.By categorizing these tests, they highlight the strengths and weaknesses of current evaluation methods and suggest a better way to design new, more reliable benchmarks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://pub.towardsai.net/large-language-model-evaluation-metrics-fcf7ff666765",
+  "title": "Large Language Model Evaluation Metrics | by Derrick... | Towards AI",
+  "snippet": "Human Evaluation. Evaluating large language models(LLMs) is extremely difficult due to the fact that they can perform a myriad of tasks. Perplexity.The method works by using a language model to evaluate a given sentence based on a certain evaluation protocol.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://arxiv.org/pdf/2411.16594",
+  "title": "From Generation to Judgment: Opportunities and Challenges of...",
+  "snippet": "Prompting Methods Categories. Application with More Details. Evaluation.2024. Are large language model-based evaluators the solution to scaling up multilingual evaluation? In Findings of the Association for Computational Linguistics: EACL 2024, pages 1051\u20131070.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://surgehq.ai/blog/how-good-is-hugging-faces-bloom-a-real-world-human-evaluation-of-language-models",
+  "title": "Human Evaluation of Large Language Models: How Good is Hugging...",
+  "snippet": "Hugging Face's BLOOM is a new 176B parameter multilingual large language model. How does it compare to other state-of-the-art LLMs? We ran a human evaluation across 7 real-world categories to evaluate its performance.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://www.jmir.org/2024/1/e52597/",
+  "title": "Journal of Medical Internet Research - Large Language Models and...",
+  "snippet": "Large Language Models and Empathy: Systematic Review. Authors of this articleHowever, the lack of standardized methods for assessing empathy in LLMs, as also seen in this review, challenges the ability to compare their empathetic capacities across different models and tasks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://research.mental-momentum.ai/r/benchmark-contamination-large-language-ureujs",
+  "title": "Benchmark contamination in large language models",
+  "snippet": "LiveBench assesses language models across multiple cognitive categories - including mathematical reasoning, algorithmic coding, data analysis, and complex instruction following - using a strictly contamination-resistant methodology 3428.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.481",
+  "title": "The RISE Humanities Data Benchmark: A Framework for Evaluating...",
+  "snippet": "Accordingly, the benchmark evaluates both vision-language models (here understood as large language models augmented with visual input capabilities and often referred to as multimodal LLMs) and text-based LLMs, depending on the modality required by the task. Repository Location.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://frontierwisdom.com/llm-social-media-analytics-evaluation-study/",
+  "title": "LLM Social Media Analytics Study Evaluates GPT-4, Gemini",
+  "snippet": "Which large language models were evaluated in the social media analytics study?Large Language Model (LLM). Deep learning models trained on vast amounts of text data to understand and generate human-like language across various tasks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://cvpr.thecvf.com/virtual/2025/tutorial/35907",
+  "title": "CVPR Tutorial Evaluating Large Multi-modal Models: Challenges and...",
+  "snippet": "The proliferation of large multi-modal models (LMMs) has raised increasing concerns about their security and risks, which are mainly due to a lack of understanding of their capabilities and limitations. In this tutorial, our aim is to fill this gap by presenting a holistic overview of LMM...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://liner.com/review/attention-heads-large-language-models-survey",
+  "title": "Attention Heads of Large Language Models: A Survey [Quick Review]",
+  "snippet": "Furthermore, we summarize the experimental methodologies used to discover these special heads, dividing them into two categories: Modeling-Free methods and Modeling-Required methods. Also, we outline relevant evaluation methods and benchmarks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

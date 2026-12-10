@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://www.scienceandexploration.com/earth-environment/three-ways-ai-is-rewiring-climate-prediction-downscaling-hybrids-and-emulators",
+  "title": "Three Ways AI Is Rewiring Climate Prediction: Downscaling, Hybrids...",
+  "snippet": "Artificial intelligence is transforming climate prediction through three key methods: downscaling coarse global model outputs to local detail, integrating AI into physics-based hybrid models, and using AI as fast emulators for complex simulations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://aqunia.com/post-1/",
+  "title": "The Evolution of Weather Prediction: How Physical Simulation...",
+  "snippet": "Weather prediction has long been dominated by physical simulation models that solve complex atmospheric equations on supercomputers.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2023/rise-machine-learning-weather-forecasting",
+  "title": "The rise of machine learning in weather forecasting | ECMWF",
+  "snippet": "ML-based weather prediction models have developed rapidly over the last year with exciting results. A group of our scientists discuss developments and their potential implications for the future.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://dhaka.ai/ai-and-the-new-era-of-weather-prediction/",
+  "title": "AI and the New Era of Weather Prediction | Dhaka AI",
+  "snippet": "This hybrid model effectively combines the strengths of both paradigms, leveraging the physical consistency and interpretability of NWP while harnessing the pattern-recognition prowess of AI to enhance forecast accuracy and computational efficiency. Challenges and Considerations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://scienceinsights.org/how-weather-computer-models-predict-the-atmosphere/",
+  "title": "How Weather Computer Models Predict the... - ScienceInsights",
+  "snippet": "Breaks down how weather models work, covering atmospheric grids, ensemble forecasting, supercomputing demands, and emerging machine-learning approaches.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://www.gewex.org/gewex-content/uploads/2025/01/2025_ML4LMJanuary.pdf",
+  "title": "How do we build weather and climate models that are based on...",
+  "snippet": "In 2022 machine learned forecast models from Google, NVIDIA and Huawei are beating conventional weather forecast models in deterministic scores and are orders of magnitudes faster during inference. But how do these models actually work?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://www.remio.ai/post/mits-learning-models-extreme-weather-beyond-historical-records",
+  "title": "MIT\u2019s \u03b7-Learning Models Extreme Weather Beyond Historical Records",
+  "snippet": "The method, called Extreme Event Aware learning, or \u03b7-learning, generates spatial scenarios for rare events with specified statistical frequencies.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://theconversation.com/ai-and-machine-learning-are-improving-weather-forecasts-but-they-wont-replace-human-experts-182498",
+  "title": "AI and machine learning are improving weather forecasts, but they...",
+  "snippet": "These models are outstanding at predicting most weather systems, but the smaller a weather event is, the more difficult it is to predict.It\u2019s possible that machine learning models could eventually replace traditional numerical weather prediction models altogether.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://anthonywest.co.uk/research/ai-weather-climate-prediction",
+  "title": "AI in Weather and Climate Prediction | Anthony West",
+  "snippet": "Machine learning for numerical weather prediction.Demonstrates a new application of AI weather models for near-real-time attribution of heatwaves to anthropogenic climate change, showing NeuralGCM's hybrid physics advantage for SST-dependent events.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://arxiv.org/pdf/2406.10108",
+  "title": "Precipitation Nowcasting Using Physics Informed",
+  "snippet": "Physics-informed machine learning (PIML) [12] has emerged as a promising solution, enhancing weather and climate forecasting by improving physical consistency [13]. In this paper, we propose a novel PIML model that integrates deep generative models with physical priors of...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

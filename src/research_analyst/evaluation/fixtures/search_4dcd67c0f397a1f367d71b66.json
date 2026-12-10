@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://arxiv.org/pdf/2306.05685",
+  "title": "Judging LLM-as-a-Judge",
+  "snippet": "In this paper, we study the LLM-as-a-judge approach by comparing it to the gold standard of human evaluation. We examine several potential limitations of the LLM-as-a-judge approach including position bias, verbosity bias, self-enhancement bias, and limited reasoning ability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://app.cochat.ai/papers/10.48550/arxiv.2408.09235",
+  "title": "Reference-Guided Verdict: LLMs-as-Judges in Automatic Evaluation...",
+  "snippet": "Conventional metrics such as EM and F1, while useful, are inadequate for capturing the full semantics and contextual depth of such generative outputs. We propose a reference-guided verdict method that automates the evaluation process by leveraging multiple LLMs as judges.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://www.emergentmind.com/topics/gpt-judge",
+  "title": "GPT-Judge: Automated LLM Evaluations",
+  "snippet": "GPT-Judge: Automated LLM Evaluations. Updated 21 October 2025. GPT-Judge is a framework utilizing large language models to autonomously evaluate outputs through pairwise comparison, pointwise scoring, and open-ended explanations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://galileo.ai/blog/llm-as-a-judge-guide-evaluation",
+  "title": "Comprehensive Guide to LLM-as-a-Judge Evaluation | Galileo",
+  "snippet": "Discover how LLM-as-a-Judge evaluation techniques are reshaping AI assessment with scalable, consistent methods that improve performance metrics.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://www.alphaxiv.org/abs/2410.02736",
+  "title": "Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge | alphaXiv",
+  "snippet": "Methodological Biases: Chain-of-Thought (CoT) Bias: Judgment variations with explicit reasoning steps. Self-Enhancement Bias: Favoring self-generated responses. Refinement-Aware Bias: Different evaluations for refined answers. Automated Perturbation Mechanism.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://www.genspark.ai/spark/understanding-the-correlation-between-mt-bench-scores-and-chatbot-arena/2d2d67ac-83ae-489d-8f65-5121e5ce1537",
+  "title": "Understanding the Correlation Between MT-Bench Scores... - Genspark",
+  "snippet": "bias mitigation: Addresses potential biases such as position and verbosity bias in LLM evaluations. Scalability: LLM-as-a-judge provides a scalable and explainable method for approximating human preferences.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://www.geeksforgeeks.org/artificial-intelligence/llm-as-a-judge/",
+  "title": "LLM as a judge - GeeksforGeeks",
+  "snippet": "LLMs (Large Language models) as a judge is an evaluation method that is used to judge the outputs of other models based on predefined criteria or metrics specific to the task. For example, if we ask a model to summarize a piece of text, another LLM can be used to judge that summary.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://www.researchgate.net/publication/384209612_Benchmarking_Cognitive_Biases_in_Large_Language_Models_as_Evaluators",
+  "title": "Benchmarking Cognitive Biases in Large Language Models as...",
+  "snippet": "Unlike existing LLM-as-Judge methods, which often struggle with generalization across risk taxonomies and only provide textual outputs, JurEE offers probabilistic risk estimates across a wide range of prevalent risks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://huggingface.co/papers?q=LLM-as-a-judge+bias",
+  "title": "Daily Papers - Hugging Face",
+  "snippet": "Existing LLM-as-a-Judge systems suffer from three fundamental limitations: limited adaptivity to task- and domain-specific evaluation criteria, systematic biases driven by non-semantic cues such as position, length, format, and model provenance...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://chvkrsubhash.medium.com/evaluating-large-language-models-measuring-performance-beyond-accuracy-708ccce4f395",
+  "title": "Evaluating Large Language Models: Measuring Performance... | Medium",
+  "snippet": "Automated methods, including LLM-as-a-judge, are proxies, not replacements, for human judgment on subjective or high-stakes qualities. Ignoring safety evaluation until late.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

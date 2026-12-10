@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://juyq.com/2026/11/05/oak-ridge-ibm-amd-quantum-error-correction-co-design-platform/",
+  "title": "Oak Ridge, IBM and AMD Bet on Co-Design to Tame Quantum Errors",
+  "snippet": "Error correction schemes spread a single logical qubit across many physical ones, then use classical hardware to detect and fix mistakes in real time.The timing is not accidental. Quantum error correction has moved from a theoretical curiosity to an engineering bottleneck.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://quantumcomputingreport.com/university-of-sydney-and-ibm-quantify-mid-circuit-measurement-bottlenecks-to-advance-fault-tolerant-logic/",
+  "title": "University of Sydney and IBM Quantify... - Quantum Computing Report",
+  "snippet": "IBM Quantum System Two in Poughkeepsie, New York. The machine was used in the experiments conducted by University of Sydney quantum physicists. Photo: IBM A joint research collaboration between the University of Sydney Nano Institute and.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://funigy.com/general/brian-gaucher-erva-why-engineering-not-physics-now-limits-quantum-progress/",
+  "title": "Brian Gaucher (ERVA): Why Engineering, Not Physics, Now Limits...",
+  "snippet": "Unconfirmed Aspects of Engineering Bottlenecks. While Gaucher emphasizes engineering as the primary limit, it remains unclear whether recent physics breakthroughs could still shift the bottleneck back to fundamental science.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://ctoexecutiveinsights.com/blog/senior-engineer-bottlenecks-at-scale",
+  "title": "Senior Engineer Bottlenecks at Scale: Breaking CTO Role Constraints",
+  "snippet": "Senior engineer bottlenecks show up when experienced technical staff become single points of failure in key workflows. That means delays in code reviews, architecture decisions, and knowledge transfer - direct hits to team speed and output.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://www.linkedin.com/pulse/most-dangerous-bottleneck-engineering-isnt-technical-melizza-de-leon-duqxc",
+  "title": "The Most Dangerous Bottleneck in Engineering Isn't Technical",
+  "snippet": "The bottlenecks engineering teams experience are often reflections of bottlenecks happening elsewhere in the organization. Unclear priorities usually start at the leadership level. Conflicting objectives usually originate from misalignment.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://www.nevaeh.co.za/articles/how-to-identify-bottlenecks-in-your-business-operations",
+  "title": "How to Identify Bottlenecks in Your Business... | Nevaeh Solutions",
+  "snippet": "What a Bottleneck Actually Is. ASQ defines a constraint as anything that limits a system from achieving higher performance or throughput, including the bottleneck that most severely limits performance relative to its goal.1.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://mortalapps.com/quantum-computing/frontier-and-future/open-research-problems/",
+  "title": "Open Research Problems | Frontier & Future | Quantum... | MortalApps",
+  "snippet": "Proving a practical 'NISQ Advantage' without error correction remains a major open goal for near-term systems. Error mitigation is a temporary bridge to fault tolerance, but it scales exponentially in classical post-processing cost.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://digitaleventhorizon.com/articles/Breaking-Ground-in-Quantum-Computing-NVIDIAs-Role-in-Paving-the-Way-for-Error-Corrected-Systems-deh.shtml",
+  "title": "Digital Event Horizon",
+  "snippet": "This breakthrough paves the way for large-scale, error-corrected systems and brings the industry closer to realizing the full potential of quantum computing. NVIDIA Corporation has made significant strides in advancing the field of quantum computing.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://www.nvidia.com/en-eu/solutions/quantum-computing/",
+  "title": "Accelerated Quantum Computing Solutions | NVIDIA",
+  "snippet": "Quantum error correction (QEC) is the set of techniques used to protect quantum information against this noise.Error-correcting codes monitor qubits repeatedly to detect where errors have occurred, enabling a classical computer to decode and correct them in real time.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://www.quora.com/What-are-the-engineering-bottlenecks-with-achieving-nuclear-fusion",
+  "title": "Link to quora.com",
+  "snippet": "The site owner hides the web page description.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

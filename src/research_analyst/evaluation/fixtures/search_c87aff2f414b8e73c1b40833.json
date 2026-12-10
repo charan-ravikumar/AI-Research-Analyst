@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What is the fundamental biological mechanism by which mRNA vaccines instruct cells to produce viral proteins?",
+  "url": "https://en.wikipedia.org/wiki/MRNA_vaccine",
+  "title": "mRNA vaccine - Wikipedia",
+  "snippet": "mRNA in vitro transcription, innate and adaptive immunity activation An mRNA vaccine is a type of vaccine that uses a copy of a molecule called messenger RNA (mRNA) to produce an immune response. [1] The vaccine delivers molecules of antigen -encoding mRNA into cells, which use the designed mRNA as a blueprint to build foreign protein that would normally be produced by a pathogen (such as a ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the fundamental biological mechanism by which mRNA vaccines instruct cells to produce viral proteins?",
+  "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1821852/full",
+  "title": "mRNA vaccines against viral pathogens: molecular design ...",
+  "snippet": "Jun 11, 2026 \u00b7 The core mechanism underlying mRNA vaccines involves the delivery of mRNA molecules that encode target antigens into the cells of the host. These cells then utilize their own translational machinery to synthesize the antigenic proteins.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the fundamental biological mechanism by which mRNA vaccines instruct cells to produce viral proteins?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8071766/",
+  "title": "mRNA vaccines for COVID-19: what, why and how - PMC",
+  "snippet": "In this review, we discuss the general principles of mRNA vaccine design and working mechanisms of the vaccines, and provide an up-to-date summary of pre-clinical and clinical trials on seven anti-COVID-19 mRNA candidate vaccines, with the focus on the two mRNA vaccines already licensed for vaccination.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the fundamental biological mechanism by which mRNA vaccines instruct cells to produce viral proteins?",
+  "url": "https://www.genome.gov/about-genomics/fact-sheets/Understanding-COVID-19-mRNA-Vaccines",
+  "title": "Understanding COVID-19 mRNA Vaccines - National Human Genome ...",
+  "snippet": "Aug 30, 2021 \u00b7 How are mRNA vaccines different from traditional vaccines? Traditional vaccines work by giving a person either viral proteins or an inactivated or weakened version of a virus that triggers an immune response. mRNA vaccines do not contain viral material. Instead, these vaccines contain lipid or fat bubbles that surround a segment of mRNA, which provide cells with the instructions to make a ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the fundamental biological mechanism by which mRNA vaccines instruct cells to produce viral proteins?",
+  "url": "https://www.researchgate.net/figure/Mechanism-of-action-of-mRNA-vaccines-1-The-mRNA-is-in-vitro-transcribed-IVT-from-a_fig1_338905163",
+  "title": "Mechanism of action of mRNA vaccines. 1. The mRNA is in vitro...",
+  "snippet": "Mechanism of action of mRNA vaccines. 1. The mRNA is in vitro transcribed (IVT) from a DNA template in a cell-free system. 2. IVT mRNA is subsequently transfected into dendritic cells (DCs) via (3 ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the fundamental biological mechanism by which mRNA vaccines instruct cells to produce viral proteins?",
+  "url": "https://www.youtube.com/watch?v=4U1TZ4gZgAk",
+  "title": "How mRNA Vaccines Work The Molecule That Can't Survive AlonemRNA Vaccines: Design Principles, Mechanisms, and ...",
+  "snippet": "Sep 9, 2026 \u00b7 This video explains the molecular mechanism behind mRNA vaccines, step by step \u2014 from lipid nanoparticle delivery and cellular uptake to mRNA translation, protein production, and the immune ... Feb 24, 2025 \u00b7 Mechanisms of immune activation by mRNA vaccines. mRNA delivered via lipid nanoparticles enters cells through endocytosis, followed by endosomal escape and subsequent translation into proteins. The r... What is messenger RNA (mRNA)? Messenger RNA (mRNA) is a molecule that encodes a sequence that can be made into a protein. Scientists first learned about mRNA nearly 60 years ago, and researchers have been studying vaccines using mRNA for decades. The earliest COVID-19 vaccines authorized for use in the United States by the Food and Drug Administration (FDA) are mRNA vaccines. What are RNA molecules used for? RNA molecules have been utilized as therapeutic and research tools for more than two decades, with the usage ranging from in vitro transcribed (IVT) mRNA, small interference RNA (siRNA), RNA aptamers, riboswitches, antisense RNA to the recent developed mRNA vaccines 23-26. Why do mRNA molecules need special strategies? However, some intrinsic features of mRNA molecules demand special strategies to guarantee the stability, efficacy and safety of mRNA vaccines. First, mRNA are intrinsically unstable and prone to degradation due to the omnipresence of RNases in the serum and plasma 42. How mRNA is released into the cytosol? Once internalised into host cells, the endosome-entrapped mRNA is released into the cytosol, where it is translated by ribosomes into spike protein [121, 122]. This newly formed antigenic protein is degraded by proteasomes into peptide epitopes, which are transferred into the endoplasmic reticulum (ER) to be incorporated into MHC class I . ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the fundamental biological mechanism by which mRNA vaccines instruct cells to produce viral proteins?",
+  "url": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/full/10.1002/biot.202400596",
+  "title": "mRNA Vaccines: Design Principles, Mechanisms, and ...",
+  "snippet": "Feb 24, 2025 \u00b7 Mechanisms of immune activation by mRNA vaccines. mRNA delivered via lipid nanoparticles enters cells through endocytosis, followed by endosomal escape and subsequent translation into proteins. The r...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the fundamental biological mechanism by which mRNA vaccines instruct cells to produce viral proteins?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12572956/",
+  "title": "mRNA Vaccines: Current Applications and Future Directions - PMC",
+  "snippet": "Messenger RNA (mRNA) vaccines, as a novel class of biotherapeutics, leverage mRNA technology to instruct cells to produce specific antigens, thereby inducing an immune response.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the fundamental biological mechanism by which mRNA vaccines instruct cells to produce viral proteins?",
+  "url": "https://en.sorumatik.co/t/biology-mrna-vaccines-mechanism-explained/320107/3",
+  "title": "Biology: mRNA Vaccines Mechanism Explained - #3 by... - Sorumatik",
+  "snippet": "mRNA vaccines use messenger RNA (mRNA) to instruct cells to produce a viral protein, triggering an immune response without using live viruses. They were rapidly developed for COVID-19, with examples like Pfizer-BioNTech and Moderna vaccines...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the fundamental biological mechanism by which mRNA vaccines instruct cells to produce viral proteins?",
+  "url": "https://blog.fdik.org/2025-08/EmanPublisher_12_6039bioscienc.pdf",
+  "title": "Unintended Genetic Consequences of mRNA",
+  "snippet": "response, mRNA vaccines function by instructing human cells to produce specific viral proteins.The fundamental concern with mRNA technology is its mechanism of action delivering genetic instructions to cells, prompting them to produce viral proteins internally.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

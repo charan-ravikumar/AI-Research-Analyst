@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the most commonly used academic benchmarks for assessing LLM performance?",
+  "url": "https://arxiv.org/pdf/2508.15361",
+  "title": "A Survey on Large Language Model Benchmarks - arXiv.org",
+  "snippet": "Abstract In recent years, with the rapid development of the depth and breadth of large language models\u2019 capabilities, various corresponding evaluation benchmarks have been emerging in increasing numbers. As a quantitative assessment tool for model performance, benchmarks are not only a core means to measure model capabilities but also a key element in guiding the direction of model ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most commonly used academic benchmarks for assessing LLM performance?",
+  "url": "https://www.evidentlyai.com/llm-guide/llm-benchmarks",
+  "title": "30 LLM evaluation benchmarks and how they work",
+  "snippet": "May 19, 2026 \u00b7 LLM benchmarks are standardized tests for LLM evaluations. This guide covers 30 benchmarks from MMLU to Chatbot Arena, with links to datasets and leaderboards.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most commonly used academic benchmarks for assessing LLM performance?",
+  "url": "https://www.geeksforgeeks.org/artificial-intelligence/what-are-llm-benchmarks/",
+  "title": "What are LLM benchmarks? - GeeksforGeeks",
+  "snippet": "Sep 24, 2026 \u00b7 LLM benchmarks are standardized datasets, tasks and evaluation methods used to measure the capabilities and limitations of Large Language Models (LLMs). They evaluate models across areas such as knowledge, reasoning, mathematics, coding, multilingual understanding and agentic tasks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most commonly used academic benchmarks for assessing LLM performance?",
+  "url": "https://www.researchgate.net/publication/390272225_Performance_Evaluation_of_Large_Language_Models_A_Comprehensive_Review",
+  "title": "Performance Evaluation of Large Language Models: A ...",
+  "snippet": "Mar 28, 2025 \u00b7 Additionally, we examine the multi-dimensional nature of LLM evaluation, encompassing not only task performance but also safety, efficiency, fairness, and environmental impact considerations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most commonly used academic benchmarks for assessing LLM performance?",
+  "url": "https://www.langchain.com/resources/llm-evaluation-benchmarks",
+  "title": "LLM Evaluation Benchmarks: What They Measure & Miss",
+  "snippet": "Jun 14, 2026 \u00b7 Learn what LLM evaluation benchmarks measure and why real-world reliability requires application-specific evals and golden datasets.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most commonly used academic benchmarks for assessing LLM performance?",
+  "url": "https://atlan.com/know/llm-benchmarks-explained/",
+  "title": "LLM Benchmarks Explained: What the Scores Actually Mean [2026]",
+  "snippet": "Jul 27, 2026 \u00b7 See what LLM benchmarks like MMLU, HumanEval, and Chatbot Arena measure, why many are saturated or gamed, and how to read a vendor's benchmark claim.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most commonly used academic benchmarks for assessing LLM performance?",
+  "url": "https://www.riskinsight-wavestone.com/en/2024/09/which-llm-suits-you-optimizing-the-use-of-llm-benchmarks-internally/",
+  "title": "Which LLM Suits You? Optimizing the use of LLM Benchmarks...",
+  "snippet": "These tests are commonly known as \u201cBenchmarks\u201d, and different benchmarks reflect very different use cases. However, for the average user, these benchmarks alone don\u2019t mean much.Benchmarks are tools used to assess LLM performance in a specific area.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most commonly used academic benchmarks for assessing LLM performance?",
+  "url": "https://www.francescatabor.com/articles/2025/3/8/llm-bootcamp-module-12-llm-evaluation",
+  "title": "LLM Bootcamp - Module 12 - LLM Evaluation \u2014 FRANKI T",
+  "snippet": "Benchmark datasets are standard datasets used to evaluate the performance of LLMs.MMLU, HELM, and BBH are popular benchmarks for assessing LLM performance across various domains. 2.2. Evaluation Metrics.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most commonly used academic benchmarks for assessing LLM performance?",
+  "url": "https://t-redactyl.io/posts/2026-01-19-llm-benchmarks-have-issues-with-validity/",
+  "title": "What LLM benchmarks get wrong about measuring model...",
+  "snippet": "Benchmark performance chart from Anthropic\u2019s Claude 4 release showing LLM scores across reasoning, coding, and knowledge benchmarks. These numbers seem very impressive, but what do they all mean? And more importantly, do they really tell us how good an LLM really is?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most commonly used academic benchmarks for assessing LLM performance?",
+  "url": "https://arxiv.org/pdf/2505.08903",
+  "title": "Assessing and Advancing Benchmarks for Evaluating Large...",
+  "snippet": "new benchmarks to assess various LLM capabilities remains the dominant trend. The introduction of new benchmarks is crucial. On one hand, it mitigates the risk of data leakage during testing; on the other, it facilitates the evaluation of the diverse functionalities exhibited by LLMs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

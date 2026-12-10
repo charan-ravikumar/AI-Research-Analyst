@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://liner.com/review/finetuning-language-models-for-factuality",
+  "title": "Fine-tuning Language Models for Factuality [Quick Review]",
+  "snippet": "We apply Direct Preference Optimization (DPO) to efficiently fine-tune LLMs using these automatically generated factuality preference rankings. The FactTune-FS and FactTune-MC models, trained with our method, significantly reduce factual error rates on held-out topics...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://www.ionio.ai/blog/a-comprehensive-guide-to-fine-tuning-llms-using-rlhf-part-1",
+  "title": "A Comprehensive Guide to fine-tuning LLMs using RLHF (Part-1)",
+  "snippet": "Direct Preference Optimization (DPO). Regulating large unsupervised language models (LMs) is hard. This is true despite their ability to learn and reason. Traditional methods, such as RLHF, involve training a reward model, using human preference labels.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://www.lakera.ai/blog/reinforcement-learning-from-human-feedback",
+  "title": "Reinforcement Learning from Human Feedback (RLHF): Bridging AI...",
+  "snippet": "RLHF combines traditional reinforcement learning techniques with feedback derived directly from human interactions, thereby fine-tuning AI models in ways that automated processes alone cannot achieve.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://www.analyticsvidhya.com/blog/2024/05/fine-tune-llama-3-using-direct-preference-optimization/",
+  "title": "Fine-tune Llama 3 using Direct Preference Optimization",
+  "snippet": "Direct Preference Optimization is a fine-tuning technique that aims to improve on the shortcomings of PPO. DPO simplifies the RLHF by eliminating the need for reward modeling and training the model via RL-based optimization.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://searchatlas.com/blog/how-llms-are-trained/",
+  "title": "How LLMs Are Trained: Process, Stages, and What Each Phase...",
+  "snippet": "Understand how LLM training works across pre-training, fine-tuning, RLHF, training data, model behavior, citations, and AI visibility.What role does the reward model play in RLHF? The reward model predicts which responses humans prefer.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://datasciencedojo.com/blog/rlhf-and-dpo-for-finetuning-llms/",
+  "title": "Master finetuning LLMs: Boost AI precision & human alignment",
+  "snippet": "Direct Preference Optimization (DPO) represents a streamlined method for fine-tuning large language models (LLMs) by directly incorporating human preferences into the training process. This technique simplifies the adaptation of AI systems to better meet user needs...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://www.linkedin.com/pulse/why-post-training-real-control-layer-llms-jihen-balhoudi-g4zuf",
+  "title": "Why Post-Training Is the Real Control Layer of LLMs",
+  "snippet": "Instead of training on single outputs, the model is exposed to multiple candidate responses and learns human preferences between them. RLHF relies on a reward model to score outputs and optimize behavior, while DPO simplifies the process by directly learning from preference pairs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://intuitionlabs.ai/articles/reinforcement-learning-human-feedback",
+  "title": "Reinforcement Learning from Human Feedback (RLHF)... | IntuitionLabs",
+  "snippet": "RLHF and direct preference-optimization methods are widely used approaches for post-training language models, but adoption rates vary by organization and are not established by the cited source.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://link.springer.com/article/10.1007/s10676-025-09837-2",
+  "title": "Helpful, harmless, honest? Sociotechnical limits of AI alignment and...",
+  "snippet": "One such method is Direct Preferences Optimisation (DPO) (Rafailov et al., 2024), where the policy is tuned using a classification objective; high probability is assigned to positive preference examples, and low probability to negative examples.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://www.unite.ai/direct-preference-optimization-a-complete-guide/",
+  "title": "Direct Preference Optimization: A Complete Guide \u2013 Unite.AI",
+  "snippet": "Direct Preference Optimization represents a significant advancement in aligning language models with human preferences. Its simplicity, efficiency, and effectiveness make it a powerful tool for researchers and practitioners alike.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

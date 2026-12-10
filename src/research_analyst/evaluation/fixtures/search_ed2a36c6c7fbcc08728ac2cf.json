@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://medium.com/@meisshaily/stop-hallucination-errors-e2035a0f9ff6",
+  "title": "Stop Hallucination Errors | by Shailendra Kumar | Medium",
+  "snippet": "While prompt engineering alone helps, combining it with retrieval-augmented generation (RAG) takes hallucination mitigation to the next level. RAG systems connect LLMs to external databases or documents, allowing them to verify facts in real-time.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://agenticindia.in/blog/rag-based-chatbot/",
+  "title": "How Can We Fix Hallucinations in Our RAG-Based Chatbot?",
+  "snippet": "Prompt engineering remains an important part of RAG hallucination mitigation techniques, but prompts should reinforce retrieval rather than replace it. A well-designed system prompt encourages the language model to behave responsibly when information is missing.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://www.promptingguide.ai/techniques/rag",
+  "title": "Retrieval Augmented Generation (RAG) | Prompt Engineering...",
+  "snippet": "Retrieval Augmented Generation (RAG). General-purpose language models can be fine-tuned to achieve several common tasks such as sentiment analysis and named entity recognition.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://coralogix.com/ai-blog/rags-are-not-the-solution-for-ai-hallucinations/",
+  "title": "Why Using RAGs Won't Solve AI Hallucinations",
+  "snippet": "Retrieval-augmented generative models (RAGs) are crafted to elevate the accuracy of generated text by integrating external information; they do not offer an infallible solution for preventing hallucinations in large language models (LLMs).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://www.linkedin.com/pulse/reducing-hallucinations-language-models-using-ravindra-rapaka-off1f",
+  "title": "Reducing Hallucinations in Language Models Using...",
+  "snippet": "Retrieval-Augmented Generation (RAG) is a concept which complement LMs by permitting the use of external knowledge sources when generating output.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://guidekit.dev/articles/llm-hallucination-fix-rag-techniques/",
+  "title": "How to Fix LLM Hallucinations Using RAG Techniques",
+  "snippet": "Retrieval-Augmented Generation (RAG): A method that combines LLMs with an external database to retrieve relevant, current information for a query. Prompt Design: Techniques to guide LLMs toward accurate and grounded outputs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://sider.ai/blog/ai-tools/taming-ai-hallucinations-a-friendly-guide-to-getting-your-bot-to-stick-to-the-facts",
+  "title": "Taming AI Hallucinations: A Friendly Guide to Getting Your Bot to...",
+  "snippet": "Retrieval-Augmented Generation (RAG): Feed It the Facts RAG is the single most effective technique for reducing hallucinations in knowledge tasks. You store your trusted content (docs, websites, FAQs, PDFs, database snippets) in a searchable index.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://ar5iv.labs.arxiv.org/html/2401.01313",
+  "title": "[2401.01313] A Comprehensive Survey of Hallucination Mitigation...",
+  "snippet": "Meanwhile, prompt engineering can involve retrieval augmentation-based methods, feedback-based strategies, or prompt tuning. In contemporary computational linguistics, mitigating hallucination is a critical focus.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12518350/",
+  "title": "Survey and analysis of hallucinations in large language models...",
+  "snippet": "Retrieval-augmented generation (RAG): incorporating external knowledge retrieval at inference time improves grounding and reduces reliance on model memorization (Lewis et al., 2020). Open-source toolkits like Haystack and RAG pipelines in HuggingFace enable this method at no cost.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://www.researchgate.net/publication/399075968_Mitigating_Hallucinations_in_Large_Language_Models_via_Retrieval-Augmented_Generation_RAG",
+  "title": "(PDF) Mitigating Hallucinations in Large Language Models via...",
+  "snippet": "Retrieval-Augmented Generation (RAG) has become a foundational technique in natural language processing and AI systems, enabling large language models (LLMs) to dynamically condition on external knowledge during inference by retrieving relevant documents from large corpora.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

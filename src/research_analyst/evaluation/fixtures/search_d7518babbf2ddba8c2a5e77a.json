@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the current primary methods and technologies used for green hydrogen production?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0360319924025825",
+  "title": "Integration of renewable energy sources in tandem with ...",
+  "snippet": "Mar 10, 2025 \u00b7 This review conducts a comprehensive and critical analysis of the latest research findings and practical cases, offering deep insights into how to effectively integrate renewable energy sources and electrolysis technologies to facilitate the production of green hydrogen.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current primary methods and technologies used for green hydrogen production?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S1364032125008676",
+  "title": "Green hydrogen production: A review of technologies ...",
+  "snippet": "Jan 1, 2026 \u00b7 Green hydrogen produced via renewable-powered water electrolysis is a promising solution for decarbonizing energy systems. This review evaluates key production technologies, including alkaline, PEM, and solid oxide electrolysis, as well as biological methods such as fermentation and biophotolysis, highlighting trade-offs in efficiency, scalability, and sustainability. A mathematical model is ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current primary methods and technologies used for green hydrogen production?",
+  "url": "https://www.mdpi.com/1996-1944/18/21/4826",
+  "title": "A Comprehensive Review of Green Hydrogen Technology ... - MDPI",
+  "snippet": "Oct 22, 2025 \u00b7 As a pivotal clean energy carrier for achieving carbon neutrality, green hydrogen technology has attracted growing global attention. This review systematically examines four mainstream water electrolysis technologies\u2014alkaline electrolysis, proton exchange membrane electrolysis, solid oxide electrolysis, and anion exchange membrane electrolysis\u2014analyzing their fundamental principles ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current primary methods and technologies used for green hydrogen production?",
+  "url": "https://pubs.aip.org/aip/jrse/article/17/5/052704/3365578/Water-electrolysis-technologies-for-producing",
+  "title": "Water electrolysis technologies for producing hydrogen: A review",
+  "snippet": "Oct 1, 2025 \u00b7 The most effective method for creating hydrogen and oxygen without emitting any greenhouse gases is water electrolysis. Consequently, there has been growing interest in the production of green hydrogen via water electrolysis for use in large-scale renewable power plants, as well as in industrial and transport applications.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current primary methods and technologies used for green hydrogen production?",
+  "url": "https://www.researchgate.net/publication/399011256_A_Critical_Review_of_Green_Hydrogen_Production_by_Electrolysis_From_Technology_and_Modeling_to_Performance_and_Cost",
+  "title": "A Critical Review of Green Hydrogen Production by ...",
+  "snippet": "Dec 22, 2025 \u00b7 This review critically examines the key bottlenecks in green hydrogen production, focusing on water electrolysis technologies, electrocatalyst limitations, and integration with renewable energy ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current primary methods and technologies used for green hydrogen production?",
+  "url": "https://www.researchgate.net/publication/374043994_Hydrogen_production_by_water_electrolysis_technologies_A_review",
+  "title": "(PDF) Hydrogen production by water electrolysis technologies ...",
+  "snippet": "Aug 31, 2023 \u00b7 Hydrogen as an energy source has been identified as an optimal pathway for mitigating climate change by combining renewable electricity with water electrolysis systems. Proton exchange membrane ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current primary methods and technologies used for green hydrogen production?",
+  "url": "https://link.springer.com/article/10.1007/s44371-026-00572-1",
+  "title": "Progress and challenges in alkaline water electrolysis for ...",
+  "snippet": "Mar 13, 2026 \u00b7 Water electrolysis has become more well-known as a clean way to produce hydrogen, which is generally seen as a sustainable energy vector, as the use of renewable energy sources grows. Alkaline electrolysis is the most well-known and commercially feasible of the several electrolysis techniques, backed by decades of scientific advancement and consistent performance. This paper examines current ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current primary methods and technologies used for green hydrogen production?",
+  "url": "https://www.researchgate.net/publication/339504967_Alkaline_Water_Electrolysis_Powered_by_Renewable_Energy_A_Review",
+  "title": "(PDF) Alkaline Water Electrolysis Powered by Renewable Energy...",
+  "snippet": "Alkaline water electrolysis is a key technology for large-scale hydrogen production powered by renewable energy.Gahleitner, G. Hydrogen from Renewable Electricity: An International Review of Power-to-Gas Pilot Plants. for Stationary Applications. Int.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current primary methods and technologies used for green hydrogen production?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10395340/",
+  "title": "Towards renewable hydrogen-based electrolysis: Alkaline vs Proton...",
+  "snippet": "This paper focuses on the battle for a dominant design for renewable hydrogen electrolysis in which the designs, alkaline and proton exchange membrane, compete for dominance. First, a literature review is performed to determine the most relevant factors that influence technology...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current primary methods and technologies used for green hydrogen production?",
+  "url": "https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2021.580808/full",
+  "title": "Frontiers | Sustainable Ammonia Production Processes",
+  "snippet": "For sustainable ammonia production, the most widely adopted technology is water electrolysis coupled with renewable technologies such as wind and solar energy to produce the hydrogen.A Review of Hydrogen Production Technologies for Ammonia Synthesis.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7898136/",
+  "title": "Opportunities and challenges for machine learning in weather ...",
+  "snippet": "In September 2019, a workshop was held to highlight the growing area of applying machine learning techniques to improve weather and climate prediction. In this introductory piece, we outline the motivations, opportunities and challenges ahead in ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://journals.ametsoc.org/view/journals/aies/1/3/AIES-D-21-0002.1.xml",
+  "title": "Challenges and Benchmark Datasets for Machine Learning in the ...",
+  "snippet": "Jul 1, 2022 \u00b7 Abstract Benchmark datasets and benchmark problems have been a key aspect for the success of modern machine learning applications in many scientific domains. Consequently, an active discussion about benchmarks for applications of machine learning has also started in the atmospheric sciences. Such benchmarks allow for the comparison of machine learning tools and approaches in a quantitative way ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://www.researchgate.net/publication/386083845_AI_Data_Quality_and_Bias_Challenges_Implications_and_Solutions_in_Modern_Machine_Learning",
+  "title": "AI Data Quality and Bias: Challenges, Implications, and ...A survey on dataset quality in machine learning - ScienceDirectMajor Challenges Faced By Machine Learning ProfessionalsSpatiotemporal Approaches for Quality Control and Error ...The effects of data quality on machine learning performance ...",
+  "snippet": "Nov 24, 2024 \u00b7 This comprehensive review examines the intricate relationship between data quality, algorithmic bias, and AI system performance, presenting both theoretical frameworks and practical implications. Oct 1, 2023 \u00b7 Machine Learning (ML) has seen significant progress in recent years due to advances in technology and the availability of large datasets. However, the success of ML models heavily relies on the quality of the dataset used to train and evaluate the models. The importance of high-quality datasets for training and evaluating models cannot be overstated. A high-quality dataset is one that ... Nov 3, 2025 \u00b7 Machine Learning has become a key part of today\u2019s technology, helping systems make decisions, predict trends and learn from data. But for professionals working in this field, the process is far from easy. They face challenges like messy or limited data, biased models, overfitting and difficulties in explaining how models make decisions. Each of these hurdles shows how building a reliable ML ... Abstract We propose three quality control (QC) techniques using machine learning that depend on the type of input data used for training. These include QC based on time series of a single weather element, QC based on time series in conjunction with other weather elements, and QC using spatiotemporal characteristics. Jul 1, 2025 \u00b7 We explore empirically the relationship between six data quality dimensions and the performance of 19 popular machine learning algorithms covering the tasks of classification, regression, and clustering, with the goal of explaining their performance in terms of data quality.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0950584923001222",
+  "title": "A survey on dataset quality in machine learning - ScienceDirect",
+  "snippet": "Oct 1, 2023 \u00b7 Machine Learning (ML) has seen significant progress in recent years due to advances in technology and the availability of large datasets. However, the success of ML models heavily relies on the quality of the dataset used to train and evaluate the models. The importance of high-quality datasets for training and evaluating models cannot be overstated. A high-quality dataset is one that ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://www.geeksforgeeks.org/blogs/major-challenges-faced-by-machine-learning-professionals/",
+  "title": "Major Challenges Faced By Machine Learning Professionals",
+  "snippet": "Nov 3, 2025 \u00b7 Machine Learning has become a key part of today\u2019s technology, helping systems make decisions, predict trends and learn from data. But for professionals working in this field, the process is far from easy. They face challenges like messy or limited data, biased models, overfitting and difficulties in explaining how models make decisions. Each of these hurdles shows how building a reliable ML ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7086422/",
+  "title": "Spatiotemporal Approaches for Quality Control and Error ...",
+  "snippet": "Abstract We propose three quality control (QC) techniques using machine learning that depend on the type of input data used for training. These include QC based on time series of a single weather element, QC based on time series in conjunction with other weather elements, and QC using spatiotemporal characteristics.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0306437925000341",
+  "title": "The effects of data quality on machine learning performance ...",
+  "snippet": "Jul 1, 2025 \u00b7 We explore empirically the relationship between six data quality dimensions and the performance of 19 popular machine learning algorithms covering the tasks of classification, regression, and clustering, with the goal of explaining their performance in terms of data quality.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://teachablemachine.withgoogle.com/train/image",
+  "title": "Image Model - Teachable Machines",
+  "snippet": "Train a computer to recognize your own images, sounds, & poses. A fast, easy way to create machine learning models for your sites, apps, and more \u2013 no expertise or coding required.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://www.ejosdr.com/article/machine-learning-models-for-predicting-daily-temperature-extremes-18318",
+  "title": "Machine learning models for predicting daily temperature extremes...",
+  "snippet": "Developing machine learning algorithms for meteorological temperature and humidity forecasting at Terengganu state in Malaysia.Assessing the performance of a suite of machine learning models for daily river water temperature prediction.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://machinelearningforkids.co.uk/",
+  "title": "Machine Learning for Kids",
+  "snippet": "Machine learning models learn from patterns in the training data that we give them, whether or not those are patterns we'd intended to give.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://arxiv.org/html/2405.19518",
+  "title": "Prediction Beyond the Medium Range with an Atmosphere-Ocean...",
+  "snippet": "A low-resolution atmospheric general circulation model hybridized with machine learning has forecast skill beyond the medium range. The low-resolution hybrid model has prediction skill comparable to that of high-resolution, purely physics-based models for many tasks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://app.cochat.ai/papers/10.1029/2022gl102649",
+  "title": "A Hybrid Atmospheric Model Incorporating Machine Learning Can...",
+  "snippet": "A Hybrid Approach to Atmospheric Modeling That Combines Machine Learning With a Physics\u2010Based Numerical Model.Hybrid Modeling of Land-Atmosphere Fluxes: Bridging Process-Based and Machine Learning Approaches in Earth System Science.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://www.nature.com/articles/s41598-026-39579-0?error=cookies_not_supported&code=effa40b6-51ce-4b6e-8438-5bdf3cf6161f",
+  "title": "Using machine learning algorithms to study the relationship between...",
+  "snippet": "Furthermore, hybrid modeling approaches that combine physical dust emission and transport models with machine learning techniques may offer a more robust representation of PM\u2081\u2080 dynamics.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://www.researchgate.net/publication/7251782_Complex_hybrid_models_combining_deterministic_and_machine_learning_components_for_numerical_climate_modeling_and_weather_prediction",
+  "title": "Complex hybrid models combining deterministic and machine...",
+  "snippet": "Data-driven machine learning models are useful for modeling complex-typically nonlinear-structures based on empirical observations, bypassing the need to generate a physical model in cases where the physics is not well known or easily modeled.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://rainymap.com/ai-weather-forecasting-2026-noaa-aigfs/",
+  "title": "AI Weather Forecasting 2026: NOAA New AI Models Explained",
+  "snippet": "Performance: AI weather models now outperform traditional physics-based models on roughly 90% of measured metrics. Where it is headed: hybrid models that blend machine learning with physical atmospheric equations are the current research frontier.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://link.springer.com/article/10.1007/s11356-026-37789-7",
+  "title": "Advancing air pollution forecasting: a review of physical, statistical...",
+  "snippet": "How do hybrid models bridge physics with machine learning? What are the biggest barriers to forecasting in developing nations? How could edge computing enable real-time air quality alerts?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://openreview.net/forum?id=7YqV4deFAc&trk=public_post_comment-text",
+  "title": "Semiparametric Inference and Equation Discovery with... | OpenReview",
+  "snippet": "Hybrid modeling, combining machine learning with physical equations, is promising in many fields of science, in particular for climate and Earth Sciences, but faces challenges like interpretability, inconsistent extrapolation, lack of speed, and robust inference.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://zenodo.org/records/5103176",
+  "title": "A Hybrid Approach to Atmospheric Modeling that Combines...",
+  "snippet": "Data used to generate the figures in \"A Hybrid Approach to Atmospheric Modeling that Combines Machine Learning with a Physics-Based Numerical Model\" 2021.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://gmd.copernicus.org/articles/16/6433/2023/",
+  "title": "GMD - Machine learning for numerical weather and climate modelling...",
+  "snippet": "1 Introduction. Current state-of-the-art weather and climate models use numerical methods to solve equations representing the dynamics of the atmosphere and ocean on meshed grids.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://medium.com/@vikramlingam/new-model-forecasts-fusion-storms-like-chaotic-weather-e408076bc1a9",
+  "title": "New Model Forecasts Fusion Storms Like Chaotic Weather | Medium",
+  "snippet": "Core Innovation: A Hybrid Model That Sees the Storm Coming. At its heart, this new model is a hybrid beast: physics-based simulations provide the backbone, while machine learning adds the predictive edge.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

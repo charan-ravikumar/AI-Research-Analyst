@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://www.mdpi.com/2227-7390/13/5/856",
+  "title": "Hallucination Mitigation for Retrieval-Augmented Large ... - MDPI",
+  "snippet": "This review focuses on hallucination in retrieval-augmented large language models (LLMs). We first examine the causes of hallucinations from different sub-tasks in the retrieval and generation phases.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://www.nature.com/articles/s41467-026-71411-1",
+  "title": "Hyper-RAG: combating LLM hallucinations using hypergraph ...",
+  "snippet": "Apr 27, 2026 \u00b7 The authors introduce HyperRAG, a hypergraph-based retrieval method that captures higher-order relationships in domain knowledge to reduce hallucinations in large language models, improving ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://www.researchgate.net/profile/Ahmed-Ragab-Mahmoud/publication/399075968_Mitigating_Hallucinations_in_Large_Language_Models_via_Retrieval-Augmented_Generation_RAG/links/694dbf9c06a9ab54f84ace45/Mitigating-Hallucinations-in-Large-Language-Models-via-Retrieval-Augmented-Generation-RAG.pdf",
+  "title": "Mitigating Hallucinations in Large Language Models via ...",
+  "snippet": "Future research on mitigating hallucinations in large language models through Retrieval-Augmented Generation should extend beyond static architectural analysis toward adaptive and self-regulating ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://aclanthology.org/2024.naacl-industry.19/",
+  "title": "Reducing hallucination in structured outputs via Retrieval ...",
+  "snippet": "2 days ago \u00b7 A current limitation of Generative AI (GenAI) is its propensity to hallucinate. While Large Language Models (LLM) have taken the world by storm, without eliminating or at least reducing hallucination, real-world GenAI systems will likely continue to face challenges in user adoption. In the process of deploying an enterprise application that produces workflows from natural language requirements ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://arxiv.org/abs/2510.24476",
+  "title": "[2510.24476] Mitigating Hallucination in Large Language ...[2404.08189] Reducing hallucination in structured outputs via ...Taming AI Hallucinations: Innovations in Retrieval-Augmented ...",
+  "snippet": "Oct 28, 2025 \u00b7 This survey adopts a capability enhancement perspective to systematically examine hallucination mitigation approaches, focusing on Retrieval-Augmented Generation (RAG), reasoning enhancement, and their integration within agentic systems. Apr 12, 2024 \u00b7 A common and fundamental limitation of Generative AI (GenAI) is its propensity to hallucinate. While large language models (LLM) have taken the world by storm, without eliminating or at least reducing hallucinations, real-world GenAI systems may face challenges in user adoption. In the process of deploying an enterprise application that produces workflows based on natural language requirements ... Oct 1, 2025 \u00b7 Innovations such as Retrieval-Augmented Generation (RAG) systems and evaluation strategies such as the Retrieval-Augmented Generation Assessment Strategy (RAGAS) offer a promising path toward reducing hallucination risks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://arxiv.org/abs/2404.08189",
+  "title": "[2404.08189] Reducing hallucination in structured outputs via ...",
+  "snippet": "Apr 12, 2024 \u00b7 A common and fundamental limitation of Generative AI (GenAI) is its propensity to hallucinate. While large language models (LLM) have taken the world by storm, without eliminating or at least reducing hallucinations, real-world GenAI systems may face challenges in user adoption. In the process of deploying an enterprise application that produces workflows based on natural language requirements ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://link.springer.com/chapter/10.1007/978-3-031-93681-4_3",
+  "title": "Taming AI Hallucinations: Innovations in Retrieval-Augmented ...",
+  "snippet": "Oct 1, 2025 \u00b7 Innovations such as Retrieval-Augmented Generation (RAG) systems and evaluation strategies such as the Retrieval-Augmented Generation Assessment Strategy (RAGAS) offer a promising path toward reducing hallucination risks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://arxiv.org/pdf/2311.05232",
+  "title": "A Survey on Hallucination in Large Language Models: Principles...",
+  "snippet": "6 Hallucinations in Retrieval Augmented Generation.CCS Concepts: \u2022 Computing methodologies \u2192 Natural language generation; \u2022 General and reference \u2192 Surveys and overviews. Additional Key Words and Phrases: Large Language Models, Hallucination, Factuality, Faithfulness.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://www.linkedin.com/pulse/advancing-retrieval-augmented-generation-rag-future-ai-ramachandran-ffsve",
+  "title": "Advancing Retrieval-Augmented Generation (RAG): Innovations...",
+  "snippet": "Retrieval-Augmented Generation (RAG) has significantly enhanced large language models (LLMs) by integrating retrieval mechanisms that increase factual grounding, improve adaptability to domain-specific knowledge, and support multimodal AI applications.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://www.researchgate.net/publication/391534939_Leveraging_the_Domain_Adaptation_of_Retrieval_Augmented_Generation_Models_for_Question_Answering_and_for_Hallucination_Reduction",
+  "title": "(PDF) Leveraging the Domain Adaptation of Retrieval Augmented...",
+  "snippet": "Retrieval Augmented Generation (RAG) Model stands out to be highly. e\ufb00ective on downstream applications like Question Answering (QA).tioned on retrieved documents reduced hallucination signi\ufb01cantly. Despite the potentials shown by Retrieval Augmented Generation models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

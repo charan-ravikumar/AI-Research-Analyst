@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://mbrenndoerfer.com/writing/hallucination-mitigation",
+  "title": "Hallucination Mitigation: RAG, Decoding, and Training - Interactive",
+  "snippet": "Reduce LLM hallucination using retrieval augmentation, self-consistency decoding, DPO training, and calibrated uncertainty expression.The most widely deployed hallucination mitigation technique is retrieval-augmented generation, or RAG.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://coralogix.com/ai-blog/rags-are-not-the-solution-for-ai-hallucinations/",
+  "title": "Why Using RAGs Won't Solve AI Hallucinations",
+  "snippet": "Techniques like AI evaluators, fine-tuning, prompt engineering, and retrieval-augmented generation (RAG) have been proposed as potential solutions.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://agenticindia.in/blog/rag-based-chatbot/",
+  "title": "How Can We Fix Hallucinations in Our RAG-Based Chatbot?",
+  "snippet": "Hallucinations usually occur when the retrieval system provides incomplete, outdated, or irrelevant information, or when the language model generates unsupported content to fill gaps in the available context. Can Retrieval-Augmented Generation eliminate hallucinations?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://arxiv.org/html/2510.06265",
+  "title": "Large Language Models Hallucination: A Comprehensive Survey",
+  "snippet": "[8] focused on hallucination mitigation by presenting a taxonomy that categorizes mitigation techniques into prompt engineering, retrieval-augmented generation (RAG), self-refinement, and decoding strategies.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://apxml.com/courses/optimizing-rag-for-production/chapter-3-optimizing-rag-generation/mitigating-hallucinations-rag",
+  "title": "Reduce RAG Hallucinations | Improve Factual Accuracy",
+  "snippet": "Strategies for Hallucination Mitigation. A strategy for reducing hallucinations involves interventions at the prompt engineering stage, model fine-tuning, post-generation verification, and careful selection of generation parameters.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://jem-products.com/reducing-llm-hallucinations-retrieval-and-evals/",
+  "title": "Reducing LLM Hallucinations: Retrieval and Evals",
+  "snippet": "Implement a retrieval-augmented generation system using a curated and trustworthy knowledge base. Integrate continuous evaluation loops (both automated and human-curated) into the product lifecycle.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://www.researchgate.net/publication/399075968_Mitigating_Hallucinations_in_Large_Language_Models_via_Retrieval-Augmented_Generation_RAG",
+  "title": "(PDF) Mitigating Hallucinations in Large Language Models via...",
+  "snippet": "Generation alongside alternative hallucination mitigation approaches, including prompt. engineering, fine-tuning with human feedback, and post-generation verification mechanisms . Rather than ranking models by absolute performance, the evaluation focuses on structural.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://ahmedwaregh.studio/projects/hallucination-mitigation",
+  "title": "Hallucination Mitigation in Enterprise LLM Apps \u2014 Ahmed Waregh",
+  "snippet": "This system provides a comprehensive framework for evaluating, benchmarking, and mitigating hallucinations across multiple strategies, from simple prompt engineering to full retrieval-augmented generation pipelines with multi-stage validation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://skilldential.com/prevent-ai-hallucination-llm-apps/",
+  "title": "9 Ways to Prevent AI Hallucinations When Building LLM Apps",
+  "snippet": "9 High-Leverage Ways to Prevent AI Hallucination. Set Deterministic Inference Parameters. Implement Retrieval-Augmented Generation (RAG). Constrain Outputs with Structured Schemas. System Prompts with Evidence Enforcement.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering and retrieval-augmented generation (RAG) techniques contribute to hallucination mitigation?",
+  "url": "https://marutitech.com/llm-hallucinations-causes-and-fixes/",
+  "title": "Stop LLM Hallucinations: Causes & Practical Fixes for AI Outputs",
+  "snippet": "Select a combination of Retrieval Augmented Generation, prompt engineering, and evaluation frameworks.Retrieval augmented generation empowers the generative capabilities of LLMs with authentic information retrieval. RAG can lower the chances of hallucinations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

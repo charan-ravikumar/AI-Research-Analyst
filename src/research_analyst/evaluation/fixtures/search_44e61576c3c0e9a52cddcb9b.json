@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary physical hardware constraints that limit the scaling of quantum error correction?",
+  "url": "https://arxiv.org/abs/2605.02861",
+  "title": "Opportunities and challenges in scaling quantum error ...Quantum Computing Challenges: What Still Holds It BackHow to Build a Quantum Supercomputer: Scaling Challenges and ...Limitations in Quantum Computing from Resource Constraints(PDF) Behavioural Limitations of Qubits: A Review of ...Scaling Bottlenecks | Error Correction & Scaling | Quantum ...Materials challenges and opportunities for quantum ... - AAAS",
+  "snippet": "May 4, 2026 \u00b7 We do so by performing a detailed benchmarking study on real and simulated noisy quantum computers, using the repetition code and triangular color code for memory experiments and logical computations with up to 74 physical qubits. Sep 4, 2026 \u00b7 Why are useful machines still years away? These quantum computing challenges, from noise to scaling and talent, shape the realistic timeline. Abstract In the span of four decades, quantum computation has evolved from an intellectual curiosity to a potentially realizable technology. Today, small-scale demonstrations have become possible for quantum algorithmic primitives on hundreds of physical qubits and proof-of-principle error-correction procedures on a single logical qubit. Nevertheless, despite significant progress and ... Nov 15, 2021 \u00b7 This comprehensive textbook describes such remarkable effects as fast quantum algorithms, quantum teleportation, quantum cryptography and quantum error-correction. Jul 6, 2025 \u00b7 Abstract and Figures Quantum computing promises exponential speedup for complex problems, yet the physical realization of quantum systems faces serious limitations. Jun 10, 2026 \u00b7 In this topic, we will analyze the primary scaling bottlenecks of modern quantum architectures. We will explore the cryogenic cooling limits of dilution refrigerators, examine the 'wiring bottleneck' of coaxial cables, and analyze the 'decoding bottleneck', the requirement to solve complex error-matching algorithms in microseconds. Apr 16, 2021 \u00b7 We identify key materials challenges that currently limit progress in five quantum computing hardware platforms, propose how to tackle these problems, and discuss some new areas for exploration.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical hardware constraints that limit the scaling of quantum error correction?",
+  "url": "https://thequantuminsider.com/2026/09/04/main-challenges-facing-quantum-computing/",
+  "title": "Quantum Computing Challenges: What Still Holds It Back",
+  "snippet": "Sep 4, 2026 \u00b7 Why are useful machines still years away? These quantum computing challenges, from noise to scaling and talent, shape the realistic timeline.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical hardware constraints that limit the scaling of quantum error correction?",
+  "url": "https://arxiv.org/html/2411.10406v1",
+  "title": "How to Build a Quantum Supercomputer: Scaling Challenges and ...",
+  "snippet": "Abstract In the span of four decades, quantum computation has evolved from an intellectual curiosity to a potentially realizable technology. Today, small-scale demonstrations have become possible for quantum algorithmic primitives on hundreds of physical qubits and proof-of-principle error-correction procedures on a single logical qubit. Nevertheless, despite significant progress and ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical hardware constraints that limit the scaling of quantum error correction?",
+  "url": "https://www.researchgate.net/publication/356241013_Limitations_in_Quantum_Computing_from_Resource_Constraints",
+  "title": "Limitations in Quantum Computing from Resource Constraints",
+  "snippet": "Nov 15, 2021 \u00b7 This comprehensive textbook describes such remarkable effects as fast quantum algorithms, quantum teleportation, quantum cryptography and quantum error-correction.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical hardware constraints that limit the scaling of quantum error correction?",
+  "url": "https://www.researchgate.net/publication/393449400_Behavioural_Limitations_of_Qubits_A_Review_of_Stability_and_Reliability_Challenges_in_Quantum_Systems",
+  "title": "(PDF) Behavioural Limitations of Qubits: A Review of ...",
+  "snippet": "Jul 6, 2025 \u00b7 Abstract and Figures Quantum computing promises exponential speedup for complex problems, yet the physical realization of quantum systems faces serious limitations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical hardware constraints that limit the scaling of quantum error correction?",
+  "url": "https://mortalapps.com/quantum-computing/error-correction-and-scaling/scaling-bottlenecks/",
+  "title": "Scaling Bottlenecks | Error Correction & Scaling | Quantum ...",
+  "snippet": "Jun 10, 2026 \u00b7 In this topic, we will analyze the primary scaling bottlenecks of modern quantum architectures. We will explore the cryogenic cooling limits of dilution refrigerators, examine the 'wiring bottleneck' of coaxial cables, and analyze the 'decoding bottleneck', the requirement to solve complex error-matching algorithms in microseconds.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical hardware constraints that limit the scaling of quantum error correction?",
+  "url": "https://www.science.org/doi/10.1126/science.abb2823",
+  "title": "Materials challenges and opportunities for quantum ... - AAAS",
+  "snippet": "Apr 16, 2021 \u00b7 We identify key materials challenges that currently limit progress in five quantum computing hardware platforms, propose how to tackle these problems, and discuss some new areas for exploration.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical hardware constraints that limit the scaling of quantum error correction?",
+  "url": "https://quantbio.me/knowledge/how_does_quantum_error_mitigation_in_chemistry_enable_accurate_molecular_simulations_on_noisy_intermediate-scale_quantum_nisq_devices.php",
+  "title": "How does quantum error mitigation in chemistry enable... | quantbio.me",
+  "snippet": "Error correction uses additional physical qubits to detect and fix errors logically during computation, requiring much larger overhead. Can error mitigation make quantum chemistry faster than classical methods? Currently, no.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical hardware constraints that limit the scaling of quantum error correction?",
+  "url": "https://www.protiviti.com/gl-en/podcast/quantum-error-correction-single-qubit",
+  "title": "Podcast | Quantum Error Correction on a Single... | Protiviti Global",
+  "snippet": "Any quantum error-correction platform needs to have some forms of reset. The idea is twofold: Coming back to what I said about quantum error correction at the beginning, on the one hand, it is a way to improve performance and reduce error rates, in some sense, in these systems.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical hardware constraints that limit the scaling of quantum error correction?",
+  "url": "https://quantumintel.tech/news/alice-bob-nvidia-cuda-q-quantum-error-correction-acceleration/",
+  "title": "Alice & Bob Cuts QEC Decoding Time to 2 Hours... \u2014 quantumintel.tech",
+  "snippet": "Quantum error correction creates a paradox: quantum computers designed to outperform classical systems require massive classical computing resources to function.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

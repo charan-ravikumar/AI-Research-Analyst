@@ -8,7 +8,9 @@ Do not import this module directly from agents; use the facade:
     turn = llm.tool_turn(system, history, tools)
 
 Gemini is the ONLY generation provider and there is NO fallback to another provider or model: a call either succeeds on
-the chosen model or raises, so a problem is visible instead of being routed somewhere else.  The one exception is the
+the chosen model or raises, so a problem is visible instead of being routed somewhere else.  A model listed in
+SNOWFLAKE_MODELS is the same Gemini model reached through Snowflake Cortex (llm/cortex_client.py) instead of the Gemini
+API; that is configuration, not a fallback.  The one exception is the
 optional Claude JUDGE (llm/judge.py -> llm/anthropic_client.py), which reuses ``_run`` below for retries and breakers.
 
 KEY POOL: when two API keys (two free-tier accounts) are configured, every call is routed to the key with the most
@@ -48,7 +50,7 @@ import anthropic
 from google.genai.errors import APIError as GeminiAPIError
 
 from research_analyst.config import settings
-from research_analyst.llm import gemini_client
+from research_analyst.llm import cortex_client, gemini_client
 from research_analyst.observability import metrics
 from research_analyst.llm.tools import ToolSpec, ToolTurn
 
@@ -289,11 +291,11 @@ def _retry_after(exc: BaseException) -> float | None:
 
 
 def _delay(attempt: int, exc: BaseException) -> float:
-    code = _status_of(exc)
-    if code is not None and code >= 500:                      # provider overloaded: wait long enough for the spike to pass
-        backoff = settings.llm_overload_backoff_seconds * attempt * random.uniform(0.75, 1.0)  # noqa: S311
-    else:
-        backoff = (_BACKOFF_BASE ** attempt) * random.uniform(0.5, 1.0)  # noqa: S311 — retry jitter, not security
+    """Wait after failed ``attempt`` (1-based): Google's schedule initial x base^(attempt-1) = 1, 2, 4, 8 ... s, each
+    capped at llm_backoff_max_seconds (60 s), with up to +20% jitter so parallel branches don't retry in step.
+    Retry-After, when the server sends one, is honoured (capped)."""
+    base = settings.llm_backoff_initial_seconds * (_BACKOFF_BASE ** (attempt - 1))
+    backoff = min(settings.llm_backoff_max_seconds, base * random.uniform(1.0, 1.2))  # noqa: S311 — jitter, not security
     ra = _retry_after(exc)
     if ra is not None:
         backoff = max(backoff, min(ra, settings.llm_retry_after_cap_seconds))
@@ -336,14 +338,14 @@ def _choose_key(model: str, est_tokens: int, limits: dict[str, int], avoid: str 
 
 
 def _run(model: str, est_tokens: int, call: Callable[[str], T], tokens_of: Callable[[T], int | None],
-         keys: list[tuple[str, str]] | None = None) -> T:
+         keys: list[tuple[str, str]] | None = None, limits: dict[str, int] | None = None) -> T:
     """Run ``call(api_key)`` for ``model`` on the best key under the limits, breakers and retry policy.
 
     Raises RuntimeError when it cannot.  A retry prefers the other key (if any); the result's usage gets ``key_id``.
     ``keys`` defaults to the Gemini key pool; the Claude judge passes its own single credential, so it shares this exact
     retry / backoff / circuit-breaker policy (its model has no entry in GEMINI_RATE_LIMITS, so no RPM/RPD limits apply)."""
     pool = settings.gemini_keys if keys is None else keys
-    limits = _limits_for(model)
+    limits = _limits_for(model) if limits is None else limits
     last: BaseException | None = None
     avoid: str | None = None
     failed_keys: set[str] = set()                # breaker counts one failure per exhausted CALL, not per attempt
@@ -376,8 +378,10 @@ def _run(model: str, est_tokens: int, call: Callable[[str], T], tokens_of: Calla
             if attempt == _MAX_RETRIES:
                 logger.warning("%s[%s] retries exhausted (%d/%d): %s", model, key_id, attempt, _MAX_RETRIES, exc)
                 break
-            # With a second key the retry can start at once on the other account; waiting only helps a single key.
-            wait = 0.0 if len(pool) > 1 and attempt % 2 == 1 else _delay(attempt, exc)
+            # A 429 is one ACCOUNT's limit: with a second key the retry can start at once on the other account.  A 5xx
+            # "high demand" is the MODEL overloaded for everyone, so the other key fails the same way: always back off.
+            per_account = _status_of(exc) == 429
+            wait = 0.0 if per_account and len(pool) > 1 and attempt % 2 == 1 else _delay(attempt, exc)
             metrics.inc("llm_retry", model=model, key=key_id)
             logger.warning("%s[%s] retryable error (attempt %d/%d) — waiting %.1fs: %s", model, key_id, attempt, _MAX_RETRIES, wait, exc)
             if wait:
@@ -425,12 +429,57 @@ def generate(
     messages = _build_messages(prompt, system)
     name = model_for(tier, model)
     est = _estimate_tokens(sum(len(m.get("content", "")) for m in messages), max_tok)
-    text, usage = _run(
-        name, est,
-        lambda key: gemini_client.generate(messages, model=name, temperature=temp, max_tokens=max_tok,
-                                           json_mode=json_mode, schema=schema, on_text=on_text, api_key=key),
-        lambda r: r[1].get("total_tokens"))
+
+    def via_cortex() -> tuple[str, dict]:
+        out = _run(
+            name, est,
+            lambda pat: cortex_client.generate(messages, model=name, temperature=temp, max_tokens=max_tok,
+                                               json_mode=json_mode, schema=schema, pat=pat),
+            lambda r: r[1].get("total_tokens"),
+            keys=[("snowflake", settings.snowflake_pat.strip())], limits={})   # Gemini free-tier limits don't apply
+        if on_text is not None:
+            on_text(out[0])                   # no streaming on AI_COMPLETE: the display gets the whole answer at once
+        return out
+
+    if name in settings.snowflake_model_set:
+        text, usage = via_cortex()
+        return (text, usage) if return_usage else text
+    try:
+        text, usage = _run(
+            name, est,
+            lambda key: gemini_client.generate(messages, model=name, temperature=temp, max_tokens=max_tok,
+                                               json_mode=json_mode, schema=schema, on_text=on_text, api_key=key),
+            lambda r: r[1].get("total_tokens"))
+    except RuntimeError as exc:
+        if not _can_fail_over(name, exc):
+            raise
+        logger.warning("%s failed on the Gemini API (%s); retrying the same model through Snowflake Cortex",
+                       name, str(exc)[:160])
+        metrics.inc("llm_failover", model=name)
+        try:
+            text, usage = via_cortex()
+        except RuntimeError as cortex_exc:
+            if _status_of(cortex_exc.__cause__ or cortex_exc) == 422:     # this role may not use the model: stop trying
+                _cortex_denied.add(name)
+                logger.warning("%s is not available to the Snowflake role; no further Snowflake failover for it", name)
+            raise RuntimeError(f"{exc} | Snowflake failover also failed: {str(cortex_exc)[:200]}") from exc
+        usage["failover"] = "snowflake"
     return (text, usage) if return_usage else text
+
+
+_cortex_denied: set[str] = set()      # models the Snowflake role may not use (422): not retried there again
+
+
+def _can_fail_over(model: str, exc: RuntimeError) -> bool:
+    """Retry ``model`` through Snowflake after a Gemini API failure?  Only for failures another route can fix (retries
+    exhausted on 429/5xx/timeouts, circuit open, daily quota spent); a non-retryable request error (400/401/403/404)
+    would fail the same way."""
+    if not (settings.snowflake_failover and settings.snowflake_ready) or model in _cortex_denied:
+        return False
+    if isinstance(exc, DailyQuotaExceeded):
+        return True
+    cause = exc.__cause__
+    return cause is None or _retryable(cause)
 
 
 def tool_turn(
@@ -441,6 +490,9 @@ def tool_turn(
     temp = temperature if temperature is not None else settings.llm_temperature
     max_tok = max_tokens if max_tokens is not None else settings.llm_max_tokens
     name = model_for(tier, model)
+    if name in settings.snowflake_model_set:
+        raise RuntimeError(f"{name} is served through Snowflake (SNOWFLAKE_MODELS), which has no native tool calling; "
+                           "use SEARCH_MODE=fixed or call this model on the Gemini API")
     est = _estimate_tokens(len(system or "") + sum(len(str(h)) for h in history) // 2, max_tok)
     return _run(
         name, est,

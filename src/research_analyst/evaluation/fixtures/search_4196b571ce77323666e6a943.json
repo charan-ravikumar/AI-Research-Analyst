@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://paperswithcode.co/paper/2407.21072",
+  "title": "Beyond Metrics: A Critical Analysis of the Variability in Large...",
+  "snippet": "An exploration of evaluation methodologies for large language models highlights their strengths, limitations, and impact on natural language processing.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://uplatz.com/blog/a-comprehensive-analysis-of-evaluation-and-benchmarking-methodologies-for-fine-tuned-large-language-model-llm/",
+  "title": "A Comprehensive Analysis of Evaluation and Benchmarking...",
+  "snippet": "The evaluation of a fine-tuned Large Language Model (LLM) is intrinsically linked to the purpose and process of its creation.As models grew more powerful, evaluation shifted towards benchmarks designed to probe specific, advanced capabilities rather than general knowledge.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://www.emergentmind.com/topics/1420",
+  "title": "LLM-As-Interviewer: Dynamic LLM Evaluation",
+  "snippet": "This paper introduces a dynamic LLM evaluation framework that uses interactive, multi-turn questioning to assess model adaptability and real-world robustness.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://en.papernotes.org/ICLR2026/llm_evaluation/train-before-test_harmonizes_language_model_rankings/",
+  "title": "[Paper Note] Train-before-Test Harmonizes Language Model Rankings",
+  "snippet": "Evaluating Language Models' Evaluations of Games. ExpertLongBench: Benchmarking Language Models on Expert-Level Long-Form Generation Tasks with Structured Checklists. Fewer Battles, More Gain: An Information-Efficient Framework for Arena-based LLM Evaluation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://aclanthology.org/2025.emnlp-main.511.pdf",
+  "title": "Benchmarking Large Language Models Under Data Contamination: A",
+  "snippet": "While many dynamic benchmarking methods have been proposed to evaluate LLMs, the criteria for evaluating these benchmarks themselves remain non-standardized. To address this gap, we analyze existing evaluation practices and abstract them into a unified framework.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://www.aimodels.fyi/papers/arxiv/enterprise-benchmarks-large-language-model-evaluation",
+  "title": "Enterprise Benchmarks for Large Language Model Evaluation",
+  "snippet": "In current benchmarks for evaluating large language models (LLMs), there are issues such as evaluation content restriction, untimely updates, and lack of optimization guidance.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://arxiv.org/pdf/2411.16594",
+  "title": "From Generation to Judgment: Opportunities and Challenges of...",
+  "snippet": "Benchmarking foundation models with language-model-as-an-examiner.Besides, mul-tilingual LLM-as-a-judge research has advanced with various methods and benchmarks that address cross-lingual evaluation challenges.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://grokipedia.com/page/240613352",
+  "title": "240613352 \u2014 Grokipedia",
+  "snippet": "Evaluation Framework. Benchmark Methodology.AgentDojo is designed as a dynamic simulation environment that enables the evaluation of large language model (LLM) agents under various conditions, featuring configurable components to model realistic interactions.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://dasroot.net/posts/2026/02/benchmarking-open-llms-real-production-prompts/",
+  "title": "Benchmarking Open LLMs on Real Production Prompts",
+  "snippet": "Benchmarking open large language models (LLMs) on real production prompts is essential for evaluating their effectiveness in enterprise applications, particularly as 2026 introduces new benchmarking methodologies.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the standard categories and methodologies used to evaluate large language models?",
+  "url": "https://medium.com/alan/benchmarking-large-language-models-1e1ab5b809ac",
+  "title": "Medium",
+  "snippet": "Benchmarking Large Language Models.HumanEval evaluates Python coding abilities by prompting LLMs to write code from docstrings. BigBench is a diverse, multi-lingual benchmark that consists of over 200 tasks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

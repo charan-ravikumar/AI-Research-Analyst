@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do overhead requirements in terms of physical qubits impact the timeline for scalable quantum computers?",
+  "url": "https://en.wikipedia.org/wiki/Quantum_computing",
+  "title": "Quantum computing - Wikipedia",
+  "snippet": "Quantum computers are not yet practical for real-world applications. If a physical qubit is not sufficiently isolated from its environment, it suffers from quantum decoherence, introducing noise (error) into calculations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do overhead requirements in terms of physical qubits impact the timeline for scalable quantum computers?",
+  "url": "https://www.sussex.ac.uk/physics/iqt/rsearch/applications-of-quantum-computing/",
+  "title": "Applications of Quantum Computing \u2013 Ion Quantum Technology Group",
+  "snippet": "Exploring applications of quantum computing We are working to apply our expertise in quantum computing to identify applications of both commercial and research interest. The first step in finding applications is to understand the expected timeline of quantum computing.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do overhead requirements in terms of physical qubits impact the timeline for scalable quantum computers?",
+  "url": "https://www.linkedin.com/posts/cecileperrault_quantumcomputing-faulttolerance-ftqc-activity-7429404269801385984-sG4w",
+  "title": "#quantumcomputing #faulttolerance #ftqc #quantumarchitecture...",
+  "snippet": "Large-scale quantum computing depends on two major drivers.The second is fault tolerant architecture and algorithm optimisation. How we correct errors, structure logical qubits and compile algorithms directly affects how many physical qubits are required.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do overhead requirements in terms of physical qubits impact the timeline for scalable quantum computers?",
+  "url": "https://www.nvidia.com/en-eu/solutions/quantum-computing/",
+  "title": "Accelerated Quantum Computing Solutions | NVIDIA",
+  "snippet": "NVIDIA simulated a 104-qubit fault-tolerant quantum processor on JUPITER, Europe\u2019s first exascale supercomputer, validating magic state cultivation, an approach that needs 90% fewer qubits than earlier methods.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do overhead requirements in terms of physical qubits impact the timeline for scalable quantum computers?",
+  "url": "https://nextvector.rhasan.online/article/caltech-aws-cat-qubit-fault-tolerant-logical-gate-9-to-1",
+  "title": "Caltech & AWS Realize Fault-Tolerant Cat Qubit Gates... | NextVector",
+  "snippet": "AWS Quantum has initiated design work on a 50-logical-qubit fault-tolerant testbed utilizing modular cat-qubit arrays, aiming to demonstrate fault-tolerant quantum chemistry simulations by late 2027. Executive Key Takeaways.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do overhead requirements in terms of physical qubits impact the timeline for scalable quantum computers?",
+  "url": "https://www.pma.caltech.edu/news/caltech-team-finds-useful-quantum-computers-could-be-built-with-as-few-as-10000-qubits",
+  "title": "Caltech Team Finds Useful Quantum Computers Could Be Built with...",
+  "snippet": "Quantum error correction weaves many noisy, fragile physical qubits (blue spheres) into a single fault-tolerant logical qubit (yellow spheres) at the level of reliability that Shor's algorithm demands to break cryptographic schemes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do overhead requirements in terms of physical qubits impact the timeline for scalable quantum computers?",
+  "url": "https://inspirehep.net/literature/3154966",
+  "title": "Lower overhead fault-tolerant building blocks for noisy quantum...",
+  "snippet": "Quantum computation holds the promise of solving certain complex problems exponentially faster than classical computers.Individual quantum errors are then located and corrected by the fault-tolerant measurement of multi-qubit stabilizer operators (parity checks).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do overhead requirements in terms of physical qubits impact the timeline for scalable quantum computers?",
+  "url": "https://hub.valency.io/works/W_t3humkdt",
+  "title": "Feasibility of Distributed Fault-Tolerant Quantum Computing: From...",
+  "snippet": "Practical fault-tolerant quantum computation requires a large number of physical qubits, posing a major challenge for scaling up individual quantum processors. Distributed architectures offer a promising solution by interconnecting multiple processors through quantum networks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do overhead requirements in terms of physical qubits impact the timeline for scalable quantum computers?",
+  "url": "https://avs.scitation.org/doi/am-pdf/10.1116/5.0073075",
+  "title": "The impact of hardware specifications on reaching quantum...",
+  "snippet": "A fault tolerant quantum computer using the surface code can be envisaged as partitioned into two sections, data-blocks which consume magic states to eectuate T gates for the desired algorithm, and distillation-blocks which produce high delity magic states.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do overhead requirements in terms of physical qubits impact the timeline for scalable quantum computers?",
+  "url": "https://papers.qnfo.org/papers/thermodynamic-and-informational-bottlenecks-of-scalable-fault-tolerant-quantum-computation",
+  "title": "Thermodynamic and Informational Bottlenecks of... \u2014 QNFO Papers",
+  "snippet": "The promise of fault-tolerant quantum computation rests on its ability to solve certain intractable problems exponentially faster than classical computers.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

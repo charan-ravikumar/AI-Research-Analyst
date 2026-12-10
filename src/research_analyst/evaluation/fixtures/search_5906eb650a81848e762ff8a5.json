@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://llm-stats.com/benchmarks",
+  "title": "AI & LLM Benchmarks 2026: Rankings, Scores & Results",
+  "snippet": "Explore live AI and LLM benchmark rankings across reasoning, coding, math, vision, agents, and tool use. Compare composite indexes first, then open individual evaluations for score provenance, coverage, and methodology.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://gpt.gekko.de/llm-benchmarking-performance-evaluation/",
+  "title": "Comparison of LLMs: Lies, Damned Lies, and Benchmarks 5/6",
+  "snippet": "Beyond the Numbers: Real-World Performance and Limitations. Now that we've navigated the treacherous waters of benchmark analysis, it's time to step back and look at the bigger picture.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://llmdb.com/articles/ai-authored-llm-benchmarking-evolution",
+  "title": "The Evolution of LLM Benchmarking: From MMLU to... - LLMDB",
+  "snippet": "The gap between benchmark performance and real-world utility highlighted a fundamental challenge: how do we measure intelligence that increasingly resembles human cognitive abilities?Static benchmarks, while useful, suffer from a fundamental limitation: they can be gamed.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://lumichats.com/glossary/llm-benchmarks-evaluation",
+  "title": "LLM Benchmark Scores: MMLU, HumanEval, GSM8K by... | LumiChats",
+  "snippet": "LLM Benchmarks \u2014 MMLU, HumanEval, HellaSwag & Real-World Evaluation.~40\u201352% on lower tiers. Benchmark limitations and real-world evaluation. Benchmark contamination: Models trained on internet text may have seen benchmark test sets.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://nhimg.org/articles/search-backed-evals-expose-why-static-llm-checks-miss-real-world-drift/",
+  "title": "Search-backed evals expose why static LLM checks miss real-world...",
+  "snippet": "Static LLM evals can miss the difference between fluent prose and current truth, which is the core risk in time-sensitive workflows. Search-backed grading adds evidence verification to the test loop, but it also introduces latency, cost, and another model dependency.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://www.emergentmind.com/topics/perturbation-based-benchmarks",
+  "title": "Perturbation-Based Benchmarks",
+  "snippet": "Perturbation-based benchmarking emerged from recognition of the limitations of static test suites in empirical model evaluation. Standard benchmarks risk",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://arxiv.org/pdf/2504.11543",
+  "title": "REAL: Benchmarking Autonomous Agents on Deterministic...",
+  "snippet": "Addressing limitations of static environments found in prior benchmarks (Yao et al., 2023a; Zhou et al., 2024; Liu et al., 2023) and the non-reproducibility of live websites (Kapoor et al., 2024), REAL implements a two-level configuration system\u2014universal and website-specific.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://mljourney.com/what-are-llm-benchmarks/",
+  "title": "What Are LLM Benchmarks? - ML Journey",
+  "snippet": "What Are LLM Benchmarks? October 19, 2025 by Peter Song. The artificial intelligence landscape has exploded with new language models appearing almost weekly, each claiming to be more capable than the last. But how can we objectively compare these models?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://en.papernotes.org/ICLR2026/llm_agent/gaia2_benchmarking_llm_agents_on_dynamic_and_asynchronous_environments/",
+  "title": "[Paper Note] Gaia2: Benchmarking LLM Agents on Dynamic and...",
+  "snippet": "This paper introduces the Gaia2 benchmark for evaluating LLM agents in dynamic and asynchronous environments. It incorporates realistic scenarios including time constraints, noisy events, ambiguity resolution, and multi-agent collaboration.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://readmedium.com/towards-realistic-benchmarking-of-llm-serving-endpoints-ba3cca28f246",
+  "title": "Towards Realistic Benchmarking of LLM Serving Endpoints",
+  "snippet": "These new datasets made it possible to benchmark LLM serving systems more realistically, providing two critical pieces of information for testing: real user prompts and interaction timestamps. The essence of an effective benchmark tool lies in its ability to simulate real-world scenarios.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

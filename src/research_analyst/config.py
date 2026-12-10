@@ -55,6 +55,12 @@ class Settings(BaseSettings):
     snowflake_claude_route: Literal["sql", "messages"] = "sql"
     snowflake_warehouse: str = ""            # SQL route: warehouse for the statement; empty = the user's default
     snowflake_role: str = ""                 # SQL route: role for the statement; empty = the user's default
+    # Gemini models to serve through Snowflake Cortex AI_COMPLETE (same model, the PAT above) instead of the Gemini API,
+    # e.g. "gemini-3.8-flash".  Comma-separated; empty = every Gemini call goes to the Gemini API.
+    snowflake_models: str = ""
+    # When a Gemini API call fails (retries exhausted, circuit open, daily quota spent), retry the SAME model once through
+    # Snowflake Cortex.  A model the Snowflake role may not use (422) is remembered and not tried again.
+    snowflake_failover: bool = True
     # Claude judge effort ("low" | "medium" | "high" | "xhigh" | "max"); empty = the model's default.  Thinking is always
     # on for Claude 5.5 models and counts against max_tokens, so the client never asks for fewer than claude_min_max_tokens.
     judge_effort: str = ""
@@ -90,15 +96,19 @@ class Settings(BaseSettings):
     llm_max_tokens: int = 2048
 
     # ── LLM — retry / backoff ─────────────────────────────────────────────────
-    llm_max_retries: int = 4
+    # Attempts per call (the first try included).  8 = Google's backoff schedule below reaching ~2 minutes of total wait,
+    # the longest 503 "high demand" spell measured in our runs (evaluation/RESULTS.md, retry-cooldown).
+    llm_max_retries: int = 8
     llm_backoff_base: float = 2.0
     # One retry policy lives in llm/client.py (SDK-level retries are disabled so
     # attempts do not multiply).  Delays use jitter and honour Retry-After.
     llm_timeout_seconds: float = 45.0          # per HTTP request, both providers
     llm_retry_after_cap_seconds: float = 20.0  # never sleep longer than this on Retry-After
-    # Google's 503/504 "high demand" spikes last tens of seconds, so a 1-4 s backoff just burns requests: for 5xx the wait
-    # is this base x attempt (8 s, 16 s, 24 s ...) with jitter.
-    llm_overload_backoff_seconds: float = 8.0
+    # Exponential backoff as the Gemini troubleshooting guide recommends (ai.google.dev/gemini-api/docs/troubleshooting
+    # #retry-strategy): ~1 s before the first retry, doubling (2, 4, 8 s ...), each wait capped at 60 s, plus jitter.
+    # With 8 attempts the waits are 1+2+4+8+16+32+60 = 123 s.
+    llm_backoff_initial_seconds: float = 1.0
+    llm_backoff_max_seconds: float = 60.0
     # Circuit breaker: after N consecutive exhausted calls a provider is skipped
     # for the cooldown instead of making every call pay the full retry cost.
     llm_breaker_threshold: int = 3
@@ -221,6 +231,17 @@ class Settings(BaseSettings):
     def strong_agents(self) -> frozenset[str]:
         """Names of the agents that use the STRONG (reasoning) model; everyone else uses the fast model."""
         return frozenset(a.strip() for a in self.gemini_strong_agents.split(",") if a.strip())
+
+    @property
+    def snowflake_model_set(self) -> frozenset[str]:
+        """Models served through Snowflake Cortex (SNOWFLAKE_MODELS); only when the Snowflake credentials are set."""
+        if not (self.snowflake_pat.strip() and self.snowflake_account_url.strip()):
+            return frozenset()
+        return frozenset(m.strip() for m in self.snowflake_models.split(",") if m.strip())
+
+    @property
+    def snowflake_ready(self) -> bool:
+        return bool(self.snowflake_pat.strip() and self.snowflake_account_url.strip())
 
     def agent_model(self, agent: str) -> str | None:
         """The model AGENT_MODELS sets for ``agent``, or None (use the tier's model)."""
