@@ -2,7 +2,8 @@
 pipeline/graph.py — assembles the LangGraph StateGraph.
 
     START -> planner -> plan_approval (human, interrupt)
-          -> [fan_out: one Send per sub-question] -> process_sub_question (parallel, failure-isolated)
+          -> [fan_out: one Send per sub-question] -> process_sub_question (parallel, failure-isolated subgraph:
+             search -> read -> synthesize, each stage checkpointed, see pipeline/nodes/branch.py)
           -> supervisor -> debate (optional review loop) -> writer -> grounding_judge -> memory_store -> END
 
 Node implementations live in pipeline/nodes/; agent instances in pipeline/registry.py.
@@ -18,7 +19,7 @@ from langgraph.graph import END, START, StateGraph
 
 from research_analyst.models import ResearchState
 from research_analyst.pipeline import registry
-from research_analyst.pipeline.nodes.branch import fan_out, process_sub_question
+from research_analyst.pipeline.nodes.branch import BRANCH_NODE, branch_graph, fan_out
 from research_analyst.pipeline.nodes.debate import debate_loop_node
 from research_analyst.pipeline.nodes.grounding import grounding_judge_node
 from research_analyst.pipeline.nodes.memory import memory_node
@@ -43,7 +44,7 @@ def build_graph(checkpointer: Any = None) -> Any:   # returns a CompiledStateGra
     # LangGraph types node inputs as the state TypedDict; our nodes accept partial-state mappings, hence the ignores.
     graph.add_node("planner",              registry.planner)  # type: ignore[type-var]
     graph.add_node("plan_approval",        plan_approval_node)
-    graph.add_node("process_sub_question", process_sub_question)  # type: ignore[type-var]
+    graph.add_node(BRANCH_NODE,            branch_graph)
     graph.add_node("supervisor",           supervisor_node)
     graph.add_node("debate",               debate_loop_node)
     graph.add_node("writer",               registry.writer)  # type: ignore[type-var]
@@ -53,8 +54,8 @@ def build_graph(checkpointer: Any = None) -> Any:   # returns a CompiledStateGra
     # edges
     graph.add_edge(START, "planner")
     graph.add_edge("planner", "plan_approval")               # -> human checkpoint
-    graph.add_conditional_edges("plan_approval", fan_out)   # -> fan-out
-    graph.add_edge("process_sub_question", "supervisor")     # fan-in
+    graph.add_conditional_edges("plan_approval", fan_out, [BRANCH_NODE])   # -> fan-out
+    graph.add_edge(BRANCH_NODE, "supervisor")                # fan-in
     graph.add_edge("supervisor", "debate")                   # -> debate loop
     graph.add_edge("debate", "writer")                       # -> writer
     graph.add_edge("writer", "grounding_judge")      # -> LLM check of every cited claim (failure-isolated)

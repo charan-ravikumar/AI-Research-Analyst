@@ -62,6 +62,13 @@ class ProgressTracker:
     def branch(self, session_id: str) -> _Branch:
         return _Branch(self, session_id)
 
+    def finish_branch(self, session_id: str, units: int, label: str | None = None) -> None:
+        """A branch ended (done or failed): advance its last ``units`` and count it as finished.  For branches run as
+        stage nodes, where no _Branch object survives from one stage to the next."""
+        if units > 0:
+            self.advance(session_id, "branches", units, label)
+        self._branch_finished(session_id)
+
     def advance(self, session_id: str, stage: str, units: int = 1, label: str | None = None) -> None:
         with self._lock:
             s = self._s.get(session_id)
