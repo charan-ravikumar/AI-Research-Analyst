@@ -8,7 +8,7 @@ from research_analyst.agents.base import BaseAgent, StateLike
 from research_analyst.config import settings
 from research_analyst.grounding import judge
 from research_analyst.grounding.verify import build_evidence_index, extract_claims
-from research_analyst.llm import model_for
+from research_analyst.llm import judge_info
 from research_analyst.llm.schemas import JudgeOut
 from research_analyst.observability.prompt_store import resolve
 from research_analyst.observability.usage import BudgetExceeded
@@ -20,24 +20,23 @@ class GroundingJudgeAgent(BaseAgent):
     Writes : claim_verdicts = {"verdicts": {claim_id(str): {verdict, supporting_refs, reason}},
                                "summary": {...counts...}, "judge": {model/status info}}
 
-    Claims are judged in batches (``grounding_judge_batch_size``) with the independent ``judge_model`` (a different
-    model family from the generator, same as the evaluation harness).  Failure is never fatal: claims the judge could
+    Claims are judged in batches (``grounding_judge_batch_size``) by the configured judge (``llm.judge_generate``:
+    JUDGE_PROVIDER=gemini or anthropic for Claude, model from JUDGE_MODEL), the same judge as the evaluation harness.  Failure is never fatal: claims the judge could
     not rate simply have no verdict and the UI falls back to the lexical label, disclosed as such.
     """
 
     name = "grounding_judge"
     response_schema = JudgeOut
     max_tokens = 1200
-
-    def __init__(self) -> None:
-        super().__init__()
-        self.model = settings.judge_model or None
+    is_judge = True               # JUDGE_PROVIDER / JUDGE_MODEL decide where it runs (Gemini or Claude)
 
     async def run(self, state: StateLike) -> dict[str, Any]:
         report = state.get("final_report", "")
         refs = state.get("references", [])
         claims = extract_claims(report)[: settings.grounding_judge_max_claims]
-        info: dict[str, Any] = {"model": settings.judge_model or model_for(self.tier), "status": "ok", "error": ""}
+        target = judge_info()                                          # resolved per run (settings may be overridden)
+        info: dict[str, Any] = {"model": target["judge_model"], "provider": target["judge_provider"],
+                                "endpoint": target["judge_endpoint"], "status": "ok", "error": ""}
         if not claims or not refs:
             return {"claim_verdicts": {"verdicts": {}, "summary": judge.summarise({}, len(claims)),
                                        "judge": {**info, "status": "skipped"}}}

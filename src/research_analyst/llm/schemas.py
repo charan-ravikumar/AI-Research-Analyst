@@ -89,7 +89,12 @@ class EvalClaim(BaseModel):
     verdict: Verdict
 
 
+class EvalCoverage(BaseModel):
+    id: int
+    covered: bool
+
+
 class EvalJudgeOut(BaseModel):
     claims: list[EvalClaim]
-    completeness: int
+    coverage: list[EvalCoverage] = []      # one verdict per must-cover point of the golden query
     clarity: int
