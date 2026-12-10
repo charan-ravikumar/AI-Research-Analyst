@@ -7,8 +7,8 @@ Replaces the lexical "do the claim's words appear in the source" label.  Word ov
 Pure functions only (prompt building, parsing, summarising); the LLM call lives in agents/grounding_judge.py so it
 gets tracing, budget and usage accounting like every other agent.
 
-What it is and is not: the judge sees the same passages the reader sees (evidence the pipeline kept), not the live
-web, and it is itself an LLM.  It measures "supported by the gathered evidence", which is far closer to faithfulness
+What it is and is not: the judge sees the passages behind the cited facts — the page text the Reader quoted, not the
+Reader's own paraphrase of it — not the live web, and it is itself an LLM.  It measures "supported by the gathered evidence", which is far closer to faithfulness
 than word overlap, but it is not ground truth.  Treat verdicts as a strong triage signal, not a proof.
 """
 from __future__ import annotations
@@ -17,13 +17,14 @@ import re
 from typing import Any
 
 from research_analyst.grounding.verify import Claim, best_support
+from research_analyst.retrieval.passages import bm25_rank
 from research_analyst.llm.json_parse import parse_json
 from research_analyst.observability.prompt_store import register
 from research_analyst.safety.sanitize import clean_untrusted
 
 VERDICTS = ("supported", "partial", "unsupported")
-_PASSAGE_CHARS = 500
-_FACT_CHARS = 260
+_PASSAGE_CHARS = 700
+_PASSAGES_PER_SOURCE = 3
 
 SYSTEM = """\
 You are a strict fact-checking judge.  For each numbered CLAIM you get the evidence passages from the sources the
@@ -56,6 +57,18 @@ RETRY = ("Your answer could not be used ({error}).  Reply with ONLY the JSON obj
          "with one entry for each of these claim ids: {ids}.")
 
 
+def claim_passages(claim_text: str, ev: dict, k: int = _PASSAGES_PER_SOURCE) -> list[str]:
+    """The cited source's passages for one claim, best match first: the passages behind its cited facts; for older
+    saved runs without passages, the best-matching piece of the source text.  Never the extracted facts."""
+    ps = [p["text"] for p in ev.get("passages") or [] if p.get("text")]
+    if ps:
+        ranked = [i for i, _ in bm25_rank(claim_text, ps)]
+        order = ranked + [i for i in range(len(ps)) if i not in ranked]
+        return [ps[i] for i in order[:k]]
+    passage, _fact = best_support(claim_text, ev)
+    return [passage] if passage else []
+
+
 def build_batch_prompt(claims: list[Claim], evidence: dict[str, dict]) -> str:
     """User message for one judge call: the claims, then the evidence for every source they cite."""
     claim_lines = [f"{c.id}. {clean_untrusted(c.text, 400)}  (cites: {', '.join(f'[{n}]' for n in c.refs)})" for c in claims]
@@ -66,9 +79,8 @@ def build_batch_prompt(claims: list[Claim], evidence: dict[str, dict]) -> str:
         texts = []
         for c in claims:                                       # the passage most relevant to each claim citing this source
             if n in c.refs and ev:
-                passage, fact = best_support(c.text, ev)
-                for t, cap in ((passage, _PASSAGE_CHARS), (fact, _FACT_CHARS)):
-                    t = re.sub(r"\s+", " ", clean_untrusted(t, cap)).strip()
+                for t in claim_passages(c.text, ev):
+                    t = re.sub(r"\s+", " ", clean_untrusted(t, _PASSAGE_CHARS)).strip()
                     if t and t not in texts:
                         texts.append(t)
         body = "\n".join(f"  - {t}" for t in texts) if texts else "  (no passage text was kept for this source)"

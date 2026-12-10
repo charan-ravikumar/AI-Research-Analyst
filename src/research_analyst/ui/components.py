@@ -138,7 +138,8 @@ def render_verify(claims: list[dict], evidence: dict, key: str = "live", verdict
         return
     st.subheader("Verify the claims")
     st.caption("Click a sentence from the report to see the passage in the cited source(s) it rests on and whether an "
-               "LLM judge found the claim supported by them. Highlighted words are shared between claim and source. "
+               "LLM judge found the claim supported by them. The highlight is the exact quote the fact was taken from, "
+               "checked in code against the page text (older runs: words shared by claim and source). "
                "Open the source to be sure.")
     render_judge_summary(verdicts)
     by_id = (verdicts or {}).get("verdicts") or {}
@@ -169,6 +170,8 @@ def render_verify(claims: list[dict], evidence: dict, key: str = "live", verdict
                 st.markdown(f"**{title}**  \n" + (f"`BACKS` judge: this source backs the claim · {overlap}" if backs
                                                  else f"{icons[s['label']]} {overlap}"))
                 if s["passage_html"]:
+                    if s.get("quote"):
+                        st.caption("Verified quote highlighted")
                     st.markdown(f"<div style='font-size:0.92rem;line-height:1.5'>{s['passage_html']}</div>", unsafe_allow_html=True)
                 else:
                     st.caption("No passage text was kept for this source.")

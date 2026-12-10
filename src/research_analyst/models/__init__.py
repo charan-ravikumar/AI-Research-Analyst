@@ -7,6 +7,7 @@ Every agent and every orchestrator node imports from here:
     from research_analyst.models import ResearchPlan, Citation, AgentResponse
 """
 from research_analyst.models.citation import Citation
+from research_analyst.models.passage import Passage
 from research_analyst.models.search_result import SearchResult
 from research_analyst.models.fact import Fact
 from research_analyst.models.research_plan import ResearchPlan
@@ -16,6 +17,7 @@ from research_analyst.models.research_state import ResearchState
 __all__ = [
     "Citation",
     "SearchResult",
+    "Passage",
     "Fact",
     "ResearchPlan",
     "AgentResponse",

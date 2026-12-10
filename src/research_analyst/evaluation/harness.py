@@ -289,7 +289,7 @@ def fact_fidelity(state: dict, threshold: float = 0.6) -> dict:
     (catches Reader hallucination; lexical, not semantic)."""
     ev: dict[str, set[str]] = {}
     for r in state.get("search_results", []):
-        ev.setdefault(r.url, set()).update(tokenize(f"{r.full_text} {r.snippet}"))
+        ev.setdefault(r.url, set()).update(tokenize(f"{r.evidence_text()} {r.snippet}"))
     facts = state.get("extracted_facts", [])
     ok = 0
     for f in facts:
@@ -434,7 +434,8 @@ def _initial_state(query: str) -> ResearchState:
     return ResearchState(
         session_id=str(uuid.uuid4()), query=query, research_plan=None, sub_questions=[], search_results=[],
         react_traces=[], failed_sub_questions=[], extracted_facts=[], citations=[], contradictions=[], unresolved_gaps=[], gap_items=[],
-        draft=[], final_report="", iteration=0, routing_history=[], auto_approve_plan=True)
+        draft=[], quote_stats=[], cited_passage_ids=[], final_report="", iteration=0, routing_history=[],
+        auto_approve_plan=True)
 
 
 async def run_one(query: str, config: EvalConfig, *, must_cover: Sequence[str] = (), sample: int = 0,

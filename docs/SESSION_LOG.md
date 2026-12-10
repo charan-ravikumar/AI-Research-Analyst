@@ -194,3 +194,39 @@ never written here.
 **Claude**
 - Opened https://github.com/charan-ravikumar/Multi-Agent-AI-Research-Analyst/pull/1 from
   `feature/claude-judge-eval-harness` into `main` (merges cleanly; no Claude attribution).
+
+## Step 12: Quote-anchored facts
+
+**You**
+> Add quote-anchored facts. 1) Add a Passage model (id, url, offset, heading, text) and make the searcher keep a list
+> of passages per result instead of one joined string. 2) Change the Reader schema so each fact returns quote and
+> passage_id. 3) In code, keep a fact only if its normalized quote (whitespace, unicode and quote marks normalized)
+> appears in that passage, and log quote_verified_rate per run. 4) Make the grounding judge see only the passages of
+> the cited facts, not the Reader's extracted facts, and judge all claims (remove the 24-claim cap). 5) Highlight the
+> verified quote in the verify panel, keeping all HTML escaped. Keep existing tests passing. Add tests, then run uv run
+> pytest, uv run ruff check . and uv run mypy, and fix anything that fails.
+>
+> (followed by the citation-drift and cost/latency requests, steps 13 and 14)
+
+**Claude**
+- New `models/passage.py` (`Passage`: id = hash of url + offset, url, offset, heading, text). `retrieval/passages.py`
+  gained `passage_spans` / `select_passage_spans` (offset + nearest heading-like line); `split_passages` and
+  `select_passages` return exactly what they did before.
+- `SearchResult.passages` holds the fetched page / arXiv paper passages; the searcher no longer writes a joined
+  `full_text` (which now only holds an arXiv abstract or legacy text). `reader_passages()` falls back to the abstract,
+  then the snippet, as one passage.
+- Reader: sources are shown as `<passage id="P1">…` blocks (passage tags in web text are stripped); the schema is
+  `{passage_id, quote, content, confidence}`. New `grounding/quotes.py` normalises both sides (NFKD, combining marks and
+  zero-width characters dropped, case folded, curly quotes / dashes / ellipsis folded, whitespace collapsed) and keeps a
+  fact only if its quote (at least 15 characters and 3 words) is found in the named passage. Facts store `quote` and
+  `passage_id`. The prompt is registered under a new name, `reader-quote-system`.
+- Quote counts per branch go to state `quote_stats`; the writer adds `quotes`, `quotes_verified` and
+  `quote_verified_rate` to `citation_stats` and logs `quote_verified_rate` for the run.
+- The synthesizer records the passages behind the `[F#]` facts it cites (`cited_passage_ids`). The evidence index
+  carries those passages (or, if none were recorded for a source, the passages of that source's facts); the grounding
+  judge sees only them (up to 3 per claim, best match first), never the extracted facts. The 24-claim cap
+  (`grounding_judge_max_claims`) is removed; every claim is judged.
+- Verify panel: shows the passage behind the claim with the verified quote in `<mark>`; all passage text is escaped.
+  Older saved runs keep the word-overlap highlight.
+- Tests: `tests/unit/test_quote_anchoring.py` (21) plus two graph tests; the fake Reader in `tests/helpers.py` now
+  quotes the passage it names. pytest (545 passed, 92.7% coverage), ruff and mypy pass.
