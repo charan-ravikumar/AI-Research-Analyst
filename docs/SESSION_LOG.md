@@ -185,3 +185,12 @@ never written here.
 - The property tests (`tests/unit/test_citation_properties.py`) now run under real Hypothesis and pass; the file is
   committed.
 - pytest (522 passed, 92.6% coverage), ruff and mypy pass.
+
+## Step 11: Open a pull request
+
+**You**
+> open a PR to main
+
+**Claude**
+- Opened https://github.com/charan-ravikumar/Multi-Agent-AI-Research-Analyst/pull/1 from
+  `feature/claude-judge-eval-harness` into `main` (merges cleanly; no Claude attribution).
