@@ -139,3 +139,38 @@ never written here.
 **Claude**
 - Created this file (`docs/SESSION_LOG.md`); it is updated after every step.
 - Committed the work so far without a co-author line and pushed it on a feature branch.
+
+## Step 9: Fix two citation bugs
+
+**You**
+> Fix two citation bugs. 1) Bare numeric markers like [2] in web text can survive into the final report and point to
+> the wrong source. Strip them in clean_untrusted in safety/sanitize.py, and make the synthesizer remove any [n] before
+> numbering (only [F#] markers are allowed there). 2) The synthesizer calls normalize_citation_brackets without max_ref,
+> so text like '[2021, 2022]' is expanded and later deleted; don't expand lists at that stage. Add regression tests for
+> both. Add Hypothesis property tests checking that every [n] in a final report exists in References and that no
+> reference is uncited. If a new package is needed, add it with uv (our package index is JFrog Artifactory, not public
+> PyPI). Add tests, then run uv run pytest, uv run ruff check . and uv run mypy, and fix anything that fails.
+
+**Claude**
+- `safety/sanitize.py`: new `strip_numeric_citations` removes `[2]`, `[1, 3]`, `[4-6]`, `[2†x]` and full-width `【2】`
+  markers (1–3 digit numbers, so bracketed years like `[2021, 2022]` stay). `clean_untrusted` applies it.
+- `grounding/citations.py`: `normalize_citation_brackets(..., expand_lists=False)` fixes bracket shapes without expanding
+  lists or ranges.
+- `agents/synthesizer.py`: draft text, contradictions, gaps and revised sections are normalised without list expansion
+  and then lose every numeric `[n]`; only `[F#]` (draft) or `[S:key]` (revision) markers remain.
+- Found while writing the property tests and fixed:
+  - `agents/writer.py`: the last step is now a pure `finalize_report`. It sanitises the Markdown **before** counting
+    citations; before, removing a non-http link could delete a `[n]` and leave a listed reference that nothing cited.
+  - Reference titles and URLs are cleaned (no `[n]`, no brackets, no line breaks, no images / HTML), so a web title
+    such as `Report [2023]` cannot add a marker to the References list.
+  - Removing a marker can expose another (`[[7]9]` -> `[9]`); stripping and invalid-marker removal now repeat until
+    nothing changes.
+  - The `[3†L5]` pattern could run past its own bracket and swallow a later `[2021, 2022]`; it now stops at a bracket or
+    line end.
+- Tests: regressions in `tests/integration/test_sanitize_redteam.py`, `tests/unit/test_citations.py` and
+  `tests/integration/test_graph_offline.py`; property tests in `tests/unit/test_citation_properties.py` (every `[n]` is
+  listed under References, every listed reference is cited, and a reference only points at a source an `[F#]` cited).
+- `hypothesis` is not installed yet. No JFrog Artifactory index is configured (every package in `uv.lock` comes from
+  public PyPI, including `anthropic` from step 2), so it was not added from public PyPI. The property tests passed a
+  20,000-case random run with a local stand-in; the file is held back from git until `hypothesis` is added.
+- pytest (519 passed, property file excluded), ruff and mypy pass.
