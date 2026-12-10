@@ -75,6 +75,7 @@ def build_record(
         "tokens": int(usage.get("total_tokens") or 0),
         "prompt_tokens": int(usage.get("prompt_tokens") or 0),
         "completion_tokens": int(usage.get("completion_tokens") or 0),
+        "thinking_tokens": int(usage.get("thinking_tokens") or 0),
         "calls": int(usage.get("calls") or 0),
         "truncated_calls": int(usage.get("truncated_calls") or 0),
         "cost_usd": usage.get("estimated_cost_usd"),

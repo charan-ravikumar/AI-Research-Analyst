@@ -74,10 +74,13 @@ def _finish_and_usage(response: Any, model: str, latency: float) -> dict:
     if finish == "MAX_TOKENS":
         finish = "length"
     um = response.usage_metadata
+    # Thinking ("thought") tokens are generated and billed at the OUTPUT price, but Gemini reports them separately from
+    # candidates_token_count; total_token_count already includes them.
     return {
         "provider": "gemini", "model": model,
         "prompt_tokens": um.prompt_token_count if um else None,
         "completion_tokens": um.candidates_token_count if um else None,
+        "thinking_tokens": getattr(um, "thoughts_token_count", None) if um else None,
         "total_tokens": um.total_token_count if um else None,
         "latency_s": round(latency, 3), "finish_reason": finish,
     }
@@ -122,7 +125,7 @@ def _stream(model: str, contents: list[types.Content], cfg: types.GenerateConten
         last = chunk
     usage = _finish_and_usage(last, model, time.perf_counter() - t0) if last is not None else {
         "provider": "gemini", "model": model, "prompt_tokens": None, "completion_tokens": None,
-        "total_tokens": None, "latency_s": round(time.perf_counter() - t0, 3), "finish_reason": None}
+        "thinking_tokens": None, "total_tokens": None, "latency_s": round(time.perf_counter() - t0, 3), "finish_reason": None}
     return text, usage
 
 
