@@ -256,3 +256,31 @@ never written here.
   match the cited claim (the assertions are unchanged).
 - Tests: `tests/unit/test_citation_drift.py` (7) and two writer retry / flag tests in `test_graph_offline.py`.
   pytest (554 passed, 92.8% coverage), ruff and mypy pass.
+
+## Step 14: Cost and latency per agent
+
+**You**
+> Help me reduce cost and latency. First, from the usage_summary of benchmark runs, report tokens, calls and time per
+> agent. Then add per-agent settings for model and thinking level in config.py. Run the benchmark with cheaper settings
+> for the planner, reader and query rewrite. Keep a change only if rubric completeness stays within 0.05 of the
+> baseline. Write a before/after table (cost per report, P95 latency, completeness) to evaluation/RESULTS.md. Add
+> tests, then run uv run pytest, uv run ruff check . and uv run mypy, and fix anything that fails.
+
+**Claude**
+- Profile (5 saved reports, `agent-profile` section of RESULTS.md): reader 47% of tokens (9.6 calls), synthesizer 27%,
+  writer 17%, searcher 6%, planner 2%. Saved summaries predate per-agent timing, so the time column is empty for them.
+- Config: `AGENT_MODELS` and `AGENT_THINKING_LEVELS` ("agent=value,..."), read by `agent_model()` / `agent_thinking()`.
+  `BaseAgent.llm_generate(role=...)` picks the model and applies the thinking level for that call only (the query
+  rewrite uses role `query_rewrite`). Judges keep the judge model. Documented in `.env.example`; preflight checks the
+  extra models.
+- Harness: configs `cost_baseline`, `cheap_planner`, `cheap_reader`, `cheap_rewrite`, `rules_rewrite`, `cheap_all`;
+  the LLM cache key includes the thinking level. `run_eval` gained `--sample-offset` and `--results-section`, and rows
+  carry per-agent usage.
+- New `evaluation/cost_latency.py`: `profile` (per-agent table) and `compare` (cost per report at list prices, P95
+  latency, completeness, keep flag with the 0.05 rule), both with `--write`.
+- Benchmark: not completed. Every run failed at the writer with Gemini 503 "high demand" on gemini-3.8-flash, so it was
+  stopped to save the free-tier quota. Cheaper models: gemini-3.1-flash-lite also returns 503, gemini-2.5-flash-lite
+  is 404 for this key, and gemini-3.5-flash-lite does no thinking by default (so its thinking level saves nothing).
+  The before/after table is still to be filled by rerunning `run_eval --configs cost_baseline,...` then
+  `cost_latency compare <result> --write`.
+- Tests: `tests/integration/test_cost_latency.py` (11). pytest (565 passed), ruff and mypy pass.

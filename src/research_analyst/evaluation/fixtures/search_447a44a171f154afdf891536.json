@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the major clinical safety concerns and reported adverse effects associated with CRISPR-based therapies in trials?",
+  "url": "https://en.wikipedia.org/wiki/Gene_therapy",
+  "title": "Gene therapy - Wikipedia",
+  "snippet": "Gene therapy is medical technology that aims to produce a therapeutic effect through the manipulation of gene expression or through altering the biological properties of living cells.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major clinical safety concerns and reported adverse effects associated with CRISPR-based therapies in trials?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12325979/",
+  "title": "The hidden risks of CRISPR/Cas: structural variations and ...",
+  "snippet": "These undervalued genomic alterations raise substantial safety concerns for clinical translation. As more CRISPR-based therapies progress toward the clinic, understanding and mitigating these risks is paramount.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major clinical safety concerns and reported adverse effects associated with CRISPR-based therapies in trials?",
+  "url": "https://www.nature.com/articles/s41467-025-62606-z",
+  "title": "The hidden risks of CRISPR/Cas: structural variations and ...",
+  "snippet": "Aug 5, 2025 \u00b7 These undervalued genomic alterations raise substantial safety concerns for clinical translation. As more CRISPR-based therapies progress toward the clinic, understanding and mitigating these ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major clinical safety concerns and reported adverse effects associated with CRISPR-based therapies in trials?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2162253125001908",
+  "title": "Off-target effects in CRISPR-Cas genome editing for human ...",
+  "snippet": "Sep 9, 2025 \u00b7 Targeted nucleases, primarily CRISPR-Cas-based systems, have revolutionized genome editing by enabling precise modification of target genes or transcripts. Many pre-clinical and clinical studies leverage this technology to develop treatments for human diseases; however, substantial off-target genotoxicity concerns delay its clinical translation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major clinical safety concerns and reported adverse effects associated with CRISPR-based therapies in trials?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7427626/",
+  "title": "CRISPR Gene Therapy: Applications, Limitations, and ...",
+  "snippet": "The lasting effects of that trial and outcomes of the approved clinical trials will greatly influence CRISPR's future in gene therapy and begin to answer the key questions we must consider as we further explore this technology.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major clinical safety concerns and reported adverse effects associated with CRISPR-based therapies in trials?",
+  "url": "https://www.mdpi.com/2073-4409/15/2/156",
+  "title": "Chronic In Vivo CRISPR-Cas Genome Editing: Challenges, Long ...",
+  "snippet": "Jan 15, 2026 \u00b7 By synthesizing findings from cell lines, animal models, and human clinical trials, we highlight critical insights into the long-term safety of CRISPR-based interventions and emerging modifications designed to enhance safety and control in therapeutic contexts.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major clinical safety concerns and reported adverse effects associated with CRISPR-based therapies in trials?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2162253126000302",
+  "title": "CRISPR-Cas9-mediated therapeutics: Current clinical trials ...",
+  "snippet": "Mar 12, 2026 \u00b7 Finally, the therapeutics\u2019 challenges, safety concerns, and cost-effectiveness are illustrated to provide a complete understanding on the current landscape of CRISPR-Cas9-mediated therapeutics for countries\u2019 policymakers, biopharmaceutical companies, and next-generation researchers to formulate the future strategies.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major clinical safety concerns and reported adverse effects associated with CRISPR-based therapies in trials?",
+  "url": "https://journals.sagepub.com/doi/10.1177/10430342251409714",
+  "title": "CRISPR in Medicine: A Systematic Review of Clinical Trials ...",
+  "snippet": "Dec 31, 2025 \u00b7 This systematic review evaluates the efficacy, safety, and applicability of CRISPR/Cas9 in clinical trials. A comprehensive search of the PubMed, Scopus, Web of Science, and Cochrane databases was conducted.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major clinical safety concerns and reported adverse effects associated with CRISPR-based therapies in trials?",
+  "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2020.01387/full",
+  "title": "Frontiers | CRISPR Gene Therapy: Applications, Limitations, and...",
+  "snippet": "Timeline highlighting major events of traditional gene therapy, CRISPR development, and CRISPR gene therapy. The text in red denotes gene therapy events which have raised significant ethical concerns. Mechanistic Overview of CRISPR/Cas9-Mediated Genome Editing.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major clinical safety concerns and reported adverse effects associated with CRISPR-based therapies in trials?",
+  "url": "https://www.britannica.com/technology/CRISPR",
+  "title": "CRISPR | Definition, Gene Editing, Technology, Uses... | Britannica",
+  "snippet": "CRISPR-based therapies are being explored in clinical trials for treating diseases such as diabetes, sickle cell disease, cancers, AIDS and inherited vision impairment. In 2023, the FDA approved the first CRISPR-based treatment, Casgevy, for severe sickle cell disease and beta-thalassemia.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

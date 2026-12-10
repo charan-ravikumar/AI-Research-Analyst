@@ -148,7 +148,7 @@ class SearcherAgent(BaseAgent):
                 raw, _ = await self.llm_generate(
                     [{"role": "system", "content": resolve("query-rewrite-system").text},
                      {"role": "user", "content": rewrite_user_prompt(sub_question, topic)}],
-                    state=state,
+                    state=state, role="query_rewrite",
                 )
                 extra = parse_llm_queries(raw, sub_question, extra_slots)
             except BudgetExceeded:
