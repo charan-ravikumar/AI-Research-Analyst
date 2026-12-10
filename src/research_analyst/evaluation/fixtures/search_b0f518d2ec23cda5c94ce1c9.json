@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://www.envisioning.com/research/horizons/machine-learning-weather-forecasting",
+  "title": "Envisioning | Machine Learning Weather Forecasting | Horizons",
+  "snippet": "Machine learning weather forecasting uses AI algorithms trained on historical weather data, satellite imagery, radar data, and atmospheric measurements to predict weather conditions with unprecedented accuracy and granularity.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://arxiv.org/html/2508.15724",
+  "title": "Numerical models outperform AI weather forecasts of record-breaking...",
+  "snippet": "Artificial intelligence (AI)-based models are revolutionizing weather forecasting and have surpassed leading numerical weather prediction systems on various benchmark tasks. However, their ability to extrapolate and reliably forecast unprecedented extreme events remains unclear.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://www.youtube.com/watch?v=DfRDGLHXPTU",
+  "title": "AIDA Lecture 44: From Forecasting Human Behavior to... - YouTube",
+  "snippet": "Live Free 'AIDA AI Excellence e-Lecture' by Prof. Dr. Juergen Gall: \" From Forecasting Human Behavior to Forecasting Extreme Weather and Climate Events\", 17t...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://www.linkedin.com/posts/robertrosendal_traditional-models-still-outperform-ai-activity-7458519345892069377-eq9Q",
+  "title": "Traditional models still \u2018outperform AI\u2019 for extreme weather forecasts",
+  "snippet": "AI Innovations in Weather Forecasting Models. Weather model accuracy and data shortages.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://blogs.grocliq.com/2026/08/25/mit-ai-forecasts-extreme-weather-without-historical-data/",
+  "title": "MIT AI forecasts extreme weather without historical data",
+  "snippet": "Forecasting extreme weather events without historical precedent.Learning the statistical relationship between the two lets the algorithm build spatial patterns for events beyond anything in its training data, without needing prior examples of those exact extremes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://deepmind.google/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy/",
+  "title": "GenCast predicts weather and the risks of extreme conditions with...",
+  "snippet": "The model learned global weather patterns, at 0.25\u00b0 resolution, directly from this processed weather data. Setting a new standard for weather forecasting. To rigorously evaluate GenCast's performance, we trained it on historical weather data up to 2018, and tested it on data from 2019.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://www.kochanski.org/kelly/integrating-machine-learning-into-climate-models/",
+  "title": "Using machine learning for climate prediction \u2013 Kelly Kochanski",
+  "snippet": "Forecasting extreme events. For most people, extreme event prediction means the local weather forecast and a few days\u2019 warning to stockpile food, go home, and lock the shutters. Weather forecasts are shorter-term than climate forecasts...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://www.modernghana.com/news/1463152/machine-learning-weather-models-are-transforming.html",
+  "title": "Machine Learning Weather Models Are Transforming Climate...",
+  "snippet": "As climate extremes intensify across Africa, the need for accurate and timely weather prediction has become increasingly urgent.Recent advances in Machine Learning (ML) and Artificial Intelligence (AI)\u2013based weather models are now offering promising new tools to help close this gap.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2023/rise-machine-learning-weather-forecasting",
+  "title": "The rise of machine learning in weather forecasting | ECMWF",
+  "snippet": "Pangu-Weather and FourCastNet were trained to minimise RMSE. Training towards this type of objective can smooth out predictions and it penalises forecasts of extremes. But of course, weather forecasts are at their most valuable for extreme events where lives are at stake.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://www.chaseday.com/swiss-study-ai-weather-models-struggle-to-predict-extreme-events/",
+  "title": "Swiss Study: AI Weather Models Struggle to Predict Extreme Events",
+  "snippet": "This post distills a Swiss study from the University of Geneva that benchmarks AI-based weather forecasting against a leading physical model to assess accuracy in predicting extreme weather.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

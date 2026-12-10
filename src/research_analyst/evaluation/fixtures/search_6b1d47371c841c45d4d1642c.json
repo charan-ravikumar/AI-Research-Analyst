@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://www.researchgate.net/publication/373426036_Interpretability_Challenges_in_Machine_Learning_Models",
+  "title": "(PDF) Interpretability Challenges in Machine Learning Models",
+  "snippet": "As machine learning systems become ubiquitous, there has been a surge of interest in interpretable machine learning: systems that provide explanation for their outputs. These explanations are often used to qualitatively assess other criteria such as safety or non-discrimination.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://vectorinstitute.ai/machine-learning-interpretability-new-challenges-and-approaches/",
+  "title": "Machine Learning Interpretability: New Challenges and Approaches...",
+  "snippet": "Machine learning challenges: Traditional interpretability practices don\u2019t measure up. Model risk governance frameworks typically include an interpretability component.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://zenvanriel.com/ai-engineer-blog/ai-model-interpretability-guide/",
+  "title": "AI Model Interpretability - Complete Overview",
+  "snippet": "Learn how to understand and explain AI model decisions with practical interpretability techniques, from post-hoc methods to inherent transparency approaches for high-stakes applications.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://www.conceptmap.ai/example/model-interpretability-map",
+  "title": "Machine Learning Concept Map: Exploring Interpretability...",
+  "snippet": "Master machine learning model interpretability through our detailed concept map. Learn about techniques and challenges in interpretability. Perfect for data enthusiasts understanding AI transparency. Includes dictionary learning insights.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://axiomi.si/guides/open-problems-in-mechanistic-interpretability",
+  "title": "Open Problems in Mechanistic Interpretability | Axiomi",
+  "snippet": "The review also raises intrinsic interpretability, meaning models trained to be easy to decompose, but notes that attempts so far have not been competitive and tend to let superposition \"sneak through\". Problem 2: Explanations are easy to fake and hard to validate.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://jaigp.org/paper/77",
+  "title": "The Black Box in the Research Room: LLM Interpretability...",
+  "snippet": "Interpretability research on emotion representation in LLMs could provide tools for this investigation. The specific challenge of multimodal integration \u2014 combining linguistic, paralinguistic, and physiological signals \u2014 is an open problem for interpretability research more broadly.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://www.alignmentforum.org/posts/sTe78dNJDGywu9Dz6/solving-the-mechanistic-interpretability-challenges-eis-vii",
+  "title": "Solving the Mechanistic Interpretability challenges: EIS VII...",
+  "snippet": "We solved the first (edit: and second) Mechanistic Interpretability challenge that Stephen Casper posed in EIS VII. We spent the last Alignment Jam hackathon attempting to solve the two challenges presented there, and present our (confirmed) solution to the CNN challenge here.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://link.springer.com/article/10.1007/s44285-025-00054-3",
+  "title": "When to use machine learning? And which problems stand to benefit?",
+  "snippet": "Lisboa PJG (2013) Interpretability in machine learning \u2013 principles and practice, lecture notes in computer science (Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://mljourney.com/machine-learning-for-demand-forecasting-in-retail/",
+  "title": "Machine Learning for Demand Forecasting in Retail - ML Journey",
+  "snippet": "This comprehensive guide explores how machine learning transforms retail demand forecasting, examining the specific challenges it addresses, the methodologies that deliver results, and the practical considerations for successful implementation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://www.anthropic.com/research/engineering-challenges-interpretability",
+  "title": "The engineering challenges of scaling interpretability \\ Anthropic",
+  "snippet": "Last October, the Anthropic Interpretability team published Towards Monosemanticity, a paper applying the technique of dictionary learning to a small transformer model.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

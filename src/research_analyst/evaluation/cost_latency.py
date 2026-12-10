@@ -18,6 +18,7 @@ time that later replays do not, so run configs of one comparison in the same inv
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import math
 from collections.abc import Iterable, Sequence
@@ -25,6 +26,7 @@ from pathlib import Path
 from statistics import mean
 from typing import Any
 
+from research_analyst.config import _pairs
 from research_analyst.evaluation import harness as H
 from research_analyst.observability.usage import DEFAULT_PRICES, output_tokens
 
@@ -37,6 +39,14 @@ LIST_PRICES: dict[str, tuple[float, float]] = {
     **DEFAULT_PRICES,
 }
 GALLERY = Path(__file__).resolve().parents[1] / "ui" / "gallery"
+
+# Snowflake AI_COMPLETE counts the response_format JSON schema as prompt tokens; the Gemini API does not count
+# response_schema that way.  Per-call extra prompt tokens of each agent's schema on AI_COMPLETE, measured 2026-12-10 by
+# sending the same prompt with and without the schema (planner PlannerOut, reader ReaderOut, query rewrite RewriteOut;
+# the planner's 144 matches the 235 -> 378 gap between its identical baseline and Snowflake calls).  Subtracted from
+# Snowflake-served calls so both routes are priced on the same token count.
+SNOWFLAKE_SCHEMA_TOKENS: dict[str, int] = {"planner": 144, "reader": 160, "searcher": 62}
+_ROLE_AGENT = {"query_rewrite": "searcher"}          # AGENT_MODELS role -> the agent its calls are booked under
 
 
 # ── loading ───────────────────────────────────────────────────────────────────
@@ -115,6 +125,23 @@ def report_cost(usage: dict, prices: dict[str, tuple[float, float]] | None = Non
     return total
 
 
+def normalize_snowflake(usage: dict, overrides: dict, snowflake_models: set[str] | frozenset[str]) -> dict:
+    """``usage`` with the schema tokens AI_COMPLETE adds removed from the calls this config sent to Snowflake (an
+    AGENT_MODELS model listed in SNOWFLAKE_MODELS).  Agents on the tier models are left as they are."""
+    out = copy.deepcopy(usage)
+    for role, model in _pairs(str(overrides.get("agent_models", ""))).items():
+        agent = _ROLE_AGENT.get(role, role)
+        extra = SNOWFLAKE_SCHEMA_TOKENS.get(agent)
+        a = (out.get("by_agent") or {}).get(agent)
+        m = (out.get("by_model") or {}).get(model)
+        if model not in snowflake_models or not extra or not a or not m:
+            continue
+        cut = min(int(a.get("calls") or 0) * extra, int(a.get("prompt_tokens") or 0), int(m.get("prompt_tokens") or 0))
+        a["prompt_tokens"] = int(a.get("prompt_tokens") or 0) - cut
+        m["prompt_tokens"] = int(m.get("prompt_tokens") or 0) - cut
+    return out
+
+
 def p95(values: Sequence[float]) -> float | None:
     """Nearest-rank 95th percentile."""
     if not values:
@@ -123,47 +150,76 @@ def p95(values: Sequence[float]) -> float | None:
     return s[max(0, math.ceil(0.95 * len(s)) - 1)]
 
 
-def compare(rows: Sequence[dict], baseline: str, tolerance: float = 0.05) -> list[dict]:
-    """Per config: reports, cost per report, P95 latency, mean completeness, and (for non-baseline configs) whether
-    completeness stays within ``tolerance`` of the baseline's.  Rows without a completeness score are skipped."""
+def compare(rows: Sequence[dict], baseline: str, tolerance: float = 0.05, configs: dict[str, Any] | None = None,
+            snowflake_models: set[str] | frozenset[str] = frozenset()) -> list[dict]:
+    """Per config: reports, cost per report, P95 latency, mean completeness, and (for non-baseline configs) whether to
+    keep it: completeness within ``tolerance`` of the baseline's AND cheaper or faster (P95 and mean) -- a
+    "cheaper setting" that saves neither is not worth its quality risk.  Rows without a completeness score are skipped;
+    Snowflake-served calls are priced on Gemini API token counts (``normalize_snowflake``)."""
+    configs = configs or {}
     by_cfg: dict[str, list[dict]] = {}
     for r in rows:
         if r.get("metrics", {}).get("judge_completeness") is not None:
             by_cfg.setdefault(r["config"], []).append(r)
-    out = []
-    base_c = None
+    out: list[dict] = []
+    base: dict | None = None
     for cfg in sorted(by_cfg, key=lambda c: (c != baseline, c)):
         rs = by_cfg[cfg]
-        costs = [c for c in (report_cost(r.get("usage") or {}) for r in rs) if c is not None]
+        costs = [c for c in (report_cost(normalize_snowflake(r.get("usage") or {}, configs.get(cfg, {}), snowflake_models))
+                             for r in rs) if c is not None]
         comp = mean(float(r["metrics"]["judge_completeness"]) for r in rs)
+        secs = [s for s in (report_seconds(r) for r in rs) if s is not None]
+        row: dict[str, Any] = {"config": cfg, "reports": len(rs), "cost_per_report": mean(costs) if costs else None,
+               "p95_latency_s": p95(secs), "mean_latency_s": mean(secs) if secs else None,
+               "completeness": comp, "completeness_delta": None, "keep": None}
         if cfg == baseline:
-            base_c = comp
-        delta = None if base_c is None or cfg == baseline else comp - base_c
-        out.append({"config": cfg, "reports": len(rs),
-                    "cost_per_report": mean(costs) if costs else None,
-                    "p95_latency_s": p95([float(r["metrics"]["wall_s"]) for r in rs if r["metrics"].get("wall_s") is not None]),
-                    "completeness": comp, "completeness_delta": delta,
-                    "keep": None if delta is None else delta >= -tolerance})
+            base = row
+        elif base is not None:
+            row["completeness_delta"] = delta = comp - base["completeness"]
+            cheaper = _lower(row["cost_per_report"], base["cost_per_report"])
+            # with ~15 reports the P95 is nearly the single slowest one, so "faster" needs the mean to agree
+            faster = (_lower(row["p95_latency_s"], base["p95_latency_s"])
+                      and _lower(row["mean_latency_s"], base["mean_latency_s"]))
+            row["keep"] = delta >= -tolerance and (cheaper or faster)
+        out.append(row)
     return out
+
+
+def report_seconds(row: dict) -> float | None:
+    """A report's latency: the summed time of its LLM calls (recorded with each call, so it survives cache replays,
+    whose wall time is replay time), else its wall time.  Parallel branches overlap, so this exceeds a live wall time."""
+    times = [b.get("latency_s") for b in ((row.get("usage") or {}).get("by_model") or {}).values()]
+    if times and all(t is not None for t in times):
+        return float(sum(times))
+    wall = (row.get("metrics") or {}).get("wall_s")
+    return float(wall) if wall is not None else None
+
+
+def _lower(value: float | None, base: float | None) -> bool:
+    return value is not None and base is not None and value < base
 
 
 def compare_markdown(rows: Sequence[dict], baseline: str, tolerance: float, configs: dict[str, Any]) -> str:
     base = next((r for r in rows if r["config"] == baseline), None)
     lines = ["## Cost and latency: cheaper settings for the planner, reader and query rewrite", "",
              f"Baseline `{baseline}`; a change is kept only if rubric completeness (share of each question's "
-             f"must-cover points covered) stays within {tolerance:.2f} of the baseline. Cost per report at Gemini list "
-             "prices (pipeline only, not the evaluation judge); P95 latency = 95th percentile of per-report wall time.",
-             "", "| config | change | reports | cost / report | vs baseline | P95 latency | completeness | Δ completeness | keep? |",
-             "|---|---|---|---|---|---|---|---|---|"]
+             f"must-cover points covered) stays within {tolerance:.2f} of the baseline and it is cheaper, or faster at "
+             "both P95 and mean. Cost per report at Gemini list prices (pipeline only, not the evaluation judge), with "
+             "the schema tokens Snowflake AI_COMPLETE adds removed so both routes count tokens alike. Latency = a "
+             "report's summed LLM-call time (recorded per call, so cache replays keep it); P95 = 95th percentile.",
+             "", "| config | change | reports | cost / report | vs baseline | P95 latency | mean latency | completeness "
+             "| Δ completeness | keep? |",
+             "|---|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
         change = _change(configs.get(r["config"], {}), configs.get(baseline, {}))
         cost = f"${r['cost_per_report']:.4f}" if r["cost_per_report"] is not None else "unpriced"
         rel = ("–" if r["config"] == baseline or not base or not base["cost_per_report"] or r["cost_per_report"] is None
                else f"{100 * (r['cost_per_report'] / base['cost_per_report'] - 1):+.0f}%")
         lat = f"{r['p95_latency_s']:.0f}s" if r["p95_latency_s"] is not None else "–"
+        avg = f"{r['mean_latency_s']:.0f}s" if r.get("mean_latency_s") is not None else "–"
         delta = "–" if r["completeness_delta"] is None else f"{r['completeness_delta']:+.3f}"
         keep = "baseline" if r["keep"] is None else ("yes" if r["keep"] else "**no**")
-        lines.append(f"| {r['config']} | {change} | {r['reports']} | {cost} | {rel} | {lat} | {r['completeness']:.3f} | "
+        lines.append(f"| {r['config']} | {change} | {r['reports']} | {cost} | {rel} | {lat} | {avg} | {r['completeness']:.3f} | "
                      f"{delta} | {keep} |")
     return "\n".join(lines)
 
@@ -186,6 +242,8 @@ def main(argv: list[str] | None = None) -> int:
     c.add_argument("--baseline", default="cost_baseline")
     c.add_argument("--tolerance", type=float, default=0.05)
     c.add_argument("--write", action="store_true")
+    c.add_argument("--snowflake-models", default=None,
+                   help="models the run served through Snowflake (default: the result's meta, else SNOWFLAKE_MODELS)")
     a = ap.parse_args(argv)
     if a.cmd == "profile":
         usages = load_usages(a.sources)
@@ -193,8 +251,12 @@ def main(argv: list[str] | None = None) -> int:
         section = "agent-profile"
     else:
         data = json.loads(a.result.read_text("utf-8"))
-        rows = compare(data.get("rows", []), a.baseline, a.tolerance)
-        md = compare_markdown(rows, a.baseline, a.tolerance, (data.get("meta") or {}).get("configs") or {})
+        meta = data.get("meta") or {}
+        configs = meta.get("configs") or {}
+        raw = a.snowflake_models if a.snowflake_models is not None else meta.get("snowflake_models", H.settings.snowflake_models)
+        sf = frozenset(m.strip() for m in str(raw).split(",") if m.strip())
+        rows = compare(data.get("rows", []), a.baseline, a.tolerance, configs, sf)
+        md = compare_markdown(rows, a.baseline, a.tolerance, configs)
         section = "cost-latency"
     print(md)
     if a.write:

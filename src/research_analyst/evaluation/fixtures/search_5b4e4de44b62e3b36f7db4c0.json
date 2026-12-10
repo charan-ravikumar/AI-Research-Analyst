@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://latitude.so/blog/human-feedback-vs-automated-metrics-llm-evaluation",
+  "title": "Human feedback vs. automated metrics in LLM evaluation | Latitude",
+  "snippet": "When evaluating large language models (LLMs), two main approaches exist: human feedback and automated metrics. Each has its strengths and weaknesses, and the choice depends on your goals, timeline, and resources. Here\u2019s a quick breakdown",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://galiusha.medium.com/testing-isnt-enough-how-to-really-evaluate-large-language-models-72a87591852e",
+  "title": "Testing Isn\u2019t Enough: How to Really Evaluate Large Language Models",
+  "snippet": "Now model evaluation has expanded beyond single tasks. Multi-task benchmarks measure general language understanding across a wide range of scenarios. These benchmarks are typically public, large-scale, and designed to set shared standards for comparison.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://www.linkedin.com/pulse/evaluating-large-language-models-moving-beyond-metrics-daryn-shaxted-khlpe",
+  "title": "Evaluating Large Language Models: Moving Beyond Traditional...",
+  "snippet": "Current Evaluation Methodologies. Studies have identified three primary approaches to LLM evaluation, each presenting distinct characteristics and limitations: Automated Metric Systems.Evaluating Large Language Models With Real-World Scenarios.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://arxiv.org/html/2601.14479",
+  "title": "Can LLM Reasoning Be Trusted? A Comparative Study: Using Human...",
+  "snippet": "Which automatic metrics most reliably align with human judgments of correctness? RQ3: What are the key failure modes and generalization limitations of fine-tuned models in statistical reasoning, and where do automated metrics systematically diverge from human evaluation?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://lmvr.rantai.dev/docs/part-v/chapter-23/",
+  "title": "Chapter 23 | Large Language Models via Rust",
+  "snippet": "Various testing methods and metrics help evaluate these quality dimensions. Automated evaluation metrics, such as BLEU (Bilingual Evaluation Understudy), measure the overlap between the model's output and reference responses, especially useful in tasks like translation or paraphrasing.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://www.themoonlight.io/en/review/salute-the-classic-revisiting-challenges-of-machine-translation-in-the-age-of-large-language-models",
+  "title": "[Literature Review] Salute the Classic: Revisiting Challenges of...",
+  "snippet": "BLEU (Bilingual Evaluation Understudy): A common MT metric that measures the n-gram overlap between the generated translation and the reference translation. It's a measure of surface-level similarity. SacreBLEU is used to ensure standardized tokenization and case sensitivity.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://ginno.net/how-to-evaluate-llms-human-ratings-benchmarks-and-real-world-tests",
+  "title": "How to Evaluate LLMs: Human Ratings, Benchmarks, and Real-World...",
+  "snippet": "Learn how to evaluate Large Language Models in 2026 using a mix of automated benchmarks like MMLU, human ratings from Chatbot Arena, and real-world task simulations to ensure accuracy and safety.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://towardsai.com/p/machine-learning/evaluating-large-language-models-what-why-and-how-for-chatbots",
+  "title": "Evaluating Large Language Models: What, Why, and... | Towards AI",
+  "snippet": "Automated Metrics: e.g. using metrics like BLEU, ROUGE, or newer ones like BERTScore for text quality, or specialized scores for factual accuracy. (Automated metrics are faster but often only loosely correlate with actual quality on complex language tasks.)",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://liner.com/review/evaluation-metrics-in-era-gpt4-reliably-evaluating-large-language-models",
+  "title": "Evaluation Metrics in the Era of GPT-4: Reliably Evaluating Large...",
+  "snippet": "Automatic evaluation metrics for Large Language Models (LLMs) are not keeping pace with generative model development, resulting in inconsistent evaluations. Traditional automatic metrics often correlate weakly with human judgment, making robust LLM evaluation an unsolved...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://nano-gpt.com/blog/5-metrics-for-text-fluency-in-ai-models",
+  "title": "5 Metrics for Text Fluency in AI Models | NanoGPT",
+  "snippet": "These methods use large language models (LLMs) to evaluate the quality of AI-generated content, streamlining the process and offering a scalable alternative to traditional assessments. \"LLM-as-a-Judge uses large language models themselves to evaluate outputs from other models.\"",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

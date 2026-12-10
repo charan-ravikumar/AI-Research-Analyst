@@ -110,7 +110,7 @@ async def main(argv: list[str] | None = None) -> int:
     from research_analyst.observability import prompt_store
     meta = {"prompt_label": settings.langfuse_prompt_label, "prompts_used": prompt_store.used(),
             "models": f"{settings.gemini_fast_model} / {settings.gemini_strong_model}", **judge,
-            "configs": {c.name: dict(c.overrides) for c in configs}, "repeats": a.repeats, "stopped": stop or None,
+            "configs": {c.name: dict(c.overrides) for c in configs}, "snowflake_models": settings.snowflake_models, "repeats": a.repeats, "stopped": stop or None,
             "new_tokens": cached.miss_tokens + judge_cached.miss_tokens, "llm_cache_hits": cached.hits + judge_cached.hits,
             "llm_cache_misses": cached.misses + judge_cached.misses,
             "fixtures_recorded": store.recorded, "fixtures_replayed": store.replayed, "replay_only": a.replay_only}

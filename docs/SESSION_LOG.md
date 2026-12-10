@@ -284,3 +284,43 @@ never written here.
   The before/after table is still to be filled by rerunning `run_eval --configs cost_baseline,...` then
   `cost_latency compare <result> --write`.
 - Tests: `tests/integration/test_cost_latency.py` (11). pytest (565 passed), ruff and mypy pass.
+
+## Step 15: Same Gemini models through Snowflake, retry cooldown, cost/latency results
+
+**You**
+> dont change the model, check if the same model is accessable through snowflake, if yes then continue the work
+
+> try the same model through snowflake if it fails
+
+> there are 2 gemini api keys, use the other one as fallback
+
+> calculate what amount of cool down is required, using the official google docs and continue
+
+**Claude**
+- Snowflake Cortex `AI_COMPLETE` serves `gemini-3.8-flash` and `gemini-3.1-flash-lite` (and 3.5 Flash, 2.5 Flash), but
+  not `gemini-3.5-flash-lite` for this role (422 "not authorized"; an ACCOUNTADMIN grant would enable it).
+- New `llm/cortex_client.py` and `SNOWFLAKE_MODELS`: listed models go through AI_COMPLETE under the same name (the SQL
+  runner is shared with the Claude judge). Structured output works once the schema's `$ref`s are inlined. No thinking
+  setting, no streaming, no tool calls on this route. Gemini free-tier limits are not applied to it.
+- `SNOWFLAKE_FAILOVER` (default on): a Gemini API call that fails after retries (5xx/429/timeouts, open circuit, daily
+  quota) is retried once on the same model through Snowflake; 4xx request errors are not; a model the role may not use
+  is remembered and not tried again.
+- Second key: it was already the fallback (a retry goes to the other key). The log showed both keys failing together,
+  because a 503 "high demand" is the model overloaded for everyone, not one account's limit.
+- Cooldown: from Google's retry strategy (1 s, doubling, jitter, 60 s cap) and our log (31% of attempts 503; the next
+  attempt also failed 38-58% of the time within the old ~15 s of waits; worst spell ~2 min), the waits must total
+  >= 120 s: 1+2+4+8+16+32+60 = 123 s = 8 attempts. `LLM_MAX_RETRIES=8`, `LLM_BACKOFF_INITIAL_SECONDS=1`,
+  `LLM_BACKOFF_MAX_SECONDS=60`; a 503 now always waits (a 429 still switches key at once). The rerun had 7 503s, all
+  recovered, 0 failed branches (it had 7 before). Written to RESULTS.md (`retry-cooldown`).
+- Measurement fixes: AI_COMPLETE counts the response schema as prompt tokens (planner +144, reader +160, rewrite +62,
+  measured), so the comparison removes them for Snowflake-served calls. Latency is the summed LLM-call time (cache
+  replays keep it). A change is kept only if completeness stays within 0.05 AND it is cheaper, or faster at both P95
+  and mean.
+- Result (15 queries x 3 configs, RESULTS.md `cost-latency`): baseline $0.0240 / report, completeness 0.491;
+  cheap_all $0.0242 (+1%), 0.478; cheap_reader $0.0246 (+3%), 0.524. Neither kept. The cheaper model saves on the
+  agents before the writer ($0.0119 -> $0.0106), but it keeps more facts, so the writer on gemini-3.8-flash writes ~13%
+  longer reports ($0.0121 -> $0.0136). The writer is ~50% of the cost: that is the next lever.
+- Per-agent profile (baseline, RESULTS.md `agent-profile`): reader 52% of tokens and 15.9 s of LLM time, writer 28% and
+  18.5 s, synthesizer 16%, searcher 3%, planner 2%.
+- Tests: `tests/unit/test_cortex_client.py` (17), backoff / key tests, cost-latency tests (16). pytest (589 passed), ruff
+  and mypy pass.

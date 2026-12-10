@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the leading physical architectures and codes currently used in quantum error correction?",
+  "url": "https://en.wikipedia.org/wiki/Quantum_error_correction",
+  "title": "Quantum error correction - Wikipedia",
+  "snippet": "A quantum error-correcting code makes quantum computation and quantum communication practical by providing a way for a sender and receiver to simulate a noiseless qubit channel given a noisy qubit channel whose noise conforms to a particular error model.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the leading physical architectures and codes currently used in quantum error correction?",
+  "url": "https://arxiv.org/abs/1907.11157",
+  "title": "[1907.11157] Quantum Error Correction: An Introductory Guide",
+  "snippet": "In this review, we provide an introductory guide to the theory and implementation of quantum error correction codes. Where possible, fundamental concepts are described using the simplest examples of detection and correction codes, the working of which can be verified by hand.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the leading physical architectures and codes currently used in quantum error correction?",
+  "url": "https://safeguard.sh/resources/blog/quantum-error-correction-explained-surface-codes-logical-qubits-and-thresholds",
+  "title": "Quantum Error Correction Explained: Surface Codes, Logical Qubits",
+  "snippet": "Quantum error correction spreads one logical qubit over many noisy ones and fixes errors without reading the data. How surface codes and thresholds work.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the leading physical architectures and codes currently used in quantum error correction?",
+  "url": "https://quantum-journal.org/papers/q-2025-01-20-1600/",
+  "title": "Sparse Blossom: correcting a million errors per core second with...",
+  "snippet": "Through simulations, we show that sparse blossom can correct over one million errors per second on a single core of a laptop computer \u2013 fast enough to decode a 577-qubit superconducting surface code quantum computer.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the leading physical architectures and codes currently used in quantum error correction?",
+  "url": "https://app.cochat.ai/papers/10.1038/s41586-022-04566-8",
+  "title": "Realizing repeated quantum error correction in a distance-three...",
+  "snippet": "From Quantum error correction below the surface code threshold (2025) \u00b7 cites this paper as [15].Recently QEC experiments have been performed in various hardware platforms, including superconducting quantum circuits, trapped ions and neutral atoms.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the leading physical architectures and codes currently used in quantum error correction?",
+  "url": "https://journals.aps.org/prresearch/abstract/10.1103/hgnj-v4j7",
+  "title": "Simulation of thermal-relaxation noise for quantum error correction",
+  "snippet": "Stabilizer-based simulation of quantum error-correcting codes typically relies on the Pauli-twirling approximation (PTA) to render non-Clifford noise classically tractable, but PTA can distort the behavior of physically relevant channels such as thermal relaxation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the leading physical architectures and codes currently used in quantum error correction?",
+  "url": "https://errorcorrectionzoo.org/c/iceberg",
+  "title": "([[2m,2m-2,2]]\\) error-detecting code | Error Correction Zoo",
+  "snippet": "X. Yao, \u201cQuantum error correction codes for truncated SU(2) lattice gauge theories\u201d, Physical Review D 113, (2026) arXiv:2511.13721 DOI.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the leading physical architectures and codes currently used in quantum error correction?",
+  "url": "https://quics.umd.edu/news/after-three-decade-odyssey-noted-quantum-error-correction-theorist-returns-maryland",
+  "title": "After a Three-Decade Odyssey, Noted Quantum Error Correction...",
+  "snippet": "\u201cAnyone who studies quantum error correction has probably read his notes on stabilizer codes.But although these surface codes are easy to work with, they require a large number of physical qubits in order to encode one logical qubit.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the leading physical architectures and codes currently used in quantum error correction?",
+  "url": "https://www.cloudspress.com/googles-willow-shows-error-correction-improving-with-scale-what-it-means/",
+  "title": "Google Willow Error Correction Explained: What the Quantum...",
+  "snippet": "Error-correcting codes have a threshold: an approximate physical-error level below which increasing the code size should progressively reduce logical errors. Operating regime. What happens as the code grows.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the leading physical architectures and codes currently used in quantum error correction?",
+  "url": "https://www.researchgate.net/publication/396175726_The_Impact_of_Metric_Selection_and_Algorithmic_Optimisation_on_Large-Scale_Surface_Codes_in_Quantum_Error_Correction",
+  "title": "(PDF) The Impact of Metric Selection and Algorithmic Optimisation on...",
+  "snippet": "Keywords: Quantum Error Correction, Surface Codes, Toric Code, Metric Selection, Euclidean, Minkowski, Minimum Weight Perfect Matching, MWPM, Blossom V, Algorithmic Optimisation, C++ Optimisation, Large-Scale Simulations, Cat State, Cat-Qubit Errors, Union-Find, UF.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the current leading quantum error correction codes and their performance benchmarks?",
+  "url": "https://en.wikipedia.org/wiki/Five-qubit_error_correcting_code",
+  "title": "Five-qubit error correcting code - Wikipedia",
+  "snippet": "The five-qubit error correcting code, [[5,1,3]] code, or Laflamme\u2013Miquel\u2013Paz\u2013Zurek code[1] is the smallest quantum error correcting code that can protect a logical qubit from any arbitrary single qubit error.[2] In this code, 5 physical qubits are used to encode the logical qubit.[3] With.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current leading quantum error correction codes and their performance benchmarks?",
+  "url": "https://www.nvidia.com/en-eu/solutions/quantum-computing/",
+  "title": "Accelerated Quantum Computing Solutions | NVIDIA",
+  "snippet": "Error-correcting codes monitor qubits repeatedly to detect where errors have occurred, enabling a classical computer to decode and correct them in real time. For QEC to work at all, the noise level in quantum hardware must be below a critical \u201cthreshold\u201d error rate.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current leading quantum error correction codes and their performance benchmarks?",
+  "url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/",
+  "title": "Meet Willow, our state-of-the-art quantum chip",
+  "snippet": "Willow reduces errors exponentially as it scales up, achieving a breakthrough in quantum error correction. Willow performed a benchmark computation in under five minutes that would take a supercomputer 10 septillion years.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current leading quantum error correction codes and their performance benchmarks?",
+  "url": "https://interestingengineering.com/ai-robotics/7-quantum-computing-breakthroughs-that-made-headlines-in-2026",
+  "title": "7 of the most notable advances in quantum computing in 2026",
+  "snippet": "Explore 7 quantum computing breakthroughs of 2026, including real-time error correction and a simulation of a real magnet.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current leading quantum error correction codes and their performance benchmarks?",
+  "url": "https://arxiv.org/abs/1907.11157",
+  "title": "[1907.11157] Quantum Error Correction: An Introductory Guide",
+  "snippet": "As such, familiarity with quantum coding is an essential prerequisite for the understanding of current and future quantum computing architectures. In this review, we provide an introductory guide to the theory and implementation of quantum error correction codes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current leading quantum error correction codes and their performance benchmarks?",
+  "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+  "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation...",
+  "snippet": "As quantum computations become more sophisticated and error-correction codes more efficient, the computational burden placed on the decoder increases dramatically, making fast, scalable decoding one of the critical challenges on the road to large-scale fault tolerance.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current leading quantum error correction codes and their performance benchmarks?",
+  "url": "https://quantum.genetech.tools/llms.txt",
+  "title": "quantum.genetech.tools/llms.txt",
+  "snippet": "*Quantum Error Correction (Surface Code)**: The surface code is the leading quantum error correction scheme.Unlike full quantum error correction, ZNE requires no additional qubits and is applicable to current NISQ devices.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current leading quantum error correction codes and their performance benchmarks?",
+  "url": "https://www.researchgate.net/publication/387912176_Magic_Mirror_on_the_Wall_How_to_Benchmark_Quantum_Error_Correction_Codes_Overall",
+  "title": "Magic Mirror on the Wall, How to Benchmark Quantum Error...",
+  "snippet": "Quantum error correction becomes practically realizable once the physical error rate is below a threshold value that depends on the choice of quantum code, syndrome measurement circuit and decoding algorithm\u2075.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current leading quantum error correction codes and their performance benchmarks?",
+  "url": "https://www.nytimes.com/games/wordle/index.html",
+  "title": "Guess the hidden word in 6 tries. A new puzzle is available each day.",
+  "snippet": "Guess the hidden word in 6 tries. A new puzzle is available each day.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current leading quantum error correction codes and their performance benchmarks?",
+  "url": "https://www.linkedin.com/posts/qubit-value_quantumcomputing-quantumerrorcorrection-activity-7435546246913634304-YlPt",
+  "title": "#quantumcomputing #quantumerrorcorrection #quantumtechnology...",
+  "snippet": "Quantum Error Correction Faces Fundamental Limits to Scalability Previously considered potentially solvable, minimum-weight decoding for three leading quantum error correction codes, the color code, surface code, and a variant utilising transversal CNOT gates...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

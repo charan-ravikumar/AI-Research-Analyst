@@ -127,6 +127,54 @@ def test_compare_keeps_a_change_only_within_the_tolerance():
     assert "| cheap | agent_models=reader=gemini-3.1-flash-lite | 2 |" in md and "| **no** |" in md
 
 
+def test_a_change_that_saves_neither_cost_nor_time_is_not_kept():
+    rows = [_row("base", 0.80, 60)] * 2 + [_row("same", 0.80, 90)] * 2       # same model (same cost), slower
+    out = {r["config"]: r for r in CL.compare(rows, "base")}
+    assert out["same"]["completeness_delta"] == 0 and out["same"]["keep"] is False
+
+
+def test_latency_is_summed_llm_time_when_recorded_else_wall_time():
+    row = {"metrics": {"wall_s": 5.0}, "usage": {"by_model": {"a": {"latency_s": 30.0}, "b": {"latency_s": 12.5}}}}
+    assert CL.report_seconds(row) == 42.5                       # replayed runs keep the recorded call times
+    assert CL.report_seconds({"metrics": {"wall_s": 5.0}, "usage": {"by_model": {"a": {}}}}) == 5.0
+
+
+def test_faster_needs_both_p95_and_mean_lower():
+    def r(cfg, secs):
+        return {"config": cfg, "metrics": {"judge_completeness": 0.8, "wall_s": secs}, "usage": _usage(1)}
+    rows = [r("base", s) for s in (10, 10, 10, 100)] + [r("spiky", s) for s in (40, 40, 40, 90)]
+    out = {x["config"]: x for x in CL.compare(rows, "base")}
+    assert out["spiky"]["p95_latency_s"] < out["base"]["p95_latency_s"]          # lower P95 ...
+    assert out["spiky"]["mean_latency_s"] > out["base"]["mean_latency_s"]        # ... but slower on average
+    assert out["spiky"]["keep"] is False
+
+
+def _sf_usage(agent_calls, agent_prompt, model="gemini-3.1-flash-lite"):
+    return {"by_agent": {"planner": {"calls": agent_calls, "prompt_tokens": agent_prompt}},
+            "by_model": {model: {"calls": agent_calls, "prompt_tokens": agent_prompt, "completion_tokens": 0}}}
+
+
+def test_snowflake_schema_tokens_are_removed_only_for_snowflake_served_agents():
+    usage = _sf_usage(2, 1000)
+    cfg = {"agent_models": "planner=gemini-3.1-flash-lite"}
+    out = CL.normalize_snowflake(usage, cfg, frozenset({"gemini-3.1-flash-lite"}))
+    cut = 2 * CL.SNOWFLAKE_SCHEMA_TOKENS["planner"]
+    assert out["by_agent"]["planner"]["prompt_tokens"] == 1000 - cut
+    assert out["by_model"]["gemini-3.1-flash-lite"]["prompt_tokens"] == 1000 - cut
+    assert usage["by_model"]["gemini-3.1-flash-lite"]["prompt_tokens"] == 1000              # input not mutated
+    assert CL.normalize_snowflake(usage, cfg, frozenset()) == usage                          # not on Snowflake
+    assert CL.normalize_snowflake(usage, {}, frozenset({"gemini-3.1-flash-lite"})) == usage   # tier model, no override
+    tiny = CL.normalize_snowflake(_sf_usage(2, 50), cfg, frozenset({"gemini-3.1-flash-lite"}))
+    assert tiny["by_model"]["gemini-3.1-flash-lite"]["prompt_tokens"] == 0                    # never negative
+
+
+def test_query_rewrite_role_is_booked_under_the_searcher():
+    usage = {"by_agent": {"searcher": {"calls": 3, "prompt_tokens": 600}},
+             "by_model": {"m": {"calls": 3, "prompt_tokens": 600, "completion_tokens": 0}}}
+    out = CL.normalize_snowflake(usage, {"agent_models": "query_rewrite=m"}, frozenset({"m"}))
+    assert out["by_agent"]["searcher"]["prompt_tokens"] == 600 - 3 * CL.SNOWFLAKE_SCHEMA_TOKENS["searcher"]
+
+
 def test_cli_writes_both_sections_without_touching_other_results(tmp_path, monkeypatch):
     results = tmp_path / "RESULTS.md"
     results.write_text("<!-- golden-eval:start -->\nkeep me\n<!-- golden-eval:end -->\n")

@@ -1,0 +1,62 @@
+[
+ {
+  "sub_question": "What are the key data privacy and security risks associated with using large language models for patient data?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S1386505626004120",
+  "title": "Privacy, security, and reliability risks of artificial ...",
+  "snippet": "Nov 15, 2026 \u00b7 Abstract Background Artificial intelligence (AI) is increasingly integrated into healthcare information systems, supporting clinical decision-making, imaging analysis, and predictive modeling. While these applications offer operational and clinical benefits, they also introduce emerging risks to patient privacy, data security, and system ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key data privacy and security risks associated with using large language models for patient data?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S258975002400061X",
+  "title": "Ethical and regulatory challenges of large language models in ...",
+  "snippet": "Jun 1, 2024 \u00b7 When identifiable patient data are used during training, there is potential risk that these models inadvertently memorise and disclose sensitive information in the absence of proper security measures.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key data privacy and security risks associated with using large language models for patient data?",
+  "url": "https://link.springer.com/article/10.1007/s44163-026-02431-5",
+  "title": "Systemic privacy risks of personal data exposure through ...",
+  "snippet": "Oct 8, 2026 \u00b7 Conversational Large Language Model (LLM) agents, deployed quickly, have exposed unprecedented opportunities for personal information, from health data to financial information, to biometric identifiers. This critical enlightenment review investigates general privacy dangers in each of five areas: data leakage and memorization, adversarial extraction and prompt injection, inference and re ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key data privacy and security risks associated with using large language models for patient data?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12680930/",
+  "title": "Considerations for Patient Privacy of Large Language Models ...",
+  "snippet": "The application of large language models (LLMs) in health care holds significant potential for enhancing patient care and advancing medical research. However, the protection of patient privacy remains a critical issue, especially when handling ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key data privacy and security risks associated with using large language models for patient data?",
+  "url": "https://rm.coe.int/privacy-and-data-protection-risks-in-large-language-models-llms-/1680b68fe9",
+  "title": "Privacy and Data Protection Risks in Large Language Models (LLMs)",
+  "snippet": "This report focuses on identifying the privacy and data protection risks associated with the use of Large Language Models (LLMs), particularly as they relate to the rights and principles enshrined in Convention 108 and its modernised version, Convention 108+.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key data privacy and security risks associated with using large language models for patient data?",
+  "url": "https://link.springer.com/article/10.1007/s44443-025-00177-1",
+  "title": "A survey on privacy risks and protection in large language models",
+  "snippet": "Aug 18, 2025 \u00b7 Although Large Language Models (LLMs) have become increasingly integral to diverse applications, their capabilities raise significant privacy concerns. This survey offers a comprehensive overview of privacy risks associated with LLMs and examines current solutions to mitigate these challenges. First, we analyze privacy leakage and attacks in LLMs, focusing on how these models unintentionally ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

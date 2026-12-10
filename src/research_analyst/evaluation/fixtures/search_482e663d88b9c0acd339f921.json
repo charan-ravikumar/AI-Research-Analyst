@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://sparkco.ai/blog/cutting-edge-techniques-to-reduce-llm-hallucinations-2025",
+  "title": "Cutting-edge Techniques to Reduce LLM Hallucinations 2025",
+  "snippet": "How effective are current hallucination reduction techniques? Recent strategies have significantly improved effectiveness. Data-centric approaches, like curating fact-checking datasets, enhance model accuracy by over 30% compared to 2023 benchmarks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://link.springer.com/article/10.1186/s12913-026-14851-1",
+  "title": "Mitigating hallucinations in healthcare AI: a systematic review of...",
+  "snippet": "The development of specialized benchmarks and evaluation metrics like MedHallBench, ACHMI, MediHall Score, and semantic entropy approaches represented important steps toward standardized assessment of hallucination mitigation strategies in healthcare contexts.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://www.linkedin.com/pulse/controlling-hallucinations-llm-responses-structure-verifiable-garg-66nve",
+  "title": "Controlling Hallucinations in LLM Responses: A Comprehensive...",
+  "snippet": "A. Key Evaluation Metrics. Evaluating the effectiveness of hallucination mitigation techniques requires appropriate metrics, providing a way to quantify the performance of the LLM and assess the impact of different mitigation strategies [34].",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://www.emergentmind.com/topics/predictable-and-preventable-hallucination",
+  "title": "Predictable and Preventable Hallucination",
+  "snippet": "Explore systematic methods using data-centric and model interventions to detect and mitigate predictable hallucinations in generative AI outputs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://www.preprints.org/manuscript/202504.1236/v1",
+  "title": "A Survey on Hallucination in Large Language and... | Preprints.org",
+  "snippet": "A review of evaluation metrics and benchmarks, such as FEVER, TruthfulQA, and the Hallucination Evaluation Benchmark (HALL-E). Research gaps and future directions, including the need for standardized hallucination definitions, real-time detection techniques...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1622292/full",
+  "title": "Frontiers | Survey and analysis of hallucinations in large language...",
+  "snippet": "It uses evaluation tools (QAFactEval, hallucination rate) to compute attribution metrics (PS, MV), facilitating a comparative analysis to clearly identify prompt-induced vs. model-intrinsic hallucinations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://www.alphaxiv.org/abs/2410.15778",
+  "title": "Reducing Hallucinations in Vision-Language Models via... | alphaXiv",
+  "snippet": "Evaluating object hallucination in large vision-language models. This paper introduces the POPE benchmark, which is a primary evaluation dataset used extensively in the main paper's experiments to measure object hallucination.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://emasterlabs.com/fixing-ai-bot-hallucinations",
+  "title": "Your fixing AI Bot Hallucinations (And How to Fix It)",
+  "snippet": "Is RAG always the best solution for hallucination reduction? How do I know if my bot is hallucinating without testing every response? Does using a larger model always reduce hallucinations? What is the fastest single change I can make to reduce hallucinations right now?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://www.unite.ai/reducing-ai-image-hallucinations-by-exaggerating-them/",
+  "title": "Reducing AI Image Hallucinations by Exaggerating Them \u2013 Unite.AI",
+  "snippet": "Validating the effectiveness of the new method involved the use of three apposite benchmarks: Caption Hallucination Assessment with Image Relevance (CHAIR); MLLM Evaluation benchmark (MME); and Pooling-based Object Probing Evaluation (POPE).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current benchmarks and metrics used to evaluate the effectiveness of hallucination reduction techniques?",
+  "url": "https://agenticindia.in/blog/rag-based-chatbot/",
+  "title": "How Can We Fix Hallucinations in Our RAG-Based Chatbot?",
+  "snippet": "Hallucination reduction RAG refers to the strategies used to minimize unsupported AI-generated responses. These include improving document retrieval, semantic chunking, grounding responses, reranking search results, and continuously evaluating chatbot performance.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

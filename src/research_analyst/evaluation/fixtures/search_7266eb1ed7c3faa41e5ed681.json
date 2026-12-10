@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How have recent experimental demonstrations of logical qubits improved fault tolerance?",
+  "url": "https://www.nature.com/articles/s41467-025-67768-4",
+  "title": "Demonstrating quantum error mitigation on logical qubits - Nature",
+  "snippet": "Dec 24, 2025 \u00b7 Our experiments demonstrate a universal reduction in logical errors across various quantum circuits, including fault-tolerant circuits of repetition and surface codes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How have recent experimental demonstrations of logical qubits improved fault tolerance?",
+  "url": "https://arxiv.org/abs/2404.02280",
+  "title": "[2404.02280] Demonstration of logical qubits and repeated ...Demonstration of logical qubits and repeated error correctionDemonstration of measurement-free universal logical quantum ...Demonstrating quantum error mitigation on logical qubits - PMCQuantinuum Researchers Demonstrate Quantum Computations With ...Researchers Demonstrate Record Suppression of Quantum Logical ...",
+  "snippet": "Apr 2, 2024 \u00b7 The promise of quantum computers hinges on the ability to scale to large system sizes, e.g., to run quantum computations consisting of more than 100 million operations fault-tolerantly. This in turn requires suppressing errors to levels inversely proportional to the size of the computation. As a step towards this ambitious goal, we present experiments on a trapped-ion QCCD processor where ... Although in a fully scalable sub-threshold setting all logical gates can be made to improve upon their physical counterparts (by going to sufficiently high distance), the first bar that an experimental demonstration must meet is the demonstration of some non-trivial logical circuit that improves over its physical counterpart, which is our aim here. Jan 26, 2026 \u00b7 Here, the authors present a toolbox of logical operations needed for measurement-free fault-tolerant universal quantum computing and demonstrate a measurement-free logical fault-tolerant logical ... A long-standing challenge in quantum computing is developing technologies to overcome the inevitable noise in qubits. To enable meaningful applications in the early stages of fault-tolerant quantum computing, devising methods to suppress ... Mar 10, 2026 \u00b7 Quantum computers must eventually learn to correct their own errors before they can tackle practical problems. A new study on the pre-print server arXiv reports a significant step toward the goal of performing quantum computations using dozens of error-protected logical qubits that outperform operations on unprotected hardware. Mar 4, 2026 \u00b7 By using the normalizer elements of a standard QED code as logical-level decoupling pulses, the method directly identifies and suppresses both logical and physical errors, significantly boosting the fidelity of entangled logical qubits on a 127-qubit IBM superconducting processor.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How have recent experimental demonstrations of logical qubits improved fault tolerance?",
+  "url": "https://arxiv.org/html/2404.02280v2",
+  "title": "Demonstration of logical qubits and repeated error correction",
+  "snippet": "Although in a fully scalable sub-threshold setting all logical gates can be made to improve upon their physical counterparts (by going to sufficiently high distance), the first bar that an experimental demonstration must meet is the demonstration of some non-trivial logical circuit that improves over its physical counterpart, which is our aim here.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How have recent experimental demonstrations of logical qubits improved fault tolerance?",
+  "url": "https://www.nature.com/articles/s41467-026-68533-x",
+  "title": "Demonstration of measurement-free universal logical quantum ...",
+  "snippet": "Jan 26, 2026 \u00b7 Here, the authors present a toolbox of logical operations needed for measurement-free fault-tolerant universal quantum computing and demonstrate a measurement-free logical fault-tolerant logical ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How have recent experimental demonstrations of logical qubits improved fault tolerance?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12847801/",
+  "title": "Demonstrating quantum error mitigation on logical qubits - PMC",
+  "snippet": "A long-standing challenge in quantum computing is developing technologies to overcome the inevitable noise in qubits. To enable meaningful applications in the early stages of fault-tolerant quantum computing, devising methods to suppress ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How have recent experimental demonstrations of logical qubits improved fault tolerance?",
+  "url": "https://thequantuminsider.com/2026/03/04/researchers-demonstrate-record-suppression-of-quantum-logical-errors/",
+  "title": "Researchers Demonstrate Record Suppression of Quantum Logical ...",
+  "snippet": "Mar 4, 2026 \u00b7 By using the normalizer elements of a standard QED code as logical-level decoupling pulses, the method directly identifies and suppresses both logical and physical errors, significantly boosting the fidelity of entangled logical qubits on a 127-qubit IBM superconducting processor.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How have recent experimental demonstrations of logical qubits improved fault tolerance?",
+  "url": "https://arxiv.org/pdf/2404.02280",
+  "title": "Demonstration of logical qubits and repeated error correction",
+  "snippet": "To this end, we demonstrate several fault-tolerant proto-cols in a commercial trapped-ion quantum charge-coupled device (QCCD) processor [22] and show that the observed logical error rates are conclusively lower than the error rates for their (unencoded) physical counterparts.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How have recent experimental demonstrations of logical qubits improved fault tolerance?",
+  "url": "https://www.quantinuum.com/press-releases/logical-qubits-start-outperforming-physical-qubits",
+  "title": "Logical qubits start outperforming physical qubits",
+  "snippet": "The Five-Qubit Code does not allow for a fault tolerant transversal gate using only two logical qubits. Researchers used \u201cpieceable\u201d fault tolerance to decompose an initially non-fault tolerant logical gate operation into pieces that are individually fault-tolerant.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How have recent experimental demonstrations of logical qubits improved fault tolerance?",
+  "url": "https://www.researchgate.net/publication/398385549_Fault-tolerant_operation_and_materials_science_with_neutral_atom_logical_qubits",
+  "title": "(PDF) Fault-tolerant operation and materials science with neutral atom...",
+  "snippet": "W e report on the fault-tolerant operation of logical qubits on a neutral atom quan-. tum computer, with logical performance surpassing physical performance for multiple. circuits including Bell state preparation (12x error reduction), random circuits (15x)",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How have recent experimental demonstrations of logical qubits improved fault tolerance?",
+  "url": "https://postquantum.com/quantum-research/fault-tolerant-erasure-qubits/",
+  "title": "Fault-Tolerant Quantum Computing (FTQC) with Erasure Qubits",
+  "snippet": "Fault-tolerant quantum architectures based on erasure qubits. Table of Contents. What Are Erasure Qubits and Why Do They Matter? How Erasure Qubits Improve Quantum Error Correction.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]
