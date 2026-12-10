@@ -174,15 +174,18 @@ Context (means per report, descriptive only, no CIs):
 includes 0. Unsupported claim rate and mis-attributed citation rate are lower, but both CIs include 0, so neither
 is a demonstrated improvement.
 
-**Likely causes.** These come from the context table. The run did not test them by changing one factor at a time.
+**Likely causes.** These come from the context table. The drift-retry ablation below tests the retry on its own;
+the other causes are not tested.
 - *Cost:* the writer now runs twice on almost every report (2.0 calls versus 1.0). The second call is the
-  citation-drift retry, and the writer's tokens rose from 3.8k to 9.0k. Reader tokens rose by about 20%: the
+  citation-drift retry, and the writer's tokens rose from 3.8k to 9.0k. The ablation confirms it: without the retry,
+  cost is within noise of `main`. Reader tokens rose by about 20%: the
   prompts now carry passage ids and the answers carry verbatim quotes.
 - *Completeness:* the quote-anchored Reader extracts fewer facts (19.1 versus 26.5 per report), and reports cite
   fewer sources (15 versus 18). Almost all of its quotes verify (99.6%), so the drop is not caused by facts being
   discarded. The Reader proposes fewer facts in the first place, and the writer has less evidence to cover the
   rubric points with.
-- *Citation coverage:* not diagnosed.
+- *Citation coverage:* explained by the citation-drift retry. With the retry turned off, coverage is back within
+  noise of `main` (see the drift-retry ablation below).
 
 **Limits of this measurement.**
 - *Quote-verified rate:* has no before value, because main's Reader produces no quotes.
@@ -203,3 +206,98 @@ is a demonstrated improvement.
 Raw records: `results/final_before_20261210-1752.jsonl` and `results/final_after_20261210-1752.jsonl`. Scores per
 report: `results/final_after_20261210-1752_scored.json`.
 <!-- final-benchmark:end -->
+<!-- drift-retry-ablation:start -->
+## Ablation: citation-drift retry on vs off
+
+This is an ablation of the Writer's citation-drift retry on the current pipeline (49844f3).
+- **with retry:** the "after" records of the final benchmark.
+- **no retry:** the same 15 queries × 3 runs with `final_benchmark after --no-drift-retry`. Drift is still checked
+  on the final report, but it never triggers the Writer's retry. No pipeline code changed.
+
+The no-retry run replayed every LLM call from the cache of the first run, with 0 misses and 0 new fixtures:
+planner, searches, Reader, Synthesizer and the Writer's first attempt. Each no-retry report is therefore exactly the
+Writer's first attempt from the with-retry run, built on identical evidence, so the comparison isolates the retry.
+
+Both sides were scored by one judge (`claude-haiku-5-5`). 95% CIs come from a bootstrap over queries and their runs,
+and the Δ CI is paired by query. Latency is not reported, because the replayed run's wall time is not real latency.
+
+| metric | with retry [95% CI] | no retry [95% CI] | Δ (no retry − with retry) [95% CI] | |
+|---|---|---|---|---|
+| Unsupported claim rate ↓ | 0.2% [0.0%, 0.9%] | 0.4% [0.0%, 1.8%] | +0.2 pp [-0.9 pp, +1.8 pp] | **worse** (within noise) |
+| Quote-verified fact rate ↑ | 99.6% [98.8%, 100.0%] | 99.6% [98.8%, 100.0%] | +0.0 pp [-0.5 pp, +0.4 pp] | no change |
+| Mis-attributed citation rate ↓ | 2.9% [1.5%, 4.4%] | 3.0% [1.6%, 4.4%] | +0.1 pp [-1.1 pp, +1.3 pp] | **worse** (within noise) |
+| Citation coverage ↑ | 94.6% [91.7%, 97.0%] | 98.2% [96.4%, 99.5%] | +3.6 pp [+0.7 pp, +6.5 pp] | better (CI excludes 0) |
+| Rubric completeness ↑ | 52.8% [45.6%, 60.3%] | 55.2% [47.3%, 63.1%] | +2.4 pp [-3.0 pp, +8.4 pp] | better (within noise) |
+| Cost per report ↓ | $0.0788 [$0.0750, $0.0830] | $0.0698 [$0.0660, $0.0730] | -0.0090 $ [-0.0113 $, -0.0068 $] | better (CI excludes 0) |
+| P95 latency ↓ | not measured (cache replay) | | | |
+
+Reports scored: with retry 45 (0 failed runs), no retry 45 (0 failed runs). ↑ / ↓ = higher / lower is better.
+
+Context (means per report, descriptive only, no CIs):
+
+| | with retry | no retry |
+|---|---|---|
+| facts extracted per report | 19.1 | 19.1 |
+| references in the final report | 15.0 | 15.0 |
+| report length (characters) | 10,881.9 | 9,841.4 |
+| LLM calls per report | 24.3 | 23.3 |
+| writer calls per report | 2.0 | 1.0 |
+| reader tokens per report | 15,708.1 | 15,708.1 |
+| writer tokens per report | 8,980.0 | 3,437.7 |
+| total tokens per report | 32,068.3 | 26,526.1 |
+
+**What the retry buys:** citation drift falls by half. Drift means sentences whose `[n]` no longer matches what that
+source supported in the draft.
+
+| | with retry | no retry |
+|---|---|---|
+| cited sentences flagged as drifted (pooled) | 10.2% | 20.0% |
+| reports with any drift | 42 / 45 | 45 / 45 |
+
+These drift figures come from the same lexical check that triggers the retry. They are descriptive and have no CIs.
+
+**What the retry costs:**
+- **Cost per report:** +$0.0090 (+13%; CI excludes 0), because the Writer runs twice.
+- **Citation coverage:** −3.6 pp (CI excludes 0). A plausible reason, not verified: the retry message tells the
+  Writer to keep each `[n]` on its claim or drop it, which leaves some sentences uncited.
+- **Other metrics:** completeness, unsupported claims and mis-attributed citations do not change beyond noise.
+
+**Against `main`:** the next section compares `main` with the no-retry run. Without the retry, the branch's citation
+coverage and cost are back within noise of `main`. Rubric completeness is still lower (−9.2 pp; CI excludes 0), so
+the completeness drop in the final benchmark does not come from the drift retry.
+<!-- drift-retry-ablation:end -->
+<!-- drift-retry-vs-main:start -->
+## main vs the current pipeline without the drift retry
+
+This compares the final benchmark's "before" records (`main`, f113031) with the no-retry run above, with every
+metric scored again by the same judge. It answers one question: once the drift retry is removed, which of the
+branch's regressions remain?
+
+95% CIs come from a bootstrap over queries and their runs; the Δ CI is paired by query. Latency is not reported,
+because the no-retry run was a cache replay.
+
+| metric | main [95% CI] | no retry [95% CI] | Δ (no retry − main) [95% CI] | |
+|---|---|---|---|---|
+| Unsupported claim rate ↓ | 0.7% [0.0%, 1.8%] | 0.4% [0.0%, 1.8%] | -0.2 pp [-1.6 pp, +1.3 pp] | better (within noise) |
+| Quote-verified fact rate ↑ | n/a | 99.6% [98.8%, 100.0%] | n/a | – |
+| Mis-attributed citation rate ↓ | 4.1% [2.8%, 5.6%] | 3.0% [1.6%, 4.4%] | -1.1 pp [-2.2 pp, +0.1 pp] | better (within noise) |
+| Citation coverage ↑ | 98.9% [97.8%, 99.7%] | 98.2% [96.4%, 99.5%] | -0.7 pp [-2.7 pp, +1.2 pp] | **worse** (within noise) |
+| Rubric completeness ↑ | 64.4% [54.6%, 73.9%] | 55.2% [47.3%, 63.1%] | -9.2 pp [-17.8 pp, -1.6 pp] | **worse** (CI excludes 0) |
+| Cost per report ↓ | $0.0662 [$0.0640, $0.0680] | $0.0698 [$0.0660, $0.0730] | +0.0036 $ [-0.0010 $, +0.0078 $] | **worse** (within noise) |
+| P95 latency ↓ | not measured (cache replay) | | | |
+
+Reports scored: main 45 (0 failed runs), no retry 45 (0 failed runs). ↑ / ↓ = higher / lower is better.
+
+Context (means per report, descriptive only, no CIs):
+
+| | main | no retry |
+|---|---|---|
+| facts extracted per report | 26.5 | 19.1 |
+| references in the final report | 18.0 | 15.0 |
+| report length (characters) | 10,938.6 | 9,841.4 |
+| LLM calls per report | 23.2 | 23.3 |
+| writer calls per report | 1.0 | 1.0 |
+| reader tokens per report | 13,044.8 | 15,708.1 |
+| writer tokens per report | 3,838.5 | 3,437.7 |
+| total tokens per report | 24,848.3 | 26,526.1 |
+<!-- drift-retry-vs-main:end -->

@@ -59,13 +59,19 @@ One judge (`claude-haiku-5-5`) scored the reports of both sides. Ranges are 95% 
 
 Three metrics are worse, and their CIs exclude zero:
 
-- **Citation coverage:** down 4.3 pp. The cause is not diagnosed.
-- **Rubric completeness:** down 11.6 pp. A likely cause is that the quote-anchored Reader extracts fewer facts:
-  19.1 per report, against 26.5 before.
-- **Cost per report:** up about 19%. A likely cause is that the citation-drift retry makes the writer run twice on
-  almost every report: 2.0 writer calls on average, and writer tokens rose from 3.8k to 9.0k.
+- **Citation coverage:** down 4.3 pp.
+- **Rubric completeness:** down 11.6 pp.
+- **Cost per report:** up about 19%.
 
-The likely causes come from descriptive counts in RESULTS.md. The run did not test them as causes. Two metrics
+An ablation in RESULTS.md isolates the citation-drift retry. The no-retry run replays the same evidence and the
+writer's first attempt, with the retry turned off:
+- **What the retry buys:** it halves the share of cited sentences flagged as drifted, from 20.0% to 10.2%.
+- **What it costs:** +$0.0090 per report and −3.6 pp citation coverage, both with CIs that exclude 0.
+- **Without the retry:** citation coverage and cost are within noise of `main`.
+- **Completeness:** it stays lower without the retry (−9.2 pp, CI excludes 0), so the retry does not explain it.
+
+A likely cause of the completeness drop is that the quote-anchored Reader extracts fewer facts (19.1 per report,
+against 26.5 before). That cause comes from descriptive counts and is not tested. Two metrics
 improved, but within noise: unsupported claims and mis-attributed citations. Neither is a demonstrated improvement.
 
 ## What is measured and what is not
