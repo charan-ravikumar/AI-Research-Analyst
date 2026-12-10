@@ -324,3 +324,35 @@ never written here.
   18.5 s, synthesizer 16%, searcher 3%, planner 2%.
 - Tests: `tests/unit/test_cortex_client.py` (17), backoff / key tests, cost-latency tests (16). pytest (589 passed), ruff
   and mypy pass.
+
+## Step 16: PR to main; branch subgraph for cheaper crash recovery
+
+**You**
+> open a PR to main
+
+> Make crash recovery cheaper. Today process_sub_question in pipeline/nodes/branch.py runs search, read and synthesize
+> in one node, so a crash redoes the whole branch. Turn each branch into a LangGraph subgraph with search, read and
+> synthesize as separate nodes so each stage is checkpointed, and keep the failure isolation per branch. Then write
+> tests/manual/kill_test.py that starts a worker, kills it at a random stage, lets a new worker resume, and reports
+> tokens spent redoing work. Run it before and after the change and print both numbers. Add tests, then run uv run
+> pytest, uv run ruff check . and uv run mypy, and fix anything that fails.
+
+**Claude**
+- PR #2 (feature/quote-anchored-facts -> main). It builds on PR #1, so it shows #1's commits until #1 is merged.
+- New branch `feature/branch-subgraph`. Checked first that LangGraph 1.2.9 resumes a Send-dispatched subgraph at its
+  last checkpointed node after a crash (a probe graph: the crashed branch re-ran only `read`, not `search`).
+- `pipeline/nodes/branch.py`: each branch is a subgraph `search -> read -> synthesize` (node name unchanged,
+  `process_sub_question`). The Send payload travels in one key (`branch_input`); stage outputs are kept in private
+  keys and only the last node (or a failed stage) writes the keys the parent merges (`BranchOutput`), so nothing is
+  counted twice. A stage that raises ends only its branch with a recorded gap that names the stage; the run still
+  aborts only if every branch failed. Progress counts each stage, and a branch as finished exactly once.
+- `jobs/execution.py`: the resume path reads the subgraph state, so the progress bar also counts the finished stages
+  of an in-flight branch.
+- `tests/manual/kill_test.py` (+ `kill_worker.py`): a real worker process on a local Redis, scripted LLM with a token
+  count per call; one branch hangs at a random stage (search = query rewrite, read, synthesize), the worker gets
+  SIGKILL, a second worker finishes the run. Same seed = same kill points.
+  - Before: 9 kills, all finished; **2228 tokens redoing finished work, 248 per crash** (read 176, synthesize 1524).
+  - After: 9 kills, all finished; **0 tokens redoing finished work**.
+- Tests: `tests/integration/test_branch_subgraph.py` (6): crash in read / synthesize resumes without repeating any
+  search or reading; per-stage failure isolation; branch output carries only its own items; resume progress.
+  pytest (595 passed), ruff and mypy pass.
