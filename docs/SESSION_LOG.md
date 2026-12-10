@@ -174,3 +174,14 @@ never written here.
   public PyPI, including `anthropic` from step 2), so it was not added from public PyPI. The property tests passed a
   20,000-case random run with a local stand-in; the file is held back from git until `hypothesis` is added.
 - pytest (519 passed, property file excluded), ruff and mypy pass.
+
+## Step 10: Add Hypothesis from PyPI
+
+**You**
+> There is no JFROG, Ignore everythign about jfrog and do it normally
+
+**Claude**
+- `uv add --dev hypothesis` (public PyPI, dev dependency group); `.hypothesis/` added to `.gitignore`.
+- The property tests (`tests/unit/test_citation_properties.py`) now run under real Hypothesis and pass; the file is
+  committed.
+- pytest (522 passed, 92.6% coverage), ruff and mypy pass.

@@ -35,6 +35,7 @@ dev = [
     "mypy>=2.4.1",
     "pytest-cov>=7.1.0",
     "langgraph-checkpoint-conformance>=0.0.2",
+    "hypothesis>=6.168.5",
 ]
 
 [tool.pytest.ini_options]
