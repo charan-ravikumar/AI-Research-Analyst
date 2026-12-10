@@ -56,3 +56,18 @@
 
 > Cost: Claude at Anthropic list prices per 1M tokens (Snowflake Cortex bills in credits; set LLM_PRICE_PER_1M_TOKENS for your rates); Gemini only if priced there. Building the test set (consensus + edits) cost $1.6128 (+ edits) more. Biases: the clean set is what Sonnet and Opus already agreed on, so their false-flag rates are optimistic; Sonnet wrote the negation/absolute edits.
 <!-- judge-stress-test:end -->
+
+<!-- citation-drift:start -->
+## Citation drift: deliberately swapped markers
+
+Each cited sentence of a saved report gets one of its [n] markers swapped for another source's number; the detector (grounding/drift.py, token containment against the sentences that cite the same number) should flag it. The report itself stands in for the draft, so the false-flag rate on untouched sentences is a floor.
+
+| report | swaps | caught | untouched sentences flagged |
+|---|---|---|---|
+| how-close-are-solid-state-batteries-to-commercial-electric-v | 27 | 27 (100%) | 0/27 |
+| what-are-the-main-applications-and-risks-of-large-language-m | 39 | 36 (92%) | 0/40 |
+| what-does-the-evidence-say-about-the-effect-of-remote-work-o | 29 | 27 (93%) | 0/29 |
+| what-is-the-current-state-of-crispr-based-gene-therapies-in- | 23 | 23 (100%) | 0/23 |
+| what-progress-has-been-made-in-quantum-error-correction-and- | 36 | 36 (100%) | 0/36 |
+| **all** | **154** | **149 (97%)** | **0/155** |
+<!-- citation-drift:end -->
