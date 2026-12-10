@@ -34,6 +34,10 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     ap.add_argument("--replay-only", action="store_true", help="fail on a missing search/page/arXiv fixture")
     ap.add_argument("--max-new-tokens", type=int, default=120_000)
     ap.add_argument("--out", default=None)
+    ap.add_argument("--results-section", default="golden-eval",
+                    help='RESULTS.md section to (re)write with the A/B table; "" = leave RESULTS.md alone')
+    ap.add_argument("--sample-offset", type=int, default=0,
+                    help="start repeat indexes here: a fresh LLM cache slot, so every call is made (and timed) anew")
     a = ap.parse_args(argv)
     if a.repeats < 1:
         ap.error("--repeats must be >= 1")
@@ -68,7 +72,7 @@ async def main(argv: list[str] | None = None) -> int:
     errors: list[dict] = []
     stop = ""
     with store.install():
-        for sample in range(a.repeats):
+        for sample in range(a.sample_offset, a.sample_offset + a.repeats):
             for q in queries:
                 for cfg in configs:
                     if cached.miss_tokens + judge_cached.miss_tokens > a.max_new_tokens:
@@ -79,7 +83,7 @@ async def main(argv: list[str] | None = None) -> int:
                     try:
                         res = await H.run_one(q["query"], cfg, must_cover=q.get("must_cover", ()), sample=sample)
                         rows.append({"query_id": q["id"], "config": cfg.name, "sample": sample, "metrics": res["metrics"],
-                                     **judge, "verify": _verify_of(res["state"])})
+                                     **judge, "usage": _usage_of(res["state"]), "verify": _verify_of(res["state"])})
                         m = res["metrics"]
                         print(f"{tag} {time.time()-t0:.0f}s  cited={m['cited_ratio']} fidelity={m['fact_fidelity']} "
                               f"judge_faith={m['judge_faithfulness']} complete={m['judge_completeness']} "
@@ -113,11 +117,18 @@ async def main(argv: list[str] | None = None) -> int:
     H.RESULTS.mkdir(exist_ok=True)
     out = Path(a.out) if a.out else H.RESULTS / f"{time.strftime('%Y%m%d-%H%M%S')}.json"
     out.write_text(json.dumps({"meta": meta, "rows": rows, "errors": errors, "aggregate": agg}, indent=1, default=str), "utf-8")
-    if agg:
-        H.write_results_section("golden-eval", H.to_markdown(agg, base, other, meta))
+    if agg and a.results_section:
+        H.write_results_section(a.results_section, H.to_markdown(agg, base, other, meta), H.RESULTS_MD)
     print(f"\nwrote {out}  | new tokens spent: {cached.miss_tokens}  fixtures recorded/replayed: "
           f"{store.recorded}/{store.replayed}  errors: {len(errors)}")
     return 1 if errors and not rows else 0
+
+
+def _usage_of(state: dict) -> dict:
+    """The run's usage summary (calls, tokens, LLM seconds per agent and per model) for evaluation/cost_latency.py."""
+    us = state.get("usage_summary") or {}
+    return {k: us.get(k) for k in ("calls", "prompt_tokens", "completion_tokens", "thinking_tokens", "total_tokens",
+                                    "latency_s", "by_agent", "by_model", "estimated_cost_usd")}
 
 
 def _verify_of(state: dict) -> dict:

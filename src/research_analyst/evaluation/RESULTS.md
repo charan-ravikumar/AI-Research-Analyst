@@ -71,3 +71,17 @@ Each cited sentence of a saved report gets one of its [n] markers swapped for an
 | what-progress-has-been-made-in-quantum-error-correction-and- | 36 | 36 (100%) | 0/36 |
 | **all** | **154** | **149 (97%)** | **0/155** |
 <!-- citation-drift:end -->
+
+<!-- agent-profile:start -->
+## Where a report's tokens, calls and time go (per agent)
+
+Mean per report over 5 saved benchmark report(s), from each run's usage_summary. LLM seconds = summed call latency (parallel branches overlap, so it exceeds wall time); '–' = the saved summaries predate per-agent timing.
+
+| agent | calls | prompt tokens | output tokens | thinking tokens | share of tokens | LLM seconds |
+|---|---|---|---|---|---|---|
+| reader | 9.6 | 8,899 | 1,700 | 0 | 47% | – |
+| synthesizer | 5.0 | 4,213 | 1,789 | 0 | 27% | – |
+| writer | 1.0 | 2,139 | 1,666 | 0 | 17% | – |
+| searcher | 5.0 | 1,309 | 144 | 0 | 6% | – |
+| planner | 1.0 | 310 | 196 | 0 | 2% | – |
+<!-- agent-profile:end -->

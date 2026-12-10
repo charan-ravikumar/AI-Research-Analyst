@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare",
+  "title": "Artificial intelligence in healthcare - Wikipedia",
+  "snippet": "The use of large language models for healthcare consultations introduces particular privacy risks, such as increased exposure of sensitive health information during consultations that may be collected for model retraining. A 2024 study of 846 Chinese users found that while...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://www.paubox.com/blog/the-dangers-of-using-non-medical-llms-in-healthcare-communication",
+  "title": "The dangers of using non-medical LLMs in healthcare communication",
+  "snippet": "The study, Developing and evaluating large language model\u2013generated emergency medicine handoff notes, compares LLM-generated clinical notes to physician-written notes and found higher rates of incorrectness in model outputs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://arkangel.ai/resources/blog/large-language-models-in-healthcare-navigating-promise-and-l",
+  "title": "Large Language Models in Healthcare: Navigating... - Arkangel AI",
+  "snippet": "Examples of healthcare-relevant hallucination risks include: Fabricating citations, guidelines, or contraindications. \u201cFilling in\u201d missing clinical facts that were never documented. Misstating dosages, durations, or monitoring requirements.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559625/",
+  "title": "Comparing large language models and human doctors in...",
+  "snippet": "Keywords: Healthcare consultation, large language models, response quality evaluation, medical expertise, patient experience, text features.These hallucinations appear plausible but are factually incorrect, thereby posing potential clinical risks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://thisweekhealth.com/news_story/ai-in-healthcare-researchers-uncover-hallucination-risks-in-language-models/",
+  "title": "AI in Healthcare: Researchers Uncover Hallucination Risks in...",
+  "snippet": "Researchers are investigating the reliability of large language models (LLMs) in healthcare due to their propensity for generating inaccurate or misleading information, commonly referred to as \"hallucinations.\"",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://insights.intrepidgp.com/p/openai-and-anthropic-healthcare-announcements",
+  "title": "OpenAI & Anthropic Healthcare Announcements",
+  "snippet": "The launch of ChatGPT Health and Claude Health reflects how far large language models have already penetrated healthcare decision-making, rather than a sudden inflection in technical capability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://www.researchgate.net/publication/372976808_Large_Language_Models_Answer_Medical_Questions_Accurately_but_Can't_Match_Clinicians'_Knowledge",
+  "title": "Large Language Models Answer Medical Questions Accurately, but...",
+  "snippet": "The potential of large language models (LLMs; such as gpt\u2010based models), among other approaches, has been studied to be used as standardized tools to support clinicians\u2019 decision\u2010making.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://healthpoint.com/care/ai-chatbots-pose-major-risks-for-medical-advice/",
+  "title": "AI Chatbots Pose Major Risks for Medical Advice | HealthPoint",
+  "snippet": "The rapid integration of sophisticated large language models into the personal health management sector has fundamentally altered how individuals interact with clinical information and diagnostic tools.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://www.linkedin.com/posts/polina-alber-7372581_medical-large-language-models-are-vulnerable-activity-7283246345023369216-gIZx",
+  "title": "Medical large language models are vulnerable to data-poisoning...",
+  "snippet": "Large language models can amplify diagnostic accuracy and structure reasoning, but they can also erode something essential, our cognitive autonomy. If used passively, they risk turning physicians into validators of algorithmic output.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://nageshsomayajula.medium.com/reducing-bias-and-hallucination-using-the-tree-of-thoughts-tot-in-large-language-models-0fd0402d605e",
+  "title": "Reducing Bias and Hallucination Using the Tree of... | Medium",
+  "snippet": "reduce bias for real time use cases where anti-bias and hallucination are mandatory. Types of bias very common in LLM models and dealing with Healthcare use cases.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

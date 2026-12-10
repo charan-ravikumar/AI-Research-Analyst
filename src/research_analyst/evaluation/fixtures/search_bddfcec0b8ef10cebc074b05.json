@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do large language models impact patient diagnostics, treatment planning, and medical research?",
+  "url": "https://itslibres.edu.mx/uploaded-files/GxLsEW/9GF289/large-language-models_in_healthcare.pdf",
+  "title": "Large Language Models In Healthcare",
+  "snippet": "Large language models improve medical diagnosis by analyzing vast amounts of medical data, including electronic health records, imaging data, and genetic information, to identify patterns and trends that might be missed by human doctors.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do large language models impact patient diagnostics, treatment planning, and medical research?",
+  "url": "https://ai.plainenglish.io/ai-in-healthcare-how-delphi-2m-is-transforming-diagnosis-treatment-and-medical-research-6933319799cb",
+  "title": "AI in Healthcare: How Delphi 2m is Transforming Diagnosis...",
+  "snippet": "Discover how Delphi 2m uses AI in healthcare to improve diagnosis, treatment, and drug discovery \u2014 shaping the future of precision medicine.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do large language models impact patient diagnostics, treatment planning, and medical research?",
+  "url": "https://ddd.uab.cat/pub/artpub/2023/298848/euphya_a2023v17n32p88.pdf",
+  "title": "Challenges and Controversies of",
+  "snippet": "Timely and accurate diagnoses underpin effective patient care, treatment strategies, and disease prevention. Generative AI models, exemplified by Generative Adversarial Networks (GANs) and Variational Autoencoders (VAEs), are at the forefront of this transformation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do large language models impact patient diagnostics, treatment planning, and medical research?",
+  "url": "https://www.artfish.ai/p/large-language-models-and-applications",
+  "title": "Large language models and applications in healthcare",
+  "snippet": "Comparison of several large language models (LLMs) on MedQA, a medical question-answering dataset based off of the US Medical Licensing Examinations. Model size is in parentheses. The x-axis shows the time period the model was released or published.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do large language models impact patient diagnostics, treatment planning, and medical research?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11047988/",
+  "title": "The Role of AI in Hospitals and Clinics: Transforming Healthcare in the...",
+  "snippet": "Faster diagnoses, treatment planning, and analysis, improved patient care outcomes, and real-time medical data processing.Integrating these accelerators into medical devices promises faster diagnosis, treatment planning, and analysis, thereby enhancing patient care outcomes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do large language models impact patient diagnostics, treatment planning, and medical research?",
+  "url": "https://www.scientificamerican.com/article/ai-chatbots-can-diagnose-medical-conditions-at-home-how-good-are-they/",
+  "title": "AI Chatbots Can Diagnose Medical Conditions at Home. How Good...",
+  "snippet": "Initial tests by researchers suggest these AI programs are far more accurate than a Google search. Some researchers predict that within the year, a major medical center will announce a collaboration using LLM chatbots to interact with patients and diagnose disease.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do large language models impact patient diagnostics, treatment planning, and medical research?",
+  "url": "https://www.linkedin.com/posts/jordan-milgrom-3831b336_wondering-if-the-language-radiologists-use-activity-7331786006750240768-DK1U",
+  "title": "How radiologists' language affects diagnosis accuracy | LinkedIn",
+  "snippet": "Interesting research on how guessing is embedded in large language models and on the fragility of the benchmarks methods used so far. \"Leading systems often guess correctly even when key inputs like images are removed, flip answers under trivial prompt changes...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do large language models impact patient diagnostics, treatment planning, and medical research?",
+  "url": "https://podscan.fm/podcasts/llm-medical-revolutionizing-healthcare-with-large-language-models",
+  "title": "LLM Medical: Revolutionizing Healthcare with Large Language...",
+  "snippet": "This book explores how LLMs like GPT and BERT are being used to revolutionize medical research, diagnostics, patient care, and healthcare administration.How can I contact LLM Medical: Revolutionizing Healthcare with Large Language Models?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do large language models impact patient diagnostics, treatment planning, and medical research?",
+  "url": "https://www.termedia.pl/The-role-of-large-language-models-in-dental-diagnosis-treatment-planning-and-prognosis,137,57049,0,1.html",
+  "title": "The role of large language models in dental diagnosis, treatment...",
+  "snippet": "Large language models (LLMs) represent sophisticated deep learning algorithms that excel in various natural language processing tasks.Specifically, it focused on improvements in diagnostics, treatment planning, and prognostic accuracy facilitated by LLMs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do large language models impact patient diagnostics, treatment planning, and medical research?",
+  "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+  "title": "On the Biology of a Large Language Model | Transformer Circuits",
+  "snippet": "Transformer Circuits Thread. On the Biology of a Large Language Model.Questions Re: Medical Diagnosis. Models can give text explanations for medical diagnoses \u2013 how similar or different are these explanations from the true mechanistic explanations?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

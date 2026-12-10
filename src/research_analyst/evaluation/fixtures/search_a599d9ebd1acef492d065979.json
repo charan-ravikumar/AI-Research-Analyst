@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary clinical and administrative applications of large language models in healthcare settings?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12189880/",
+  "title": "Large Language Models in Healthcare and Medical Applications ...",
+  "snippet": "This paper provides a systematic and in-depth examination of large language models (LLMs) in the healthcare domain, addressing their significant potential to transform medical practice through advanced natural language processing capabilities. ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical and administrative applications of large language models in healthcare settings?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12086438/",
+  "title": "Large Language Models in Medicine: Clinical Applications ...",
+  "snippet": "This study presents a comprehensive review of the clinical applications, technical challenges, and ethical considerations associated with using large language models (LLMs) in medicine. A literature survey of peer-reviewed articles, technical ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical and administrative applications of large language models in healthcare settings?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2319417025000423",
+  "title": "Roles and potential of Large language models in healthcare: A ...",
+  "snippet": "Oct 1, 2025 \u00b7 Abstract Large Language Models (LLMs) are capable of transforming healthcare by demonstrating remarkable capabilities in language understanding and generation. They have matched or surpassed human performance in standardized medical examinations and assisted in diagnostics across specialties like dermatology, radiology, and ophthalmology.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical and administrative applications of large language models in healthcare settings?",
+  "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1865568/full",
+  "title": "Large language models in healthcare: applications ... - Frontiers",
+  "snippet": "Sep 18, 2026 \u00b7 Abstract Background: Large language models (LLMs) are increasingly evaluated for healthcare applications spanning clinical documentation, decision support, patient communication, research assistance, and operational workflows.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical and administrative applications of large language models in healthcare settings?",
+  "url": "https://www.researchgate.net/publication/389694185_Large_Language_Models_in_Healthcare",
+  "title": "(PDF) Large Language Models in Healthcare - ResearchGate",
+  "snippet": "Feb 6, 2025 \u00b7 Large language models (LLMs) hold promise for transforming healthcare, from streamlining administrative and clinical workflows to enriching patient engagement and advancing clinical decision-making.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical and administrative applications of large language models in healthcare settings?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2589004224009350",
+  "title": "The application of large language models in medicine: A ...",
+  "snippet": "May 17, 2024 \u00b7 This study systematically reviewed the application of large language models (LLMs) in medicine, analyzing 550 selected studies from a vast literature search. LLMs like ChatGPT transformed healthcare by enhancing diagnostics, medical writing, education, and project management. They assisted in drafting medical documents, creating training simulations, and streamlining research processes ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical and administrative applications of large language models in healthcare settings?",
+  "url": "https://www.ai21.com/knowledge/llms-in-healthcare/",
+  "title": "LLMs in Healthcare: Applications, Examples, & Benefits | AI21",
+  "snippet": "May 21, 2025 \u00b7 Large language models have many valuable applications across healthcare systems, from diagnostic support to administrative automation. The next decision for healthcare leaders to make is what areas will provide the best benefits.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical and administrative applications of large language models in healthcare settings?",
+  "url": "https://itslibres.edu.mx/uploaded-files/GxLsEW/9GF289/LargeLanguageModelsInHealthcare.pdf",
+  "title": "Large Language Models In Healthcare",
+  "snippet": "Large language models streamline administrative processes in healthcare by automating tasks such as coding and billing. By analyzing medical records and generating codes, LLMs can reduce the burden on healthcare sta and improve the eciency of healthcare organizations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical and administrative applications of large language models in healthcare settings?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976008/",
+  "title": "Policing the Boundary Between Responsible and Irresponsible Placing...",
+  "snippet": "Models that are not intended or authorized for health care settings should not be used for LLM-HAs. Currently, the providers of the most commercially available LLM-models restrict the use for clinical decision-making or giving medical advice in their terms of use.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical and administrative applications of large language models in healthcare settings?",
+  "url": "https://link.springer.com/article/10.1007/s00586-026-10204-y",
+  "title": "Large language models in spine care and research | European Spine...",
+  "snippet": "Large language models (LLMs) have emerged as powerful transformer-based systems capable of capturing long-range dependencies and complex semantic relationships in clinical language.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]
