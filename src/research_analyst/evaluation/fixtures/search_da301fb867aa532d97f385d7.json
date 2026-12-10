@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://hrovatin.github.io/posts/weather/",
+  "title": "Placing your bets in weather forecasting | Karin Hrovatin",
+  "snippet": "Traditionally, weather forecasting relies on Numerical Weather Prediction (NWP) systems.Graph-based neural weather prediction for limited area modeling. NeurIPS Workshop on Tackling Climate Change with Machine Learning (2023).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://www.envisioning.com/research/horizons/machine-learning-weather-forecasting",
+  "title": "Envisioning | Machine Learning Weather Forecasting | Horizons",
+  "snippet": "Machine learning weather forecasting uses AI algorithms trained on historical weather data, satellite imagery, radar data, and atmospheric measurements to predict weather conditions with unprecedented accuracy and granularity.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://gizmodo.com/ai-is-changing-the-way-we-predict-the-weather-its-more-perilous-than-we-think-2000750645",
+  "title": "AI Is Changing the Way We Predict the Weather. It's More Perilous...",
+  "snippet": "Gray swan weather extremes are physically plausible but so rare that they are poorly represented in training datasets. The trouble is, climate change is leading to more first-of-their-kind weather extremes. Think: the 2021 Pacific Northwest heatwave.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976684/",
+  "title": "AI for atmosphere\u2013ocean sciences: advancements, challenges and...",
+  "snippet": "Extreme-weather events, long-term climate shifts and complex interactions between land, ocean and atmosphere processes are difficult to capture without explicit physical constraints [41].Discovering and forecasting extreme events via active learning in neural operators.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://techoclip.com/post/machine-learning-weather-prediction-accuracy",
+  "title": "Machine Learning in Weather Prediction: Accuracy Like... - TechoClip",
+  "snippet": "Extreme weather performance. Tropical cyclone track predictions were way more accurate than traditional models at lead times beyond five days. Wind speed forecasts at wind turbine hub height \u2014 which grid operators care about enormously \u2014 were markedly better.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://aiwranglers.org/foundation/xxii-generative-models-for-weather-prediction/36-generative-models-for-weather-prediction/",
+  "title": "36 Generative Models for Weather Prediction | AI Wranglers",
+  "snippet": "Pangu-Weather systematically underpredicts extreme events. Because Pangu-Weather is trained to predict ERA5 analysis states-which are themselves smoothed and regularised-the model's output distribution is narrower than the true atmospheric distribution at fine scales.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://www.researchgate.net/publication/380773390_Beyond_the_horizon_A_comprehensive_analysis_of_artificial_intelligence-based_weather_forecasting_models",
+  "title": "(PDF) Beyond the horizon: A comprehensive analysis of artificial...",
+  "snippet": "The forecast accuracy of machine learning (ML) weather prediction models is improving rapidly, leading many to speak of a \u201csecond revolution in weather forecasting.\u201d With numerous methods being developed and limited physical guarantees offered by ML models...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://arxiv.org/pdf/2406.10108",
+  "title": "Precipitation Nowcasting Using Physics Informed",
+  "snippet": "Estimating Physics Consistency Scores: Formally, we com-pute the physics consistency score of a prediction x\u02c6 for the k-th physical constraints as \u03b7k = e\u2212\u03bbR(k)(x,x\u02c6), where R(k) represents the physical equation used to describe the.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://link.springer.com/article/10.1007/s44163-026-01262-8",
+  "title": "Advances in artificial intelligence for climate science methods...",
+  "snippet": "Deep learning has transformed spatiotemporal weather forecasting, enabling accurate predictions for air temperature, precipitation, and extreme events using models like PredRNN, Causal LSTM, GHU, Transformers, and autoencoders.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways do machine learning models struggle with physical consistency and extreme weather event prediction?",
+  "url": "https://huggingface.co/papers?q=weather-adaptive+fusion+module",
+  "title": "Daily Papers - Hugging Face",
+  "snippet": "Deep learning weather models now match numerical weather prediction accuracy while running orders of magnitude faster, but produce deterministic forecasts without uncertainty estimates, a critical gap for high-stakes decisions during extreme weather events.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

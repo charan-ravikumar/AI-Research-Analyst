@@ -357,9 +357,15 @@ def test_empty_candidates_yield_a_turn_without_calls(monkeypatch):
 
 # ── overload (5xx) backoff ───────────────────────────────────────────────────
 
-def test_overload_503_backs_off_long_enough_for_a_demand_spike_to_pass():
-    waits = [c._delay(a, _503()) for a in (1, 2, 3)]
-    assert 6.0 <= waits[0] <= 8.0 and 12.0 <= waits[1] <= 16.0 and 18.0 <= waits[2] <= 24.0      # 8 s x attempt, jittered
+def test_backoff_follows_googles_schedule_and_cap():
+    for attempt, nominal in enumerate((1, 2, 4, 8, 16, 32, 60, 60), 1):     # 1 s doubling, capped at 60 s
+        w = c._delay(attempt, _503())
+        assert nominal <= w <= min(60.0, nominal * 1.2) + 1e-9, (attempt, w)
+
+
+def test_total_wait_before_the_last_attempt_covers_a_two_minute_spike():
+    total = sum(c._delay(a, _503()) for a in range(1, c._MAX_RETRIES))
+    assert c._MAX_RETRIES == 8 and total >= 123.0
 
 
 def test_rate_limit_429_keeps_the_short_exponential_backoff():
@@ -375,7 +381,7 @@ def test_a_503_that_recovers_after_the_long_waits_succeeds(monkeypatch, sleeps):
             raise _503()
         return OK
     monkeypatch.setattr(c.gemini_client, "generate", flaky)
-    assert _gen()[0] == "ok" and calls["n"] == 4 == c._MAX_RETRIES and sum(sleeps) > 20
+    assert _gen()[0] == "ok" and calls["n"] == 4 and 7.0 <= sum(sleeps) <= 8.4      # 1 + 2 + 4 s, jittered
 
 
 # ── two-key pool (all inside the wrapper) ────────────────────────────────────
@@ -447,6 +453,23 @@ def test_a_failed_call_is_retried_at_once_on_the_other_key(monkeypatch, sleeps):
         c._quota.reserve("k2", FAST, 100)
     text, usage = _gen()
     assert text == "ok" and seen == ["secret-one", "secret-two"] and usage["key_id"] == "k2" and sleeps == []
+
+
+def test_a_503_on_one_key_still_backs_off_before_trying_the_other(monkeypatch, sleeps):
+    """A 503 'high demand' is the model overloaded for everyone: the other key needs the same cooldown."""
+    monkeypatch.setattr(settings, "gemini_api_key", "secret-one")
+    monkeypatch.setattr(settings, "gemini_api_key_2", "secret-two")
+    seen = []
+
+    def gen(messages, **k):
+        seen.append(k["api_key"])
+        if len(seen) < 3:
+            raise _503()
+        return "ok", {"total_tokens": 1, "model": k["model"]}
+    monkeypatch.setattr(c.gemini_client, "generate", gen)
+    assert _gen()[0] == "ok"
+    assert len(set(seen[:2])) == 2                       # still alternates keys
+    assert len(sleeps) == 2 and sleeps[0] >= 1.0 and sleeps[1] >= 2.0
 
 
 def test_an_open_breaker_on_one_key_routes_everything_to_the_other_and_both_open_fails_fast(two_keys):

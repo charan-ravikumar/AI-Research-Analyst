@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://climate.sustainability-directory.com/term/algorithmic-weather-bias/",
+  "title": "Algorithmic Weather Bias Term",
+  "snippet": "Algorithmic weather bias stems from systematic errors in models trained on potentially skewed data. Understanding the sources of this bias is key to addressing it. One primary source is the historical distribution of weather stations and observational technologies.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://advance.automator.ai/weather-10-day-forecast",
+  "title": "Understanding Weather 10 Day Forecast Accuracy and Methods",
+  "snippet": "Meteorological Data Collection and Synthesis for 10-Day Weather Forecasts. Chronological Evolution of Weather Patterns in 10-Day Forecasts. Comparison of 10-Day Forecast Accuracy Across Major Providers (2018\u20132023).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://arxiv.org/pdf/2412.18016",
+  "title": "Assimilating Observed Surface Pressure into ML Weather Prediction...",
+  "snippet": "Probabilistic weather forecasting with machine learning.Aardvark weather: end-to-end data-driven weather forecasting. arXiv preprint arXiv:2404.00411. Whitaker, J. S., & Hamill, T. M. (2002). Ensemble data assimilation without perturbed observations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://theconversation.com/ai-and-machine-learning-are-improving-weather-forecasts-but-they-wont-replace-human-experts-182498",
+  "title": "AI and machine learning are improving weather forecasts, but they...",
+  "snippet": "Today, weather forecasters\u2019 primary tools are numerical weather prediction models.For instance, locations with relatively few weather observations with which to train a machine learning system may not benefit from forecast improvements that are seen in other areas.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://phys.org/news/2026-11-5g-high-impact-weather.html",
+  "title": "5G interference can alter high-impact weather forecasts",
+  "snippet": "5G interference can degrade high-impact weather forecasts. Author's projection of 5G (n258 band) adoption, by year.One is that contaminated observations by the weather model can survive quality controls and so introduce biased information.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://hal.science/hal-00296246/document",
+  "title": "Effects of model chemistry and data biases on stratospheric ozone...",
+  "snippet": "The ozone forecast can ll in where observations are lacking, and aids in data quality control by providing a realistic background eld. The observations can correct forecast errors, thereby providing accurate ozone ini-tial conditions for the next forecast and analysis cycle.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://www.researchgate.net/publication/387382716_Assimilating_Observed_Surface_Pressure_into_ML_Weather_Prediction_Models",
+  "title": "(PDF) Assimilating Observed Surface Pressure into ML Weather...",
+  "snippet": "FuXi Weather: An end-to-end machine learning weather data assimilation and. forecasting system. arXiv preprint arXiv:2408.05472. Tian, X., Holdaway, D., & Kleist, D. (2024). Exploring the Use of Machine Learning Weather.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2024.1408119/full",
+  "title": "Frontiers | Evaluation of electrical load demand forecasting using...",
+  "snippet": "Weather conditions can also impact power load forecasting, introducing complexities due to seasonal effects and reducing the accuracy of specific models.To assess the predictions made by regression algorithms, it is essential to consider variance and bias metrics.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://www.kaggle.com/datasets/muthuj7/weather-dataset",
+  "title": "Weather Dataset | Kaggle",
+  "snippet": "Discover what actually works in AI. Join millions of builders, researchers, and labs evaluating agents, models, and frontier technology through crowdsourced benchmarks, competitions, and hackathons.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://link.springer.com/article/10.1007/s41748-026-01194-4",
+  "title": "Toward Operational Heat-Stress Early Warnings in Southern South...",
+  "snippet": "Data-driven models surpass traditional physical models in forecasting weather variables and heat stress during three heat wave events. Feature selection by regions proves to enhance interpretability and aligns with the physical processes governing each climate zone.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

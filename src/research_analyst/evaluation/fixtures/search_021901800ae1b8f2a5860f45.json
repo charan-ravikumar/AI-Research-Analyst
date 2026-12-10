@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What role does overhead in qubit count and gate fidelity play in preventing large-scale error correction?",
+  "url": "https://www.researchgate.net/publication/384766540_Beyond_the_Hype_Understanding_the_Practical_Limitations_and_Realistic_Scaling_of_Quantum_Computing",
+  "title": "(PDF) Beyond the Hype: Understanding the Practical Limitations and...",
+  "snippet": "quantum supremacy, quantum error correction, gate fidelity, scaling, practical. limitations, exponential scaling, decoherence, logical qubit, physical qubit, quantum algorithms, circuit depth.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role does overhead in qubit count and gate fidelity play in preventing large-scale error correction?",
+  "url": "https://postquantum.com/quantum-computing/fidelity-quantum/",
+  "title": "Fidelity in Quantum Computing",
+  "snippet": "Overhead: Qubits, Qubits, and More Qubits. The No-Cloning Theorem. Other NISQ-Era Limitations.Conversely, low fidelity qubits will require impractical levels of error correction overhead, or will limit computations to shallow, toy problems.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role does overhead in qubit count and gate fidelity play in preventing large-scale error correction?",
+  "url": "https://www.linkedin.com/top-content/innovation/quantum-computing-developments/factors-affecting-quantum-computer-performance/",
+  "title": "Factors Affecting Quantum Computer Performance",
+  "snippet": "\\n Understand how materials and error correction shape quantum computing progress. See recent advances from Google and MIT improving qubit\u2026Improving Quantum Chip Coherence and Gate Fidelity. Improving Quantum Computing Fault Tolerance Thresholds.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role does overhead in qubit count and gate fidelity play in preventing large-scale error correction?",
+  "url": "https://justqbit.com/the-quantum-bottlenecks-that-matter-most-fidelity-coherence-",
+  "title": "Quantum Bottlenecks: Fidelity, Coherence, Error Correction",
+  "snippet": "Error correction introduces significant overhead in qubit count, control complexity, and runtime. A machine may need hundreds or thousands of physical qubits for each logical qubit depending on error rates and the code used. That means the path to large-scale usefulness is not linear.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role does overhead in qubit count and gate fidelity play in preventing large-scale error correction?",
+  "url": "https://sharpqbit.com/quantum-error-correction-explained-through-real-hardware-con",
+  "title": "Quantum Error Correction Through Real Hardware Limits",
+  "snippet": "Learn quantum error correction by mapping surface code theory to latency, decoherence, connectivity, and real hardware limits.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role does overhead in qubit count and gate fidelity play in preventing large-scale error correction?",
+  "url": "https://www.ionq.com/blog/december-09-2020-scaling-quantum-computer-roadmap",
+  "title": "IonQ | Scaling quantum computers the roadmap",
+  "snippet": "Error correction uses multiple physical qubits to produce a single improved qubit. The number of qubits required, or overhead, is dependent on the amount of error to overcome. Because IonQ computers have the best gate fidelity, they have the smallest overhead.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role does overhead in qubit count and gate fidelity play in preventing large-scale error correction?",
+  "url": "https://windowsforum.com/threads/quantum-computing-2026-leaders-strategies-and-real-commercial-value.396016/",
+  "title": "Quantum Computing 2026: Leaders, Strategies, and... | Windows Forum",
+  "snippet": "gate fidelity (how accurate each quantum operation is)error correction and logical\u2011qubit overhead, andintegration with classical infrastructure (cloud, HPC and software stacks).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role does overhead in qubit count and gate fidelity play in preventing large-scale error correction?",
+  "url": "https://medium.com/@adnanmasood/quantum-sundays-47-from-qubit-counts-to-logical-reality-mapping-the-modern-quantum-computing-9edff59a7383",
+  "title": "Quantum Sundays |47 \u2014 From Qubit Counts to Logical... | Medium",
+  "snippet": "Error Rates and Gate Fidelity: Quantum operations suffer from errors: gate fidelity refers to how perfectly a quantum gate (operation) is executed, while readout (SPAM) error refers to measurement accuracy.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role does overhead in qubit count and gate fidelity play in preventing large-scale error correction?",
+  "url": "https://www.azoquantum.com/Article.aspx?ArticleID=735",
+  "title": "What Majorana 2 Means for Quantum Computing",
+  "snippet": "Could Topological Qubits Solve the Error Correction Problem? Quantum decoherence remains the principal obstacle to practical quantum computing, as qubits must be isolated from environmental disturbances to preserve their coherence.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role does overhead in qubit count and gate fidelity play in preventing large-scale error correction?",
+  "url": "https://qubit.vision/from-nisq-to-fault-tolerance-the-error-correction-milestones",
+  "title": "From NISQ to Fault Tolerance: Milestones That Matter",
+  "snippet": "Recent quantum error-correction milestones, translated into practical guidance for scaling, reliability, and enterprise roadmaps.Higher fidelity gates and measurements reduce the burden on error-correction overhead because fewer raw errors enter the system.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

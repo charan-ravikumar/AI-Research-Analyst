@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do prompt engineering techniques like Chain-of-Thought and self-consistency improve factual accuracy?",
+  "url": "https://arxiv.org/pdf/2401.14423",
+  "title": "P rompt D esign and e ngineering : I ntroduction and",
+  "snippet": "3.1 Chain of thought prompting In chain of thought prompting, we explicitly encourage the model to be factual/correct by forcing it to follow a series of steps in its \u201creasoning\u201d. In the examples in figures 4 and 5, we use prompts of the form",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering techniques like Chain-of-Thought and self-consistency improve factual accuracy?",
+  "url": "https://www.linkedin.com/pulse/13-effective-prompting-techniques-from-prompt-guide-warren-alford-mvawe",
+  "title": "13 Effective Prompting Techniques From The Prompt Engineering...",
+  "snippet": "Chain-of-Thought (CoT) prompting encourages the model to generate intermediate reasoning steps, leading to a more accurate final answer. The classic example is arithmetic. Instead of just asking for the answer to a problem, you provide examples that include the step-by-step calculation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering techniques like Chain-of-Thought and self-consistency improve factual accuracy?",
+  "url": "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/guides/prompts-advanced-usage.md",
+  "title": "Prompt-Engineering-Guide/guides/prompts-advanced-usage.md at...",
+  "snippet": "Chain-of-Thought Prompting. Zero-shot CoT. Self-Consistency. Generate Knowledge Prompting. Automatic Prompt Engineer. Zero-Shot Prompting.How may we improve this with self-consistency? Let's try it out. We will use the few-shot exemplars from Wang et al.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering techniques like Chain-of-Thought and self-consistency improve factual accuracy?",
+  "url": "https://www.ibm.com/think/topics/prompt-engineering",
+  "title": "What Is Prompt Engineering? | IBM",
+  "snippet": "Chain-of-thought prompting (CoT): This advanced technique provides step-by-step reasoning for the model to follow. Breaking down a complex task into intermediate steps, or \u201cchains of reasoning,\u201d helps the model achieve better language understanding and create more accurate outputs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering techniques like Chain-of-Thought and self-consistency improve factual accuracy?",
+  "url": "https://evakeiffenheim.medium.com/four-prompting-techniques-science-says-you-should-use-8fad6e665a4d",
+  "title": "Four Prompting Techniques Science Says You Should Use | Medium",
+  "snippet": "If you search for prompt engineering, you\u2019ll quickly find seductive, well-sounding claims like \u201cinclude an expert role and unlock more intelligence.\u201d They spread fast because they feel intuitive. We assume that if we ask nicely, or tell AI to \u201cact like a physicist,\u201d it will try harder.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering techniques like Chain-of-Thought and self-consistency improve factual accuracy?",
+  "url": "https://www.ijert.org/a-comparative-study-of-prompt-engineering-techniques-for-large-language-models-ijertconv14is020008",
+  "title": "A Comparative Study of Prompt Engineering Techniques for Large...",
+  "snippet": "Prompt engineering has emerged as a critical technique for guiding model outputs without modifying model parameters. This research paper presents a comparative study of major prompt engineering techniques including Zero-Shot Prompting, Few- Shot Prompting",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering techniques like Chain-of-Thought and self-consistency improve factual accuracy?",
+  "url": "https://www.promptingguide.ai/techniques",
+  "title": "Prompting Techniques | Prompt Engineering Guide",
+  "snippet": "Prompt Chaining. Tree of Thoughts. Retrieval Augmented Generation.Prompting Techniques. Prompt Engineering helps to effectively design and improve prompts to get better results on different tasks with LLMs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering techniques like Chain-of-Thought and self-consistency improve factual accuracy?",
+  "url": "https://www.promptquorum.com/local-llms/prompt-engineering-for-local-models",
+  "title": "Prompt Engineering for Local LLMs 2026: CoT & Few-Shot",
+  "snippet": "Proven techniques include chain-of-thought prompting (+10\u201320% accuracy), role definition, structured output formatting (JSON), and system prompt configuration in Ollama and LM Studio.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering techniques like Chain-of-Thought and self-consistency improve factual accuracy?",
+  "url": "https://huggingface.co/spaces/rivapereira123/Pronto/commit/494a957b0cac7c7aebc15e467da22ee020e7227d",
+  "title": "Create prompting_techniques_overview.md \u00b7 rivapereira123/Pronto...",
+  "snippet": "+ Self-consistency aims to replace naive greedy decoding used in Chain-of-Thought prompting. The idea is to sample multiple, diverse reasoning paths through few-shot CoT, and use the generations to select the most consistent answer.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do prompt engineering techniques like Chain-of-Thought and self-consistency improve factual accuracy?",
+  "url": "https://www.towardsdeeplearning.com/advanced-prompting-self-consistency-rag-react-0edd98dc116d",
+  "title": "Medium",
+  "snippet": "Advanced prompting: self\u2011consistency, RAG & ReAct Few\u2011shot and chain\u2011of\u2011thought prompting provide a powerful foundation for teaching chatbots to reason. They show how examples and \u2026",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

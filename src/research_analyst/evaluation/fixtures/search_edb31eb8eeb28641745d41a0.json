@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2666675825004564",
+  "title": "A survey on LLM-as-a-judge - ScienceDirect",
+  "snippet": "Jun 1, 2026 \u00b7 For instance, the use of LLM-as-a-judge in academic peer review offers a potential means to address the sharp growth in submissions while sustaining expert-level judgments. 16 Before the era of LLMs, finding a balance between comprehensive and scalable evaluation posed a persistent challenge.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://arxiv.org/html/2605.16354v1",
+  "title": "Augmenting Human Evaluation with LLM Judges: How Many Human ...",
+  "snippet": "To address this bottleneck, researchers have adopted LLM-as-judge approaches, in which LLM outputs are evaluated by other LLMs rather than by human experts (Gu et al. (2024)). These approaches scale at negligible cost but introduce a new problem. A critical problem is that these approaches rely solely on LLM ratings after ad-hoc justification.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://www.splunk.com/en_us/blog/learn/llm-judge-vs-human-evaluation.html",
+  "title": "LLM-as-Judge vs. Human Evaluation: When to Use Each ... - Splunk",
+  "snippet": "Sep 11, 2026 \u00b7 Reliable generative-AI evaluation layers deterministic checks, LLM judges, and targeted human review, because each method has systematic bias.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://arxiv.org/html/2412.05579v2",
+  "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based ...",
+  "snippet": "This paper presents a comprehensive survey of the LLMs-as-judges paradigm from five key perspectives: Functionality, Methodology, Applications, Meta-evaluation, and Limitations. We begin by providing a systematic definition of LLMs-as-Judges and introduce their functionality (Why use LLM judges?).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://link.springer.com/article/10.1007/s10462-026-11652-0",
+  "title": "Large language models as judges: recent advances in LLM-based ...",
+  "snippet": "Aug 22, 2026 \u00b7 We conclude with future directions emphasizing standardized protocols, uncertainty estimation, and human\u2013AI collaboration. LLM-based judging shows promise for scalable evaluation, but careful design and rigorous validation are essential to ensure these AI judges meet human standards of accuracy and fairness.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://www.superannotate.com/blog/llm-as-a-judge-vs-human-evaluation",
+  "title": "LLM-as-a-judge vs. human evaluation: Why together is better",
+  "snippet": "Nov 12, 2025 \u00b7 The reality is that human reviewers still offer a level of contextual understanding that AI can\u2019t fully replicate. Rather than treat these approaches as competing solutions, many in the industry are finding that llm-as-a-judge plus human evaluation is the most effective combination.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13237853/",
+  "title": "A survey on LLM-as-a-judge - PMC",
+  "snippet": "For a quick guide on the implementation of an LLM as a judge for specific scenarios, you can find answers in quick practice. Strategies for enhancing and evaluating the reliability of LLM-as-a-judge systems are discussed in improvement strategy and evaluation of LLM-as-a-judge, respectively.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://arxiv.org/pdf/2411.15594",
+  "title": "A Survey on LLM-as-a-Judge",
+  "snippet": "LLM-as-a-Judge holds significant potential as a scalable and adaptable evaluation framework compared to the aforementioned two traditional methods [158]. However, its widespread adoption is hindered by two key challenges.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://www.alphaxiv.org/audio/2306.05685",
+  "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena | alphaXiv",
+  "snippet": "This created a major gap: the gold standard, human evaluation, is slow and expensive, hindering rapid model development. The authors' main contribution is to systematically investigate if a powerful LLM, like GPT-4, can serve as a scalable and reliable proxy for human judges.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://ad-publications.cs.uni-freiburg.de/theses/Master_Aaryan_Bhandari_2026.pdf",
+  "title": "Submitted to the",
+  "snippet": "Hybrid Evaluation: LLM-as-a-Judge and Human User Study.To address the limitations of traditional automated metrics, this research adopts a hybrid evaluation approach combining LLM scoring for Enron dataset and a User study for human judgment.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

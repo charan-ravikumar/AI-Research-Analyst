@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://aiglimpse.ai/articles/how-to-reduce-llm-hallucinations",
+  "title": "How to Reduce LLM Hallucinations: RAG, Grounding, and Evaluation",
+  "snippet": "Finally, the latency-accuracy tradeoff: adding RAG, reranking, verification, and evaluation all costs milliseconds.Optimization requires trade-offs: use smaller embedding models, pre-compute and cache retrievals, or use async patterns.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://www.researchgate.net/publication/401872033_Hallucination_in_Large_Language_Models_A_Comprehensive_Survey_Taxonomy_and_Mitigation_Strategies",
+  "title": "(PDF) Hallucination in Large Language Models: A Comprehensive...",
+  "snippet": "evaluating accuracy, latency, and computational cost trade-offs. 4. We provide practitioners with evidence-based guidelines for deploying hallucination. mitigation in production systems.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://www.udemy.com/course/ai-hallucination-detection-and-mitigation-with-python/",
+  "title": "AI Hallucination Detection and Mitigation with Python",
+  "snippet": "Debug common errors in AI evaluation and hallucination detection pipelines. Develop HalluGuard, a complete Python-based hallucination detection and mitigation toolkit. Apply practical AI safety, LLM evaluation and responsible AI engineering techniques.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://www.mdpi.com/2673-2688/6/10/260?trk=article-ssr-frontend-pulse_little-text-block",
+  "title": "From Illusion to Insight: A Taxonomic Survey of Hallucination...",
+  "snippet": "Computational Trade-offs and Latency Constraints: Many mitigation strategies, such as retrieval-augmented generation, add significant computational overhead, creating a conflict between accuracy and speed.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://www.themoonlight.io/en/review/a-comprehensive-survey-of-hallucination-mitigation-techniques-in-large-language-models",
+  "title": "[Literature Review] A Comprehensive Survey of Hallucination...",
+  "snippet": "Proposed novel techniques for mitigating hallucination. Provided empirical evaluations of their proposed methods. Offered insights into the causes or characteristics of hallucination.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-evaluation/",
+  "title": "Mastering LLM Techniques: Evaluation | NVIDIA Technical Blog",
+  "snippet": "In this post, we explore robust evaluation techniques and best practices for assessing the accuracy and reliability of LLMs and RAG systems for various use cases, like chatbots and AI agents. Why LLM evaluation matters.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://sonishsivarajkumar.medium.com/grounded-but-misguided-mitigating-hallucinations-in-clinical-llms-and-rag-systems-using-electronic-af0bf936d304",
+  "title": "Grounded but Misguided: Mitigating Hallucinations in... | Medium",
+  "snippet": "Evaluate general hallucination mitigation strategies and their applicability within the clinical domain. Investigate RAG-specific techniques designed to improve factual grounding using EHR databases. Explore EHR data pre-processing and structuring methods to enhance grounding quality.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://blog.malecu.eu/post/llm-hallucination-mitigation-for-chatbots-detection-prevention-and-correction-techniques-2",
+  "title": "LLM Hallucination Mitigation for Chatbots: Detection & Prevention",
+  "snippet": "hallucination mitigation. LLM chatbot. detection.Conversation Design for LLM Chatbots: How Personality, Turn-Taking, and Error Recovery Transformed Customer Support.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://iamvera.ai/blog/hallucination-detection-layered-stack-2026/?trk=article-ssr-frontend-pulse_little-text-block",
+  "title": "Hallucination detection for LLMs in 2026: why teams build... | IamVera.ai",
+  "snippet": "What exactly has changed about hallucination detection in 2026? On 2 July 2026 AIML.qa published a comparative review of nine hallucination detection tools, classifying each product by technique (LLM-as-judge, NLI-based faithfulness, guardrails), licence and best application.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://arxiv.org/html/2507.19024",
+  "title": "A Survey of Multimodal Hallucination Evaluation and Detection",
+  "snippet": "These descriptions are evaluated against the source text prompts via LLM-based alignment assessment to detect hallucinations. Results show that the framework demonstrates stronger correlation with human judgment than conventional metrics CLIP and BLIP.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

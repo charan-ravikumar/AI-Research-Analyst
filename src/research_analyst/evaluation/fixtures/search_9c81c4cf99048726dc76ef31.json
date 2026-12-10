@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://blackseedusa.com/reducing-hallucinations-in-llms-practical-guide-to-factuality-control",
+  "title": "Reducing Hallucinations in LLMs: Practical Guide to Factuality Control",
+  "snippet": "Learn practical strategies to reduce LLM hallucinations, including prompt engineering, RAG, and fine-tuning. Discover how to improve AI factuality and reliability in enterprise applications.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://parallel.ai/articles/how-to-reduce-llm-hallucinations-by-connecting-your-app-to-real-time-web-search",
+  "title": "How to Reduce LLM Hallucinations With Real-Time Web... | Parallel",
+  "snippet": "Learn how real-time web search grounds LLMs, reduces hallucinations, improves factual accuracy, and helps AI agents stay current.You'll trade off latency, cost, and relevance filtering. A vector database query returns in milliseconds.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://ai.thetempleofdoom.com/articles/how-detect-mitigate-ai-hallucinations-production-systems",
+  "title": "How to Detect and Mitigate AI Hallucinations in Production Systems",
+  "snippet": "Cost, Latency, and Scalability Trade-offs. Detection adds latency and cost. Mitigation adds complexity. You need to balance these against your risk tolerance. A customer service bot can tolerate more hallucinations than a medical diagnosis tool.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://khimananda.com/blog/reduce-llm-hallucinations-practical-techniques",
+  "title": "Reduce LLM Hallucinations: Practical Techniques (2026 Guide)",
+  "snippet": "Learn practical techniques to reduce LLM hallucinations using RAG, JSON mode, and automated guardrails. Engineer-tested.How does Retrieval-Augmented Generation reduce LLM hallucinations? Optimizing chunking and metadata. Citation enforcement.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://www.linkedin.com/posts/subratpati_llm-generativeai-rag-activity-7435211567371059200-91Pa",
+  "title": "RAG A/B Test: Reducing Hallucination with CRAG or... | LinkedIn",
+  "snippet": "The Trade-offs to Consider: The Upside: Drastically improves factuality and filters out irrelevant/incorrect context. The Downside: Higher compute costs, added latency, and your pipeline becomes highly dependent on the accuracy of the critique model.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://tasmela.com/en/blog/reduce-llm-hallucinations-7-techniques",
+  "title": "LLM Hallucinations: 7 Techniques to Reduce Them (2026) \u2014 Tasmela",
+  "snippet": "LLM hallucinations in production: 7 techniques to reduce them, ranked by ROI. Vectara's HHEM benchmark shows 1.3%-15% rates across frontier models in 2026.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://seattleskeptics.org/contrastive-prompting-how-to-reduce-llm-hallucinations-without-retraining",
+  "title": "Contrastive Prompting: How to Reduce LLM Hallucinations Without...",
+  "snippet": "Learn how contrastive prompting reduces LLM hallucinations without retraining. Compare Delta, ALCD, and DoLA methods, see performance metrics, and get implementation tips for enterprise AI.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://promptandlearn.com/understanding-ai-hallucinations-reduce-llm-errors/",
+  "title": "Why LLMs Hallucinate: Reduce AI Errors With Proven Techniques...",
+  "snippet": "Learn why AI language models hallucinate and discover five proven techniques to reduce errors in production. Includes real prompts, code examples, and implementation workflows for building reliable AI systems.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://sbagency.medium.com/llms-hallucinations-is-it-fixable-how-7b6746705dbc",
+  "title": "LLMs Hallucinations // is it fixable, how? | by sbagency | Medium",
+  "snippet": "The most practical technique to reduce hallucinations is RAG (Retrieval-Augmented Generation). Providing context with precise information can boost the accuracy of LLMs and cut down on hallucinations, especially for models with a 128K+ context window.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How effective are the leading hallucination reduction techniques in terms of cost, latency, and factual accuracy trade-offs?",
+  "url": "https://agenticindia.in/blog/rag-based-chatbot/",
+  "title": "How Can We Fix Hallucinations in Our RAG-Based Chatbot?",
+  "snippet": "Hallucination reduction RAG refers to the strategies used to minimize unsupported AI-generated responses. These include improving document retrieval, semantic chunking, grounding responses, reranking search results, and continuously evaluating chatbot performance.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

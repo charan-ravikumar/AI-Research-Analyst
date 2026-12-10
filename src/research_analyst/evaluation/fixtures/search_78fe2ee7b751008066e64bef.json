@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://research.mental-momentum.ai/r/machine-learning-weather-forecasting-ijl0v7",
+  "title": "Machine Learning for Weather Forecasting and Climate Modeling",
+  "snippet": "Machine learning weather models now match or exceed the accuracy of traditional physics-based models for medium-range forecasts while operating thousands of times faster. Pure AI models are not replacing physics-based systems...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://www.1950.ai/post/google-s-weathernext-2-marks-a-new-era-of-ai-weather-forecasting-with-record-breaking-cyclone-accura",
+  "title": "Google\u2019s WeatherNext 2 Marks a New Era of AI Weather Forecasting...",
+  "snippet": "What Makes WeatherNext Different? WeatherNext combines advances in machine learning with extensive atmospheric training data to improve several aspects of cyclone forecasting simultaneously. Instead of focusing solely on storm position, the system aims to forecast",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://christophegaron.com/articles/research/the-future-of-weather-forecasting-enhancing-accuracy-and-realism-with-a-hybrid-approach-to-atmospheric-modeling/",
+  "title": "The Future of Weather Forecasting: Enhancing Accuracy and...",
+  "snippet": "atmospheric modeling machine learning physics-based model.The hybrid model demonstrates significant improvements in weather forecasting accuracy compared to both the physics-based model and a model based solely on machine learning.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://www.umassd.edu/events/cms/8-14-26-variable-dependent-predictability-of-coastal-atmospheric-parameters.php",
+  "title": "Events: Variable-Dependent Predictability of Coastal Atmospheric...",
+  "snippet": "A unified physics-informed machine learning framework incorporating atmospheric memory, temporal encoding, and wind-vector decomposition was developed and evaluated using a strict chronological train-validation-test strategy to ensure realistic prediction conditions.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://arxiv.org/abs/2402.06542",
+  "title": "[2402.06542] Improving forecasts of precipitation extremes over...",
+  "snippet": "Physics > Atmospheric and Oceanic Physics. arXiv:2402.06542 (physics).Greater availability of machine learning tools paves the way to a hybrid forecasting approach, with the optimal combination of physical models, event statistics, and user-oriented post-processing.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12810719/",
+  "title": "Knowledge-informed deep learning to mitigate bias in joint air pollutant...",
+  "snippet": "Conventional data-driven machine learning approaches, devoid of fluid dynamics principles and physical constraints to regulate data assimilation and model training, frequently encounter overfitting challenges.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://www.renewableenergymagazine.com/interviews/improving-the-accuracy-of-weather-forecasting-with-20250826",
+  "title": "Improving the accuracy of weather forecasting with AI: An interview...",
+  "snippet": "The weather forecasting sector is experiencing remarkable growth driven by the energy transition and increasing climate volatility, with demand accelerating as renewable energy adoption makes accurate weather prediction critical for grid stability and profitability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://ustvconnect.com/2025/12/15/how-ai-weather-models-are-outperforming-traditional-forecasting-systems/",
+  "title": "How AI Weather Models Are Outperforming Traditional Forecasting...",
+  "snippet": "AI weather models outperformed traditional forecasts in the 2025 hurricane season.Microsoft developed Aurora, a foundation model trained on over one million hours of atmospheric data, believed to be the largest collection ever assembled for AI weather training.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://theconversation.com/ai-and-machine-learning-are-improving-weather-forecasts-but-they-wont-replace-human-experts-182498",
+  "title": "AI and machine learning are improving weather forecasts, but they...",
+  "snippet": "Ideally, AI and machine learning will allow human forecasters to do their jobs more efficiently, spending less time on generating routine forecasts and more on communicating forecasts\u2019 implications and impacts to the public \u2013 or, for private forecasters, to their clients.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://www.washington.edu/news/2020/12/15/a-i-model-shows-promise-to-generate-faster-more-accurate-weather-forecasts/",
+  "title": "A.I. model shows promise to generate faster, more accurate weather...",
+  "snippet": "The huge machines churn through millions of calculations to solve equations to predict temperature, wind, rainfall and other weather events. A forecast\u2019s combined need for speed and accuracy taxes even the most modern computers. The future could take a radically different approach.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

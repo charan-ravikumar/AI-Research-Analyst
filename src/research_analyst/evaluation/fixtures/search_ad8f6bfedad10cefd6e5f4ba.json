@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://link.springer.com/article/10.1007/s00703-026-01183-2",
+  "title": "Effectiveness of machine learning and deep learning techniques for...",
+  "snippet": "City weather forecasts often assume homogeneous conditions throughout metropolitan areas. However, differences in terrain, vegetation, and infrastructure o.Gygax G, Sch\u00fcle M (2020) A hybrid deep learning approach for forecasting air temperature.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://wattsupwiththat.com/2024/11/25/improving-hurricane-modeling-with-physics-informed-machine-learning/",
+  "title": "Improving hurricane modeling with physics-informed machine learning",
+  "snippet": "\u201cUnlike traditional numerical models, our model employs an advanced physics-informed machine learning framework,\u201d said author Feng Hu. \u201cOnly a small amount of real data is required by our model to capture the complex behavior of the wind field of tropical cyclones.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://www.linkedin.com/pulse/machine-learning-weather-forecasting-from-neural-earth-v-thomas-sc9kc",
+  "title": "Machine Learning for Weather Forecasting: From Neural Surrogates...",
+  "snippet": "How does machine learning improve numerical weather prediction (NWP)? Machine learning can act as a fast \u201cneural surrogate\u201d for parts of the forecast system, or as a post\u2011processor that corrects and downscales traditional NWP output.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://github.com/NVIDIA/physicsnemo",
+  "title": "GitHub - NVIDIA/physicsnemo: PhysicsNeMo is an open-source...",
+  "snippet": "Weather, climate, and water: build global forecasts from the weather recipes or predict floods. Structures and manufacturing: emulate deforming structures. Geophysics and subsurface systems: build reservoir surrogates.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://www.researchgate.net/publication/400641565_A_Hybrid_Physics-Informed_Graph_Neural_Network_for_Tornado_Wind-Field_Modeling",
+  "title": "A Hybrid Physics-Informed Graph Neural Network for Tornado...",
+  "snippet": "A physics-informed machine learning model is proposed in this paper to reconstruct the high-fidelity three-dimensional boundary layer wind field of tropical cyclones.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://scispace.com/papers/physics-informed-machine-learning-case-studies-for-weather-4ejh3b7gkl",
+  "title": "Physics-informed machine learning: case studies for weather and...",
+  "snippet": "(DOI: 10.1098/RSTA.2020.0093) Machine learning (ML) provides novel and powerful ways of accurately and efficiently recognizing complex patterns, emulating nonlinear dynamics, and predicting the spatio-temporal evolution of weather and climate processes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1090185/full",
+  "title": "Frontiers | A review of artificial intelligence in marine science",
+  "snippet": "Physics-guided machine learning uses the laws of physics modeling and machine learning with deep learning models to solve scientific problems better.A hybrid deep learning model for the bias correction of sst numerical forecast products using satellite data. Remote Sens.14, 1339.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://www.eurekalert.org/news-releases/1099042",
+  "title": "Can a hybrid AI-physics model address the challenges of... | EurekAlert!",
+  "snippet": "Early machine-learning weather-prediction models based on convolutional neural networks provided proof of concept for data-driven weather forecasting. Wei Huang, from the Shanghai Typhoon Institute, explains the question the team set out to explore.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://meteum.ai/meteum",
+  "title": "Meteum accurate weather forecasting technology",
+  "snippet": "Weather for business. Meteum. AI-based weather forecasting technology.AI-based weather forecasting technology. Every minute, we make over 160 million forecasts for each point on the map.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the current state of hybrid modeling that combines machine learning with physical atmospheric equations?",
+  "url": "https://www.joshswaterjobs.com/jobs/299509/",
+  "title": "Josh\u2019s Water Jobs \u2013 Postdoctoral Appointee: Physics-Informed...",
+  "snippet": "Local recruitment: Postdoctoral Appointee: Physics-Informed Machine Learning Applications for Hydrology. Argonne National Laboratory. Lemont, IL, USA. You will be asked to disclose any such participation in the application phase for review by Argonne...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

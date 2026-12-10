@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://en.wikipedia.org/wiki/History_of_numerical_weather_prediction",
+  "title": "History of numerical weather prediction - Wikipedia",
+  "snippet": "In comparison to traditional physics-based methods, machine learning (ML), or more broadly, artificial intelligence (AI) approaches, have demonstrated potential in enhancing weather forecasts (refer to the review by Shen et al.[39]).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://www.researchgate.net/publication/361721049_Machine_learning-based_algorithms_for_weather_forecasting",
+  "title": "(PDF) Machine Learning-based Algorithms for Weather Forecasting",
+  "snippet": "knowledge on numerical weather prediction (NWP), and weather. radar to solve complex mathematical equations to obtain forecasts.Keywords: Machine learning, weather forecast. 1. Introduction. Weather forecasting is the prediction of weather and conditions.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2023/rise-machine-learning-weather-forecasting",
+  "title": "The rise of machine learning in weather forecasting | ECMWF",
+  "snippet": "ML-based weather prediction models have developed rapidly over the last year with exciting results. A group of our scientists discuss developments and their potential implications for the future.ML models are becoming competitive with numerical weather prediction models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://arxiv.org/pdf/2404.17652",
+  "title": "Validating Deep-Learning Weather Forecast Models on Recent...",
+  "snippet": "The forecast accuracy of machine learning (ML) weather prediction models is improving rapidly, leading many to speak of a \u201csecond revolution in weather forecasting\u201d.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/machine-learning-technology-boosts-analog-weather-forecasting",
+  "title": "Machine learning technology boosts analog weather forecasting",
+  "snippet": "Analog forecasting is an alternative to numerical weathering prediction (NWP), which uses computer models to simulate how initial weather conditions will evolve in the days or weeks ahead.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://theconversation.com/ai-and-machine-learning-are-improving-weather-forecasts-but-they-wont-replace-human-experts-182498",
+  "title": "AI and machine learning are improving weather forecasts, but they...",
+  "snippet": "Today, weather forecasters\u2019 primary tools are numerical weather prediction models. These models use observations of the current state of the atmosphere from sources such as weather stations, weather balloons and satellites, and solve equations that govern the motion of air.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://www.toolify.ai/ai-news/revolutionary-weather-prediction-with-deep-learning-81996",
+  "title": "Revolutionary weather prediction with Deep Learning",
+  "snippet": "Deep Learning and Weather PredictionComparison with Numerical Weather PredictionTraditional numerical weather prediction models incorporate equation-based physical...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://techoclip.com/post/machine-learning-weather-prediction-accuracy",
+  "title": "Machine Learning in Weather Prediction: Accuracy Like... - TechoClip",
+  "snippet": "Conventional numerical weather prediction (NWP) has been the backbone of meteorology since the 1950s.Not every type of weather prediction benefits equally from machine learning. The biggest wins show up in medium-range forecasting \u2014 roughly three to fifteen days out.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://aiwranglers.org/foundation/xxii-generative-models-for-weather-prediction/39-generative-models-for-weather-prediction/",
+  "title": "39 Generative Models for Weather Prediction | AI Wranglers",
+  "snippet": "A numerical weather prediction (NWP) model is a computational system thatTable 8. Comparison of deterministic and generative machine-learning weather prediction (MLWP) approaches across key dimensions. Operational systems cited as representative examples.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What improvements in forecast accuracy do data-driven machine learning approaches offer over physical atmospheric modeling?",
+  "url": "https://deepmind.google/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/",
+  "title": "GraphCast: AI model for faster and more accurate global weather...",
+  "snippet": "Forecasts typically rely on Numerical Weather Prediction (NWP), which begins with carefully defined physics equations, which are then translated into computer algorithms run on supercomputers.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

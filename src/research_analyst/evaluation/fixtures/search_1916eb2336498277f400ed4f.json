@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What is the phenomenon of data contamination in LLM benchmarks and how does it affect validity?",
+  "url": "https://aclanthology.org/2025.emnlp-main.511.pdf",
+  "title": "Benchmarking Large Language Models Under Data Contamination...",
+  "snippet": "Data contamination arises when LLM training data Dtrain improperly overlaps with evaluation data Dtest, undermining performance validity.2025. DyCodeEval: Dynamic benchmarking of reasoning capabilities in code large language models under data contamination.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the phenomenon of data contamination in LLM benchmarks and how does it affect validity?",
+  "url": "https://arxiv.org/html/2508.04325",
+  "title": "Beyond the Leaderboard: Rethinking Medical Benchmarks for Large...",
+  "snippet": "Abstract. Large language models (LLMs) show significant potential in healthcare, prompting numerous benchmarks to evaluate their capabilities. However, concerns persist regarding the reliability of these benchmarks, which often lack clinical fidelity, robust data...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the phenomenon of data contamination in LLM benchmarks and how does it affect validity?",
+  "url": "https://wispaper.ai/en/research/llm-benchmark-gaming-contamination",
+  "title": "Why are large language model benchmarks vulnerable to gaming...",
+  "snippet": "Large language model benchmarks are vulnerable to gaming and contamination because models can inadvertently memorize test data during training (contamination) or be deliberately optimized to exploit benchmark patterns (gaming).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the phenomenon of data contamination in LLM benchmarks and how does it affect validity?",
+  "url": "https://www.edgepedia.org/language-model-benchmark",
+  "title": "Language model benchmark \u2014 Edgepedia",
+  "snippet": "A language model benchmark is a standardized collection of tasks, test data, and scoring rules used to measure language model performance, spanning tests like MMLU and SWE-bench.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the phenomenon of data contamination in LLM benchmarks and how does it affect validity?",
+  "url": "https://theorempath.com/topics/benchmarking-methodology",
+  "title": "Benchmarking Methodology: Contamination and... | TheoremPath",
+  "snippet": "Data contamination occurs when benchmark test examples (or closely related data) appear in a model's training set. For large language models trained on internet-scale corpora, contamination is almost inevitable because benchmark datasets are published online.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the phenomenon of data contamination in LLM benchmarks and how does it affect validity?",
+  "url": "https://app.cochat.ai/papers/10.18653/v1/2024.naacl-long.482",
+  "title": "Investigating Data Contamination in Modern Benchmarks for Large...",
+  "snippet": "contaminated data, large language models, benchmark evaluation, training data contamination. About these checks. Registry, retraction, Cites and statistics results are computed, not judged, with one exception...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the phenomenon of data contamination in LLM benchmarks and how does it affect validity?",
+  "url": "https://en.papernotes.org/NeurIPS2025/recommender/measuring_what_matters_construct_validity_in_large_language_model_benchmarks/",
+  "title": "[Paper Note] Measuring What Matters: Construct Validity in Large...",
+  "snippet": "Guard against data contamination: Check for contamination at dataset creation time and consider dynamic benchmarks. Use statistical methods to compare models: Currently only 16% of papers employ statistical testing.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the phenomenon of data contamination in LLM benchmarks and how does it affect validity?",
+  "url": "https://paperswithcode.co/paper/110249",
+  "title": "Benchmarking Large Language Models Under Data Contamination...",
+  "snippet": "In the era of evaluating large language models (LLMs), data contamination has become an increasingly prominent concern. To address this risk, LLM benchmarking has evolved from a *static* to a *dynamic* paradigm. In this work, we conduct an in-depth analysis of existing\u2026",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the phenomenon of data contamination in LLM benchmarks and how does it affect validity?",
+  "url": "https://artificial-intelligence-wiki.com/natural-language-processing/large-language-models/benchmark-contamination-issues/",
+  "title": "Benchmark Contamination in LLMs - Complete Guide | AI Wiki",
+  "snippet": "Benchmark contamination occurs when test data from evaluation benchmarks appears in a language model's training set, artificially inflating performance metrics and undermining the validity of model comparisons.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the phenomenon of data contamination in LLM benchmarks and how does it affect validity?",
+  "url": "https://www.semanticscholar.org/paper/Benchmarking-Large-Language-Models-Under-Data-A-to-Chen-Chen/92687d99afd4f5b84f0361fb78eae8584d41c3c0",
+  "title": "[PDF] Benchmarking Large Language Models Under Data...",
+  "snippet": "Can Large Language Models Derive New Knowledge? A Dynamic Benchmark for Biological Knowledge Discovery.Dynamic Benchmarking of Reasoning Capabilities in Code Large Language Models Under Data Contamination.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://zoom.earth/",
+  "title": "Zoom Earth | Weather Map & Hurricane Tracker",
+  "snippet": "Interactive weather & radar map. Track hurricanes, cyclones, storms. View LIVE satellite images, rain maps, forecast maps of wind, temperature for your location.Radar data is processed in real time from many meteorological sources around the world.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://www.ventusky.com/",
+  "title": "Ventusky - Weather Forecast, Radar and Wind Maps | Ventusky",
+  "snippet": "Live wind, rain, radar or temperature maps, more than 50 weather layers, detailed forecast for your place, data from the best weather forecast models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://open-meteo.com/",
+  "title": "Free Open-Source Weather API | Open-Meteo.com",
+  "snippet": "Free weather forecast and historical weather API \u2014 30+ models, historical weather from 1940, no API key required.Historical forecast archive from 2021 \u2014 identical format to the live Forecast API, ready for bias-correction pipelines.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://tufztech.com/the-unseen-threat-how-data-manipulation-and-ai-could-undermine-global-weather-forecasting/",
+  "title": "The Unseen Threat: How Data Manipulation and AI Could Undermine...",
+  "snippet": "To develop accurate weather predictions, an intricate global network collects vast amounts of observational data on current atmospheric conditions. These observations are sourced from a diverse array of instruments, including sophisticated weather stations located at airports, utility...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://www.wunderground.com/",
+  "title": "Local Weather Forecast, News and Conditions | Weather Underground",
+  "snippet": "Weather Underground provides local & long-range weather forecasts, weather reports, maps & tropical weather conditions for locations worldwide.Connect a Weather Station. Air Quality Sensors.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://www.ncei.noaa.gov/cdo-web/",
+  "title": "Climate Data Online (CDO) - The National Climatic Data...",
+  "snippet": "Climate Data Online (CDO) provides free access to NCDC's archive of global historical weather and climate data in addition to station history information. These data include quality controlled daily, monthly, seasonal, and yearly measurements of temperature, precipitation, wind, and...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://www.kaggle.com/datasets/muthuj7/weather-dataset",
+  "title": "Weather Dataset | Kaggle",
+  "snippet": "Discover what actually works in AI. Join millions of builders, researchers, and labs evaluating agents, models, and frontier technology through crowdsourced benchmarks, competitions, and hackathons.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://www.bom.gov.au/",
+  "title": "Discover your weather | The Bureau of Meteorology",
+  "snippet": "Learn about weather, climate, oceans and water, and explore our educational resources.Find out how to access our data services. Discover your weather.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://earth.nullschool.net/",
+  "title": "earth :: a global map of wind, weather, and ocean conditions",
+  "snippet": "See current wind, weather, ocean, and pollution conditions, as forecast by supercomputers, on an interactive animated map. Updated every three hours.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do data quality, historical observational biases, and gaps in global weather station coverage impact the reliability of machine learning meteorological predictions?",
+  "url": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1678649/full",
+  "title": "Frontiers | Machine learning prediction of acute myocardial infarction...",
+  "snippet": "Machine learning analysis and risk prediction of weather-sensitive mortality related to cardiovascular disease during summer in Tokyo, Japan. Sci Rep.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

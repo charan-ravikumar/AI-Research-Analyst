@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What strategies are currently being implemented to mitigate the risks of hallucinations and misinformation in medical AI?",
+  "url": "https://link.springer.com/article/10.1186/s12913-026-14851-1",
+  "title": "Mitigating hallucinations in healthcare AI: a systematic ...",
+  "snippet": "Jun 6, 2026 \u00b7 Conclusions Mitigating hallucinations in healthcare AI requires integrated approaches that combine technical and human-centered safeguards. We propose a typology of mitigation strategies, implementation considerations, and a replicable workflow to inform safer deployment in clinical settings.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What strategies are currently being implemented to mitigate the risks of hallucinations and misinformation in medical AI?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13757853/",
+  "title": "Artificial intelligence hallucinations in large language ...",
+  "snippet": "Abstract Background and objective Generative artificial intelligence (AI) and large language models (LLMs) are increasingly used in medical education and healthcare. Yet AI hallucinations-plausible but inaccurate, unsupported, or fabricated information or citations-may compromise educational integrity, clinical judgment, patient safety, and trust.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What strategies are currently being implemented to mitigate the risks of hallucinations and misinformation in medical AI?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10552880/",
+  "title": "A Call to Address AI \u201cHallucinations\u201d and How Healthcare ...",
+  "snippet": "Abstract Artificial intelligence (AI) has transformed society in many ways. AI in medicine has the potential to improve medical care and reduce healthcare professional burnout but we must be cautious of a phenomenon termed \"AI hallucinations\"and how this term can lead to the stigmatization of AI systems and persons who experience hallucinations. We believe the term \"AI misinformation\" to be ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What strategies are currently being implemented to mitigate the risks of hallucinations and misinformation in medical AI?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2949719126000361",
+  "title": "Hallucination detection, verification, and correction in ...",
+  "snippet": "Sep 1, 2026 \u00b7 The rapid adoption of large language models (LLMs) and generative artificial intelligence (AI) systems has brought AI hallucinations to the forefront of contemporary natural language processing research. AI hallucinations refer to statements made by the system which are either factually incorrect, illogical, or not substantiated by any credible sources but sound coherent and fluent on the face ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What strategies are currently being implemented to mitigate the risks of hallucinations and misinformation in medical AI?",
+  "url": "https://www.nature.com/articles/s41415-026-9583-0",
+  "title": "AI hallucination risks and mitigation strategies - British ...",
+  "snippet": "Feb 13, 2026 \u00b7 Strategies for the Analysis and Elimination of Hallucinations in Artificial Intelligence Generated Medical Knowledge. J Evid Based Med 2025; DOI: 10.1111/jebm.70075.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What strategies are currently being implemented to mitigate the risks of hallucinations and misinformation in medical AI?",
+  "url": "https://www.researchgate.net/publication/395726368_Strategies_for_the_Analysis_and_Elimination_of_Hallucinations_in_Artificial_Intelligence_Generated_Medical_Knowledge",
+  "title": "Strategies for the Analysis and Elimination of Hallucinations ...",
+  "snippet": "Sep 22, 2025 \u00b7 Request PDF | Strategies for the Analysis and Elimination of Hallucinations in Artificial Intelligence Generated Medical Knowledge | The application of artificial intelligence (AI) in healthcare ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What strategies are currently being implemented to mitigate the risks of hallucinations and misinformation in medical AI?",
+  "url": "https://www.tandfonline.com/doi/full/10.1080/10872981.2026.2756806",
+  "title": "Full article: Artificial intelligence hallucinations in large ...",
+  "snippet": "Nov 6, 2026 \u00b7 Abstract Background and objective Generative artificial intelligence (AI) and large language models (LLMs) are increasingly used in medical education and healthcare. Yet AI hallucinations-plausible but inaccurate, unsupported, or fabricated information or citations-may compromise educational integrity, clinical judgment, patient safety, and trust.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What strategies are currently being implemented to mitigate the risks of hallucinations and misinformation in medical AI?",
+  "url": "https://www.dcwi.co.uk/news/understanding-ai-hallucinations-whats-the-problem-and-how-can-we-address-it",
+  "title": "Understanding AI hallucinations: What's the problem and... \u2014 DCWI",
+  "snippet": "AI hallucinations represent a significant challenge in developing and deploying large language models and other AI systems. While they pose serious risks regarding misinformation, trust, and safety, ongoing research and development yield promising strategies to mitigate these issues.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What strategies are currently being implemented to mitigate the risks of hallucinations and misinformation in medical AI?",
+  "url": "https://curvedo.com/example-papers/research-paper-example-hallucinations-misinformation-in-gen-rec-systems-detection-evaluation-and-mitigation-framework/",
+  "title": "Research Paper Example: Hallucinations & Misinformation in...",
+  "snippet": "2.1 Hallucination and misinformation in AI systems.2.3 Mitigation strategies in recommendation contexts. Mitigation efforts include hybrid models that combine generative and retrieval-based methods, as well as post-generation filtering techniques.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What strategies are currently being implemented to mitigate the risks of hallucinations and misinformation in medical AI?",
+  "url": "https://blog.prompt20.com/posts/ai-hallucinations/",
+  "title": "AI Hallucinations: Why They Happen and How to... \u2014 Prompt20 Blog",
+  "snippet": "Produces: factual hallucinations on multi-step problems, agent-specific hallucinations. Detection methods: how to catch hallucinations programmatically. For production systems, the detection layer is the difference between catching most hallucinations and shipping them to users.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

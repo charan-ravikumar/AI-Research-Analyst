@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://restpublisher.com/wp-content/uploads/2025/08/Principles-and-Methods-for-Transparency-Interpretability-Trust-Accountability-and-Responsibility-in-AI-Based-Predictive-Modelling.pdf",
+  "title": "Principles and Methods for Transparency, Interpretability, Trust...",
+  "snippet": "This article critically examines principles and methods for embedding these dimensions into AI-based predictive systems. It highlights the inherent challenge of black-box machine learning and deep learning models, where predictive performance often compromises explainability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://www.researchgate.net/publication/385909698_Unlocking_the_black_box_an_in-depth_review_on_interpretability_explainability_and_reliability_in_deep_learning",
+  "title": "(PDF) Unlocking the black box: an in-depth review on interpretability...",
+  "snippet": "white-box machine learning models in practical applica-. tions, exploring the advantages, weaknesses, and potential.Regarding explainability and interpretability in deep. learning, the main and sub-methods frequently used in. visual-based analysis studies are given in Fig.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://medium.com/@jsanzolac/black-and-white-boxes-the-quest-to-understand-and-artificial-intelligence-systems-1fbe57d1a13b",
+  "title": "Black and white boxes: the quest to understand Artificial... | Medium",
+  "snippet": "Common black-box algorithms include deep learning architectures, support vector machines (SVM), and random forests. To better comprehend the distinctions between white-box and black-box algorithms, let\u2019s dive deeper into their specific characteristics",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://www.kdnuggets.com/2018/11/interpretability-trust-ai-machine-learning.html",
+  "title": "Interpretability is crucial for trusting AI and machine learning",
+  "snippet": "We need to demystify the black box machine learning models and improve transparency and interpretability to make them more trustworthy and reliable. What is interpretability? Interpretability means giving explanations to the end users for a particular decision or process.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://speakerdeck.com/massibelloni/black-box-machine-learning-complexity-and-trust",
+  "title": "Black Box Machine Learning: Complexity and Trust - Speaker Deck",
+  "snippet": "[2] Molnar, Christoph \u201cInterpretable Machine Learning\u201d \u2022 A model is better interpretable than another model if its decisions are easier for a human to comprehend than decisions from the other model.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://mljourney.com/machine-learning-for-demand-forecasting-in-retail/",
+  "title": "Machine Learning for Demand Forecasting in Retail - ML Journey",
+  "snippet": "Discover how machine learning transforms retail demand forecasting with advanced algorithms, real-time adaptation, and data integration.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://www.geeksforgeeks.org/artificial-intelligence/black-box-problem-in-ai/",
+  "title": "Black Box Problem in AI - GeeksforGeeks",
+  "snippet": "The Black Box Problem refers to the difficulty in understanding and interpreting the internal workings of AI models, especially those that use deep learning.Model-Specific Methods: These techniques are tailored to specific types of models to enhance interpretability. For instance",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://www.ijraset.com/best-journal/enhancing-machine-learning-interpretability-through-automated-concept-induction-from-incomplete-data-using-ecii-algorithm",
+  "title": "Enhancing Machine Learning Interpretability",
+  "snippet": "Machine learning models with transparent decision making processes, have better operational efficiency and better decision results, they argued.Enhancing trust and interpretability of complex machine learning models using local interpretable model agnostic shap.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://www.academia.edu/101830844/Model_Agnostic_Interpretability_of_Machine_Learning",
+  "title": "(PDF) Model-Agnostic Interpretability of Machine Learning",
+  "snippet": "Model-agnostic interpretability enhances model flexibility, allowing the use of complex black-box models. LIME provides a robust framework for generating local, interpretable explanations while maintaining model agnosticism.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://www.maratto.africa/research/a-systematic-review-on-the-integration-of-explainable-9670e6a67d",
+  "title": "A systematic review on the integration of explainable... | MARATTO",
+  "snippet": "This paper presents a systematic review of the integration of XAI in IDS, focusing on enhancing transparency and interpretability in cybersecurity.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]
