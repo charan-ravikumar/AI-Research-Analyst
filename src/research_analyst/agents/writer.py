@@ -155,9 +155,7 @@ Reads  : state["draft"]  (List[str] — one synthesis section per sub-question),
 
         progress.advance(session_id, "writing", 1, "Checking citations…")
         # ── deterministic citation verification + references (code, not LLM) ──────
-        body, removed = verify_numbered(_strip_llm_references(last_report.strip()), {r["n"] for r in refs})
-        cited = cited_numbers(body)
-        report = sanitize_report_markdown(f"{body}\n\n{render_references(refs, cited)}")
+        report, body, removed, cited = finalize_report(last_report, refs)
         stats = {
             **{k: v for k, v in grounding.items() if k != "problems"},
             **report_citation_stats(body),                      # coverage of the FINAL text (the line above is the draft)
@@ -270,6 +268,19 @@ def _validate_report(
             )
 
     return issues
+
+
+def finalize_report(llm_report: str, refs: list[dict]) -> tuple[str, str, int, set[int]]:
+    """Deterministic last step: the LLM's report becomes body + a References section built by code.
+
+    Returns (report, body, invalid_markers_removed, cited_numbers).  The Markdown is sanitised BEFORE citations are
+    counted: sanitising can delete text (a non-http link, an HTML tag) and with it a [n], which would otherwise leave
+    a listed reference that nothing cites.  Guarantees: every [n] in the report is listed under References, and
+    every listed reference is cited in the body."""
+    body = sanitize_report_markdown(_strip_llm_references(llm_report.strip())).strip()
+    body, removed = verify_numbered(body, {r["n"] for r in refs})
+    cited = cited_numbers(body)
+    return f"{body}\n\n{render_references(refs, cited)}", body, removed, cited
 
 
 def _strip_llm_references(report: str) -> str:
