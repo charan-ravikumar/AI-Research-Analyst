@@ -24,6 +24,7 @@ dependencies = [
     "langfuse>=4.18.0",
     "defusedxml>=0.7.1",
     "pypdf>=7.1.1",
+    "anthropic>=2.19.0",
 ]
 
 [dependency-groups]
