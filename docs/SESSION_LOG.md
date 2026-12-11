@@ -372,9 +372,9 @@ never written here.
 > diagram of the pipeline. Remove the old Groq-era numbers or label them as historical. [...]
 
 **Claude**
-- Before = `main` (f113031), run from a git worktree by `scripts/final_benchmark_before.py`. main's Gemini client is
+- Before = `main` (caa57ea), run from a git worktree by `scripts/final_benchmark_before.py`. main's Gemini client is
   pointed at Snowflake AI_COMPLETE, and it reads the same fixture files as the after side; no pipeline code changed.
-  After = this branch (49844f3), run by `evaluation/final_benchmark.py after`. Both sides use the same settings
+  After = this branch (7e20d6b), run by `evaluation/final_benchmark.py after`. Both sides use the same settings
   (`cost_baseline`: no review loop, no grounding judge), with `gemini-3.5-flash` for the fast agents and
   `gemini-3.8-flash` for the writer, both via Snowflake; 15 queries x 3 runs each; 0 failed runs.
 - Both sides are exported as portable records and scored by one module with one judge (`claude-haiku-5-5`).
@@ -461,10 +461,19 @@ Branch `feature/eval-fixes-and-hardening`.
   Python 3.12 and is refused); gallery / done-view follow-up questions are HTML-escaped; approved plans are capped
   (`MAX_APPROVED_SUB_QUESTIONS`=6) and validated in the UI, the job store, the worker and the plan node.
 - **Repo:** README "Design decisions" (staged pipeline, BM25, citations in code); plan spreadsheet removed
-  (still in history at f113031); package renamed `ai-research-analyst`; `requirements.txt` regenerated (it lacked
+  (still in history at caa57ea); package renamed `ai-research-analyst`; `requirements.txt` regenerated (it lacked
   `anthropic`).
 - Tests: 654 pass; ruff and mypy clean.
 
 ## Step 21: Merge to main
 
 - Merged PR #4 (`feature/eval-fixes-and-hardening`) into `main` with a merge commit; no conflicts.
+
+## Step 22: Claude co-author lines removed from history
+
+- `git filter-repo` removed every `Co-Authored-By: Claude … <noreply@anthropic.com>` line from the commit messages of
+  this repo (22 commits), Dr-Shanthi-Clinic-Bot (1), SD-PPE (1) and Advanced-Rag (47). Authors, dates and file
+  contents are unchanged (tree of every commit verified identical); commit IDs changed. All branches were
+  force-pushed with a lease on their pre-rewrite commit.
+- Commit IDs quoted in this repo's docs and results were updated to the rewritten IDs (e.g. `main` before the
+  quote-anchoring work is now `caa57ea`; the 2026-12-10 after-pipeline `7e20d6b`; the 2026-12-11 code `cfed610`).

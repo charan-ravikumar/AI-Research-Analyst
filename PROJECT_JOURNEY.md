@@ -46,11 +46,11 @@ START → planner → plan_approval (human interrupt) → fan_out (one Send per 
 Please confirm/correct anything here that you remember differently.
 
 - Initial multi-agent pipeline (Planner/Searcher/Reader/Synthesizer/Critic/Writer) on LangGraph; Redis memory; Streamlit UI.
-- Merged branch work, added dev container, Streamlit Cloud secrets handling (`788f958`, `c9bf4ca`).
-- Progress bar, curated gaps vs follow-up questions, About tab, arXiv re-ranking (`e3829e7`).
-- Restructured into a `src/research_analyst/` package, LF line endings, split big modules, one shared structured-output retry helper (`7f17d67`, `3c0f6b3`, `af0ae8f`).
-- arXiv full text, click-to-verify panel, Stop button, preflight model check, early-stop reading, scores, sample gallery (`cf72192`).
-- Tests for those features, five real sample reports, README rewrite with **measured** numbers, architecture + failure-mode docs, engineering write-up (`5ea5608`, `bc53d9c`, `6ac3a17`).
+- Merged branch work, added dev container, Streamlit Cloud secrets handling (`5045dba`, `ff7f4fa`).
+- Progress bar, curated gaps vs follow-up questions, About tab, arXiv re-ranking (`40a6575`).
+- Restructured into a `src/research_analyst/` package, LF line endings, split big modules, one shared structured-output retry helper (`2cd6a62`, `7fa7e2c`, `63764bb`).
+- arXiv full text, click-to-verify panel, Stop button, preflight model check, early-stop reading, scores, sample gallery (`2f3afb0`).
+- Tests for those features, five real sample reports, README rewrite with **measured** numbers, architecture + failure-mode docs, engineering write-up (`df1cdc0`, `72ec76f`, `2e0b3d6`).
 
 **Problems solved in this phase** (full detail with numbers in `docs/STORY.md`; learn these — they are your best interview stories):
 

@@ -1,4 +1,4 @@
-This compares the final benchmark's "before" records (`main`, f113031) with the no-retry run of the drift-retry ablation, with every
+This compares the final benchmark's "before" records (`main`, caa57ea) with the no-retry run of the drift-retry ablation, with every
 metric scored again by the same judge. It answers one question: once the drift retry is removed, which of the
 branch's regressions remain?
 

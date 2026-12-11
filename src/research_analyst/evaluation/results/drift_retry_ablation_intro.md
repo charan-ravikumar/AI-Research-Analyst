@@ -1,4 +1,4 @@
-This is an ablation of the Writer's citation-drift retry on the current pipeline (49844f3).
+This is an ablation of the Writer's citation-drift retry on the current pipeline (7e20d6b).
 - **with retry:** the "after" records of the final benchmark.
 - **no retry:** the same 15 queries × 3 runs with the retry disabled (then an evaluation-side patch, now the
   `WRITER_DRIFT_RETRY` setting, off by default). Drift is still checked on the final report, but it never triggers
