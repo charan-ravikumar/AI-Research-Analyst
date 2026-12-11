@@ -124,6 +124,11 @@ def run_graph(monkeypatch):
     """run_graph(fake_llm, search_fn, auto_approve=True) -> (final_state, fake_llm)"""
     from research_analyst.pipeline.graph import app
 
+    from research_analyst.config import settings
+    # The fake Reader quotes the start of a passage whatever fact it states, so its content rarely matches its
+    # quote; the content-vs-quote check has its own tests (test_reader_content_check.py).
+    monkeypatch.setattr(settings, "reader_min_content_overlap", 0.0)
+
     def _run(fake: FakeLLM, search, auto_approve: bool = True, review_rounds: int | None = None):
         monkeypatch.setattr("research_analyst.llm.generate", fake)
         monkeypatch.setattr("research_analyst.agents.searcher.search_web", search)

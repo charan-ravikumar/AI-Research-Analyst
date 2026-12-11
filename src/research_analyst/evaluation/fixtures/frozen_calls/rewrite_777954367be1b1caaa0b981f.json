@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>How effective is carbon capture and storage as a climate mitigation strategy?</topic>\n<sub_question>What are the primary technological, economic, and energetic limitations of capturing carbon at scale?</sub_question>",
+ "text": "{\"queries\": [\"carbon capture scale limitations energy penalty cost barriers literature review\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 224,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 238,
+  "latency_s": 2.051,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

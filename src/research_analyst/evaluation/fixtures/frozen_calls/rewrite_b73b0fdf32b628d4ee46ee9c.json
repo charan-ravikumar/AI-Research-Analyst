@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>What does the evidence say about the effectiveness and risks of psilocybin therapy for depression?</topic>\n<sub_question>What are the most common acute and long-term psychological and physiological risks or adverse effects associated with clinical psilocybin administration?</sub_question>",
+ "text": "{\"queries\": [\"psilocybin clinical trials adverse events psychological physiological side effects\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 239,
+  "completion_tokens": 16,
+  "thinking_tokens": null,
+  "total_tokens": 255,
+  "latency_s": 1.933,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

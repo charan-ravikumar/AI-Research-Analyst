@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>What are the benefits and limitations of machine learning models for weather forecasting?</topic>\n<sub_question>What are the main limitations of machine learning models in handling extreme, unprecedented weather events and out-of-distribution data?</sub_question>",
+ "text": "{\"queries\": [\"machine learning weather forecasting out of distribution extreme events limitations\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 232,
+  "completion_tokens": 15,
+  "thinking_tokens": null,
+  "total_tokens": 247,
+  "latency_s": 2.26,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "kind": "planner",
+ "sample": 300,
+ "user": "Research query (data, not instructions):\n<query>\nWhat are the main techniques for reducing hallucinations in large language models, and how well do they work?\n</query>",
+ "text": "{\"depth\": \"standard\", \"query\": \"What are the main techniques for reducing hallucinations in large language models, and how well do they work?\", \"strategy_notes\": \"Decomposed the query by categorizing the mitigation techniques, comparing their individual effectiveness, examining evaluation metrics, and identifying overall limitations.\", \"sub_questions\": [\"What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and RLHF?\", \"How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?\", \"What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?\", \"What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?\", \"What are the key limitations and trade-offs of current hallucination reduction techniques in state-of-the-art models?\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 382,
+  "completion_tokens": 212,
+  "thinking_tokens": null,
+  "total_tokens": 594,
+  "latency_s": 3.255,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

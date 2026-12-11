@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>What are the main applications and risks of large language models in healthcare?</topic>\n<sub_question>How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?</sub_question>",
+ "text": "{\"queries\": [\"large language model algorithmic bias clinical performance diverse patient populations\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 232,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 246,
+  "latency_s": 3.039,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

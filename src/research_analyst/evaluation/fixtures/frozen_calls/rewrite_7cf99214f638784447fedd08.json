@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 301,
+ "user": "<topic>How are large language models evaluated, and what are the known problems with LLM benchmarks?</topic>\n<sub_question>How do benchmark saturation and Goodhart's Law impact the long-term utility of static LLM evaluation datasets?</sub_question>",
+ "text": "{\"queries\": [\"LLM benchmark saturation Goodharts Law static evaluation datasets utility\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 235,
+  "completion_tokens": 16,
+  "thinking_tokens": null,
+  "total_tokens": 251,
+  "latency_s": 3.475,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

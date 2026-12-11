@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 301,
+ "user": "<topic>What are the main applications and risks of large language models in healthcare?</topic>\n<sub_question>What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?</sub_question>",
+ "text": "{\"queries\": [\"large language models HIPAA compliance patient data privacy security risks\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 229,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 243,
+  "latency_s": 2.241,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

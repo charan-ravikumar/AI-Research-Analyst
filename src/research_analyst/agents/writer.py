@@ -4,6 +4,7 @@ import re
 from typing import Any
 
 from research_analyst.agents.base import BaseAgent, StateLike
+from research_analyst.config import settings
 from research_analyst.observability.prompt_store import resolve
 from research_analyst.grounding.gaps import COVERAGE, curate_gaps, gap_texts, make_item
 from research_analyst.observability.progress import progress
@@ -130,8 +131,10 @@ Reads  : state["draft"]  (List[str] — one synthesis section per sub-question),
             last_report = normalize_citation_brackets(last_report, max_ref=len(refs))   # 【1】 / [1, 2] -> [1][2]
 
             last_issues = _validate_report(last_report, contradictions, gaps, expect_citations=bool(refs))
-            drift = _drift_of(last_report, refs, draft_index)
-            last_issues += drift_problems(drift)
+            if attempt == 1 and settings.writer_drift_retry:
+                drift = _drift_of(last_report, refs, draft_index)
+                if (drift.rate or 0.0) > settings.writer_drift_retry_min_rate:
+                    last_issues += drift_problems(drift)
             if not last_issues:
                 break
 
@@ -305,7 +308,8 @@ def quote_verification(quote_stats: list[dict]) -> dict[str, Any]:
     quotes = sum(int(q.get("quotes", 0)) for q in quote_stats)
     verified = sum(int(q.get("quotes_verified", 0)) for q in quote_stats)
     return {"quotes": quotes, "quotes_verified": verified,
-            "quote_verified_rate": round(verified / quotes, 3) if quotes else None}
+            "quote_verified_rate": round(verified / quotes, 3) if quotes else None,
+            "facts_content_replaced": sum(int(q.get("content_replaced", 0)) for q in quote_stats)}
 
 
 def finalize_report(llm_report: str, refs: list[dict]) -> tuple[str, str, int, set[int]]:

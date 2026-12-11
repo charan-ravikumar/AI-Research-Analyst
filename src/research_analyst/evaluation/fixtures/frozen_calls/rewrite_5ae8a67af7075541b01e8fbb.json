@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 301,
+ "user": "<topic>What does the evidence say about the effectiveness and risks of psilocybin therapy for depression?</topic>\n<sub_question>How do the safety and efficacy outcomes of psilocybin therapy compare to traditional selective serotonin reuptake inhibitors (SSRIs) in comparative studies?</sub_question>",
+ "text": "{\"queries\": [\"psilocybin versus escitalopram depression randomized controlled trial efficacy safety\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 243,
+  "completion_tokens": 19,
+  "thinking_tokens": null,
+  "total_tokens": 262,
+  "latency_s": 1.745,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

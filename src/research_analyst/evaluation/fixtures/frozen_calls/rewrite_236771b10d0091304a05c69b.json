@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 301,
+ "user": "<topic>How does mRNA vaccine technology work, and what applications beyond COVID-19 are in development?</topic>\n<sub_question>What is the biological mechanism of action for mRNA vaccines, including how they enter cells and trigger an immune response?</sub_question>",
+ "text": "{\"queries\": [\"mRNA vaccine cellular uptake translation antigen presentation immune response mechanism\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 235,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 249,
+  "latency_s": 1.94,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

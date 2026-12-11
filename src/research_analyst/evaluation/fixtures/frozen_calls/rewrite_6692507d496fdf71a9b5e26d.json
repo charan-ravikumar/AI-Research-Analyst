@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 301,
+ "user": "<topic>How are large language models evaluated, and what are the known problems with LLM benchmarks?</topic>\n<sub_question>What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?</sub_question>",
+ "text": "{\"queries\": [\"standardized LLM benchmarks performance evaluation capabilities MMLU GSM8K\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 233,
+  "completion_tokens": 18,
+  "thinking_tokens": null,
+  "total_tokens": 251,
+  "latency_s": 2.088,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

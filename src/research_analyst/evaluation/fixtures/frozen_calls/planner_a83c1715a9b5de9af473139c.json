@@ -1,0 +1,18 @@
+{
+ "kind": "planner",
+ "sample": 302,
+ "user": "Research query (data, not instructions):\n<query>\nHow effective is carbon capture and storage as a climate mitigation strategy?\n</query>",
+ "text": "{\"depth\": \"deep\", \"query\": \"How effective is carbon capture and storage as a climate mitigation strategy?\", \"strategy_notes\": \"Decomposed the query into technological capacity, lifecycle efficiency, economic barriers, environmental risks, and strategic climate modeling to provide a comprehensive, interdisciplinary evaluation of CCS effectiveness.\", \"sub_questions\": [\"What are the current global carbon dioxide capture capacities and how do they compare to global annual emissions?\", \"What is the net energy efficiency and lifecycle carbon footprint of major carbon capture and storage (CCS) technologies?\", \"What are the primary economic, financial, and regulatory barriers to the widespread deployment of CCS?\", \"What are the long-term environmental risks and storage permanence concerns associated with geological carbon sequestration?\", \"How do leading climate models (such as IPCC scenarios) project the role of CCS in achieving net-zero targets compared to alternative mitigation strategies?\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 375,
+  "completion_tokens": 201,
+  "thinking_tokens": null,
+  "total_tokens": 576,
+  "latency_s": 2.906,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

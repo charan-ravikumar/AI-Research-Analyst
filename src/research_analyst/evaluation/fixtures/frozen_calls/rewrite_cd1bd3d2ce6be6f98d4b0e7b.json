@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 301,
+ "user": "<topic>What does the evidence say about the effect of remote work on productivity?</topic>\n<sub_question>What do macroeconomic data and industry-specific analyses reveal about the long-term productivity trends of remote-first organizations?</sub_question>",
+ "text": "{\"queries\": [\"macroeconomic data industry analysis remote first organizations long term productivity trends\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 231,
+  "completion_tokens": 16,
+  "thinking_tokens": null,
+  "total_tokens": 247,
+  "latency_s": 2.126,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}
