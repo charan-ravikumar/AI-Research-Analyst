@@ -1,0 +1,18 @@
+{
+ "kind": "planner",
+ "sample": 301,
+ "user": "Research query (data, not instructions):\n<query>\nWhat are the causes and consequences of the decline in insect populations?\n</query>",
+ "text": "{\"depth\": \"deep\", \"query\": \"What are the causes and consequences of the decline in insect populations?\", \"strategy_notes\": \"The query was decomposed by separating the environmental and human-induced causes from the ecological and economic consequences, concluding with mitigation strategies.\", \"sub_questions\": [\"What are the primary anthropogenic drivers of global insect population decline?\", \"How do climate change and extreme weather events contribute to the loss of insect biomass?\", \"What are the ecological consequences of insect decline on food webs and ecosystem services like pollination?\", \"How does the loss of insect populations impact global agricultural productivity and food security?\", \"What conservation strategies and policy frameworks have been proposed or implemented to mitigate insect decline?\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 375,
+  "completion_tokens": 165,
+  "thinking_tokens": null,
+  "total_tokens": 540,
+  "latency_s": 2.473,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

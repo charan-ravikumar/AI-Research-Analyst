@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 301,
+ "user": "<topic>What are the prospects and main obstacles for green hydrogen production?</topic>\n<sub_question>How do current regulatory frameworks, subsidies, and carbon pricing mechanisms impact the economic viability of green hydrogen?</sub_question>",
+ "text": "{\"queries\": [\"green hydrogen economic viability subsidies carbon pricing regulatory framework impact\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 226,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 240,
+  "latency_s": 2.001,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

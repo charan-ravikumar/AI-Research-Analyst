@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 301,
+ "user": "<topic>How effective is carbon capture and storage as a climate mitigation strategy?</topic>\n<sub_question>How do the lifecycle emissions and costs of CCS compare to transitioning directly to renewable energy sources?</sub_question>",
+ "text": "{\"queries\": [\"lifecycle emissions cost carbon capture storage versus renewable energy comparison\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 225,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 239,
+  "latency_s": 1.887,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

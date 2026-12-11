@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 301,
+ "user": "<topic>How effective are GLP-1 receptor agonists such as semaglutide for weight loss, and what are their risks?</topic>\n<sub_question>What are the rare but serious long-term medical risks and complications linked to GLP-1 receptor agonists?</sub_question>",
+ "text": "{\"queries\": [\"glp 1 receptor agonist long term adverse events pancreatitis thyroid cancer gastroparesis\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 241,
+  "completion_tokens": 21,
+  "thinking_tokens": null,
+  "total_tokens": 262,
+  "latency_s": 2.343,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

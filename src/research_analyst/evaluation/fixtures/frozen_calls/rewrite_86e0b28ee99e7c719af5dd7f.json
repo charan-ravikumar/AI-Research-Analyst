@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>How effective are GLP-1 receptor agonists such as semaglutide for weight loss, and what are their risks?</topic>\n<sub_question>What are the contraindications and patient populations for whom GLP-1 receptor agonists are not recommended for weight management?</sub_question>",
+ "text": "{\"queries\": [\"glp 1 receptor agonist weight loss contraindications patient exclusion criteria\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 242,
+  "completion_tokens": 17,
+  "thinking_tokens": null,
+  "total_tokens": 259,
+  "latency_s": 2.324,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

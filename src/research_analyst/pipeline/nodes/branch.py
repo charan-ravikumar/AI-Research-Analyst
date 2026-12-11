@@ -186,7 +186,8 @@ async def synthesize_stage(state: BranchState) -> dict:
         "draft":                synth_out.get("draft", []),
         "cited_passage_ids":    synth_out.get("cited_passage_ids", []),
         "quote_stats":          [{"sub_question": sq, "quotes": rs.get("quotes", 0),
-                                  "quotes_verified": rs.get("quotes_verified", 0)}] if rs else [],
+                                  "quotes_verified": rs.get("quotes_verified", 0),
+                                  "content_replaced": rs.get("content_replaced", 0)}] if rs else [],
         "routing_history":      routing,
     }
 

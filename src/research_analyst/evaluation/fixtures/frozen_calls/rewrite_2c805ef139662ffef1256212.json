@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>What progress has been made in quantum error correction and what limits scaling?</topic>\n<sub_question>How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?</sub_question>",
+ "text": "{\"queries\": [\"quantum error correction decoding algorithm computational latency real time scaling\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 229,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 243,
+  "latency_s": 2.773,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

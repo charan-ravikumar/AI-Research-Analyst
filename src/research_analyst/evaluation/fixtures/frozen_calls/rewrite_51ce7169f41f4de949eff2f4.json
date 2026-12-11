@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>What are the benefits and limitations of machine learning models for weather forecasting?</topic>\n<sub_question>What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?</sub_question>",
+ "text": "{\"queries\": [\"machine learning weather forecasting vs numerical weather prediction computational efficiency speed\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 236,
+  "completion_tokens": 15,
+  "thinking_tokens": null,
+  "total_tokens": 251,
+  "latency_s": 2.479,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

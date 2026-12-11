@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>How effective are GLP-1 receptor agonists such as semaglutide for weight loss, and what are their risks?</topic>\n<sub_question>How do different GLP-1 receptor agonists, such as semaglutide and liraglutide, compare in their efficacy and safety profiles for weight loss?</sub_question>",
+ "text": "{\"queries\": [\"semaglutide versus liraglutide weight loss efficacy safety comparative clinical trials\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 252,
+  "completion_tokens": 32,
+  "thinking_tokens": null,
+  "total_tokens": 284,
+  "latency_s": 1.815,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

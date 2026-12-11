@@ -64,3 +64,15 @@ def test_empty_gallery_is_a_friendly_message(monkeypatch, tmp_path):
     monkeypatch.setattr(gallery, "GALLERY_DIR", tmp_path)
     at = AppTest.from_file(APP, default_timeout=60).run()
     assert not at.exception and any("No sample reports" in i.value for i in at.tabs[1].info)
+
+
+def test_gallery_escapes_model_written_follow_up_questions(monkeypatch, tmp_path):
+    e = _entry()
+    e["open_questions"] = [{"text": "<img src=x onerror=alert(1)>Cost?", "sub_question": "<script>steal()</script>"}]
+    (tmp_path / "topic-x.json").write_text(json.dumps(e))
+    monkeypatch.setattr(gallery, "GALLERY_DIR", tmp_path)
+    at = AppTest.from_file(APP, default_timeout=60).run()
+    assert not at.exception
+    text = " ".join(m.value for m in at.tabs[1].markdown)
+    assert "<img" not in text and "<script>" not in text
+    assert "&lt;img src=x onerror=alert(1)&gt;Cost?" in text and "&lt;script&gt;steal()&lt;/script&gt;" in text

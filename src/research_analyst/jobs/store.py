@@ -27,6 +27,7 @@ from typing import Any, cast
 import redis
 
 from research_analyst.config import settings
+from research_analyst.safety.sanitize import validate_sub_questions
 
 QUEUED, RUNNING, AWAITING_APPROVAL = "queued", "running", "awaiting_approval"
 DONE, FAILED, CANCELLED = "done", "failed", "cancelled"
@@ -168,9 +169,11 @@ class RunStore:
                                self.ttl, run_id, time.time(), query, review_rounds))
 
     def approve(self, run_id: str, sub_questions: list[str]) -> bool:
-        """Enqueue research with the approved plan.  False unless the run is waiting for approval (no double start)."""
+        """Enqueue research with the approved plan.  False unless the run is waiting for approval (no double start).
+        Raises ValueError for an invalid plan (too many sub-questions, or one that fails validate_query)."""
+        plan = validate_sub_questions(sub_questions)
         return bool(self._eval(_APPROVE, [self.run_key(run_id), self.stream],
-                               self.ttl, run_id, json.dumps(sub_questions)))
+                               self.ttl, run_id, json.dumps(plan)))
 
     def cancel(self, run_id: str) -> str:
         """Stop a run.  Waiting runs are cancelled at once; a running one is told through its next heartbeat."""

@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>How are large language models evaluated, and what are the known problems with LLM benchmarks?</topic>\n<sub_question>What alternative evaluation paradigms or next-generation benchmarking approaches are being proposed to address these limitations?</sub_question>",
+ "text": "{\"queries\": [\"next generation LLM evaluation paradigms dynamic benchmarking methodologies\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 230,
+  "completion_tokens": 25,
+  "thinking_tokens": null,
+  "total_tokens": 255,
+  "latency_s": 1.907,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}
