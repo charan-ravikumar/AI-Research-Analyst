@@ -11,7 +11,9 @@ code.  What it adds around main, without changing main's pipeline code:
     agents on gemini-3.5-flash, the writer on gemini-3.8-flash), using SNOWFLAKE_PAT / SNOWFLAKE_ACCOUNT_URL from the
     repo's .env (never printed);
   * the same search / page / arXiv / PDF fixture files as the after side (the current FixtureStore's key scheme);
-  * the same settings (the ``cost_baseline`` eval config) and a separate LLM cache slot per run.
+  * the same settings (the ``cost_baseline`` eval config) and a separate LLM cache slot per run;
+  * the same plan and rewritten search queries as the after side: planner / query-rewrite calls go through the shared
+    store of evaluation/frozen_calls.py (loaded by file path from the current checkout), so both sides search alike.
 The record format is final_benchmark.record_from_state's (duplicated here on purpose: different package versions).
 """
 from __future__ import annotations
@@ -238,6 +240,18 @@ def _get(obj: Any, key: str, default: Any = "") -> Any:
     return obj.get(key, default) if isinstance(obj, dict) else getattr(obj, key, default)
 
 
+def _frozen_calls_class(repo: Path) -> Any:
+    """FrozenCalls from the CURRENT checkout (standard library only), whatever package version is on the path."""
+    import importlib.util
+    path = repo / "src" / "research_analyst" / "evaluation" / "frozen_calls.py"
+    spec = importlib.util.spec_from_file_location("_frozen_calls_current", path)
+    if spec is None or spec.loader is None:
+        raise SystemExit(f"cannot load {path}")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.FrozenCalls
+
+
 def record_from_state(state: dict, *, query_id: str, query: str, sample: int, wall_s: float) -> dict:
     sources: dict[str, dict] = {}
     for r in state.get("search_results", []):
@@ -261,7 +275,7 @@ def record_from_state(state: dict, *, query_id: str, query: str, sample: int, wa
 
 # ── run ───────────────────────────────────────────────────────────────────────
 
-async def run(repo: Path, out: Path, n_queries: int, samples: range) -> None:
+async def run(repo: Path, out: Path, n_queries: int, samples: range, frozen: bool = True) -> None:
     import research_analyst.agents.react_search as RS
     import research_analyst.agents.searcher as S
     from research_analyst import llm
@@ -284,8 +298,13 @@ async def run(repo: Path, out: Path, n_queries: int, samples: range) -> None:
     RS.search_web, RS.fetch_many, RS.search_arxiv = store.search, store.fetch, store.arxiv
     inner = llm.generate
     done = _done(out)
+    frozen_cls = _frozen_calls_class(repo) if frozen else None
     for sample in samples:
-        llm.generate = H.CachedLLM(inner, cache_dir=evaluation / ".llm_cache" / f"final_before_s{sample}")
+        cached = H.CachedLLM(inner, cache_dir=evaluation / ".llm_cache" / f"final_before_s{sample}")
+        shared = frozen_cls(cached, evaluation / "fixtures" / "frozen_calls") if frozen_cls else None
+        if shared is not None:
+            shared.sample = sample
+        llm.generate = shared or cached
         for q in queries:
             if (q["id"], sample) in done:
                 continue
@@ -301,8 +320,10 @@ async def run(repo: Path, out: Path, n_queries: int, samples: range) -> None:
                 rec = {"side": "before", "query_id": q["id"], "query": q["query"], "sample": sample,
                        "wall_s": round(time.time() - t0, 2), "error": f"{type(exc).__name__}: {str(exc)[:300]}"}
             _append(out, rec)
+            frozen_note = (f" | plan/rewrite {shared.recorded} recorded / {shared.replayed} replayed"
+                           if shared is not None else "")
             print(f"[before {q['id']} r{sample}] {rec['wall_s']:.0f}s {rec['error'] or 'ok'} "
-                  f"| fixtures {store.recorded} recorded / {store.replayed} replayed", flush=True)
+                  f"| fixtures {store.recorded} recorded / {store.replayed} replayed{frozen_note}", flush=True)
     _ = gemini_client                                   # patched in main(); kept imported for clarity
 
 
@@ -313,6 +334,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--queries", type=int, default=0)
     ap.add_argument("--repeats", type=int, default=REPEATS)
     ap.add_argument("--sample-offset", type=int, default=SAMPLE_OFFSET)
+    ap.add_argument("--no-frozen", action="store_true", help="sample the plan and query rewrites freshly")
     a = ap.parse_args(argv)
     env = _dotenv(a.repo / ".env")
     pat, account = env.get("SNOWFLAKE_PAT", ""), env.get("SNOWFLAKE_ACCOUNT_URL", "")
@@ -327,7 +349,7 @@ def main(argv: list[str] | None = None) -> int:
     from research_analyst.llm import gemini_client
     gemini_client.generate = make_cortex_generate(pat, account) 
     asyncio.run(run(a.repo.resolve(), a.out.resolve(), a.queries,
-                    range(a.sample_offset, a.sample_offset + a.repeats)))
+                    range(a.sample_offset, a.sample_offset + a.repeats), frozen=not a.no_frozen))
     return 0
 
 

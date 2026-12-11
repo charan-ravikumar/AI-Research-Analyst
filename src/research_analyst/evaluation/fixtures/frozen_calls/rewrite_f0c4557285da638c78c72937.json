@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>How effective is carbon capture and storage as a climate mitigation strategy?</topic>\n<sub_question>What role do major climate frameworks (such as the IPCC pathways) project for CCS in achieving net-zero targets by 2050?</sub_question>",
+ "text": "{\"queries\": [\"IPCC pathways carbon capture storage net zero 2050 projections\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 236,
+  "completion_tokens": 19,
+  "thinking_tokens": null,
+  "total_tokens": 255,
+  "latency_s": 2.001,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

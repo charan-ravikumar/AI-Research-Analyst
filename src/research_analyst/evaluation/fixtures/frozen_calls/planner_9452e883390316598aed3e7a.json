@@ -1,0 +1,18 @@
+{
+ "kind": "planner",
+ "sample": 300,
+ "user": "Research query (data, not instructions):\n<query>\nWhat progress has been made in quantum error correction and what limits scaling?\n</query>",
+ "text": "{\"depth\": \"deep\", \"query\": \"What progress has been made in quantum error correction and what limits scaling?\", \"strategy_notes\": \"Decomposed the query by separating historical milestones, physical hardware thresholds, engineering bottlenecks, algorithmic decoding limits, and alternative architectural paradigms.\", \"sub_questions\": [\"What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?\", \"How do physical error rates in current superconducting and trapped-ion qubits compare to the fault-tolerance thresholds required for practical quantum error correction?\", \"What are the primary hardware and engineering bottlenecks, such as control wiring and cryogenic cooling, that limit the scaling of error-corrected quantum processors?\", \"How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?\", \"What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 376,
+  "completion_tokens": 220,
+  "thinking_tokens": null,
+  "total_tokens": 596,
+  "latency_s": 3.506,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

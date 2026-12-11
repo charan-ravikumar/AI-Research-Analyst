@@ -1,0 +1,18 @@
+{
+ "kind": "planner",
+ "sample": 300,
+ "user": "Research query (data, not instructions):\n<query>\nWhat are the benefits and limitations of machine learning models for weather forecasting?\n</query>",
+ "text": "{\"depth\": \"standard\", \"query\": \"What are the benefits and limitations of machine learning models for weather forecasting?\", \"strategy_notes\": \"The query was decomposed by contrasting machine learning with traditional physics-based models across key dimensions: computational efficiency, accuracy in extreme events, physical limitations, hybrid integration, and operational resource requirements.\", \"sub_questions\": [\"What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?\", \"How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?\", \"What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?\", \"How are hybrid approaches combining numerical weather prediction with machine learning being developed to mitigate individual system limitations?\", \"What are the data requirements, training costs, and dependency challenges associated with implementing global machine learning weather models?\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 376,
+  "completion_tokens": 215,
+  "thinking_tokens": null,
+  "total_tokens": 591,
+  "latency_s": 2.958,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

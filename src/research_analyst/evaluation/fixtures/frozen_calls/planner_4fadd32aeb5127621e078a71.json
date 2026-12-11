@@ -1,0 +1,18 @@
+{
+ "kind": "planner",
+ "sample": 300,
+ "user": "Research query (data, not instructions):\n<query>\nHow close are solid-state batteries to commercial electric vehicles, and what challenges remain?\n</query>",
+ "text": "{\"depth\": \"deep\", \"query\": \"How close are solid-state batteries to commercial electric vehicles, and what challenges remain?\", \"strategy_notes\": \"Decomposed the query by separating the commercial timelines, technical material bottlenecks, manufacturing scalability, key industry players, and specific performance benchmarks.\", \"sub_questions\": [\"What is the current timeline and projected commercialization roadmap for solid-state batteries in passenger electric vehicles by major automakers?\", \"What are the primary material science and engineering challenges preventing the mass production of solid-state battery cells?\", \"How do the manufacturing costs and scalability of solid-state batteries compare to current lithium-ion battery technologies?\", \"Which companies and research institutions are currently leading in solid-state battery patents and pilot-line production?\", \"What safety, energy density, and cycle-life performance metrics must solid-state batteries achieve to meet commercial EV standards?\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 379,
+  "completion_tokens": 202,
+  "thinking_tokens": null,
+  "total_tokens": 581,
+  "latency_s": 2.64,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

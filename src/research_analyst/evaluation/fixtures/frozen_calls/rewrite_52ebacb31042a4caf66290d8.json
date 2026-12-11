@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>What does the evidence say about the effectiveness and risks of psilocybin therapy for depression?</topic>\n<sub_question>How does the long-term efficacy and relapse rate of psilocybin therapy compare to traditional daily antidepressants like SSRIs?</sub_question>",
+ "text": "{\"queries\": [\"psilocybin versus ssri long term efficacy relapse rate clinical trials\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 238,
+  "completion_tokens": 18,
+  "thinking_tokens": null,
+  "total_tokens": 256,
+  "latency_s": 1.91,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import asyncio
+import re
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -33,7 +34,9 @@ class ReaderAgent(BaseAgent):
 
     Quote-anchored: every source is shown as its passages (ids P1..Pn).  Each fact must come with the passage id and
     a verbatim quote; code keeps the fact only if the normalised quote is found in that passage
-    (grounding/quotes.py).  ``reader_stats`` reports quotes / quotes_verified for the branch.
+    (grounding/quotes.py).  A verified quote proves the source, not the paraphrase, so the fact's content must also
+    share at least ``reader_min_content_overlap`` of its terms with the quote, else the content becomes the quote
+    (``content_matches_quote``).  ``reader_stats`` reports quotes / quotes_verified / content_replaced for the branch.
 
     Batching (one call per sub-question instead of one per source) cuts the Reader's
     LLM calls from N*R to N — the dominant cost and the cause of the Groq 429
@@ -118,7 +121,7 @@ class ReaderAgent(BaseAgent):
         do not count as new.
         """
         collected: list[Fact] = []
-        sources_read = calls = quotes = verified = 0
+        sources_read = calls = quotes = verified = replaced = 0
         stopped = "no_more_sources"
         for i, batch in enumerate(batches):
             if i > 0:
@@ -129,6 +132,7 @@ class ReaderAgent(BaseAgent):
             calls += 1
             quotes += parsed.quotes
             verified += parsed.verified
+            replaced += parsed.replaced
             fresh = novel_facts(parsed.facts, collected)
             collected.extend(fresh)
             if len(collected) >= settings.reader_target_facts:
@@ -138,7 +142,7 @@ class ReaderAgent(BaseAgent):
                 stopped = "saturated"
                 break
         return collected, {"sources_read": sources_read, "batches": calls, "stopped": stopped,
-                           "quotes": quotes, "quotes_verified": verified}
+                           "quotes": quotes, "quotes_verified": verified, "content_replaced": replaced}
 
     # ── private helpers ───────────────────────────────────────────────────────
 
@@ -182,6 +186,7 @@ class ParsedFacts:
     facts: list[Fact] = field(default_factory=list)
     quotes: int = 0                 # facts that named a real passage
     verified: int = 0               # ... whose quote was found in it
+    replaced: int = 0               # ... whose content did not match the quote and was replaced by it
 
 
 def _evidence_text(r: SearchResult) -> str:
@@ -234,6 +239,18 @@ def _sources_block(sources: list[SearchResult]) -> tuple[str, dict[str, ShownPas
     return "\n\n".join(blocks), shown
 
 
+def content_matches_quote(content: str, quote: str, threshold: float | None = None) -> bool:
+    """True when at least ``threshold`` (default ``settings.reader_min_content_overlap``) of the content's terms appear
+    in the quote: a lexical check that the paraphrase says what the verified quote says."""
+    need = settings.reader_min_content_overlap if threshold is None else threshold
+    toks = set(tokenize(content))
+    if need <= 0:
+        return True
+    if not toks:
+        return False
+    return len(toks & set(tokenize(quote))) / len(toks) >= need
+
+
 def _parse_and_build_facts(
     raw: str,
     sub_question: str,
@@ -262,9 +279,13 @@ def _parse_and_build_facts(
         if not quote_in_passage(sp.text, quote):
             continue
         out.verified += 1
+        content = str(item.get("content") or "").strip()
+        if not content_matches_quote(content, quote):
+            content = re.sub(r"\s+", " ", quote).strip()       # the verified source words, not an unbacked paraphrase
+            out.replaced += 1
         out.facts.append(Fact.model_validate({
             "sub_question": sub_question,
-            "content": item.get("content", ""),
+            "content": content,
             "source_url": sp.source.url,
             "source_title": sp.source.title,
             "confidence": item.get("confidence", 0.5),

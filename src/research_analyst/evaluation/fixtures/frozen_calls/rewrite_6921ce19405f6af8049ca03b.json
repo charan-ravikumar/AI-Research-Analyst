@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>How effective is carbon capture and storage as a climate mitigation strategy?</topic>\n<sub_question>What are the long-term environmental risks and storage permanence concerns associated with geological carbon sequestration?</sub_question>",
+ "text": "{\"queries\": [\"geological carbon sequestration long term leakage risks storage permanence studies\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 225,
+  "completion_tokens": 15,
+  "thinking_tokens": null,
+  "total_tokens": 240,
+  "latency_s": 1.923,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

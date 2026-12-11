@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>What is the current state of CRISPR-based gene therapies in clinical use?</topic>\n<sub_question>What are the major delivery mechanisms, such as viral vectors or lipid nanoparticles, currently utilized in clinical-stage CRISPR therapies?</sub_question>",
+ "text": "{\"queries\": [\"CRISPR clinical trials delivery vehicles viral vectors lipid nanoparticles\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 233,
+  "completion_tokens": 16,
+  "thinking_tokens": null,
+  "total_tokens": 249,
+  "latency_s": 5.019,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

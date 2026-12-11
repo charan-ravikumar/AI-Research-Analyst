@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 301,
+ "user": "<topic>How effective are GLP-1 receptor agonists such as semaglutide for weight loss, and what are their risks?</topic>\n<sub_question>What is the average percentage of body weight loss achieved with GLP-1 receptor agonists like semaglutide and tirzepatide in clinical trials?</sub_question>",
+ "text": "{\"queries\": [\"semaglutide tirzepatide clinical trials mean percentage body weight loss\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 250,
+  "completion_tokens": 20,
+  "thinking_tokens": null,
+  "total_tokens": 270,
+  "latency_s": 2.081,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

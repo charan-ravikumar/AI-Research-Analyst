@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>What are the main techniques for reducing hallucinations in large language models, and how well do they work?</topic>\n<sub_question>What standardized benchmarks and metrics are currently used to evaluate the rate of hallucinations in LLMs?</sub_question>",
+ "text": "{\"queries\": [\"standardized benchmarks metrics evaluating large language model hallucination rates\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 232,
+  "completion_tokens": 15,
+  "thinking_tokens": null,
+  "total_tokens": 247,
+  "latency_s": 1.921,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

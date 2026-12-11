@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>What does the evidence say about the effectiveness and risks of psilocybin therapy for depression?</topic>\n<sub_question>What is the proposed neurobiological mechanism of action through which psilocybin exerts its antidepressant effects?</sub_question>",
+ "text": "{\"queries\": [\"psilocybin antidepressant neurobiological mechanism action brain network connectivity default mode\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 233,
+  "completion_tokens": 18,
+  "thinking_tokens": null,
+  "total_tokens": 251,
+  "latency_s": 2.064,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

@@ -123,6 +123,10 @@ class Settings(BaseSettings):
     llm_price_per_1m_tokens: str = ""
     # ── Input safety ───────────────────────────────────────────────────────────
     max_query_chars: int = 500
+    # Most sub-questions a person may approve for one run (each one is a full search -> read -> synthesize branch, so
+    # an unbounded list would let one run use up the whole quota).  Every approved sub-question is also checked with
+    # validate_query (length, control characters), in the UI and again in the pipeline before any branch starts.
+    max_approved_sub_questions: int = 6
     # Maximum Critic-Synthesizer debate rounds before forced resolution.
     # Capped at 3 to bound LLM cost.  Same hard-boundary pattern as the
     # searcher zero-results retry cap.
@@ -163,6 +167,10 @@ class Settings(BaseSettings):
     reader_target_facts: int = 6         # stop once this many distinct facts are collected
     reader_min_new_facts: int = 2        # stop when a later batch adds fewer new facts than this
     evidence_chars_per_source: int = 1200
+    # A verified quote proves where a fact came from, not that the Reader's paraphrase ("content") says the same thing.
+    # When fewer than this share of the content's terms appear in its quote, the content is replaced by the quote
+    # itself (verbatim source text), so a fact never carries a paraphrase its quote does not back.  0 disables.
+    reader_min_content_overlap: float = 0.4
     evidence_block_max_chars: int = 6000   # evidence list shown to the Critic/reviser
     # ── Page fetching (evidence beyond search-result snippets) ─────────────────
     fetch_pages: bool = True
@@ -194,6 +202,13 @@ class Settings(BaseSettings):
     #          then the SAME ranking + fetching stage runs.  Costs ~1 small LLM call per step.
     search_mode: str = "fixed"
     react_max_steps: int = 4
+    # ── Citation drift retry (Writer) ─────────────────────────────────────────
+    # Citation drift (grounding/drift.py) is always measured on the final report.  It can also make the Writer try
+    # again, which the ablation in evaluation/RESULTS.md priced: it fired on 42 of 45 reports, halved drift and cost
+    # about 13% more per report while lowering citation coverage.  So it is off by default.  When on, it fires only if
+    # the share of cited sentences flagged as drifted is ABOVE ``writer_drift_retry_min_rate`` (0 = any drift).
+    writer_drift_retry: bool = False
+    writer_drift_retry_min_rate: float = 0.25
     # ── Grounding judge (LLM) ──────────────────────────────────────────────────
     # After the report is written, an LLM checks EVERY cited claim against the passages of the facts it rests on
     # (supported / partial / unsupported); no claim cap.  Replaces the lexical label in the verify panel; the lexical score

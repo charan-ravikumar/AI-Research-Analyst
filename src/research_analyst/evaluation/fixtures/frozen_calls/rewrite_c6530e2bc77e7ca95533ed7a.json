@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>How are large language models evaluated, and what are the known problems with LLM benchmarks?</topic>\n<sub_question>What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?</sub_question>",
+ "text": "{\"queries\": [\"llm benchmark limitations data contamination goodharts law evaluation bias\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 234,
+  "completion_tokens": 16,
+  "thinking_tokens": null,
+  "total_tokens": 250,
+  "latency_s": 1.855,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

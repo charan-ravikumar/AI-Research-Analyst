@@ -1,0 +1,18 @@
+{
+ "kind": "planner",
+ "sample": 302,
+ "user": "Research query (data, not instructions):\n<query>\nWhat are the main applications and risks of large language models in healthcare?\n</query>",
+ "text": "{\"depth\": \"deep\", \"query\": \"What are the main applications and risks of large language models in healthcare?\", \"strategy_notes\": \"Decomposed the query by separating clinical applications from administrative ones, and distinguishing clinical safety risks from data privacy and bias concerns.\", \"sub_questions\": [\"What are the primary clinical applications of large language models in patient care and diagnostics?\", \"How are large language models being utilized to streamline administrative tasks and documentation in healthcare?\", \"What are the key patient safety and clinical risks associated with using large language models for medical decision support?\", \"What are the data privacy, security, and HIPAA compliance challenges of deploying large language models in medical settings?\", \"How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 376,
+  "completion_tokens": 186,
+  "thinking_tokens": null,
+  "total_tokens": 562,
+  "latency_s": 2.753,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

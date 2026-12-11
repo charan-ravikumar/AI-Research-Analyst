@@ -34,6 +34,40 @@ Around the pipeline: progress bar with live activity, **the report streaming ont
 (problems the system detected) separate from **suggested follow-up research** (one click starts a new run),
 Langfuse tracing with quality scores, **versioned prompts (Langfuse Prompt Management; the repo text is the fallback)**, a token budget, and a start-page check that a configured model still exists.
 
+## Design decisions
+
+**A staged pipeline, not an agent swarm.** The graph is fixed: plan → (search → read → synthesize, one branch per
+sub-question, in parallel) → write → check. Each LLM call has one narrow job and a schema-checked output, so:
+
+- the number of calls per run is bounded and known in advance (about 25 per run on the default settings), which
+  matters on free-tier quotas and keeps cost predictable;
+- the plan is a concrete list that a person can review and edit before any search runs, and the approved list is
+  capped (`MAX_APPROVED_SUB_QUESTIONS`);
+- every stage can be checkpointed and resumed (see [Durable runs](#durable-runs-execution_modequeue)), and replayed
+  offline from recorded fixtures in tests and benchmarks;
+- a failing branch is isolated and reported, not retried by another agent.
+
+Where more autonomy could pay off it was added as an option and checked: the critic/reviser review loop added
+citation markers but not faithfulness and used about 75% more tokens in a small comparison (3 queries, one run each,
+so directional only; [RESULTS.md](src/research_analyst/evaluation/RESULTS.md)), so it is off by default. ReAct
+search (`SEARCH_MODE=react`) exists, but its effect on quality has not been measured.
+
+**BM25, not a vector database.** The evidence for a question is fetched live: a few dozen pages and papers per run,
+of which only the best few passages per page are kept. There is no standing corpus to index, so a vector store
+would add an embedding call per passage, an extra service and non-deterministic ranking, in exchange for matching
+synonyms. BM25 runs in-process, costs nothing, gives the same ranking every time (so tests and benchmark replays
+are exact), and matches the exact terms research questions hinge on: names, numbers, drug and gene identifiers.
+The cost is missed paraphrases; each sub-question is searched with two phrasings (verbatim and an LLM-rewritten
+keyword query) to reduce that.
+
+**Citations are built in code.** The LLM never numbers sources or writes the reference list. The Reader must
+return, with every fact, the passage it came from and a verbatim quote, and the fact is kept only if code finds the
+quote in that passage. The draft's citation numbers are assigned in code from fact → source, markers pointing at
+sources that were not cited are removed, and the reference list is generated from the sources actually cited.
+This was a reaction to real failures: one run lost every citation because the model wrote `【1】`; models invent
+markers such as `[7]` and write their own reference lists. The LLM still decides which claim carries which marker,
+which is why the output is checked afterwards (citation drift, the grounding judge).
+
 ## Results (before / after)
 
 The final benchmark ([src/research_analyst/evaluation/RESULTS.md](src/research_analyst/evaluation/RESULTS.md), section `final-benchmark`) compares two versions of the pipeline:
@@ -142,8 +176,17 @@ Each item below is covered by offline tests; where a live run exposed the proble
   guarantees the SHAPE; each agent still validates meaning, retries once with its own error, and a truncated answer
   is an error, never a score. The Writer's Markdown report is plain text by design.
 - Untrusted web text is stripped of control characters, forged markers and delimiter tags and wrapped in data
-  tags; the final Markdown cannot render images, raw HTML or non-http(s) links. Fetching refuses non-public
-  addresses (including via redirects); arXiv XML is parsed with `defusedxml`.
+  tags; the final Markdown cannot render images, raw HTML or non-http(s) links. Model-written text that the UI
+  shows inside its own HTML (follow-up questions in the gallery and the done view) is HTML-escaped. Page fetching
+  is an allow-list: every address a host resolves to, at every redirect hop, must be globally routable
+  (`ipaddress.is_global`, which also excludes CGNAT, benchmarking and IPv4 addresses wrapped in IPv6). arXiv XML
+  is parsed with `defusedxml`.
+- The approved plan is capped at `MAX_APPROVED_SUB_QUESTIONS` (default 6) and each sub-question is validated like a
+  query (length, control characters). This is checked in the UI, in the job queue, and again in the pipeline's
+  plan node before any branch starts, so one run cannot spend the quota on an arbitrarily long plan.
+- Citation drift is measured on every report. The Writer retry on drift is off by default (`WRITER_DRIFT_RETRY`);
+  when on, it fires only above `WRITER_DRIFT_RETRY_MIN_RATE`. A Reader fact whose wording shares fewer than 40% of
+  its terms with its verified quote has its text replaced by the quote (`READER_MIN_CONTENT_OVERLAP`).
 - A `TOKEN_BUDGET_PER_RUN` hard stop degrades gracefully (the Writer is exempt so a report is still produced).
 
 ## Evaluation

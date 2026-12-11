@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>How does mRNA vaccine technology work, and what applications beyond COVID-19 are in development?</topic>\n<sub_question>What infectious diseases, other than COVID-19, currently have mRNA vaccines in clinical trials or development?</sub_question>",
+ "text": "{\"queries\": [\"mrna vaccine clinical trials infectious diseases pipeline development\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 234,
+  "completion_tokens": 25,
+  "thinking_tokens": null,
+  "total_tokens": 259,
+  "latency_s": 2.885,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

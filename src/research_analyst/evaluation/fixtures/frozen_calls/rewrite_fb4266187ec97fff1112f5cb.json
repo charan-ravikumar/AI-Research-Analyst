@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>How close are solid-state batteries to commercial electric vehicles, and what challenges remain?</topic>\n<sub_question>Which companies and research institutions are currently leading in solid-state battery patents and pilot-line production?</sub_question>",
+ "text": "{\"queries\": [\"solid state battery patent leaders pilot line production automotive manufacturers\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 231,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 245,
+  "latency_s": 1.944,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

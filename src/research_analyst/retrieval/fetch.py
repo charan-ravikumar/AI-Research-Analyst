@@ -5,8 +5,9 @@ Search snippets are 1-2 sentences; this lets the Reader work from real page
 text.  Design constraints (all enforced here, all tested offline):
 
   * http/https only; every hop (incl. redirects, max 3) is validated
-  * host must resolve ONLY to public IPs (blocks loopback / RFC1918 / link-local /
-    metadata endpoints) — search results are untrusted input
+  * host must resolve ONLY to globally routable IPs (``ipaddress.is_global``, an allow-list: blocks loopback,
+    RFC1918, link-local / metadata, CGNAT and every other special-purpose range, including IPv4 addresses embedded
+    in IPv6) — search results are untrusted input
   * hard timeout, hard byte cap (streamed), HTML content types only
   * bounded concurrency
   * never raises: failures return None and the caller keeps the snippet
@@ -42,13 +43,29 @@ async def _default_resolver(host: str) -> list[str]:
     return sorted({str(i[4][0]) for i in infos})
 
 
+def _embedded_ipv4(a: ipaddress.IPv6Address) -> ipaddress.IPv4Address | None:
+    """The IPv4 address an IPv6 address carries (IPv4-mapped ::ffff:a.b.c.d, 6to4 2002::/16, Teredo), if any."""
+    if a.ipv4_mapped is not None:
+        return a.ipv4_mapped
+    if a.sixtofour is not None:
+        return a.sixtofour
+    return a.teredo[1] if a.teredo is not None else None
+
+
 def _is_public(ip: str) -> bool:
+    """True only for a globally routable unicast address (an allow-list: ``is_global``).
+
+    A deny-list of ranges misses some (CGNAT 100.64.0.0/10, 192.0.0.0/24, benchmarking, IPv4-mapped IPv6 forms of
+    127.0.0.1 / 169.254.169.254, ...); ``is_global`` is False for every special-purpose range in the IANA registries.
+    An IPv6 address that embeds an IPv4 address must pass for both."""
     try:
         a = ipaddress.ip_address(ip.split("%")[0])
     except ValueError:
         return False
-    return not (a.is_private or a.is_loopback or a.is_link_local or a.is_multicast
-                or a.is_reserved or a.is_unspecified)
+    if a.is_multicast or not a.is_global:
+        return False
+    inner = _embedded_ipv4(a) if isinstance(a, ipaddress.IPv6Address) else None
+    return inner is None or (inner.is_global and not inner.is_multicast)
 
 
 async def is_safe_url(url: str, resolver: Resolver | None = None) -> bool:

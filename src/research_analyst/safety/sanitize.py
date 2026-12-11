@@ -73,6 +73,32 @@ def validate_query(query: str | None) -> str:
     return q
 
 
+def validate_sub_questions(items: object) -> list[str]:
+    """Normalise an approved plan or raise ValueError with a user-presentable message.
+
+    Each sub-question goes through ``validate_query``; blank lines and exact duplicates are dropped; at most
+    ``settings.max_approved_sub_questions`` are allowed (every one is a full research branch, so the cap bounds the
+    LLM calls a single run can make)."""
+    if isinstance(items, str) or not isinstance(items, (list, tuple)):
+        raise ValueError("The approved plan must be a list of sub-questions.")
+    out: list[str] = []
+    for i, raw in enumerate(items, 1):
+        if not isinstance(raw, str) or not raw.strip():
+            continue
+        try:
+            q = validate_query(raw)
+        except ValueError as exc:
+            raise ValueError(f"Sub-question {i}: {exc}") from None
+        if q not in out:
+            out.append(q)
+    if not out:
+        raise ValueError("Add at least one sub-question before approving.")
+    cap = settings.max_approved_sub_questions
+    if len(out) > cap:
+        raise ValueError(f"Too many sub-questions ({len(out)}; max {cap}). Remove some before approving.")
+    return out
+
+
 def sanitize_report_markdown(md: str | None) -> str:
     """Strip images, raw HTML and non-http(s) links from LLM-written Markdown."""
     if not md:

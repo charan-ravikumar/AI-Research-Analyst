@@ -7,6 +7,7 @@ from langgraph.types import interrupt
 
 from research_analyst.models import ResearchState
 from research_analyst.observability.logger import get_logger
+from research_analyst.safety.sanitize import validate_sub_questions
 
 _plan_log = get_logger("plan")
 
@@ -92,7 +93,7 @@ async def plan_approval_node(state: ResearchState) -> dict:
     print("  Edit          : Command(resume=[sq1, sq2, ...])")
     print("=" * 62 + "\n")
 
-    approved: list[str] = interrupt({
+    resumed = interrupt({
         "checkpoint": "plan_approval",
         "query": state.get("query", ""),
         "sub_questions": sub_questions,
@@ -103,6 +104,9 @@ async def plan_approval_node(state: ResearchState) -> dict:
         ),
     })
 
+    # Whatever resumed the graph (UI, job worker, a script), the approved plan is capped and validated here, before
+    # any branch starts: each sub-question is a full research branch, so an unchecked list could exhaust the quota.
+    approved = validate_sub_questions(resumed)
     return {
         "sub_questions": approved,
         "related_past_reports": related,

@@ -116,6 +116,9 @@ def approve(sub_questions: list[str]) -> None:
     except redis.RedisError:
         st.error(_UNREACHABLE)
         return
+    except ValueError as exc:                # the plan failed validation (too many / invalid sub-questions)
+        st.error(str(exc))
+        return
     if not started:
         record = get_store().get(st.session_state.session_id)
         if record is None:
