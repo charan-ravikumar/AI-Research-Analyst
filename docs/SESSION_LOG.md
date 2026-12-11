@@ -430,7 +430,7 @@ never written here.
 - README and the final-benchmark notes were updated to match.
 - Tests: 2 new tests. pytest (606 passed), ruff and mypy pass.
 
-## 19. Merge to main (2026-12-11)
+## Step 19: Merge to main
 
 - Merged PR #1 (eval harness, Claude judge), PR #2 (quote-anchored facts, citation drift, Snowflake routing) and
   PR #3 (branch subgraph, final benchmark, drift-retry ablation) into `main` with merge commits, in that order.
