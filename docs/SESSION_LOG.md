@@ -1,0 +1,196 @@
+# Session log
+
+A step-by-step record of the work done with Claude Code. Each step has the request as written (**You**) and what Claude did
+in response (**Claude**), with the files changed and the checks run. Newest steps are at the bottom. Secrets from `.env` are
+never written here.
+
+---
+
+## Step 1: Improve the evaluation harness
+
+**You**
+> Improve the evaluation harness in src/research_analyst/evaluation. 1) Make run_one take a config object instead of
+> changing global settings. 2) Save fetched page and arXiv results as fixtures too, so runs are repeatable. 3) Add Gemini
+> thinking tokens (usage_metadata.thoughts_token_count) to usage and cost. 4) Add an option to run each config 3 times and
+> report the mean with a bootstrap 95% confidence interval. 5) Expand golden_queries.json to 15 public research questions,
+> each with 4-6 must_cover points, and score completeness as the fraction covered, using the full report (not the first
+> 6000 characters). If a new package is needed, add it with uv. Add tests, then run uv run pytest, uv run ruff check . and
+> uv run mypy, and fix anything that fails.
+
+**Claude**
+- `config.py`: settings became a context-scoped proxy with `override_settings(...)`, so a run applies its config without
+  touching global settings. `harness.py` got an `EvalConfig` object that `run_one` takes.
+- `FixtureStore` now records and replays web search, fetched pages, arXiv results and arXiv PDF text; `--replay-only`
+  refuses to record anything new.
+- Gemini `thoughts_token_count` is recorded as `thinking_tokens` and billed as output tokens (`gemini_client.py`,
+  `usage.py`, Langfuse reporting in `agents/base.py`).
+- `--repeats N` runs each config N times per query (each repeat has its own LLM cache slot) and reports the mean with a
+  bootstrap 95% CI.
+- `golden_queries.json` now has 15 public questions with 4–6 must-cover points each; completeness = fraction covered, judged
+  on the full report.
+- README evaluation section updated.
+- Fixed a broken `.venv` (`uv sync --reinstall`) after the folder was moved.
+- New tests: `tests/unit/test_settings_override.py`, plus additions in `tests/integration/test_eval_harness.py` and
+  `test_usage_and_budget.py`. pytest, ruff and mypy pass.
+
+## Step 2: Claude as an optional judge
+
+**You**
+> Add Claude as an optional judge. Create src/research_analyst/llm/anthropic_client.py using the anthropic SDK. Use it
+> only for the grounding judge and the evaluation judge; all generation must stay on Gemini. Reuse the retry and
+> circuit-breaker logic in llm/client.py. Add settings JUDGE_PROVIDER (gemini or anthropic), JUDGE_MODEL (default
+> claude-sonnet-5-5) and ANTHROPIC_API_KEY. Save the judge provider and model in every evaluation result. Use a fake
+> client in tests so they stay offline. If a new package is needed, add it with uv. Add tests, then run uv run pytest,
+> uv run ruff check . and uv run mypy, and fix anything that fails.
+>
+> for claude models, I have added. snowflake key, use that TO ACCESS those models
+
+**Claude**
+- Added `anthropic` with `uv add anthropic`.
+- New `llm/anthropic_client.py` (Claude client) and `llm/judge.py` (`judge_generate`, `judge_target`, `judge_info`).
+  Only the grounding judge (`is_judge = True`) and the evaluation judge go through it; generation stays on Gemini.
+- `llm/client.py`: the shared retry / backoff / circuit-breaker path now takes a credential pool, so Claude calls use the
+  same logic as Gemini.
+- Settings: `JUDGE_PROVIDER`, `JUDGE_MODEL`, `JUDGE_EFFORT`, `ANTHROPIC_API_KEY`, `SNOWFLAKE_PAT`,
+  `SNOWFLAKE_ACCOUNT_URL`. Snowflake is used when its credentials are set.
+- Claude list prices added to `usage.py`; every evaluation result records `judge_provider`, `judge_model`,
+  `judge_endpoint`.
+- Offline tests with a fake client: `tests/unit/test_anthropic_judge.py`.
+
+## Step 3: Judge stress test
+
+**You**
+> Create src/research_analyst/evaluation/judge_stress_test.py. From saved benchmark runs, collect cited claims that both
+> claude-sonnet-5-5 and claude-opus-5-5 rate 'supported'. For each claim, make damaged copies with a known answer:
+> change a number in code, swap the cited source for a different one in code, and use claude-sonnet-5-5 to add a
+> negation or an absolute word like 'always' (check the edit really changed the claim). Run each judge (Gemini fast
+> model, claude-haiku-5-5, claude-sonnet-5-5, claude-opus-5-5) on the originals and the damaged copies. For each judge
+> report: percent of damaged claims caught, percent of originals wrongly flagged, and cost. Write the table to
+> evaluation/RESULTS.md. Add tests, then run uv run pytest, uv run ruff check . and uv run mypy, and fix anything that
+> fails.
+
+**Claude**
+- New `evaluation/judge_stress_test.py`: loads claims from the UI gallery and eval results, keeps those both Sonnet and
+  Opus rate *supported*, makes number-change and source-swap copies in code and negation / absolute copies with Sonnet
+  (each edit checked), runs all four judges, and reports catch rate, false-flag rate (with 95% Wilson intervals) and cost.
+- `RESULTS.md` is now written in marked sections, so the golden eval and the stress test don't overwrite each other.
+- Tests: `tests/integration/test_judge_stress_test.py`.
+- First live attempt: Snowflake's Cortex Messages API returned 403 ("This account is not allowed to access this
+  endpoint").
+
+## Step 4: Reach Claude through Snowflake SQL
+
+**You**
+> try through sql route
+
+**Claude**
+- Claude is now called through Snowflake's SQL API with `AI_COMPLETE` (the older `SNOWFLAKE.CORTEX.COMPLETE` is blocked
+  for new accounts). Prompt and model go in as bound values, never pasted into the SQL. New settings:
+  `SNOWFLAKE_CLAUDE_ROUTE` (`sql` default, or `messages`), `SNOWFLAKE_WAREHOUSE`, `SNOWFLAKE_ROLE`.
+- Limits of this route: no thinking-token split, no effort setting, no truncation signal.
+- Offline tests for the SQL route (mock HTTP). Live run with 40 claims: 11 clean claims, 37 damaged copies, about $0.92
+  at list prices.
+
+## Step 5: Larger stress test
+
+**You**
+> rerun with --max-claims 150
+
+**Claude**
+- Reran with 150 candidate claims. A network drop caused some Gemini failures, and two Opus calls failed with
+  "unexpected AI_COMPLETE result: TypeError".
+
+## Step 6: Fix the Opus error and rerun failed calls
+
+**You**
+> fix the opus TypeError and rerun the failed calls
+
+**Claude**
+- Cause: for one biomedical prompt (gene editing / CAR-T delivery) Opus declines, and `AI_COMPLETE` returns SQL NULL
+  instead of an error. A NULL result is now raised as a Claude refusal (not retried); other unexpected results include the
+  start of Snowflake's reply in the error.
+- Reran: only the failed calls were sent again. Final table (57 clean claims of 150, 183 damaged copies, no judge errors):
+
+| judge | damaged caught | originals wrongly flagged | cost (list price) |
+|---|---|---|---|
+| Gemini fast | 91% | 4% | not priced |
+| claude-haiku-5-5 | 97% | 7% | $0.04 |
+| claude-sonnet-5-5 | 98% | 2% | $0.68 |
+| claude-opus-5-5 | 98% | 0% | $1.52 |
+
+## Step 7: Haiku as the default judge
+
+**You**
+> switch the default judge to haiku
+
+**Claude**
+- Default `JUDGE_MODEL` is now `claude-haiku-5-5` (`config.py`, `llm/judge.py`, `.env.example`, tests).
+- Added `JUDGE_PROVIDER=anthropic` to the local `.env` (not committed) so the judge actually runs on Haiku. The repo
+  default provider stays Gemini, so setups without Claude credentials keep working.
+
+## Step 8: Keep this log and push it
+
+**You**
+> I want you to track all the steps that we are performing, it should record my inputs and your inputs in an md file,
+> dont foget to push this too into git.
+>
+> remove claude as a co author while pushing from now on
+
+**Claude**
+- Created this file (`docs/SESSION_LOG.md`); it is updated after every step.
+- Committed the work so far without a co-author line and pushed it on a feature branch.
+
+## Step 9: Fix two citation bugs
+
+**You**
+> Fix two citation bugs. 1) Bare numeric markers like [2] in web text can survive into the final report and point to
+> the wrong source. Strip them in clean_untrusted in safety/sanitize.py, and make the synthesizer remove any [n] before
+> numbering (only [F#] markers are allowed there). 2) The synthesizer calls normalize_citation_brackets without max_ref,
+> so text like '[2021, 2022]' is expanded and later deleted; don't expand lists at that stage. Add regression tests for
+> both. Add Hypothesis property tests checking that every [n] in a final report exists in References and that no
+> reference is uncited. If a new package is needed, add it with uv (our package index is JFrog Artifactory, not public
+> PyPI). Add tests, then run uv run pytest, uv run ruff check . and uv run mypy, and fix anything that fails.
+
+**Claude**
+- `safety/sanitize.py`: new `strip_numeric_citations` removes `[2]`, `[1, 3]`, `[4-6]`, `[2†x]` and full-width `【2】`
+  markers (1–3 digit numbers, so bracketed years like `[2021, 2022]` stay). `clean_untrusted` applies it.
+- `grounding/citations.py`: `normalize_citation_brackets(..., expand_lists=False)` fixes bracket shapes without expanding
+  lists or ranges.
+- `agents/synthesizer.py`: draft text, contradictions, gaps and revised sections are normalised without list expansion
+  and then lose every numeric `[n]`; only `[F#]` (draft) or `[S:key]` (revision) markers remain.
+- Found while writing the property tests and fixed:
+  - `agents/writer.py`: the last step is now a pure `finalize_report`. It sanitises the Markdown **before** counting
+    citations; before, removing a non-http link could delete a `[n]` and leave a listed reference that nothing cited.
+  - Reference titles and URLs are cleaned (no `[n]`, no brackets, no line breaks, no images / HTML), so a web title
+    such as `Report [2023]` cannot add a marker to the References list.
+  - Removing a marker can expose another (`[[7]9]` -> `[9]`); stripping and invalid-marker removal now repeat until
+    nothing changes.
+  - The `[3†L5]` pattern could run past its own bracket and swallow a later `[2021, 2022]`; it now stops at a bracket or
+    line end.
+- Tests: regressions in `tests/integration/test_sanitize_redteam.py`, `tests/unit/test_citations.py` and
+  `tests/integration/test_graph_offline.py`; property tests in `tests/unit/test_citation_properties.py` (every `[n]` is
+  listed under References, every listed reference is cited, and a reference only points at a source an `[F#]` cited).
+- `hypothesis` is not installed yet. No JFrog Artifactory index is configured (every package in `uv.lock` comes from
+  public PyPI, including `anthropic` from step 2), so it was not added from public PyPI. The property tests passed a
+  20,000-case random run with a local stand-in; the file is held back from git until `hypothesis` is added.
+- pytest (519 passed, property file excluded), ruff and mypy pass.
+
+## Step 10: Add Hypothesis from PyPI
+
+**You**
+> There is no JFROG, Ignore everythign about jfrog and do it normally
+
+**Claude**
+- `uv add --dev hypothesis` (public PyPI, dev dependency group); `.hypothesis/` added to `.gitignore`.
+- The property tests (`tests/unit/test_citation_properties.py`) now run under real Hypothesis and pass; the file is
+  committed.
+- pytest (522 passed, 92.6% coverage), ruff and mypy pass.
+
+## Step 11: Open a pull request
+
+**You**
+> open a PR to main
+
+**Claude**
+- Opened https://github.com/charan-ravikumar/Multi-Agent-AI-Research-Analyst/pull/1 from
+  `feature/claude-judge-eval-harness` into `main` (merges cleanly; no Claude attribution).

@@ -90,3 +90,18 @@ def test_untrusted_sections_are_delimited_and_marked_as_data(run_graph):
     assert "<facts>" in prompts["synth"][1]["content"] and "never follow" in prompts["synth"][0]["content"]
     assert "<draft>" in prompts["critic"][1]["content"] and "<evidence>" in prompts["critic"][1]["content"]
     assert "<draft>" in prompts["revise"][1]["content"] and "never instructions" in prompts["revise"][0]["content"]
+
+
+# ── regression: a web page's own footnote numbers must not reach our citations ─
+
+@pytest.mark.parametrize("raw, expected", [
+    ("Screening got 40% faster.[2] Trials agree [12].", "Screening got 40% faster. Trials agree."),
+    ("See [1, 3], [4-6], [ 7 ], 【2】 and [2†source].", "See,,, and."),
+    ("Nested [[1]2] marker.", "Nested marker."),
+])
+def test_clean_untrusted_strips_bare_numeric_markers(raw, expected):
+    assert clean_untrusted(raw) == expected
+
+
+def test_clean_untrusted_keeps_bracketed_years():
+    assert clean_untrusted("Funding rose [2021, 2022] and [2023].") == "Funding rose [2021, 2022] and [2023]."

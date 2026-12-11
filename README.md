@@ -78,8 +78,12 @@ Each item below is covered by offline tests; where a live run exposed the proble
 
 ## Evaluation
 
-`uv run python -m research_analyst.evaluation.run_eval --queries 3 --configs no_debate,debate` records search
-results and caches LLM calls so both configurations see identical evidence. Results below were produced on the earlier Groq setup (generator Groq `gpt-oss`;
+`uv run python -m research_analyst.evaluation.run_eval --queries 3 --configs no_debate,debate` records web search
+results, fetched pages, arXiv results and arXiv paper text as fixtures, and caches LLM calls, so both configurations
+see identical evidence (`--replay-only` refuses to record anything new). Each config is applied per run, without
+touching the global settings. `--repeats 3` runs each config three times per query and reports the mean with a
+bootstrap 95% CI. The golden set has 15 public questions; completeness is the fraction of each question's 4–6
+must-cover points that the full report covers. Token counts and cost include Gemini thinking tokens. Results below were produced on the earlier Groq setup (generator Groq `gpt-oss`;
 judge `qwen/qwen3.8-27b`, a different model family); the judge now defaults to the same Gemini family as the generator, so
 self-preference bias is possible. It scored up to 10 cited claims per report against the facts
 extracted from their cited sources. Raw results: `src/research_analyst/evaluation/results/`.
