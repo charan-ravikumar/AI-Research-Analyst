@@ -142,7 +142,7 @@ lever is the writer, not the planner / reader / query rewrite.
 <!-- final-benchmark:start -->
 ## Final benchmark: before vs after (identical evidence)
 
-**Before** = the pipeline on `main` before the quote-anchoring work (f113031); **after** = the current pipeline with
+**Before** = the pipeline on `main` before the quote-anchoring work (caa57ea); **after** = the current pipeline with
 its new defaults (citation-drift retry off, Reader allowed up to 4 facts per source and several per passage, fact
 wording checked against its quote). Same 15 golden queries × 3 runs per side, same settings (the `cost_baseline`
 eval config: no review loop, no grounding judge, LLM query rewrite), the fast agents on `gemini-3.5-flash` and the
@@ -214,7 +214,7 @@ Scores per report: `results/final_after_20261211-same-evidence_scored.json`.
 <!-- drift-retry-ablation:start -->
 ## Ablation: citation-drift retry on vs off
 
-This is an ablation of the Writer's citation-drift retry on the current pipeline (49844f3).
+This is an ablation of the Writer's citation-drift retry on the current pipeline (7e20d6b).
 - **with retry:** the "after" records of the final benchmark.
 - **no retry:** the same 15 queries × 3 runs with the retry disabled (then an evaluation-side patch, now the
   `WRITER_DRIFT_RETRY` setting, off by default). Drift is still checked on the final report, but it never triggers
@@ -280,7 +280,7 @@ the completeness drop in the final benchmark does not come from the drift retry.
 <!-- drift-retry-vs-main:start -->
 ## main vs the pipeline without the drift retry (2026-12-10 records)
 
-This compares the final benchmark's "before" records (`main`, f113031) with the no-retry run of the drift-retry ablation, with every
+This compares the final benchmark's "before" records (`main`, caa57ea) with the no-retry run of the drift-retry ablation, with every
 metric scored again by the same judge. It answers one question: once the drift retry is removed, which of the
 branch's regressions remain?
 
@@ -380,7 +380,7 @@ Context (means per report, descriptive only, no CIs):
 ## Identical evidence: main vs the previous after-pipeline
 
 Was the completeness drop of the first final benchmark (2026-12-10) caused by the pipeline, or by the two
-sides searching differently? This compares `main` with the **previous** after-pipeline (49844f3: drift retry on,
+sides searching differently? This compares `main` with the **previous** after-pipeline (7e20d6b: drift retry on,
 the Reader's old prompt, no fact-wording check) on **identical evidence**: both replay the same planner and
 query-rewrite answers and the same fixture store.
 
@@ -423,7 +423,7 @@ coverage (−3.8 pp) and cost (+$0.0150) are worse too; both were traced to the 
 <!-- final-benchmark-2026-12-10:start -->
 ## Earlier final benchmark (2026-12-10), re-scored with the fixed judge
 
-The first final benchmark (2026-12-10): `main` (f113031) versus the after-pipeline of that day (49844f3: drift
+The first final benchmark (2026-12-10): `main` (caa57ea) versus the after-pipeline of that day (7e20d6b: drift
 retry on, the Reader's first quote-anchored prompt). Same 15 golden queries × 3 runs and settings as the final benchmark, but the
 two sides sampled their own plans and search queries, so they did **not** see identical evidence (before: 582
 searches/pages recorded live, 990 replayed; after: 371 recorded, 1,194 replayed). The "Final benchmark"

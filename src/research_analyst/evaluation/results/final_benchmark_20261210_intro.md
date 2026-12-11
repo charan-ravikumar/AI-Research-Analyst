@@ -1,4 +1,4 @@
-The first final benchmark (2026-12-10): `main` (f113031) versus the after-pipeline of that day (49844f3: drift
+The first final benchmark (2026-12-10): `main` (caa57ea) versus the after-pipeline of that day (7e20d6b: drift
 retry on, the Reader's first quote-anchored prompt). Same 15 golden queries × 3 runs and settings as the final benchmark, but the
 two sides sampled their own plans and search queries, so they did **not** see identical evidence (before: 582
 searches/pages recorded live, 990 replayed; after: 371 recorded, 1,194 replayed). The "Final benchmark"

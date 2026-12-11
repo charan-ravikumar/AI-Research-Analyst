@@ -1,4 +1,4 @@
-**Before** = the pipeline on `main` before the quote-anchoring work (f113031); **after** = the current pipeline with
+**Before** = the pipeline on `main` before the quote-anchoring work (caa57ea); **after** = the current pipeline with
 its new defaults (citation-drift retry off, Reader allowed up to 4 facts per source and several per passage, fact
 wording checked against its quote). Same 15 golden queries × 3 runs per side, same settings (the `cost_baseline`
 eval config: no review loop, no grounding judge, LLM query rewrite), the fast agents on `gemini-3.5-flash` and the

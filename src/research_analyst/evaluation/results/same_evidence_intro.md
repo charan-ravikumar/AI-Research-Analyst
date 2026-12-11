@@ -1,5 +1,5 @@
 Was the completeness drop of the first final benchmark (2026-12-10) caused by the pipeline, or by the two
-sides searching differently? This compares `main` with the **previous** after-pipeline (49844f3: drift retry on,
+sides searching differently? This compares `main` with the **previous** after-pipeline (7e20d6b: drift retry on,
 the Reader's old prompt, no fact-wording check) on **identical evidence**: both replay the same planner and
 query-rewrite answers and the same fixture store.
 

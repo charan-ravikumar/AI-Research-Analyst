@@ -63,7 +63,7 @@
   "after_commit": "HEAD",
   "notes": "",
   "title": "main vs the pipeline without the drift retry (2026-12-10 records)",
-  "intro": "This compares the final benchmark's \"before\" records (`main`, f113031) with the no-retry run of the drift-retry ablation, with every\nmetric scored again by the same judge. It answers one question: once the drift retry is removed, which of the\nbranch's regressions remain?\n\n95% CIs come from a bootstrap over queries and their runs; the \u0394 CI is paired by query. Latency is not reported,\nbecause the no-retry run was a cache replay.\n\nRe-scored on 2026-12-11 with the fixed judge (claims checked against the cited sources' text).",
+  "intro": "This compares the final benchmark's \"before\" records (`main`, caa57ea) with the no-retry run of the drift-retry ablation, with every\nmetric scored again by the same judge. It answers one question: once the drift retry is removed, which of the\nbranch's regressions remain?\n\n95% CIs come from a bootstrap over queries and their runs; the \u0394 CI is paired by query. Latency is not reported,\nbecause the no-retry run was a cache replay.\n\nRe-scored on 2026-12-11 with the fixed judge (claims checked against the cited sources' text).",
   "labels": [
    "main",
    "no retry"
