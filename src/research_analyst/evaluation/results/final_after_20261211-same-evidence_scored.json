@@ -1,0 +1,1956 @@
+{
+ "meta": {
+  "queries": 15,
+  "repeats": 3,
+  "n_before": 45,
+  "n_after": 45,
+  "errors_before": 0,
+  "errors_after": 0,
+  "judge_model": "claude-haiku-5-5",
+  "context": [
+   [
+    "facts extracted per report",
+    24.8,
+    20.822222222222223
+   ],
+   [
+    "references in the final report",
+    16.933333333333334,
+    14.911111111111111
+   ],
+   [
+    "report length (characters)",
+    10853.977777777778,
+    9840.022222222222
+   ],
+   [
+    "LLM calls per report",
+    22.8,
+    22.88888888888889
+   ],
+   [
+    "writer calls per report",
+    1.0,
+    1.0
+   ],
+   [
+    "reader tokens per report",
+    12349.533333333333,
+    16118.91111111111
+   ],
+   [
+    "writer tokens per report",
+    3773.4,
+    3484.511111111111
+   ],
+   [
+    "total tokens per report",
+    23991.955555555556,
+    27125.4
+   ],
+   [
+    "cited sentences flagged as drifted (%)",
+    0.0,
+    21.18
+   ],
+   [
+    "facts whose content was replaced by its quote",
+    0.0,
+    0.7333333333333333
+   ]
+  ],
+  "before_commit": "f113031",
+  "after_commit": "54baf10",
+  "notes": "**Worse after the change:** cost per report (+$0.0087, about +14%; CI excludes 0). The Writer now runs once, as on\n`main`, so the extra cost is the Reader: its prompts carry passage ids and its answers carry verbatim quotes\n(16.1k versus 12.3k Reader tokens per report). Rubric completeness (\u22125.3 pp) and P95 latency (+7 s) are also lower /\nhigher, but both CIs include 0.\n\n**Not demonstrated either way:** unsupported claim rate, mis-attributed citation rate and citation coverage moved by\nless than their CIs. None of the quality metrics shows an improvement whose CI excludes 0.\n\n**Reading the completeness gap.** With identical evidence, the previous after-pipeline was 7.2 pp below `main`\n(CI excludes 0; section \"Identical evidence: main vs the previous after-pipeline\"), so that drop was not caused by different evidence. The Reader changes recovered part\nof it: facts per report rose from 19.1 to 20.8 (`main`: 24.8) and the remaining gap is within noise. The Reader still\nproposes fewer facts per call than `main`'s Reader (2.0 versus 2.4); almost none are discarded (99.0% of quotes\nverify), so the remaining shortfall is how many facts the model chooses to extract when each needs a quote.\n\n**Limits of this measurement.**\n- *Quote-verified rate:* no before value, because `main`'s Reader produces no quotes.\n- *Unsupported claim rate:* the judge sees the passages the pipeline stored for each cited source (a few hundred\n  characters each), not the full pages, so a claim backed elsewhere on the page can be judged unsupported.\n- *Mis-attributed citation rate:* a lexical (BM25 term-overlap) heuristic; no judge.\n- *Latency:* both sides ran at the same time against Snowflake and shared its load. The before side runs through a\n  polling Snowflake shim, the after side through the pipeline's own client.\n- *Cost:* list prices applied to Snowflake's token counts.\n- *Judge:* one LLM judge with no human calibration.\n\nRaw records: `results/final_before_20261211-same-evidence.jsonl`, `results/final_after_20261211-same-evidence.jsonl`.\nScores per report: `results/final_after_20261211-same-evidence_scored.json`.",
+  "title": "Final benchmark: before vs after (identical evidence)",
+  "intro": "**Before** = the pipeline on `main` before the quote-anchoring work (f113031); **after** = the current pipeline with\nits new defaults (citation-drift retry off, Reader allowed up to 4 facts per source and several per passage, fact\nwording checked against its quote). Same 15 golden queries \u00d7 3 runs per side, same settings (the `cost_baseline`\neval config: no review loop, no grounding judge, LLM query rewrite), the fast agents on `gemini-3.5-flash` and the\nwriter on `gemini-3.8-flash`, both through Snowflake Cortex.\n\n**Identical evidence.** Both sides replayed one shared set of planner and query-rewrite answers\n(`evaluation/frozen_calls.py`), so they ran the same searches; every search, page and PDF came from the shared\nfixture store (0 recorded live, 1,565 replayed per side). The sides differ only in how they read, synthesize and\nwrite from the same evidence.\n\n**Judge.** Every report of both sides is scored by the same code and the same judge (`claude-haiku-5-5`). The judge\nchecks each cited claim against the stored text of the sources it cites, not against the Reader's extracted facts.\n95% CIs: bootstrap over queries and their runs; \u0394 CI: paired by query.",
+  "labels": [
+   "before",
+   "after"
+  ],
+  "skip": {}
+ },
+ "summary": [
+  {
+   "key": "unsupported_claim_rate",
+   "label": "Unsupported claim rate",
+   "unit": "%",
+   "higher_better": false,
+   "before": 0.02666666666666667,
+   "before_ci": [
+    0.007,
+    0.051
+   ],
+   "after": 0.02666666666666667,
+   "after_ci": [
+    0.007,
+    0.053
+   ],
+   "diff": 0.0,
+   "diff_ci": [
+    -0.0267,
+    0.0289
+   ],
+   "worse": false,
+   "significant": false,
+   "n_before": 45,
+   "n_after": 45
+  },
+  {
+   "key": "quote_verified_rate",
+   "label": "Quote-verified fact rate",
+   "unit": "%",
+   "higher_better": true,
+   "before": null,
+   "before_ci": null,
+   "after": 0.9900644444444444,
+   "after_ci": [
+    0.978,
+    1.0
+   ],
+   "diff": null,
+   "diff_ci": null,
+   "worse": null,
+   "significant": false,
+   "n_before": 0,
+   "n_after": 45
+  },
+  {
+   "key": "misattributed_rate",
+   "label": "Mis-attributed citation rate",
+   "unit": "%",
+   "higher_better": false,
+   "before": 0.03176888888888889,
+   "before_ci": [
+    0.022,
+    0.043
+   ],
+   "after": 0.027684444444444446,
+   "after_ci": [
+    0.018,
+    0.039
+   ],
+   "diff": -0.004084444444444443,
+   "diff_ci": [
+    -0.0158,
+    0.0075
+   ],
+   "worse": false,
+   "significant": false,
+   "n_before": 45,
+   "n_after": 45
+  },
+  {
+   "key": "citation_coverage",
+   "label": "Citation coverage",
+   "unit": "%",
+   "higher_better": true,
+   "before": 0.9842666666666666,
+   "before_ci": [
+    0.969,
+    0.996
+   ],
+   "after": 0.9850888888888889,
+   "after_ci": [
+    0.971,
+    0.996
+   ],
+   "diff": 0.0008222222222222797,
+   "diff_ci": [
+    -0.0171,
+    0.0194
+   ],
+   "worse": false,
+   "significant": false,
+   "n_before": 45,
+   "n_after": 45
+  },
+  {
+   "key": "completeness",
+   "label": "Rubric completeness",
+   "unit": "%",
+   "higher_better": true,
+   "before": 0.6,
+   "before_ci": [
+    0.522,
+    0.67
+   ],
+   "after": 0.5466888888888889,
+   "after_ci": [
+    0.473,
+    0.617
+   ],
+   "diff": -0.05331111111111109,
+   "diff_ci": [
+    -0.1118,
+    0.0038
+   ],
+   "worse": true,
+   "significant": false,
+   "n_before": 45,
+   "n_after": 45
+  },
+  {
+   "key": "cost_usd",
+   "label": "Cost per report",
+   "unit": "$",
+   "higher_better": false,
+   "before": 0.06384021666666667,
+   "before_ci": [
+    0.061,
+    0.066
+   ],
+   "after": 0.07249025,
+   "after_ci": [
+    0.069,
+    0.076
+   ],
+   "diff": 0.008650033333333335,
+   "diff_ci": [
+    0.0055,
+    0.0115
+   ],
+   "worse": true,
+   "significant": true,
+   "n_before": 45,
+   "n_after": 45
+  },
+  {
+   "key": "wall_s",
+   "label": "P95 latency",
+   "unit": "s",
+   "higher_better": false,
+   "before": 59.55,
+   "before_ci": [
+    34.92,
+    150.31
+   ],
+   "after": 66.22,
+   "after_ci": [
+    37.53,
+    170.5
+   ],
+   "diff": 6.670000000000002,
+   "diff_ci": [
+    -107.33,
+    132.51
+   ],
+   "worse": true,
+   "significant": false,
+   "n_before": 45,
+   "n_after": 45
+  }
+ ],
+ "rows": [
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q1_llm_healthcare",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0476,
+    "citation_coverage": 0.875,
+    "completeness": 0.667,
+    "cost_usd": 0.041543250000000004,
+    "wall_s": 26.1,
+    "judged_claims": 10,
+    "misattribution_pairs": 42,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0172,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.06691575,
+    "wall_s": 33.37,
+    "judged_claims": 10,
+    "misattribution_pairs": 58,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q3_crispr_therapies",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0364,
+    "citation_coverage": 1.0,
+    "completeness": 0.6,
+    "cost_usd": 0.0689865,
+    "wall_s": 150.31,
+    "judged_claims": 10,
+    "misattribution_pairs": 55,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.833,
+    "cost_usd": 0.07086524999999999,
+    "wall_s": 33.56,
+    "judged_claims": 10,
+    "misattribution_pairs": 44,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0169,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.060956250000000003,
+    "wall_s": 30.61,
+    "judged_claims": 10,
+    "misattribution_pairs": 59,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q6_microplastics_health",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0921,
+    "citation_coverage": 1.0,
+    "completeness": 0.833,
+    "cost_usd": 0.06522,
+    "wall_s": 6.29,
+    "judged_claims": 10,
+    "misattribution_pairs": 76,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0455,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.0643545,
+    "wall_s": 30.41,
+    "judged_claims": 10,
+    "misattribution_pairs": 44,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q8_carbon_capture",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.02,
+    "citation_coverage": 0.839,
+    "completeness": 0.333,
+    "cost_usd": 0.066465,
+    "wall_s": 33.11,
+    "judged_claims": 10,
+    "misattribution_pairs": 50,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.06,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.0632745,
+    "wall_s": 30.35,
+    "judged_claims": 10,
+    "misattribution_pairs": 50,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0448,
+    "citation_coverage": 0.972,
+    "completeness": 0.5,
+    "cost_usd": 0.063093,
+    "wall_s": 31.77,
+    "judged_claims": 10,
+    "misattribution_pairs": 67,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q11_insect_decline",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0635,
+    "citation_coverage": 0.941,
+    "completeness": 0.6,
+    "cost_usd": 0.0642045,
+    "wall_s": 26.7,
+    "judged_claims": 10,
+    "misattribution_pairs": 63,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.833,
+    "cost_usd": 0.070347,
+    "wall_s": 6.3,
+    "judged_claims": 10,
+    "misattribution_pairs": 56,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q13_green_hydrogen",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0139,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.0657495,
+    "wall_s": 34.92,
+    "judged_claims": 10,
+    "misattribution_pairs": 72,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0423,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.07072425,
+    "wall_s": 31.88,
+    "judged_claims": 10,
+    "misattribution_pairs": 71,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0893,
+    "citation_coverage": 1.0,
+    "completeness": 0.333,
+    "cost_usd": 0.06802425,
+    "wall_s": 35.44,
+    "judged_claims": 10,
+    "misattribution_pairs": 56,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q1_llm_healthcare",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0395,
+    "citation_coverage": 1.0,
+    "completeness": 0.833,
+    "cost_usd": 0.06872924999999999,
+    "wall_s": 31.18,
+    "judged_claims": 10,
+    "misattribution_pairs": 76,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.04,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.066231,
+    "wall_s": 27.55,
+    "judged_claims": 10,
+    "misattribution_pairs": 50,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q3_crispr_therapies",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0204,
+    "citation_coverage": 0.897,
+    "completeness": 0.6,
+    "cost_usd": 0.05912100000000001,
+    "wall_s": 23.91,
+    "judged_claims": 10,
+    "misattribution_pairs": 49,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0175,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.06994575,
+    "wall_s": 38.46,
+    "judged_claims": 10,
+    "misattribution_pairs": 57,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.833,
+    "cost_usd": 0.06279825,
+    "wall_s": 88.31,
+    "judged_claims": 10,
+    "misattribution_pairs": 57,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q6_microplastics_health",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0429,
+    "citation_coverage": 1.0,
+    "completeness": 0.833,
+    "cost_usd": 0.06401775,
+    "wall_s": 27.2,
+    "judged_claims": 10,
+    "misattribution_pairs": 70,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0179,
+    "citation_coverage": 0.971,
+    "completeness": 0.5,
+    "cost_usd": 0.06444075,
+    "wall_s": 32.91,
+    "judged_claims": 10,
+    "misattribution_pairs": 56,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q8_carbon_capture",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0303,
+    "citation_coverage": 1.0,
+    "completeness": 0.333,
+    "cost_usd": 0.066372,
+    "wall_s": 6.78,
+    "judged_claims": 10,
+    "misattribution_pairs": 66,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.05973225,
+    "wall_s": 32.29,
+    "judged_claims": 10,
+    "misattribution_pairs": 49,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.2,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0545,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.062679,
+    "wall_s": 6.28,
+    "judged_claims": 10,
+    "misattribution_pairs": 55,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q11_insect_decline",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0147,
+    "citation_coverage": 1.0,
+    "completeness": 0.8,
+    "cost_usd": 0.06703275,
+    "wall_s": 27.26,
+    "judged_claims": 10,
+    "misattribution_pairs": 68,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0167,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.06916125000000001,
+    "wall_s": 30.22,
+    "judged_claims": 10,
+    "misattribution_pairs": 60,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q13_green_hydrogen",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.037,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.06769725,
+    "wall_s": 29.24,
+    "judged_claims": 10,
+    "misattribution_pairs": 54,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0143,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.06915675,
+    "wall_s": 29.66,
+    "judged_claims": 10,
+    "misattribution_pairs": 70,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0339,
+    "citation_coverage": 1.0,
+    "completeness": 0.167,
+    "cost_usd": 0.06739500000000001,
+    "wall_s": 23.91,
+    "judged_claims": 10,
+    "misattribution_pairs": 59,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q1_llm_healthcare",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0192,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.04405125,
+    "wall_s": 23.54,
+    "judged_claims": 10,
+    "misattribution_pairs": 52,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.833,
+    "cost_usd": 0.06584175,
+    "wall_s": 30.98,
+    "judged_claims": 10,
+    "misattribution_pairs": 55,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q3_crispr_therapies",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0508,
+    "citation_coverage": 0.912,
+    "completeness": 0.8,
+    "cost_usd": 0.057785249999999996,
+    "wall_s": 27.74,
+    "judged_claims": 10,
+    "misattribution_pairs": 59,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0147,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.066174,
+    "wall_s": 29.62,
+    "judged_claims": 10,
+    "misattribution_pairs": 68,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.833,
+    "cost_usd": 0.063369,
+    "wall_s": 30.1,
+    "judged_claims": 10,
+    "misattribution_pairs": 57,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q6_microplastics_health",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0896,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.06330749999999999,
+    "wall_s": 6.29,
+    "judged_claims": 10,
+    "misattribution_pairs": 67,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.2,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.027,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.059933999999999994,
+    "wall_s": 30.19,
+    "judged_claims": 10,
+    "misattribution_pairs": 37,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q8_carbon_capture",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.05398950000000001,
+    "wall_s": 33.04,
+    "judged_claims": 10,
+    "misattribution_pairs": 43,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 0.971,
+    "completeness": 0.667,
+    "cost_usd": 0.065787,
+    "wall_s": 24.45,
+    "judged_claims": 10,
+    "misattribution_pairs": 59,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0702,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.06365699999999999,
+    "wall_s": 29.86,
+    "judged_claims": 10,
+    "misattribution_pairs": 57,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q11_insect_decline",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0526,
+    "citation_coverage": 1.0,
+    "completeness": 0.6,
+    "cost_usd": 0.06030525,
+    "wall_s": 6.2,
+    "judged_claims": 10,
+    "misattribution_pairs": 57,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0667,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.054366000000000005,
+    "wall_s": 39.58,
+    "judged_claims": 10,
+    "misattribution_pairs": 45,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q13_green_hydrogen",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0364,
+    "citation_coverage": 0.914,
+    "completeness": 0.5,
+    "cost_usd": 0.06886125,
+    "wall_s": 59.55,
+    "judged_claims": 10,
+    "misattribution_pairs": 55,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.333,
+    "cost_usd": 0.062808,
+    "wall_s": 37.99,
+    "judged_claims": 10,
+    "misattribution_pairs": 61,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "before",
+   "run": "before",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": null,
+    "misattributed_rate": 0.0333,
+    "citation_coverage": 1.0,
+    "completeness": 0.333,
+    "cost_usd": 0.06733950000000001,
+    "wall_s": 27.82,
+    "judged_claims": 10,
+    "misattribution_pairs": 60,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q1_llm_healthcare",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.050910000000000004,
+    "wall_s": 31.29,
+    "judged_claims": 10,
+    "misattribution_pairs": 41,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.3,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.02,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.08238,
+    "wall_s": 34.55,
+    "judged_claims": 10,
+    "misattribution_pairs": 50,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": 0.9444,
+    "misattributed_rate": 0.0185,
+    "citation_coverage": 1.0,
+    "completeness": 0.6,
+    "cost_usd": 0.07492349999999999,
+    "wall_s": 36.33,
+    "judged_claims": 10,
+    "misattribution_pairs": 54,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.833,
+    "cost_usd": 0.07582275,
+    "wall_s": 32.73,
+    "judged_claims": 10,
+    "misattribution_pairs": 47,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0204,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.06703200000000001,
+    "wall_s": 32.08,
+    "judged_claims": 10,
+    "misattribution_pairs": 49,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q6_microplastics_health",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0149,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.07098075,
+    "wall_s": 33.24,
+    "judged_claims": 10,
+    "misattribution_pairs": 67,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0217,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.07689000000000001,
+    "wall_s": 32.52,
+    "judged_claims": 10,
+    "misattribution_pairs": 46,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q8_carbon_capture",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.0733215,
+    "wall_s": 32.21,
+    "judged_claims": 10,
+    "misattribution_pairs": 49,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 0.909,
+    "completeness": 0.333,
+    "cost_usd": 0.074703,
+    "wall_s": 34.96,
+    "judged_claims": 10,
+    "misattribution_pairs": 47,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0411,
+    "citation_coverage": 1.0,
+    "completeness": 0.333,
+    "cost_usd": 0.07595475,
+    "wall_s": 33.76,
+    "judged_claims": 10,
+    "misattribution_pairs": 73,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q11_insect_decline",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0312,
+    "citation_coverage": 0.879,
+    "completeness": 0.6,
+    "cost_usd": 0.0799305,
+    "wall_s": 35.6,
+    "judged_claims": 10,
+    "misattribution_pairs": 64,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0156,
+    "citation_coverage": 1.0,
+    "completeness": 0.833,
+    "cost_usd": 0.084243,
+    "wall_s": 37.53,
+    "judged_claims": 10,
+    "misattribution_pairs": 64,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q13_green_hydrogen",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": 0.9048,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.333,
+    "cost_usd": 0.075951,
+    "wall_s": 35.87,
+    "judged_claims": 10,
+    "misattribution_pairs": 48,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0625,
+    "citation_coverage": 0.972,
+    "completeness": 0.5,
+    "cost_usd": 0.08661074999999999,
+    "wall_s": 35.74,
+    "judged_claims": 10,
+    "misattribution_pairs": 64,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 300,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0455,
+    "citation_coverage": 0.931,
+    "completeness": 0.333,
+    "cost_usd": 0.070602,
+    "wall_s": 32.97,
+    "judged_claims": 10,
+    "misattribution_pairs": 44,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q1_llm_healthcare",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0571,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.07822275,
+    "wall_s": 32.77,
+    "judged_claims": 10,
+    "misattribution_pairs": 70,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0377,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.07895625,
+    "wall_s": 64.19,
+    "judged_claims": 10,
+    "misattribution_pairs": 53,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": 0.9474,
+    "misattributed_rate": 0.1091,
+    "citation_coverage": 0.909,
+    "completeness": 0.6,
+    "cost_usd": 0.07512075,
+    "wall_s": 34.64,
+    "judged_claims": 10,
+    "misattribution_pairs": 55,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 0.903,
+    "completeness": 0.167,
+    "cost_usd": 0.07392825,
+    "wall_s": 30.18,
+    "judged_claims": 10,
+    "misattribution_pairs": 39,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 0.9444,
+    "misattributed_rate": 0.0217,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.062465999999999994,
+    "wall_s": 34.56,
+    "judged_claims": 10,
+    "misattribution_pairs": 46,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q6_microplastics_health",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.1,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.07099275000000001,
+    "wall_s": 30.41,
+    "judged_claims": 10,
+    "misattribution_pairs": 70,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0455,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.07620375,
+    "wall_s": 37.45,
+    "judged_claims": 10,
+    "misattribution_pairs": 66,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q8_carbon_capture",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0213,
+    "citation_coverage": 1.0,
+    "completeness": 0.333,
+    "cost_usd": 0.0693945,
+    "wall_s": 29.8,
+    "judged_claims": 10,
+    "misattribution_pairs": 47,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0476,
+    "citation_coverage": 0.893,
+    "completeness": 0.333,
+    "cost_usd": 0.06632025,
+    "wall_s": 34.79,
+    "judged_claims": 10,
+    "misattribution_pairs": 42,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.1,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0645,
+    "citation_coverage": 1.0,
+    "completeness": 0.333,
+    "cost_usd": 0.073128,
+    "wall_s": 30.93,
+    "judged_claims": 10,
+    "misattribution_pairs": 62,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q11_insect_decline",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0351,
+    "citation_coverage": 1.0,
+    "completeness": 0.6,
+    "cost_usd": 0.07184325,
+    "wall_s": 36.72,
+    "judged_claims": 10,
+    "misattribution_pairs": 57,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.04,
+    "citation_coverage": 1.0,
+    "completeness": 0.833,
+    "cost_usd": 0.080931,
+    "wall_s": 34.37,
+    "judged_claims": 10,
+    "misattribution_pairs": 50,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q13_green_hydrogen",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0179,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.07747124999999999,
+    "wall_s": 37.44,
+    "judged_claims": 10,
+    "misattribution_pairs": 56,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0462,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.08513925,
+    "wall_s": 40.15,
+    "judged_claims": 10,
+    "misattribution_pairs": 65,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 301,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.167,
+    "cost_usd": 0.0664185,
+    "wall_s": 31.92,
+    "judged_claims": 10,
+    "misattribution_pairs": 38,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q1_llm_healthcare",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0213,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.05244375,
+    "wall_s": 28.38,
+    "judged_claims": 10,
+    "misattribution_pairs": 47,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0204,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.08154750000000001,
+    "wall_s": 35.57,
+    "judged_claims": 10,
+    "misattribution_pairs": 49,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 0.9545,
+    "misattributed_rate": 0.0185,
+    "citation_coverage": 1.0,
+    "completeness": 0.6,
+    "cost_usd": 0.0719505,
+    "wall_s": 42.98,
+    "judged_claims": 10,
+    "misattribution_pairs": 54,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.333,
+    "cost_usd": 0.06257325,
+    "wall_s": 42.98,
+    "judged_claims": 10,
+    "misattribution_pairs": 48,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 0.9444,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 0.971,
+    "completeness": 0.833,
+    "cost_usd": 0.06229725,
+    "wall_s": 28.91,
+    "judged_claims": 10,
+    "misattribution_pairs": 48,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q6_microplastics_health",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0192,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.06628350000000001,
+    "wall_s": 34.56,
+    "judged_claims": 10,
+    "misattribution_pairs": 52,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.07077225,
+    "wall_s": 34.1,
+    "judged_claims": 10,
+    "misattribution_pairs": 44,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q8_carbon_capture",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 0.962,
+    "completeness": 0.333,
+    "cost_usd": 0.059340750000000005,
+    "wall_s": 31.14,
+    "judged_claims": 10,
+    "misattribution_pairs": 33,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.2,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0213,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.0708495,
+    "wall_s": 82.08,
+    "judged_claims": 10,
+    "misattribution_pairs": 47,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0135,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.07269525,
+    "wall_s": 61.95,
+    "judged_claims": 10,
+    "misattribution_pairs": 74,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q11_insect_decline",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.1061,
+    "citation_coverage": 1.0,
+    "completeness": 0.6,
+    "cost_usd": 0.08006625,
+    "wall_s": 36.98,
+    "judged_claims": 10,
+    "misattribution_pairs": 66,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.0618225,
+    "wall_s": 31.46,
+    "judged_claims": 10,
+    "misattribution_pairs": 41,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q13_green_hydrogen",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 0.913,
+    "misattributed_rate": 0.0179,
+    "citation_coverage": 1.0,
+    "completeness": 0.667,
+    "cost_usd": 0.080475,
+    "wall_s": 66.22,
+    "judged_claims": 10,
+    "misattribution_pairs": 56,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0536,
+    "citation_coverage": 1.0,
+    "completeness": 0.5,
+    "cost_usd": 0.0713385,
+    "wall_s": 170.5,
+    "judged_claims": 10,
+    "misattribution_pairs": 56,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "side": "after",
+   "run": "after",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 302,
+   "metrics": {
+    "unsupported_claim_rate": 0.0,
+    "quote_verified_rate": 1.0,
+    "misattributed_rate": 0.0189,
+    "citation_coverage": 1.0,
+    "completeness": 0.333,
+    "cost_usd": 0.0708135,
+    "wall_s": 36.63,
+    "judged_claims": 10,
+    "misattribution_pairs": 53,
+    "branch_failures": 0,
+    "judge_model": "claude-haiku-5-5"
+   }
+  }
+ ]
+}

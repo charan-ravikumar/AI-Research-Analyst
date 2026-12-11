@@ -436,3 +436,31 @@ never written here.
   PR #3 (branch subgraph, final benchmark, drift-retry ablation) into `main` with merge commits, in that order.
 - No conflicts: `main`'s only extra commit was an uploaded spreadsheet.
 - Every feature branch is now contained in `main`.
+
+## Step 20: Non-circular judge, identical-evidence benchmark, Reader yield, hardening
+
+Branch `feature/eval-fixes-and-hardening`.
+- **Judge:** the eval judge (harness + final benchmark) now checks each cited claim against the stored text of its
+  cited sources, not the Reader's facts. All earlier benchmark records were re-scored with it (unsupported rates
+  rise: the old judge was lenient, e.g. `main` 0.7% → 3.3%).
+- **Identical evidence:** `evaluation/frozen_calls.py` shares planner and query-rewrite answers between benchmark
+  sides (keyed by kind, conversation and repeat). The previous after-pipeline was reproduced exactly from cache
+  (45/45 reports identical, 0 misses), which recorded its plans; `main` and the new pipeline then replayed them:
+  0 searches/pages recorded live, 1,565 replayed per side.
+- **Findings:** on identical evidence the previous branch was 7.2 pp below `main` on completeness (CI excludes 0),
+  so that drop was real. The Reader prompt now allows up to 4 facts per source and several per passage: facts per
+  report 19.1 → 20.8 (`main` 24.8); completeness gap now −5.3 pp, within noise. Cost still +$0.0087 (+14%, CI
+  excludes 0), from Reader tokens. No quality metric improved with a CI excluding 0, so the README states none.
+- **Fact wording check:** content sharing < 40% of its terms with its verified quote is replaced by the quote
+  (`READER_MIN_CONTENT_OVERLAP`; 0.7 facts per report). Threshold chosen from the earlier records (2.6% below 0.4);
+  a number-mismatch check was considered and dropped (too many false alarms: "CO₂", "a quarter" vs 25%).
+- **Drift retry:** `WRITER_DRIFT_RETRY` (default off) and `WRITER_DRIFT_RETRY_MIN_RATE` (0.25).
+  False-alarm study (`evaluation/drift_false_alarms.py`, Haiku, 120 flagged + 120 unflagged pairs): 25.8% of flags
+  are on source-supported sentences (unflagged: 47.5%); 12.5% of flags clearly unsupported (unflagged: 7.5%).
+- **Security:** fetch uses an `ipaddress.is_global` allow-list (also IPv4 embedded in IPv6; 6to4 is not global on
+  Python 3.12 and is refused); gallery / done-view follow-up questions are HTML-escaped; approved plans are capped
+  (`MAX_APPROVED_SUB_QUESTIONS`=6) and validated in the UI, the job store, the worker and the plan node.
+- **Repo:** README "Design decisions" (staged pipeline, BM25, citations in code); plan spreadsheet removed
+  (still in history at f113031); package renamed `ai-research-analyst`; `requirements.txt` regenerated (it lacked
+  `anthropic`).
+- Tests: 654 pass; ruff and mypy clean.
