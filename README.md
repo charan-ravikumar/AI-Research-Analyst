@@ -16,7 +16,7 @@ review loop) — not an autonomous agent swarm. Read [Limitations](#limitations)
 - **Sample reports tab** — five real, pre-generated reports with their cost and grounding stats and the
   claim-verification panel. Uses no API quota.
 - **Research tab** — type a question or click an example. In the final benchmark ([Results](#results-before--after)), a
-  report used about 32k tokens on average, and the P95 time was 97 s. Your settings and models may differ.
+  report used about 27k tokens on average, and the P95 time was 66 s. Your settings and models may differ.
 - **Locally** — see [Run it](#run-it).
 
 ## What it does
@@ -70,49 +70,51 @@ which is why the output is checked afterwards (citation drift, the grounding jud
 
 ## Results (before / after)
 
-The final benchmark ([src/research_analyst/evaluation/RESULTS.md](src/research_analyst/evaluation/RESULTS.md), section `final-benchmark`) compares two versions of the pipeline:
-- **before:** the pipeline on `main` (f113031);
-- **after:** the current pipeline (49844f3), which adds quote-anchored facts, the citation-drift check and retry,
-  the retry and backoff changes, and per-stage checkpointing of each branch.
+The final benchmark ([RESULTS.md](src/research_analyst/evaluation/RESULTS.md), section "Final benchmark: before vs
+after (identical evidence)") compares two versions of the pipeline:
+- **before:** the pipeline on `main` before the quote-anchoring work (f113031);
+- **after:** the current pipeline with its defaults (54baf10): quote-anchored facts with a fact-wording check,
+  citation drift measured but the drift retry off, per-stage checkpointing.
 
-Both sides ran the same 15 golden queries, 3 times each, with the same settings and models:
-- `gemini-3.5-flash` for the fast agents and `gemini-3.8-flash` for the writer, both through Snowflake Cortex;
-- no review loop.
-
-One judge (`claude-haiku-5-5`) scored the reports of both sides. Ranges are 95% bootstrap CIs; Δ is paired by query.
+Both sides ran the same 15 golden queries, 3 times each, with the same settings and models (`gemini-3.5-flash` for
+the fast agents, `gemini-3.8-flash` for the writer, both through Snowflake Cortex; no review loop). They also used
+**identical evidence**: both replayed one shared set of plans and rewritten search queries, so they ran the same
+searches and read the same pages from recorded fixtures. One judge (`claude-haiku-5-5`) scored every report, checking
+each cited claim against the text of its cited sources. Ranges are 95% bootstrap CIs; Δ is paired by query.
 
 | metric | before [95% CI] | after [95% CI] | Δ (after − before) [95% CI] | |
 |---|---|---|---|---|
-| Unsupported claim rate ↓ | 0.7% [0.0%, 1.8%] | 0.2% [0.0%, 0.9%] | -0.4 pp [-1.6 pp, +0.4 pp] | better (within noise) |
-| Quote-verified fact rate ↑ | n/a | 99.6% [98.8%, 100.0%] | n/a | – |
-| Mis-attributed citation rate ↓ | 4.1% [2.8%, 5.6%] | 2.9% [1.5%, 4.4%] | -1.2 pp [-2.5 pp, +0.2 pp] | better (within noise) |
-| Citation coverage ↑ | 98.9% [97.8%, 99.7%] | 94.6% [91.7%, 97.0%] | -4.3 pp [-7.4 pp, -1.4 pp] | **worse** (CI excludes 0) |
-| Rubric completeness ↑ | 64.4% [54.6%, 73.9%] | 52.8% [45.6%, 60.3%] | -11.6 pp [-19.8 pp, -4.1 pp] | **worse** (CI excludes 0) |
-| Cost per report ↓ | $0.0662 [$0.0640, $0.0680] | $0.0788 [$0.0750, $0.0830] | +0.0126 $ [+0.0078 $, +0.0171 $] | **worse** (CI excludes 0) |
-| P95 latency ↓ | 80s [66s, 180s] | 97s [68s, 102s] | +17s [-99s, +32s] | **worse** (within noise) |
+| Unsupported claim rate ↓ | 2.7% [0.7%, 5.1%] | 2.7% [0.7%, 5.3%] | +0.0 pp [-2.7 pp, +2.9 pp] | no change |
+| Quote-verified fact rate ↑ | n/a | 99.0% [97.8%, 100.0%] | n/a | – |
+| Mis-attributed citation rate ↓ | 3.2% [2.2%, 4.3%] | 2.8% [1.8%, 3.9%] | -0.4 pp [-1.6 pp, +0.8 pp] | better (within noise) |
+| Citation coverage ↑ | 98.4% [96.9%, 99.6%] | 98.5% [97.1%, 99.6%] | +0.1 pp [-1.7 pp, +1.9 pp] | better (within noise) |
+| Rubric completeness ↑ | 60.0% [52.2%, 67.0%] | 54.7% [47.3%, 61.7%] | -5.3 pp [-11.2 pp, +0.4 pp] | **worse** (within noise) |
+| Cost per report ↓ | $0.0638 [$0.0610, $0.0660] | $0.0725 [$0.0690, $0.0760] | +0.0087 $ [+0.0055 $, +0.0115 $] | **worse** (CI excludes 0) |
+| P95 latency ↓ | 60s [35s, 150s] | 66s [38s, 170s] | +7s [-107s, +133s] | **worse** (within noise) |
 
-Three metrics are worse, and their CIs exclude zero:
+- **Worse, CI excludes 0:** cost per report, +14%. The Writer runs once, as before; the extra tokens are the
+  Reader's passage ids and verbatim quotes (16.1k versus 12.3k Reader tokens per report).
+- **Worse, within noise:** rubric completeness (−5.3 pp) and P95 latency.
+- **No demonstrated improvement:** unsupported claims, mis-attributed citations and citation coverage moved by
+  less than their CIs. The quote-anchored pipeline has not been shown to make reports more faithful on this set.
 
-- **Citation coverage:** down 4.3 pp.
-- **Rubric completeness:** down 11.6 pp.
-- **Cost per report:** up about 19%.
-
-An ablation in RESULTS.md isolates the citation-drift retry. The no-retry run replays the same evidence and the
-writer's first attempt, with the retry turned off:
-- **What the retry buys:** it halves the share of cited sentences flagged as drifted, from 20.0% to 10.2%.
-- **What it costs:** +$0.0090 per report and −3.6 pp citation coverage, both with CIs that exclude 0.
-- **Without the retry:** citation coverage and cost are within noise of `main`.
-- **Completeness:** it stays lower without the retry (−9.2 pp, CI excludes 0), so the retry does not explain it.
-
-A likely cause of the completeness drop is that the quote-anchored Reader extracts fewer facts (19.1 per report,
-against 26.5 before). That cause comes from descriptive counts and is not tested. Two metrics
-improved, but within noise: unsupported claims and mis-attributed citations. Neither is a demonstrated improvement.
+How the numbers got here (all in RESULTS.md):
+- **The earlier completeness drop was real.** On identical evidence, the previous version of the branch was 7.2 pp
+  below `main` (CI excludes 0), so the drop was not caused by the two sides searching differently.
+- **The Reader fix recovered part of it.** Letting the Reader take several facts from one passage (up to 4 per
+  source) raised facts per report from 19.1 to 20.8 (`main`: 24.8); the gap to `main` is now within noise but not
+  closed.
+- **The drift retry is off by default.** It halved drift, but cost +$0.0090 per report and −3.6 pp citation
+  coverage (both CIs exclude 0). A Haiku check of flagged sentences against their sources found that 26% of flags
+  were on sentences the source supports (false alarms), against 48% of unflagged sentences; only 12.5% of flags were
+  clearly unsupported. Turning the retry off recovered the coverage and most of the cost.
 
 ## What is measured and what is not
 
 **Measured** (definitions in [`final_benchmark.py`](src/research_analyst/evaluation/final_benchmark.py)):
 - **Unsupported claim rate:** the share of judged cited claims, up to 10 per report, that the judge rates
-  unsupported by the facts extracted from their cited sources.
+  unsupported by the stored text of their cited sources (not by the Reader's extracted facts, which would make the
+  check circular).
 - **Quote-verified fact rate:** the share of Reader facts whose verbatim quote is found in the passage the fact
   names.
 - **Mis-attributed citation rate:** the share of (claim, cited source) pairs where the cited source barely matches
@@ -123,15 +125,13 @@ improved, but within noise: unsupported claims and mis-attributed citations. Nei
 - **P95 latency:** the 95th percentile of wall time per report.
 
 **Not measured:**
-- **Truth.** The judge checks claims against the evidence the pipeline gathered, not the live web. Neither the
-  judge nor the rubric has been calibrated against human labels.
+- **Truth.** The judge checks claims against the passages the pipeline stored for each cited source (a few hundred
+  characters each), not the full pages or the live web. Neither the judge nor the rubric has been calibrated against
+  human labels.
 - **Quote-verified rate before the change.** The old Reader produced no quotes, so there is no before value.
-- **Identical evidence on both sides.** Search and page reads go through one shared fixture store, but each run's
-  LLM writes its own search queries, so most searches were recorded live once.
 - **Latency in isolation.** Both sides ran at the same time against Snowflake, so they shared its load.
 - **The app's default setup:** `gemini-3.5-flash-lite` on the Gemini API, the grounding judge on, and ReAct mode.
   The benchmark ran none of these.
-- **Each change on its own.** The benchmark compares the whole branch against `main`, not each change separately.
 
 ## Historical: cost and speed on the earlier Groq setup
 
@@ -192,7 +192,9 @@ Each item below is covered by offline tests; where a live run exposed the proble
 ## Evaluation
 
 The before/after table above comes from `python -m research_analyst.evaluation.final_benchmark`, with the before
-side produced by `scripts/final_benchmark_before.py`. Other measurements are in
+side produced by `scripts/final_benchmark_before.py`; both share planner and query-rewrite answers through
+`evaluation/frozen_calls.py`. The drift false-alarm study is `python -m
+research_analyst.evaluation.drift_false_alarms`. Other measurements are in
 [RESULTS.md](src/research_analyst/evaluation/RESULTS.md): judge stress test, citation drift, cost and latency, and
 retry cooldown.
 

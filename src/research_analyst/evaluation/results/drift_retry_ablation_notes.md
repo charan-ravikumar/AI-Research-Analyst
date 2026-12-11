@@ -15,5 +15,5 @@ These drift figures come from the same lexical check that triggers the retry. Th
 - **Other metrics:** completeness, unsupported claims and mis-attributed citations do not change beyond noise.
 
 **Against `main`:** the next section compares `main` with the no-retry run. Without the retry, the branch's citation
-coverage and cost are back within noise of `main`. Rubric completeness is still lower (−9.2 pp; CI excludes 0), so
+coverage and cost are back within noise of `main`. Rubric completeness is still lower (−12.1 pp; CI excludes 0), so
 the completeness drop in the final benchmark does not come from the drift retry.

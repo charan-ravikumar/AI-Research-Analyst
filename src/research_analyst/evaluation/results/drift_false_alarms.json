@@ -1,0 +1,2228 @@
+{
+ "summary": {
+  "files": [
+   "final_after_20261211-same-evidence.jsonl",
+   "final_after_no_drift_retry_20261210-1752.jsonl"
+  ],
+  "reports": 90,
+  "flagged_pairs": 987,
+  "unflagged_pairs": 3899,
+  "sampled": 120,
+  "sampled_control": 120,
+  "flagged": {
+   "judged": 120,
+   "counts": {
+    "partial": 74,
+    "unsupported": 15,
+    "supported": 31
+   },
+   "supported": 0.2583,
+   "supported_ci": [
+    0.1884,
+    0.3433
+   ],
+   "partial": 0.6167,
+   "partial_ci": [
+    0.5273,
+    0.6988
+   ],
+   "unsupported": 0.125,
+   "unsupported_ci": [
+    0.0772,
+    0.196
+   ]
+  },
+  "unflagged": {
+   "judged": 120,
+   "counts": {
+    "partial": 54,
+    "supported": 57,
+    "unsupported": 9
+   },
+   "supported": 0.475,
+   "supported_ci": [
+    0.3878,
+    0.5637
+   ],
+   "partial": 0.45,
+   "partial_ci": [
+    0.3639,
+    0.5392
+   ],
+   "unsupported": 0.075,
+   "unsupported_ci": [
+    0.04,
+    0.1364
+   ]
+  },
+  "false_alarm_rate": 0.2583,
+  "false_alarm_ci": [
+   0.1884,
+   0.3433
+  ],
+  "judge_model": "claude-haiku-5-5",
+  "seed": 0
+ },
+ "items": [
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 302,
+   "sentence": "Productivity enhancements are primarily driven by greater hourly efficiency and an increased total number of hours worked, though outcomes vary significantly across specific industries and roles that demand deep focus [5][9][10].",
+   "ref": 10,
+   "score": 0.13,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 302,
+   "sentence": "Furthermore, decoding-time interventions and self-correction mechanisms mitigate sampling errors by constraining token selection, while established benchmarks and metrics evaluate factuality despite ongoing limitations in real-time verifica",
+   "ref": 12,
+   "score": 0.138,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q11_insect_decline",
+   "sample": 301,
+   "sentence": "Insects provide indispensable services that sustain life on Earth, including plant pollination, organic matter recycling, seed dispersal, water filtration, and carbon sequestration [8][9][12].",
+   "ref": 12,
+   "score": 0.158,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 302,
+   "sentence": "Cessation of treatment generally leads to significant weight regain driven by biological adaptations, though behavioral lifestyle maintenance can alter this trajectory [8][9][10][12].",
+   "ref": 12,
+   "score": 0.125,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after",
+   "query_id": "q11_insect_decline",
+   "sample": 302,
+   "sentence": "Reductions in insect pollinators represent an ecological shock that threatens vegetable productivity, farmer livelihoods, dietary nutrients, and national food security, including in the United Kingdom [9][12][15][16][17].",
+   "ref": 12,
+   "score": 0.158,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 300,
+   "sentence": "Self-reported assessments show that efficiency is maintained or enhanced outside the office [3].",
+   "ref": 3,
+   "score": 0.222,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q11_insect_decline",
+   "sample": 301,
+   "sentence": "This loss threatens critical ecosystem services including pollination, pest control, nutrient cycling, soil carbon sequestration, and food web stability for numerous vertebrates [8][9][10][11][15].",
+   "ref": 15,
+   "score": 0.105,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 300,
+   "sentence": "Furthermore, an organization's internal environment is critical in dictating productivity [9].",
+   "ref": 9,
+   "score": 0.143,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 300,
+   "sentence": "Algorithmic bias in LLM outputs threatens patient care by worsening existing disparities and eroding trust in both medical technologies and the healthcare system [9].",
+   "ref": 9,
+   "score": 0.294,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 302,
+   "sentence": "Because mRNA molecules are inherently unstable and highly prone to degradation, specialized delivery systems are required for effective in vivo application [5][6][7][8][9].",
+   "ref": 7,
+   "score": 0.133,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q11_insect_decline",
+   "sample": 302,
+   "sentence": "Global insect population declines in abundance and diversity are driven by an array of human activities, including habitat loss, pesticide use, light pollution, invasive species, and climate-induced weather anomalies that disrupt fundamenta",
+   "ref": 6,
+   "score": 0.111,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 301,
+   "sentence": "However, the reliability of these evaluations is undermined by data contamination, operational and fairness issues in LLM judges, benchmark saturation, and Goodhart's Law [11][16][17][18][21].",
+   "ref": 11,
+   "score": 0.133,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q3_crispr_therapies",
+   "sample": 302,
+   "sentence": "Clinical trials utilizing both in vitro and in vivo delivery platforms have demonstrated notable efficacy and general tolerability across severe hemoglobinopathies, solid tumors, and other genetic diseases [2][3][4][5][6][7][8].",
+   "ref": 5,
+   "score": 0.143,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 301,
+   "sentence": "Under Goodhart's Law, optimizing directly for benchmark metrics degrades their reliability; coupled with saturation and construct invalidity, high benchmark performance no longer guarantees real-world utility [17][18][19][20].",
+   "ref": 18,
+   "score": 0.1,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 300,
+   "sentence": "However, their implementation involves critical risks concerning data privacy, regulatory compliance under HIPAA, and algorithmic bias that can exacerbate healthcare disparities if training data lacks representative quality [4][5][6][7][8][",
+   "ref": 7,
+   "score": 0.048,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q6_microplastics_health",
+   "sample": 302,
+   "sentence": "Laboratory evidence indicates that microplastics can cause vascular endothelial damage via oxidative stress, inflammation, and apoptosis, while also posing risks through leached chemical additives and adsorbed toxic environmental contaminan",
+   "ref": 5,
+   "score": 0.125,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 300,
+   "sentence": "Emerging next-generation evaluation paradigms include dynamic and adaptive benchmarks, interactive and agentic evaluation, human-in-the-loop approaches, and evaluation-as-a-service platforms like Dynaboard [15][16][20].",
+   "ref": 16,
+   "score": 0.111,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 302,
+   "sentence": "GLP-1 receptor agonists are frequently linked to mild-to-moderate gastrointestinal symptoms, impacting up to 40% of treated individuals [4].",
+   "ref": 4,
+   "score": 0.0,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 302,
+   "sentence": "Beyond COVID-19, this platform is being actively developed for a broad range of applications, including viral targets, complex pathogens like HIV and malaria, personalized cancer immunotherapies, and protein replacement therapies [11][12][1",
+   "ref": 11,
+   "score": 0.136,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q8_carbon_capture",
+   "sample": 301,
+   "sentence": "Integrated into major climate frameworks like the IPCC pathways to limit warming to 1.5 \u00b0C, CCS deployment is driven by regional net-zero targets, though falling renewable costs, subsidy distortions, and practical feasibility limits complic",
+   "ref": 7,
+   "score": 0.033,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q3_crispr_therapies",
+   "sample": 300,
+   "sentence": "Despite these structural challenges, clinical trials show promising safety metrics [9][10].",
+   "ref": 9,
+   "score": 0.111,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 300,
+   "sentence": "Next-generation evaluation paradigms focus on dynamic and adaptive benchmarking\u2014which continuously updates or regenerates datasets\u2014alongside agentic, human-in-the-loop, and holistic evaluation-as-a-service platforms like Dynaboard [16][17][",
+   "ref": 16,
+   "score": 0.19,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q13_green_hydrogen",
+   "sample": 301,
+   "sentence": "Overcoming these challenges will require comprehensive lifecycle cost reductions, new integrated delivery and storage infrastructure, and continued policy interventions like subsidies, contracts for difference, and carbon pricing to bridge ",
+   "ref": 10,
+   "score": 0.167,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 300,
+   "sentence": "Next-generation evaluation paradigms focus on dynamic and adaptive benchmarking\u2014which continuously updates or regenerates datasets\u2014alongside agentic, human-in-the-loop, and holistic evaluation-as-a-service platforms like Dynaboard [16][17][",
+   "ref": 17,
+   "score": 0.095,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q11_insect_decline",
+   "sample": 301,
+   "sentence": "Beyond broad environmental degradation, human activities alter essential biological and behavioral functions, including parental care, which acts as a potential driver of reproductive failure and population decline [2].",
+   "ref": 2,
+   "score": 0.333,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "LNPs serve as the primary delivery technology by shielding the fragile nucleic acid cargo from extracellular breakdown, boosting cellular uptake, and improving overall delivery efficiency [6][7][8][9].",
+   "ref": 6,
+   "score": 0.111,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 301,
+   "sentence": "Large language models and generative AI systems are significantly transforming healthcare administration by automating routine, time-consuming paperwork and streamlining clinical workflows [4][5][6].",
+   "ref": 6,
+   "score": 0.176,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 301,
+   "sentence": "Consequently, trials implement rigorous screening protocols and exclusion criteria to mitigate severe adverse risks and maintain patient safety [9].",
+   "ref": 9,
+   "score": 0.067,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 301,
+   "sentence": "Because mRNA is intrinsically unstable and vulnerable to rapid extracellular breakdown, functional in vivo administration demands advanced delivery vehicles [6][7][8][9].",
+   "ref": 8,
+   "score": 0.133,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 302,
+   "sentence": "Beyond COVID-19, this platform is being actively developed for a broad range of applications, including viral targets, complex pathogens like HIV and malaria, personalized cancer immunotherapies, and protein replacement therapies [11][12][1",
+   "ref": 13,
+   "score": 0.136,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q8_carbon_capture",
+   "sample": 300,
+   "sentence": "While geological mechanisms such as mineral trapping in basalt offer permanent sequestration, large-scale injection presents risks of CO2 migration, leakage, and induced seismicity that are amplified by the massive deployment volumes requir",
+   "ref": 4,
+   "score": 0.042,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q8_carbon_capture",
+   "sample": 301,
+   "sentence": "Geological storage presents physical risks such as subsurface CO2 migration, potential leakage to the atmosphere via faults, environmental degradation, threats to human health, and induced seismicity from altered pore pressure [3][5][6][7].",
+   "ref": 3,
+   "score": 0.13,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 302,
+   "sentence": "Furthermore, unrepresentative training data and algorithmic bias risk propagating skewed clinical recommendations, undermining institutional trust, and worsening existing healthcare disparities [9][10].",
+   "ref": 9,
+   "score": 0.167,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 301,
+   "sentence": "Large language models (LLMs) and generative AI offer substantial utility in healthcare by automating administrative workflows, enhancing clinical documentation, supporting patient communication, and assisting clinicians with complex decisio",
+   "ref": 8,
+   "score": 0.115,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q8_carbon_capture",
+   "sample": 302,
+   "sentence": "Historically, sheer expense has acted as a primary barrier to global deployment [4].",
+   "ref": 4,
+   "score": 0.25,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 300,
+   "sentence": "Physiologically, these clinical benefits are linked to 5-HT2A receptor agonism, glutamatergic signaling, and neural network modulation when delivered alongside structured psychological support [8][9][11].",
+   "ref": 11,
+   "score": 0.118,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 301,
+   "sentence": "Psilocybin-assisted therapy demonstrates significant promise, rapid clinical effects, and sustained efficacy for major depressive disorder and treatment-resistant depression, achieving substantial response and remission rates up to six mont",
+   "ref": 6,
+   "score": 0.16,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "Standard LNP formulations rely on four key technological elements: ionizable lipids, phospholipids, cholesterol, and PEG-lipids [7].",
+   "ref": 7,
+   "score": 0.077,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 301,
+   "sentence": "Because mRNA is inherently unstable and highly vulnerable to extracellular degradation, specialized delivery platforms are mandatory for effective in vivo function [4][5][6][7][8][9].",
+   "ref": 5,
+   "score": 0.133,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q8_carbon_capture",
+   "sample": 300,
+   "sentence": "Mineral trapping in basalt formations allows permanent storage by chemically converting injected CO2 into stable carbonate minerals, immobilizing the gas [3][4].",
+   "ref": 4,
+   "score": 0.188,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q8_carbon_capture",
+   "sample": 302,
+   "sentence": "Leading climate models from the IPCC project that CCS plays a critical role in net-zero pathways, particularly through negative emissions generated by coupling CCS with bioenergy systems (BECCS) [8].",
+   "ref": 8,
+   "score": 0.286,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 302,
+   "sentence": "However, scaling remains severely constrained by cryogenic cooling limits, physical qubit interconnects, thermal trade-offs from integrated control hardware, classical decoding latency, and the limited readiness of alternative codes for ful",
+   "ref": 5,
+   "score": 0.185,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q6_microplastics_health",
+   "sample": 301,
+   "sentence": "Mechanistic and laboratory research indicates that these particles, along with their chemical additives and adsorbed contaminants, can trigger oxidative stress, inflammation, endothelial damage, and potential oncogenic or reproductive toxic",
+   "ref": 10,
+   "score": 0.1,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 302,
+   "sentence": "While clinical trials show promising efficacy\u2014such as complete remissions in renal cell carcinoma and symptom reductions in hereditary conditions\u2014therapies face ongoing safety concerns, including cytokine release syndrome and the risks of o",
+   "ref": 7,
+   "score": 0.179,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 302,
+   "sentence": "However, comprehensive evidence concerning specific long-term risks is limited [7].",
+   "ref": 7,
+   "score": 0.111,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 300,
+   "sentence": "However, pure data-driven models face critical limitations, including the lack of built-in physical constraints, challenges with out-of-distribution scenarios, massive high-resolution training requirements, and a continuing dependence on tr",
+   "ref": 7,
+   "score": 0.138,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "Implementing these individualized therapies requires restructuring vaccine manufacturing operations [14].",
+   "ref": 14,
+   "score": 0.25,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 302,
+   "sentence": "Scaling error-corrected quantum processors is significantly limited by physical and environmental requirements [5].",
+   "ref": 5,
+   "score": 0.1,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 302,
+   "sentence": "To bridge these capabilities, hybrid modeling strategies have emerged [8].",
+   "ref": 8,
+   "score": 0.167,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 301,
+   "sentence": "Typically structured around one or two monitored high-dose sessions paired with psychotherapy, this model provides rapid and durable clinical effects [10].",
+   "ref": 10,
+   "score": 0.294,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 301,
+   "sentence": "To address these challenges, emerging governance structures, professional benchmarks, and international recommendations emphasize regulatory oversight, ethical integration, and bias mitigation [17][18][19][20][21].",
+   "ref": 19,
+   "score": 0.062,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q3_crispr_therapies",
+   "sample": 301,
+   "sentence": "Comprehensive searches of available literature and trial databases yielded no verifiable data regarding active Phase III clinical trials for CRISPR-based therapies [1][2][3][4][5][6][7][8][9][10][11][12][13].",
+   "ref": 6,
+   "score": 0.056,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 302,
+   "sentence": "Messenger RNA is a highly promising therapeutic platform, but its clinical application is severely limited by its inherent instability and susceptibility to rapid degradation [5][6][7][8].",
+   "ref": 5,
+   "score": 0.067,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 301,
+   "sentence": "Rare but serious risks include acute pancreatitis, gallbladder and biliary disease, intestinal obstruction, increased risk of thyroid cancer, potential risk for pancreatic ductal adenocarcinoma (PDAC), and suicidal behaviors or self-harm [7",
+   "ref": 7,
+   "score": 0.167,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "Adapting mRNA platforms for non-infectious therapeutic uses, such as protein replacement therapies and autoimmune disease treatments, introduces biological and technical difficulties [20][21].",
+   "ref": 20,
+   "score": 0.118,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 302,
+   "sentence": "However, the benchmarking landscape faces significant problems, including data contamination that artificially inflates scores, operational and bias challenges in LLM judges, and high costs and inconsistency in human evaluation [7][8][11][1",
+   "ref": 8,
+   "score": 0.136,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q13_green_hydrogen",
+   "sample": 302,
+   "sentence": "Transporting pure hydrogen under high pressure introduces risks of steel embrittlement and safety hazards due to its wide flammability range, escalating storage and transport costs [11][12].",
+   "ref": 11,
+   "score": 0.15,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 302,
+   "sentence": "Consequently, it is not possible to synthesize specific performance metrics, error rates, or threshold comparisons for these quantum computing architectures at this time [1][2][3][4].",
+   "ref": 2,
+   "score": 0.071,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q6_microplastics_health",
+   "sample": 300,
+   "sentence": "However, robust direct epidemiological evidence connecting microplastic exposure to actual human clinical diseases remains limited, constrained by methodological challenges and exposure data gaps [11][12][13][17][18][19].",
+   "ref": 19,
+   "score": 0.158,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q11_insect_decline",
+   "sample": 301,
+   "sentence": "Consequently, these disruptions carry profound economic, social, and nutritional repercussions for human agricultural systems and global food security [11][14][15].",
+   "ref": 15,
+   "score": 0.143,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q6_microplastics_health",
+   "sample": 300,
+   "sentence": "This damage is mediated by core toxicological processes: oxidative stress, inflammation, and apoptosis [4].",
+   "ref": 4,
+   "score": 0.0,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 302,
+   "sentence": "Large language models (LLMs) offer significant potential to enhance clinical decision-making, patient communication, medical education, and collaborative clinical workflows [1][2][3].",
+   "ref": 3,
+   "score": 0.176,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "Naked mRNA is unstable and rapidly degraded, requiring delivery vehicles like lipid nanoparticles (LNPs), polymeric nanoparticles, protein complexes, or hybrid carriers to protect the cargo, enter cells, and access the cytoplasm [5][6][7][9",
+   "ref": 6,
+   "score": 0.13,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 300,
+   "sentence": "Despite these near-term bottlenecks, ongoing pilot lines, active road testing, and intellectual property expansion aim to unlock superior energy density, elevated thermal stability, and long-term cost advantages [7][10][12][13][14].",
+   "ref": 12,
+   "score": 0.042,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "Because mRNA is inherently unstable and highly susceptible to in vivo degradation, specialized delivery platforms are required for its therapeutic function [6][7][8][9].",
+   "ref": 8,
+   "score": 0.071,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 301,
+   "sentence": "This allows models to maintain updated information without needing continuous retraining, though direct comparative performance metrics between RAG and supervised fine-tuning are not established in the evidence [6].",
+   "ref": 6,
+   "score": 0.19,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 302,
+   "sentence": "Evidence on remote work indicates that while self-reported measures frequently overstate benefits due to employees' desire to maintain flexibility, quantifiable productivity outcomes often trend downward despite objective positive associati",
+   "ref": 2,
+   "score": 0.194,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 302,
+   "sentence": "Beyond COVID-19, this versatile platform is actively being developed for viral pathogens like rabies, influenza, Zika, cytomegalovirus, and Chikungunya [10]; major diseases including tuberculosis, HIV, and malaria [11]; personalized cancer ",
+   "ref": 13,
+   "score": 0.033,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q8_carbon_capture",
+   "sample": 301,
+   "sentence": "The viability of these decarbonization plans is closely tied to timely policy execution [14].",
+   "ref": 14,
+   "score": 0.25,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 302,
+   "sentence": "In practical validation initiatives, Factorial Energy and Stellantis have tested large-format solid-state cells that demonstrate commercial viability [13][14].",
+   "ref": 13,
+   "score": 0.133,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 301,
+   "sentence": "However, the reliability of these evaluations is undermined by data contamination, operational and fairness issues in LLM judges, benchmark saturation, and Goodhart's Law [11][16][17][18][21].",
+   "ref": 16,
+   "score": 0.133,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q3_crispr_therapies",
+   "sample": 301,
+   "sentence": "This absence of information may stem from trials remaining in earlier stages (such as Phase I or II) or an absence of indexed reporting on late-stage gene-editing trials within queried databases [1][2][3][4][5][6][7][8][9][10][11][12][13].",
+   "ref": 12,
+   "score": 0.118,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 301,
+   "sentence": "The transition to mass production remains obstructed by material science and engineering bottlenecks, including electrolyte processing difficulties, thermal degradation during conventional sintering, high production costs, and complex manuf",
+   "ref": 6,
+   "score": 0.174,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q1_llm_healthcare",
+   "sample": 300,
+   "sentence": "However, deploying these models introduces critical risks, including data privacy and regulatory compliance hurdles under HIPAA when managing protected health information [4][5][6].",
+   "ref": 6,
+   "score": 0.056,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 301,
+   "sentence": "To address these challenges, emerging governance structures, professional benchmarks, and international recommendations emphasize regulatory oversight, ethical integration, and bias mitigation [17][18][19][20][21].",
+   "ref": 20,
+   "score": 0.062,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 300,
+   "sentence": "Electrolyte materials introduce distinct manufacturing complexities: polymer electrolytes suffer from poor conductivity; sulfide-based chemistries require strictly controlled, high-precision dry-room environments; and ceramic oxides are bri",
+   "ref": 6,
+   "score": 0.312,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q3_crispr_therapies",
+   "sample": 302,
+   "sentence": "Clinical trials utilizing both in vitro and in vivo delivery platforms have demonstrated notable efficacy and general tolerability across severe hemoglobinopathies, solid tumors, and other genetic diseases [2][3][4][5][6][7][8].",
+   "ref": 3,
+   "score": 0.19,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 302,
+   "sentence": "Consequently, it is not possible to synthesize specific performance metrics, error rates, or threshold comparisons for these quantum computing architectures at this time [1][2][3][4].",
+   "ref": 4,
+   "score": 0.143,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 302,
+   "sentence": "Commercial and clinical access is constrained by lengthy manufacturing timelines\u2014which have prevented the approved therapy exa-cel from reaching many patients\u2014as well as strict GMP compliance, high costs, lack of dedicated funding, and reim",
+   "ref": 14,
+   "score": 0.154,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 301,
+   "sentence": "The platform's expansion into non-COVID infectious diseases, oncology, autoimmune disorders, and protein replacement therapies relies on overcoming challenges related to mRNA instability, precise in vivo delivery, and specialized personaliz",
+   "ref": 13,
+   "score": 0.083,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q11_insect_decline",
+   "sample": 302,
+   "sentence": "Global insect declines encompass a worldwide reduction in both abundance and diversity, propelled by an intricate array of human activities [1].",
+   "ref": 1,
+   "score": 0.143,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 302,
+   "sentence": "Primary manufacturing hurdles include interface stability, process scalability, low yields, high production costs, and material degradation caused by conventional high-temperature sintering [3][4].",
+   "ref": 4,
+   "score": 0.158,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q8_carbon_capture",
+   "sample": 301,
+   "sentence": "While geological mechanisms such as mineral trapping in basalt provide stable permanent storage, significant operational hazards, physical leakage risks, and economic uncertainties persist at scale [3][4][5][8].",
+   "ref": 4,
+   "score": 0.05,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 302,
+   "sentence": "To bypass the scaling limitations of traditional active error correction, researchers are actively developing alternative paradigms such as bosonic codes [9].",
+   "ref": 9,
+   "score": 0.286,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q6_microplastics_health",
+   "sample": 300,
+   "sentence": "Beyond physical particle toxicity, microplastics introduce chemical hazards via inherent additives and external environmental agents [5][6][7].",
+   "ref": 6,
+   "score": 0.143,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q6_microplastics_health",
+   "sample": 301,
+   "sentence": "However, direct epidemiological evidence connecting microplastic exposure to human disease remains highly limited, and risk assessments are constrained by critical methodological and analytical gaps [8][9][10][15][16].",
+   "ref": 15,
+   "score": 0.158,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 300,
+   "sentence": "These physics-based simulations continue to face limitations, particularly with direct precipitation forecasting, even though they maintain physical consistency through physical laws like the conservation of mass and energy and offer uncert",
+   "ref": 7,
+   "score": 0.042,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q8_carbon_capture",
+   "sample": 301,
+   "sentence": "Integrated into major climate frameworks like the IPCC pathways to limit warming to 1.5 \u00b0C, CCS deployment is driven by regional net-zero targets, though falling renewable costs, subsidy distortions, and practical feasibility limits complic",
+   "ref": 12,
+   "score": 0.167,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 301,
+   "sentence": "mRNA vaccines operate by delivering mRNA encapsulated in protective delivery platforms into host cell cytoplasm, where cells temporarily translate the target protein to stimulate antigen-specific humoral and cellular immune responses withou",
+   "ref": 8,
+   "score": 0.192,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 301,
+   "sentence": "Mechanistically and clinically, psilocybin diverges from traditional selective serotonin reuptake inhibitors (SSRIs) through a distinct pharmacological profile and mechanism of action [8].",
+   "ref": 8,
+   "score": 0.312,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 300,
+   "sentence": "Standardized benchmarks form the core of current LLM capability assessments [6].",
+   "ref": 6,
+   "score": 0.125,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q6_microplastics_health",
+   "sample": 302,
+   "sentence": "Laboratory and tissue studies show that microplastics can damage the vascular endothelium, leach toxic additives, adsorb environmental pollutants, and accumulate in human organs such as the colon and brain [5][6][7][8][9][12].",
+   "ref": 12,
+   "score": 0.158,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 300,
+   "sentence": "Retrieval-Augmented Generation provides a distinct approach by shifting model reliance away from static internal parameters and memorization [6].",
+   "ref": 6,
+   "score": 0.286,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 302,
+   "sentence": "However, prominent evaluation techniques face significant challenges, such as data contamination that artificially inflates benchmark scores and vulnerabilities in LLM judges stemming from inherent biases, operational costs, and inconsisten",
+   "ref": 8,
+   "score": 0.136,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "Because mRNA is inherently unstable and highly susceptible to in vivo degradation, specialized delivery platforms are required for its therapeutic function [6][7][8][9].",
+   "ref": 6,
+   "score": 0.071,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 300,
+   "sentence": "Fine-tuning directly on annotated datasets that are entirely free of hallucinations targets the problem directly, yet it is constrained by high computational costs [15].",
+   "ref": 15,
+   "score": 0.333,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q1_llm_healthcare",
+   "sample": 302,
+   "sentence": "However, their deployment introduces critical risks concerning data privacy, regulatory compliance with HIPAA, and operational errors like retrieving incorrect patient encounters [4][5][6][7][8].",
+   "ref": 5,
+   "score": 0.111,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 300,
+   "sentence": "Nevertheless, the broader body of empirical literature presents a nuanced picture without a simple, one-size-fits-all conclusion [2].",
+   "ref": 2,
+   "score": 0.071,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 300,
+   "sentence": "Conversely, algorithmic bias present within model outputs creates severe risks for patient care [9].",
+   "ref": 9,
+   "score": 0.0,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q11_insect_decline",
+   "sample": 300,
+   "sentence": "Conservation frameworks propose habitat restoration, sustainable land management, immediate \"no-regret\" measures, tropical delivery capacity, and societal transformations to mitigate declines [10][19][20][21].",
+   "ref": 10,
+   "score": 0.111,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 301,
+   "sentence": "Employing LLMs as judges introduces systemic biases and operational hurdles, with 93% of engineering teams reporting critical challenges regarding consistency, cost, or bias [15][16].",
+   "ref": 15,
+   "score": 0.118,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "For instance, researchers have spent years investigating mRNA platforms to design novel vaccines against tuberculosis (TB), reflecting the platform's adaptability to complex global health targets [12].",
+   "ref": 12,
+   "score": 0.316,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 301,
+   "sentence": "However, benchmark reliability is severely compromised by data contamination, operational and cognitive biases in LLM judges, and the distorting incentives of Goodhart's Law [11][12][15][16][18].",
+   "ref": 12,
+   "score": 0.188,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q8_carbon_capture",
+   "sample": 301,
+   "sentence": "Comparing the financial viability of CCS-equipped power plants directly against renewable energy is challenging, particularly given the steadily decreasing costs of renewable technologies in dynamic energy markets [9][10].",
+   "ref": 9,
+   "score": 0.0,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q13_green_hydrogen",
+   "sample": 300,
+   "sentence": "Renewable electricity represents the largest cost component for on-site production, but declining photovoltaic prices and potential carbon taxes could enable green hydrogen to reach global cost parity with grey hydrogen by 2030 [7][8][10].",
+   "ref": 10,
+   "score": 0.136,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "Beyond COVID-19, mRNA technology is expanding rapidly into other infectious diseases such as tuberculosis, personalized neoantigen-targeting cancer immunotherapies, and broader therapeutic applications including autoimmune diseases and prot",
+   "ref": 20,
+   "score": 0.091,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 302,
+   "sentence": "Broad clinical adoption remains severely hindered by the complexity and high cost of viral and non-viral manufacturing, bioprocessing scalability, and uncertainty regarding public and private insurance financing [12][13][14][16][17].",
+   "ref": 12,
+   "score": 0.15,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 302,
+   "sentence": "Representative training datasets enhance generalizability, fairness, and overall performance across diverse demographic cohorts, which possesses the potential to diminish existing inequities in healthcare outcomes [9].",
+   "ref": 9,
+   "score": 0.316,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 300,
+   "sentence": "Gradient-based methods such as supervised fine-tuning modify internal model weights for a systematic, permanent correction, but they are highly resource-intensive compared to non-gradient inference methods like Retrieval-Augmented Generatio",
+   "ref": 12,
+   "score": 0.115,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 301,
+   "sentence": "Discontinuation of these medications typically leads to weight regain, the extent of which may vary depending on the agent used and the continuation of lifestyle interventions [10][11][13].",
+   "ref": 13,
+   "score": 0.077,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 302,
+   "sentence": "Beyond physical prediction limitations, integrating artificial intelligence into extreme event analysis is hindered by substantial data management challenges [10].",
+   "ref": 10,
+   "score": 0.067,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 301,
+   "sentence": "Large language models (LLMs) and generative AI offer substantial utility in healthcare by automating administrative workflows, enhancing clinical documentation, supporting patient communication, and assisting clinicians with complex decisio",
+   "ref": 9,
+   "score": 0.115,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 302,
+   "sentence": "Further architectural and hardware advancements have pushed the boundaries of physical implementations [2].",
+   "ref": 2,
+   "score": 0.0,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 300,
+   "sentence": "Automated metrics provide standardization and reproducibility, making them well-suited for rapid development iteration, CI/CD evaluation gates, and objective task comparisons in coding, mathematics, and factual question-answering [12][13].",
+   "ref": 12,
+   "score": 0.143,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q13_green_hydrogen",
+   "sample": 301,
+   "sentence": "Current supply chains face severe energy inefficiencies across transport, storage, and end-user delivery [9].",
+   "ref": 9,
+   "score": 0.308,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q13_green_hydrogen",
+   "sample": 302,
+   "sentence": "System-level and supply chain constraints further impede market rollout [14].",
+   "ref": 14,
+   "score": 0.0,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 302,
+   "sentence": "Despite these promising architectural advantages, the practical deployment of bosonic codes is still transitioning from specialized tasks to generalized processing [11].",
+   "ref": 11,
+   "score": 0.143,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 300,
+   "sentence": "While traditional daily antidepressants like SSRIs and SNRIs have a delayed onset\u2014taking at least two weeks [4] or six to eight weeks to work [5]\u2014and yield response rates of approximately 47% and remission rates as low as 36.8% [4], psilocy",
+   "ref": 6,
+   "score": 0.154,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 301,
+   "sentence": "When administered in controlled settings, a single dose is generally safe, though it frequently induces acute physiological effects such as headache, hypertension, tachycardia, and transient psychological events like anxiety [5][6][7].",
+   "ref": 7,
+   "score": 0.095,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 302,
+   "sentence": "Despite rapid symptom relief, the long-term efficacy and durability of psilocybin remain complex [6].",
+   "ref": 6,
+   "score": 0.273,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 301,
+   "sentence": "To maintain safety, clinical trials enforce rigorous screening criteria, systematically excluding individuals on antidepressant medications, individuals with brain metastases, and those with a personal or family history of psychosis to avoid worsening severe psychiatric conditions .",
+   "ref": 12,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "The inherent instability of mRNA compromises its therapeutic efficacy, necessitating precise molecular design to optimize performance and overcome degradation hurdles .",
+   "ref": 20,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q8_carbon_capture",
+   "sample": 301,
+   "sentence": "Integrated into major climate frameworks like the IPCC pathways to limit warming to 1.5 \u00b0C, CCS deployment is driven by regional net-zero targets, though falling renewable costs, subsidy distortions, and practical feasibility limits complicate its broader economic and mitigation viability .",
+   "ref": 10,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q13_green_hydrogen",
+   "sample": 301,
+   "sentence": "Green hydrogen remains two to three times more expensive than blue hydrogen in most locations, with 2024 off-grid proton exchange membrane (PEM) electrolyzer production generally costing between \u20133.3 and \u20136.0 per kilogram, though select regions reached \u20132.0 to \u20132.7 per kilogram .",
+   "ref": 6,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 301,
+   "sentence": "Meeting these energy density, cycle life, and safety metrics remains the central focus for achieving final automotive qualification .",
+   "ref": 13,
+   "score": null,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 301,
+   "sentence": "Genome-related adverse events, particularly off-target edits, pose major safety risks such as cancer or cellular abnormalities, leading to delays in the clinical translation of CRISPR-Cas technologies .",
+   "ref": 9,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q3_crispr_therapies",
+   "sample": 302,
+   "sentence": "However, widespread clinical adoption remains constrained by complex manufacturing demands, delivery system limitations, high costs, and unresolved healthcare reimbursement mechanisms .",
+   "ref": 15,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 301,
+   "sentence": "Casgevy (exagamglogene autotemcel, or exa-cel), developed by Vertex Pharmaceuticals and CRISPR Therapeutics, is the first CRISPR-Cas9-edited therapy approved by the FDA and the UK MHRA, with approvals occurring in December 2023 .",
+   "ref": 14,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 300,
+   "sentence": "These productivity patterns are closely linked to psychological well-being and self-regulation .",
+   "ref": 3,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q13_green_hydrogen",
+   "sample": 300,
+   "sentence": "Until unified international standards and infrastructure are established, the industry continues to depend on public subsidies to overcome its cost deficits .",
+   "ref": 16,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 301,
+   "sentence": "In parallel, CATL is conducting all-solid-state research and pilot validation, aiming to start small-batch trial manufacturing by 2027 .",
+   "ref": 9,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 301,
+   "sentence": "Activation of robust immunity requires protein translation, antigen-presenting cell (dendritic cell) maturation, and direct dendritic cell targeting to elicit antigen-specific CD4+, CD8+, and antibody responses .",
+   "ref": 3,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 300,
+   "sentence": "High manufacturing costs stemming from complex materials and unoptimized processes are expected to limit initial commercial applications to premium electric vehicles .",
+   "ref": 9,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 300,
+   "sentence": "This highlights the ongoing challenge of sustaining weight loss after pharmacological support is withdrawn .",
+   "ref": 8,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "mRNA vaccines deliver genetic instructions using lipid nanoparticles (LNPs) into host cells, where the mRNA is translated into target proteins that trigger robust antigen-specific humoral and cellular immune responses .",
+   "ref": 1,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 301,
+   "sentence": "Transitioning to hybrid, fully remote, or remote-first setups allows organizations to sustain or even enhance productivity levels relative to traditional office setups .",
+   "ref": 1,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q11_insect_decline",
+   "sample": 301,
+   "sentence": "Primary drivers include habitat destruction, widespread pesticide use, and climate change, which together threaten global insect biodiversity .",
+   "ref": 1,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q13_green_hydrogen",
+   "sample": 300,
+   "sentence": "Achieving widespread commercial viability will depend on overcoming persistent infrastructure deficits, lowering renewable electricity and electrolyzer expenses, and establishing unified international standards .",
+   "ref": 15,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q8_carbon_capture",
+   "sample": 302,
+   "sentence": "To mitigate leakage risks and ensure permanent storage, geochemical mineralization provides a promising solution by converting carbon dioxide into a stable, solid carbonate form, which minimizes the likelihood of gas migration and leakage back into the atmosphere .",
+   "ref": 7,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 300,
+   "sentence": "Other emerging paradigms include interactive and agentic evaluation, human-in-the-loop evaluation, and LLM-as-a-Judge model-based approaches .",
+   "ref": 18,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q13_green_hydrogen",
+   "sample": 302,
+   "sentence": "Announced projects suggest low-emissions hydrogen production could reach up to 49 million tonnes per annum by 2030, though the International Energy Agency lowered its 2030 production forecast by 25% in September 2025 .",
+   "ref": 3,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 300,
+   "sentence": "Dilution refrigerator wiring represents the primary practical scaling obstacle; for example, a 100-qubit superconducting processor requires 200 to 400 coaxial cables, and thousands of qubits would exceed the physical capacity of a single refrigerator .",
+   "ref": 5,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 302,
+   "sentence": "In 2022, researchers experimentally realized repeated quantum error correction using a distance-three surface code .",
+   "ref": 1,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 300,
+   "sentence": "While gradient-based fine-tuning offers deep, permanent structural corrections, it incurs high computational costs, whereas alternative representation-based approaches risk degrading general generation capabilities due to non-selective parameter updates and incomplete extraction of hallucination components .",
+   "ref": 15,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 302,
+   "sentence": "Because mRNA is naturally unstable, its structure must undergo rational design to ensure it possesses the necessary stability and therapeutic utility for clinical use .",
+   "ref": 16,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q6_microplastics_health",
+   "sample": 301,
+   "sentence": "Mechanistic evidence highlights plausible pathways associating microplastic and nanoplastic accumulation with cardiovascular disease, DNA damage, internal inflammation, and oncogenic risks .",
+   "ref": 17,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q13_green_hydrogen",
+   "sample": 302,
+   "sentence": "Global installed water electrolyser capacity reached 1.4 GW at the end of 2023 and is projected to surpass 5 GW by the end of 2024 .",
+   "ref": 2,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q3_crispr_therapies",
+   "sample": 302,
+   "sentence": "In contrast, preliminary evaluations of CRISPR/Cas9-mediated gene disruption in CAR-T cells showed that the intervention was relatively safe with no detectable off-target effects, though episodes of cytokine release syndrome occurred in some patients .",
+   "ref": 6,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 300,
+   "sentence": "Consequently, these agents are strictly contraindicated in individuals with a personal or family history of medullary thyroid cancer or multiple endocrine neoplasia type 2 .",
+   "ref": 4,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 301,
+   "sentence": "Achieving positive remote work outcomes ultimately depends on combining supportive organizational culture, comprehensive managerial frameworks, and robust technological infrastructure .",
+   "ref": 12,
+   "score": null,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after",
+   "query_id": "q8_carbon_capture",
+   "sample": 302,
+   "sentence": "These mechanisms function differently across geological environments, such as deep saline aquifers, depleted oil and gas reservoirs, unmineable coal seams, and basalt formations .",
+   "ref": 7,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 302,
+   "sentence": "This persistent divergence stems largely from employees' vested interest in maintaining their location flexibility, which consistently causes self-reported evaluations to overstate the productivity advantages of working from home .",
+   "ref": 2,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q6_microplastics_health",
+   "sample": 301,
+   "sentence": "Additionally, microplastics act as environmental vectors that adsorb hazardous substances, including pesticides, polycyclic aromatic hydrocarbons (PAHs), heavy metals, and persistent organic pollutants (POPs) .",
+   "ref": 10,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q6_microplastics_health",
+   "sample": 300,
+   "sentence": "Human exposure to microplastics occurs across three main pathways: ingestion, inhalation, and dermal contact .",
+   "ref": 3,
+   "score": null,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after",
+   "query_id": "q11_insect_decline",
+   "sample": 301,
+   "sentence": "Insects and other invertebrates underpin ecological webs by providing essential services, such as pollination, seed dispersal in food systems, soil carbon sequestration, organic matter recycling, and water filtration .",
+   "ref": 9,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q6_microplastics_health",
+   "sample": 300,
+   "sentence": "Microplastics serve as environmental vectors by adsorbing heavy metals, pesticides, persistent organic pollutants, and polycyclic aromatic hydrocarbons, while also harboring a biofilm of microorganisms .",
+   "ref": 9,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 302,
+   "sentence": "While pilot lines and initial validation demonstrate promising performance\u2014such as fast-charging capabilities and energy densities up to 375\u2013450 Wh/kg\u2014near-term commercial applications will remain restricted to premium electric vehicles .",
+   "ref": 7,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 301,
+   "sentence": "Tirzepatide, which acts as a dual GIP and GLP-1 receptor agonist, has demonstrated greater weight reduction than any previously approved agonists, enabling patients to lose 20 percent or more of their body mass .",
+   "ref": 1,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 302,
+   "sentence": "In 2025, bosonic codes achieved notable experimental success, particularly in quantum communication and memory applications .",
+   "ref": 11,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q6_microplastics_health",
+   "sample": 301,
+   "sentence": "Humans are exposed to microplastics primarily through ingestion and inhalation, with internal exposure confirmed across human biological samples .",
+   "ref": 1,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 302,
+   "sentence": "Researchers have studied mRNA-based candidates targeting several viral pathogens, including influenza, Zika virus, cytomegalovirus, and Chikungunya virus .",
+   "ref": 11,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 301,
+   "sentence": "This positive association between remote work expansion and TFP growth remains statistically robust across the 2019\u20132021 and 2019\u20132022 periods, persisting even when controlling for pre-pandemic productivity trends .",
+   "ref": 14,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q11_insect_decline",
+   "sample": 300,
+   "sentence": "However, addressing the root causes necessitates broader societal transformation, notably substantial reductions in land-use intensity and rigorous adherence to climate change mitigation .",
+   "ref": 3,
+   "score": null,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q3_crispr_therapies",
+   "sample": 302,
+   "sentence": "Delivery relies on viral vehicles (lentiviruses, adenoviruses, AAVs) and non-viral platforms (inorganic nanoparticles, polymers, lipids, physical methods, exosomes), with adeno-associated viruses (AAVs) and lipid nanoparticles (LNPs) serving as the primary clinical delivery platforms .",
+   "ref": 12,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 302,
+   "sentence": "Because psilocybin's effects are highly variable and strongly governed by internal mindset and external environment (\"set and setting\"), controlling the setting and providing integration sessions allows practitioners to manage variability and ensure safety .",
+   "ref": 14,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q11_insect_decline",
+   "sample": 302,
+   "sentence": "Chief among these primary drivers are habitat loss, pervasive pesticide use, and the overarching pressures of climate change, which collectively imperil species across diverse habitats .",
+   "ref": 1,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q11_insect_decline",
+   "sample": 300,
+   "sentence": "Furthermore, diminishing pollinator populations and the loss of natural pest management directly reduce agricultural yields and jeopardize global food security, human health, and economic stability .",
+   "ref": 14,
+   "score": null,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after",
+   "query_id": "q11_insect_decline",
+   "sample": 301,
+   "sentence": "Insects and other invertebrates underpin ecological webs by providing essential services, such as pollination, seed dispersal in food systems, soil carbon sequestration, organic matter recycling, and water filtration .",
+   "ref": 8,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 302,
+   "sentence": "In practice, these methods are often tailored to domain-specific needs by combining automated tools, LLM-based judges, and human evaluations to bridge subjective quality and objective measurement .",
+   "ref": 2,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q3_crispr_therapies",
+   "sample": 300,
+   "sentence": "First-generation systems carry the risk of off-target DNA strand breaks when Cas enzymes cut non-targeted genomic sequences .",
+   "ref": 8,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q3_crispr_therapies",
+   "sample": 301,
+   "sentence": "As of 2026, Casgevy (exagamglogene autotemcel) is a prominent FDA-approved CRISPR-Cas9 gene therapy indicated for sickle cell disease and transfusion-dependent beta-thalassemia, having become the first CRISPR therapy approved by the FDA and MHRA in December 2023 .",
+   "ref": 13,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 301,
+   "sentence": "In clinical documentation and knowledge extraction, generative AI tools such as ambient scribing automatically produce structured clinical notes during patient encounters .",
+   "ref": 7,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q6_microplastics_health",
+   "sample": 301,
+   "sentence": "Human exposure to microplastics occurs widely through three main pathways: ingestion, inhalation, and dermal contact .",
+   "ref": 2,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 302,
+   "sentence": "AI weather models frequently operate as black boxes, obscuring their internal reasoning and physical principles compared to traceable traditional models, leading operational centers to use AI as a complementary tool rather than a full replacement .",
+   "ref": 11,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 301,
+   "sentence": "The consequences of contamination are severe: it creates overfitting to test sets and falsely inflates performance scores .",
+   "ref": 12,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 302,
+   "sentence": "A primary obstacle is the difficulty of maintaining clear boundaries between professional and personal lives, where blurred lines disrupt routines and impede disconnecting from job responsibilities .",
+   "ref": 8,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 300,
+   "sentence": "TruthfulQA, HallucinationEval, RealToxicityPrompts, HALC-Bench, and single-document tasks serve as benchmarks, often evaluated using binary metrics like accuracy or pass-rate .",
+   "ref": 8,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q1_llm_healthcare",
+   "sample": 302,
+   "sentence": "Developers and vendors of LLMs become subject to HIPAA regulations whenever their models process protected health information (PHI) on behalf of covered entities .",
+   "ref": 4,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q11_insect_decline",
+   "sample": 300,
+   "sentence": "However, existing national and international policy frameworks only loosely address the underlying global drivers of decline .",
+   "ref": 22,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q3_crispr_therapies",
+   "sample": 300,
+   "sentence": "As of 2026, Casgevy remains the primary established market therapy for these specific hematological indications .",
+   "ref": 2,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q11_insect_decline",
+   "sample": 300,
+   "sentence": "Consequently, pollinator losses pose a direct threat to human well-being, public health, food production, and green energy .",
+   "ref": 7,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 300,
+   "sentence": "Alternatively, it is suggested to work by deactivating or normalizing hyperexcitability in the medial prefrontal cortex .",
+   "ref": 10,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 302,
+   "sentence": "In addition, Samsung SDI and LG Energy are targeting mass production between 2027 and 2030 .",
+   "ref": 8,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 302,
+   "sentence": "This foundational progress was followed by a major breakthrough in 2023, when Google Quantum AI demonstrated that scaling a surface code logical qubit could actively suppress quantum errors .",
+   "ref": 1,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 301,
+   "sentence": "Food and Drug Administration (FDA) .",
+   "ref": 2,
+   "score": null,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after",
+   "query_id": "q8_carbon_capture",
+   "sample": 301,
+   "sentence": "Injecting CO2 at high pressures alters pore and stratigraphic pressures, creating geomechanical risks including induced seismicity, fault reactivation, caprock wormholes, and cement-casing debonding .",
+   "ref": 3,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 300,
+   "sentence": "QuantumScape is shipping B1 solid-state battery samples from its San Jose pilot facility .",
+   "ref": 12,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q9_llm_hallucination_mitigation",
+   "sample": 301,
+   "sentence": "While gradient-based fine-tuning provides permanent, deep behavioral corrections and runtime retrieval improves factual grounding dynamically, both approaches present critical trade-offs between computational resource intensity and generation quality .",
+   "ref": 10,
+   "score": null,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after",
+   "query_id": "q11_insect_decline",
+   "sample": 301,
+   "sentence": "Multi-annual accumulations of weather anomalies and conditions across insect life cycles explain major temporal declines and reductions in insect biomass .",
+   "ref": 7,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 300,
+   "sentence": "However, modern machine learning models face critical limitations, notably a lack of inherent physical consistency and conservation laws, susceptibility to shared forecast busts with physics-based systems, and challenges handling out-of-distribution data .",
+   "ref": 10,
+   "score": null,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q6_microplastics_health",
+   "sample": 301,
+   "sentence": "Complicating these hazards further, microplastic particles are typically coated in a biofilm of microorganisms .",
+   "ref": 10,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q6_microplastics_health",
+   "sample": 301,
+   "sentence": "A small number of studies have begun associating microplastic exposure with poor health outcomes in humans, specifically pointing to cardiovascular disease and low male fertility .",
+   "ref": 14,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q6_microplastics_health",
+   "sample": 302,
+   "sentence": "Scientific risk assessments are hindered by limited contamination controls, a lack of standardized validation steps, and analytical limitations in quantifying real-world exposure and specific plastic types .",
+   "ref": 11,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 301,
+   "sentence": "Using LLMs as evaluators introduces major hurdles in fairness, bias, and vulnerability that undermine their dependability across evaluation tasks .",
+   "ref": 16,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q1_llm_healthcare",
+   "sample": 301,
+   "sentence": "Overlooking even minor errors, particularly when outputs align with existing cognitive biases, compromises care quality .",
+   "ref": 11,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 302,
+   "sentence": "Ceramic oxide electrolytes present extreme difficulties when processed at thin dimensions and high volumes .",
+   "ref": 5,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q11_insect_decline",
+   "sample": 302,
+   "sentence": "Similarly, a global recovery roadmap calls for the urgent deployment of \"no-regret\" conservation measures .",
+   "ref": 21,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 302,
+   "sentence": "Major automotive manufacturers plan to run solid-state battery testing and integration programs between 2025 and 2028 .",
+   "ref": 1,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 300,
+   "sentence": "Severe medical events such as acute pancreatitis and gallbladder disorders occur rarely, while concurrent use with insulin or sulfonylureas poses a serious risk of hypoglycemia .",
+   "ref": 2,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "To overcome natural instability and achieve clinical utility, the mRNA sequence and structure must undergo rational design .",
+   "ref": 15,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q13_green_hydrogen",
+   "sample": 301,
+   "sentence": "Structured policy intervention is essential to scale clean hydrogen because green hydrogen suffers from an inherent cost disadvantage relative to fossil-based grey hydrogen .",
+   "ref": 16,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 300,
+   "sentence": "Empirical analyses demonstrate that contamination rates on question-answering benchmarks range from 1% to over 45% .",
+   "ref": 12,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q6_microplastics_health",
+   "sample": 302,
+   "sentence": "Direct epidemiological evidence linking microplastic exposure to human cardiovascular and neurological outcomes is currently lacking, and tissue penetration does not yet establish disease causality .",
+   "ref": 11,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q6_microplastics_health",
+   "sample": 301,
+   "sentence": "Direct epidemiological evidence linking microplastic exposure to specific diseases remains highly limited, and studies across in vitro, in vivo, and clinical domains have not yet fully evaluated human adverse health risks .",
+   "ref": 12,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q6_microplastics_health",
+   "sample": 301,
+   "sentence": "While internal microplastic accumulation in human biological samples is confirmed, existing in vitro and in vivo studies do not yet fully assess human adverse health risks, and robust prospective cohort studies remain lacking .",
+   "ref": 8,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 300,
+   "sentence": "Nevertheless, while bosonic codes demonstrated notable experimental success in memory and communication applications in 2025, their role in full-scale quantum computation remains limited .",
+   "ref": 13,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 302,
+   "sentence": "Furthermore, establishing functional ionic pathways inside the cell requires sintering to introduce the solid electrolyte .",
+   "ref": 5,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "mRNA technology is being actively explored as a customizable, high-precision platform for personalized cancer immunotherapies .",
+   "ref": 13,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 301,
+   "sentence": "However, their clinical integration poses critical risks, notably patient safety hazards driven by convincing hallucinations, fabricated clinical evidence or drug recommendations, and regulatory vulnerabilities surrounding data privacy and protected health information .",
+   "ref": 10,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q11_insect_decline",
+   "sample": 302,
+   "sentence": "Insects provide over $415 billion annually in global pest control services to agriculture .",
+   "ref": 17,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 302,
+   "sentence": "A three-dimensional framework categorizes these methods by methodology (intrinsic, extrinsic, and human-based), scope (task-specific, general-purpose, and domain-specific), and overall evaluation approach (automated metrics, benchmark suites, and interactive or hybrid assessments) .",
+   "ref": 2,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 300,
+   "sentence": "Semaglutide demonstrates superior weight reduction and glycemic control compared to both placebo and liraglutide .",
+   "ref": 10,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q13_green_hydrogen",
+   "sample": 300,
+   "sentence": "However, the sector faces tempered international production expectations alongside severe obstacles, including thermodynamic inefficiencies, high capital costs, and competition for renewable electricity .",
+   "ref": 2,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 301,
+   "sentence": "To sustain these distributed workflows, organizations rely heavily on online collaborative productivity software that centralizes real-time messaging, document sharing, and video conferencing .",
+   "ref": 8,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q8_carbon_capture",
+   "sample": 300,
+   "sentence": "Limiting warming to 1.5 \u00b0C requires net-zero emissions by 2050; however, relying on carbon capture and removal beyond levels deemed feasible by the IPCC cannot compensate for failing to execute other necessary mitigation measures .",
+   "ref": 13,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 300,
+   "sentence": "However, early clinical trials, such as those evaluating CRISPR/Cas9-mediated gene disruption in CAR-T cells, have demonstrated no detectable off-target effects, though some patients experienced cytokine release syndrome .",
+   "ref": 9,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 300,
+   "sentence": "Despite these operational strengths, modern machine learning models possess core physical limitations .",
+   "ref": 8,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q1_llm_healthcare",
+   "sample": 301,
+   "sentence": "LLMs enhance patient communication directly and alleviate administrative burdens for healthcare providers through documentation assistance and workflow optimization .",
+   "ref": 2,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 301,
+   "sentence": "Physical delivery methods, predominantly electroporation, serve as the primary approach for ex vivo cell therapies and can deliver all three types of CRISPR cargo of any size .",
+   "ref": 6,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q13_green_hydrogen",
+   "sample": 300,
+   "sentence": "Relying exclusively on green hydrogen is currently unfeasible due to high electrolyzer capital costs and rising renewable electricity demand from other energy-intensive sectors .",
+   "ref": 11,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q3_crispr_therapies",
+   "sample": 302,
+   "sentence": "Non-viral strategies encompass physical and chemical approaches, including lipids, polymers, inorganic nanoparticles, physically derived methods, and exosomes .",
+   "ref": 10,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "Realizing viable mRNA therapies depends on concurrently solving the dual obstacles of delivery efficiency and structural molecular instability .",
+   "ref": 20,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 300,
+   "sentence": "Data-driven models do not integrate fundamental physical constraints\u2014such as mass conservation, energy conservation, and the Coriolis effect\u2014causing them to lack robust conservation properties and inherit inconsistencies from historical datasets like ERA5 .",
+   "ref": 12,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q10_mrna_beyond_covid",
+   "sample": 300,
+   "sentence": "Host cells temporarily translate the delivered mRNA into target antigens or immunomodulatory molecules, and cells that take up mRNA-LNPs can also secrete extracellular vesicles containing mRNA to transfer it to other cells .",
+   "ref": 3,
+   "score": null,
+   "verdict": "unsupported"
+  },
+  {
+   "side": "after",
+   "query_id": "q6_microplastics_health",
+   "sample": 302,
+   "sentence": "Chemical additives associated with microplastics can leach into living organisms and are linked to endocrine disruption, reproductive and developmental toxicity, and chronic diseases .",
+   "ref": 6,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q4_remote_work_productivity",
+   "sample": 302,
+   "sentence": "Self-reported productivity metrics diverge consistently from objective performance data, overstating benefits because workers have a vested interest in preserving location flexibility .",
+   "ref": 1,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 300,
+   "sentence": "Machine-learning-based weather prediction methods deliver forecasts faster and often with higher skill than traditional numerical weather prediction (NWP) systems, with advanced artificial intelligence models generating global probabilistic forecasts in minutes rather than hours .",
+   "ref": 4,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 300,
+   "sentence": "Recent progress in quantum error correction (QEC) includes real-time fault tolerance, repeated QEC in distance-three surface codes, breaking the break-even point, scaling surface codes to suppress errors, and implementing distance-five surface codes, dynamic circuits, color codes, and bosonic codes .",
+   "ref": 4,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q13_green_hydrogen",
+   "sample": 300,
+   "sentence": "Goldman Sachs projected in 2022 that green hydrogen will reach global cost parity with grey hydrogen by 2030, or potentially sooner with a global carbon tax on grey hydrogen .",
+   "ref": 7,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 300,
+   "sentence": "Many CRISPR trials report strong safety profiles with predominantly mild, infusion-related adverse events such as headache and fatigue .",
+   "ref": 10,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 301,
+   "sentence": "Specifically, the adeno-associated virus (AAV) has served as the primary vector for in vivo gene therapy and holds the distinction of being the first delivery mechanism to enable in vivo CRISPR gene editing in human patients .",
+   "ref": 5,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q3_crispr_therapies",
+   "sample": 301,
+   "sentence": "FDA and UK MHRA in December 2023, indicated for sickle cell disease and transfusion-dependent beta-thalassemia .",
+   "ref": 3,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 301,
+   "sentence": "Rapid reductions in glycemia can lead to sight-threatening eye complications, including diabetic retinopathy complications .",
+   "ref": 7,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q12_ml_weather_forecasting",
+   "sample": 300,
+   "sentence": "Leveraging spatiotemporal convolutions, diverse data sources, and combinations of deep learning with boosting techniques enables ML systems to model complex spatio-temporal dynamics and enhance extreme weather prediction .",
+   "ref": 13,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q2_solid_state_batteries",
+   "sample": 300,
+   "sentence": "BMW has begun road testing prototypes, and Mercedes-Benz has evaluated its EQS model using a semi-solid-state battery developed alongside Factorial .",
+   "ref": 4,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after",
+   "query_id": "q5_quantum_error_correction",
+   "sample": 301,
+   "sentence": "Researchers achieved real-time fault-tolerant quantum error correction experimentally in 2021 .",
+   "ref": 1,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q8_carbon_capture",
+   "sample": 301,
+   "sentence": "Subsurface migration through geological faults introduces the risk of CO2 escaping back into the atmosphere, threatening the integrity of storage sites .",
+   "ref": 6,
+   "score": null,
+   "verdict": "supported"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q15_psilocybin_depression",
+   "sample": 301,
+   "sentence": "In a large-scale randomized double-blind clinical trial involving 233 participants diagnosed with treatment-resistant depression, a single administration of psilocybin proved sufficient to induce rapid and clinically meaningful symptom reductions .",
+   "ref": 2,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after",
+   "query_id": "q7_glp1_weight_loss",
+   "sample": 300,
+   "sentence": "Semaglutide is recognized as one of the most potent GLP-1 receptor agonists, demonstrating significantly greater weight reduction compared to both placebo and liraglutide .",
+   "ref": 10,
+   "score": null,
+   "verdict": "partial"
+  },
+  {
+   "side": "after_no_drift_retry",
+   "query_id": "q14_llm_benchmarks",
+   "sample": 302,
+   "sentence": "Within these frameworks, neural metrics such as BERTScore and BLEURT leverage pre-trained language models to evaluate semantic similarity and output quality, achieving a stronger correlation with human judgment than traditional n-gram-based measures .",
+   "ref": 4,
+   "score": null,
+   "verdict": "supported"
+  }
+ ]
+}
