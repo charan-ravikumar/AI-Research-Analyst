@@ -78,3 +78,39 @@ def test_writer_note_when_budget_exhausted(run_graph, monkeypatch):
     run_graph(fake, make_search(2))
     writer_prompt = [p for r, p in fake.prompts if r == "writer"][0][1]["content"]
     assert "token budget was exhausted" in writer_prompt
+
+
+# ── Gemini thinking tokens ────────────────────────────────────────────────────
+
+def test_thinking_tokens_are_counted_and_priced_as_output(monkeypatch):
+    monkeypatch.setattr(settings, "llm_price_per_1m_tokens", json.dumps({"g": [1.0, 4.0]}))
+    call = {"model": "g", "prompt_tokens": 1_000_000, "completion_tokens": 250_000, "thinking_tokens": 750_000,
+            "total_tokens": 2_000_000}
+    assert estimate_cost(call) == pytest.approx(1.0 + 4.0)            # (250k + 750k) output tokens at $4/1M
+    tracker.record("think", "writer", call)
+    tracker.record("think", "reader", {"model": "g", "prompt_tokens": 10, "completion_tokens": 5, "thinking_tokens": 20})
+    s = tracker.summary("think")
+    assert s["thinking_tokens"] == 750_020 and s["by_agent"]["reader"]["thinking_tokens"] == 20
+    assert s["by_agent"]["reader"]["total_tokens"] == 35                 # no total reported: prompt + answer + thinking
+    assert s["estimated_cost_usd"] == pytest.approx(5.0 + (10 + 4 * 25) / 1e6)
+    tracker.pop("think")
+
+
+def test_restored_counters_from_before_thinking_tokens_still_accumulate():
+    old = {"all": {"calls": 1, "prompt_tokens": 1, "completion_tokens": 1, "total_tokens": 2, "latency_s": 0.0},
+           "by_agent": {}, "by_model": {}, "by_key": {}, "truncated_calls": 0}
+    tracker.restore("old-export", old)
+    tracker.record("old-export", "a", {"model": "m", "prompt_tokens": 1, "completion_tokens": 1, "thinking_tokens": 3})
+    assert tracker.summary("old-export")["thinking_tokens"] == 3
+    tracker.pop("old-export")
+
+
+def test_gemini_usage_reports_thoughts_token_count():
+    from types import SimpleNamespace
+
+    from research_analyst.llm.gemini_client import _finish_and_usage
+    um = SimpleNamespace(prompt_token_count=10, candidates_token_count=5, thoughts_token_count=40, total_token_count=55)
+    usage = _finish_and_usage(SimpleNamespace(candidates=[], usage_metadata=um), "gemini-x", 0.1)
+    assert usage["thinking_tokens"] == 40 and usage["completion_tokens"] == 5 and usage["total_tokens"] == 55
+    no_thinking = SimpleNamespace(prompt_token_count=1, candidates_token_count=1, thoughts_token_count=None, total_token_count=2)
+    assert _finish_and_usage(SimpleNamespace(candidates=[], usage_metadata=no_thinking), "m", 0)["thinking_tokens"] is None

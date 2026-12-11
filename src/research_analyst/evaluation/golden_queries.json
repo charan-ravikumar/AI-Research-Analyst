@@ -1,7 +1,180 @@
 [
-  {"id": "q1_llm_healthcare", "query": "What are the main applications and risks of large language models in healthcare?"},
-  {"id": "q2_solid_state_batteries", "query": "How close are solid-state batteries to commercial electric vehicles, and what challenges remain?"},
-  {"id": "q3_crispr_therapies", "query": "What is the current state of CRISPR-based gene therapies in clinical use?"},
-  {"id": "q4_remote_work_productivity", "query": "What does the evidence say about the effect of remote work on productivity?"},
-  {"id": "q5_quantum_error_correction", "query": "What progress has been made in quantum error correction and what limits scaling?"}
+  {
+    "id": "q1_llm_healthcare",
+    "query": "What are the main applications and risks of large language models in healthcare?",
+    "must_cover": [
+      "Clinical documentation and summarisation (e.g. drafting notes, ambient scribing, discharge summaries)",
+      "Patient-facing uses such as answering medical questions, patient messaging or triage",
+      "Hallucinated or factually wrong medical output as a safety risk",
+      "Bias and unequal performance across patient groups",
+      "Privacy and protection of patient data",
+      "Need for clinical validation, regulation and human oversight before deployment"
+    ]
+  },
+  {
+    "id": "q2_solid_state_batteries",
+    "query": "How close are solid-state batteries to commercial electric vehicles, and what challenges remain?",
+    "must_cover": [
+      "Potential for higher energy density than lithium-ion cells with liquid electrolytes",
+      "Safety advantage of a non-flammable solid electrolyte",
+      "Lithium dendrite growth and electrode/electrolyte interface stability",
+      "Manufacturing scale-up and cost as barriers",
+      "Commercial timeline: pilot or limited production, with mass-market EVs not expected before the late 2020s",
+      "Trade-offs between solid electrolyte families (e.g. sulfide, oxide, polymer)"
+    ]
+  },
+  {
+    "id": "q3_crispr_therapies",
+    "query": "What is the current state of CRISPR-based gene therapies in clinical use?",
+    "must_cover": [
+      "Approval of the first CRISPR therapy, exa-cel (Casgevy), for sickle cell disease and transfusion-dependent beta-thalassemia",
+      "Ex vivo editing of patient cells versus in vivo delivery (e.g. lipid nanoparticles to the liver)",
+      "Newer editing approaches such as base editing or prime editing entering trials",
+      "Safety concerns: off-target edits and unknown long-term effects",
+      "Very high cost and complex manufacturing limiting access"
+    ]
+  },
+  {
+    "id": "q4_remote_work_productivity",
+    "query": "What does the evidence say about the effect of remote work on productivity?",
+    "must_cover": [
+      "The evidence is mixed and depends on the arrangement (fully remote versus hybrid)",
+      "Randomised or quasi-experimental studies (e.g. the Ctrip/Trip.com experiments by Bloom and colleagues)",
+      "Hybrid work showing little or no productivity loss together with lower attrition",
+      "Costs for collaboration, communication, innovation or mentoring of junior staff",
+      "Measurement problems, such as self-reported versus objectively measured productivity",
+      "Dependence on task type, job role or worker selection"
+    ]
+  },
+  {
+    "id": "q5_quantum_error_correction",
+    "query": "What progress has been made in quantum error correction and what limits scaling?",
+    "must_cover": [
+      "Surface codes and the error-threshold idea behind fault tolerance",
+      "Below-threshold demonstrations where the logical error rate falls as code distance grows (e.g. Google's 2024 results)",
+      "Large overhead of many physical qubits per logical qubit",
+      "Alternative approaches such as qLDPC codes, bosonic/cat qubits or neutral-atom logical qubits",
+      "Real-time decoding speed as an engineering requirement",
+      "Scaling limits: physical error rates, correlated errors, and control/wiring/cryogenic engineering"
+    ]
+  },
+  {
+    "id": "q6_microplastics_health",
+    "query": "What is known about the effects of microplastics on human health?",
+    "must_cover": [
+      "Exposure routes: ingestion through food and water, and inhalation",
+      "Detection of microplastics in human tissues (e.g. blood, placenta, arterial plaque)",
+      "Observational evidence linking microplastics to harm (e.g. the 2024 study associating carotid plaque microplastics with cardiovascular events)",
+      "Most mechanistic evidence comes from animal or cell studies; causation in humans is not established",
+      "Measurement challenges: contamination and lack of standardised methods",
+      "Chemical additives and adsorbed pollutants (e.g. bisphenols, phthalates) as an additional hazard"
+    ]
+  },
+  {
+    "id": "q7_glp1_weight_loss",
+    "query": "How effective are GLP-1 receptor agonists such as semaglutide for weight loss, and what are their risks?",
+    "must_cover": [
+      "Average weight loss of roughly 15% with weekly semaglutide 2.4 mg in trials (e.g. STEP 1)",
+      "Larger average loss with dual agonists such as tirzepatide",
+      "Gastrointestinal side effects (nausea, vomiting, diarrhoea) as the most common adverse events",
+      "Weight regain after stopping treatment",
+      "Cardiovascular benefit shown in an outcomes trial (e.g. SELECT)",
+      "Cost, supply shortages and access"
+    ]
+  },
+  {
+    "id": "q8_carbon_capture",
+    "query": "How effective is carbon capture and storage as a climate mitigation strategy?",
+    "must_cover": [
+      "Current global capture capacity is small relative to the gigatonne scale required in mitigation pathways",
+      "Much captured CO2 has been used for enhanced oil recovery",
+      "Projects that captured less than designed (e.g. Boundary Dam, Gorgon)",
+      "High costs relative to other mitigation options",
+      "Storage permanence, monitoring and leakage risk",
+      "Role for hard-to-abate sectors such as cement and steel"
+    ]
+  },
+  {
+    "id": "q9_llm_hallucination_mitigation",
+    "query": "What are the main techniques for reducing hallucinations in large language models, and how well do they work?",
+    "must_cover": [
+      "Retrieval-augmented generation that grounds answers in retrieved documents",
+      "Training-based methods such as fine-tuning or RLHF for factuality and abstention",
+      "Self-verification or consistency methods (e.g. self-consistency, chain-of-verification)",
+      "Citation or attribution of claims to sources",
+      "Benchmarks and metrics for measuring hallucination (e.g. TruthfulQA)",
+      "Hallucination is reduced but not eliminated by current techniques"
+    ]
+  },
+  {
+    "id": "q10_mrna_beyond_covid",
+    "query": "How does mRNA vaccine technology work, and what applications beyond COVID-19 are in development?",
+    "must_cover": [
+      "The mRNA encodes an antigen that the body's own cells translate into protein",
+      "Lipid nanoparticles deliver the mRNA into cells",
+      "Nucleoside modification that reduces unwanted innate immune activation (work recognised by the 2023 Nobel Prize)",
+      "Personalised cancer vaccines (e.g. mRNA-4157 combined with pembrolizumab in melanoma)",
+      "Other infectious disease targets (e.g. RSV, influenza, CMV)",
+      "Challenges: storage stability, cold chain and side effects such as rare myocarditis"
+    ]
+  },
+  {
+    "id": "q11_insect_decline",
+    "query": "What are the causes and consequences of the decline in insect populations?",
+    "must_cover": [
+      "Habitat loss and agricultural intensification",
+      "Pesticides (e.g. neonicotinoids)",
+      "Climate change",
+      "Consequences for pollination and food webs (e.g. insect-eating birds)",
+      "Data limitations: few long-term datasets and geographic bias (e.g. the Krefeld study in German nature reserves)"
+    ]
+  },
+  {
+    "id": "q12_ml_weather_forecasting",
+    "query": "What are the benefits and limitations of machine learning models for weather forecasting?",
+    "must_cover": [
+      "ML models (e.g. GraphCast, Pangu-Weather, FourCastNet) matching or beating leading physics-based forecasts on many metrics",
+      "Much faster and cheaper forecast generation once trained",
+      "Dependence on reanalysis training data (e.g. ERA5) and on physics-based data assimilation for initial conditions",
+      "Weaknesses with extreme events, blurring at longer lead times or physical consistency",
+      "Probabilistic or ensemble ML forecasting (e.g. GenCast)",
+      "Operational adoption by forecasting centres (e.g. ECMWF's AIFS)"
+    ]
+  },
+  {
+    "id": "q13_green_hydrogen",
+    "query": "What are the prospects and main obstacles for green hydrogen production?",
+    "must_cover": [
+      "Production by water electrolysis powered by renewable electricity (alkaline, PEM or solid oxide electrolysers)",
+      "Cost gap with grey hydrogen from natural gas, driven by electricity price, electrolyser cost and utilisation",
+      "Energy losses across conversion, storage and reuse",
+      "Most promising uses in hard-to-abate sectors (e.g. steel, ammonia, refining) rather than cars or home heating",
+      "Infrastructure for storage and transport",
+      "Material constraints such as iridium and platinum for PEM electrolysers"
+    ]
+  },
+  {
+    "id": "q14_llm_benchmarks",
+    "query": "How are large language models evaluated, and what are the known problems with LLM benchmarks?",
+    "must_cover": [
+      "Static benchmarks for knowledge, reasoning or coding (e.g. MMLU, GSM8K, HumanEval)",
+      "Data contamination: test items leaking into training data",
+      "Benchmark saturation as models approach the ceiling",
+      "Human preference evaluation (e.g. pairwise comparisons in Chatbot Arena)",
+      "LLM-as-a-judge and its biases (e.g. position, verbosity, self-preference)",
+      "Weak validity: scores that do not reflect real-world usefulness, or optimisation for the benchmark"
+    ]
+  },
+  {
+    "id": "q15_psilocybin_depression",
+    "query": "What does the evidence say about the effectiveness and risks of psilocybin therapy for depression?",
+    "must_cover": [
+      "Trials showing rapid reductions in depression scores (e.g. the 2022 phase 2b trial in treatment-resistant depression)",
+      "Comparison with a standard antidepressant (e.g. escitalopram) without a significant difference on the primary outcome",
+      "The role of psychological support and setting in the treatment",
+      "Adverse events such as headache, nausea and anxiety, and reported suicidal ideation in some participants",
+      "Methodological limits: functional unblinding and expectancy effects",
+      "Regulatory status (e.g. FDA breakthrough therapy designation, Australia's authorised prescribing)"
+    ]
+  }
 ]

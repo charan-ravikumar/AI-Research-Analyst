@@ -1,6 +1,7 @@
 """Post-writer node: LLM-judge every cited claim of the final report.  Never fails the run."""
 from __future__ import annotations
 
+from research_analyst import llm
 from research_analyst.config import settings
 from research_analyst.models import ResearchState
 from research_analyst.observability.logger import get_logger
@@ -21,8 +22,10 @@ async def grounding_judge_node(state: ResearchState) -> dict:
         out = await registry.grounding_judge(state)
     except Exception as exc:  # noqa: BLE001 — the report is already complete; the judge is an add-on
         _log.warning(f"grounding judge failed: {type(exc).__name__}: {exc}", step="judge_failed", session_id=sid)
+        target = llm.judge_info()
         out = {"claim_verdicts": {"verdicts": {}, "summary": {}, "judge": {
-            "model": settings.judge_model or "judge", "status": "failed", "error": f"{type(exc).__name__}: {str(exc)[:120]}"}}}
+            "model": target["judge_model"], "provider": target["judge_provider"], "endpoint": target["judge_endpoint"],
+            "status": "failed", "error": f"{type(exc).__name__}: {str(exc)[:120]}"}}}
     # The Writer snapshotted usage before the judge ran; refresh it so tokens/cost include the judge's calls.
     out["usage_summary"] = tracker.summary(sid)
     return out

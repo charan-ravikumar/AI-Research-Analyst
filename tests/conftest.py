@@ -35,6 +35,11 @@ os.environ["RUNS_FILE"] = os.path.join(_TMP, "runs.jsonl")
 os.environ["LLM_QUOTA_FILE"] = os.path.join(_TMP, "llm_quota.json")
 os.environ["GEMINI_STRONG_AGENTS"] = "writer"
 os.environ["JUDGE_MODEL"] = ""
+os.environ["JUDGE_PROVIDER"] = "gemini"          # Claude-judge tests opt in and use a fake client
+os.environ["JUDGE_EFFORT"] = ""
+os.environ["ANTHROPIC_API_KEY"] = ""             # never pick up real Claude / Snowflake credentials from .env
+os.environ["SNOWFLAKE_PAT"] = ""
+os.environ["SNOWFLAKE_ACCOUNT_URL"] = ""
 os.environ["REDIS_URL"] = "redis://127.0.0.1:1/0"   # unreachable on purpose
 os.environ["EXECUTION_MODE"] = "inline"          # job-system tests build their own store/worker
 

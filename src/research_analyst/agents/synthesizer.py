@@ -14,11 +14,20 @@ from research_analyst.grounding.citations import (
 from research_analyst.grounding.citations import normalize_citation_brackets as _norm
 from research_analyst.grounding.gaps import COVERAGE, OPEN_QUESTION, make_item
 from research_analyst.llm.json_parse import parse_json
-from research_analyst.safety.sanitize import clean_untrusted
+from research_analyst.safety.sanitize import clean_untrusted, strip_numeric_citations
 from research_analyst.llm.schemas import ReviseOut, SynthOut
 from research_analyst.models import Fact
 from research_analyst.models.citation import Citation
 from research_analyst.agents.prompts import synthesizer as prompts
+
+
+def _only_own_markers(text: str) -> str:
+    """Normalise bracket shapes without expanding lists, then drop every numeric [n] marker.
+
+    At this stage the only valid citations are [F#] (draft) or [S:key] (revision); a bare [n] was copied from a
+    web page or invented, and would later be numbered as if it pointed at one of our References."""
+    return strip_numeric_citations(_norm(text, expand_lists=False))
+
 
 # ── prompts ───────────────────────────────────────────────────────────────────
 
@@ -214,7 +223,7 @@ class SynthesizerAgent(BaseAgent):
         ]
         synthesis, contradictions, gaps = await self._call_with_retry(messages, state)
         id_to_url = {f"F{i}": f.source_url for i, f in enumerate(facts, 1)}
-        synthesis, dropped = convert_fact_markers(_norm(synthesis), id_to_url)
+        synthesis, dropped = convert_fact_markers(_only_own_markers(synthesis), id_to_url)
         if dropped:
             self.log.warning(
                 f"dropped {dropped} citation(s) to non-existent fact ids",
@@ -224,8 +233,8 @@ class SynthesizerAgent(BaseAgent):
             )
         return (
             synthesis,
-            [strip_fact_markers(c) for c in contradictions],
-            [strip_fact_markers(g) for g in gaps],
+            [strip_fact_markers(_only_own_markers(c)) for c in contradictions],
+            [strip_fact_markers(_only_own_markers(g)) for g in gaps],
         )
 
     async def _synthesize_empty(
@@ -330,7 +339,7 @@ def _parse_revision(raw: str) -> list[str]:
     sections = data["revised_sections"]
     if not isinstance(sections, list):
         raise ValueError(f"'revised_sections' must be a list, got {type(sections).__name__}")
-    result = [_norm(str(s).strip()) for s in sections if str(s).strip()]
+    result = [_only_own_markers(str(s).strip()) for s in sections if str(s).strip()]
     if not result:
         raise ValueError("'revised_sections' list is empty")
     return result

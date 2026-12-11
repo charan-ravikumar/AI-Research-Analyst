@@ -1,6 +1,9 @@
 from __future__ import annotations
 
-from typing import Literal
+from collections.abc import Iterator
+from contextlib import contextmanager
+from contextvars import ContextVar
+from typing import Any, Literal, cast
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
@@ -34,8 +37,29 @@ class Settings(BaseSettings):
     # Comma-separated agent names that use the STRONG model.  Every other agent uses the fast model.  The strong model
     # has only 20 requests/day, so the default is the Writer alone (1-2 calls per run).
     gemini_strong_agents: str = "writer"
-    # Model for the LLM judges (grounding judge + evaluation judge); empty = the fast model.
-    judge_model: str = ""
+    # ── LLM judges (grounding judge + evaluation judge) — the ONLY calls that may leave Gemini ──────────────────────
+    # JUDGE_PROVIDER: "gemini" (default) or "anthropic" (Claude).  All generation stays on Gemini either way.
+    judge_provider: Literal["gemini", "anthropic"] = "gemini"
+    # JUDGE_MODEL: the Claude model when JUDGE_PROVIDER=anthropic.  With JUDGE_PROVIDER=gemini a Gemini (or other
+    # non-Claude) name here is used as the judge; a Claude name (like the default) is ignored and the fast model judges.
+    judge_model: str = "claude-haiku-5-5"
+    # Claude credentials.  Snowflake Cortex (SNOWFLAKE_PAT + SNOWFLAKE_ACCOUNT_URL) is used when both are set: it serves
+    # the Anthropic Messages API, so the same anthropic SDK client talks to it.  Otherwise ANTHROPIC_API_KEY (direct API).
+    anthropic_api_key: str = ""
+    snowflake_pat: str = ""
+    snowflake_account_url: str = ""          # e.g. https://<account-identifier>.snowflakecomputing.com
+    # How Claude is reached on Snowflake:
+    #   "sql"      (default) the SQL API (/api/v2/statements) running AI_COMPLETE(...) — works on accounts where the
+    #              Cortex Messages endpoint is blocked (403 code 003001).  Needs a warehouse (the user's default, or below).
+    #   "messages" the Cortex Messages API via the anthropic SDK (Anthropic-compatible; supports JUDGE_EFFORT).
+    snowflake_claude_route: Literal["sql", "messages"] = "sql"
+    snowflake_warehouse: str = ""            # SQL route: warehouse for the statement; empty = the user's default
+    snowflake_role: str = ""                 # SQL route: role for the statement; empty = the user's default
+    # Claude judge effort ("low" | "medium" | "high" | "xhigh" | "max"); empty = the model's default.  Thinking is always
+    # on for Claude 5.5 models and counts against max_tokens, so the client never asks for fewer than claude_min_max_tokens.
+    judge_effort: str = ""
+    claude_min_max_tokens: int = 8000
+    anthropic_timeout_seconds: float = 120.0
     # Free-tier limits per model, JSON: {"model": {"rpm": n, "tpm": n, "rpd": n}}.  Calls wait for RPM/TPM room and
     # fail fast with a clear error once RPD is spent (instead of burning retries on 429s).  {} disables limiting.
     # Applied PER KEY (each account has its own quota).
@@ -207,6 +231,57 @@ class Settings(BaseSettings):
     environment: str = "development"
 
 
-settings = Settings()
+# ── the process-wide settings, with context-scoped overrides ──────────────────
+#
+# Every module does ``from research_analyst.config import settings`` and reads attributes at call time.  ``settings`` is a
+# thin proxy: reads and writes go to the Settings object active in the CURRENT context — the process-wide one, or a copy
+# installed by ``override_settings``.  An override is visible to everything that runs inside it (awaited coroutines, tasks
+# it creates and ``asyncio.to_thread`` calls copy the context), and invisible to everything else, so two pipelines with
+# different configurations can run side by side without touching the global object.
+
+_base = Settings()
+_active: ContextVar[Settings | None] = ContextVar("research_analyst_settings", default=None)
+
+
+def current_settings() -> Settings:
+    """The real Settings object in effect here (the override copy inside ``override_settings``)."""
+    return _active.get() or _base
+
+
+class _SettingsProxy:
+    __slots__ = ()
+
+    def __getattr__(self, name: str) -> Any:
+        return getattr(current_settings(), name)
+
+    def __setattr__(self, name: str, value: Any) -> None:
+        setattr(current_settings(), name, value)
+
+    def __delattr__(self, name: str) -> None:
+        delattr(current_settings(), name)
+
+    def __repr__(self) -> str:
+        return f"<settings proxy -> {current_settings()!r}>"
+
+
+settings: Settings = cast(Settings, _SettingsProxy())
+
+
+@contextmanager
+def override_settings(**overrides: Any) -> Iterator[Settings]:
+    """Run a block with some settings replaced, for this context only; the process-wide settings are never mutated.
+
+    Overrides stack (an override inside an override starts from the outer copy).  Unknown names raise, so a typo
+    cannot silently leave the default in place.  Values are validated against the field types."""
+    unknown = sorted(set(overrides) - set(Settings.model_fields))
+    if unknown:
+        raise ValueError(f"unknown setting(s): {', '.join(unknown)}")
+    parent = current_settings()
+    scoped = Settings.model_validate({**parent.model_dump(), **overrides})
+    token = _active.set(scoped)
+    try:
+        yield scoped
+    finally:
+        _active.reset(token)
 
 

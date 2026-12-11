@@ -25,6 +25,7 @@ env/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.hypothesis/
 .ipynb_checkpoints/
 
 # Generated runtime artifacts

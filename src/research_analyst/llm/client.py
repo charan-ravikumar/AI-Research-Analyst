@@ -7,8 +7,9 @@ Do not import this module directly from agents; use the facade:
     text, usage = llm.generate(messages, tier=llm.ModelTier.FAST, schema=PlannerOut, return_usage=True)
     turn = llm.tool_turn(system, history, tools)
 
-Gemini is the ONLY provider and there is NO fallback to another provider or model: a call either succeeds on the
-chosen model or raises, so a problem is visible instead of being routed somewhere else.
+Gemini is the ONLY generation provider and there is NO fallback to another provider or model: a call either succeeds on
+the chosen model or raises, so a problem is visible instead of being routed somewhere else.  The one exception is the
+optional Claude JUDGE (llm/judge.py -> llm/anthropic_client.py), which reuses ``_run`` below for retries and breakers.
 
 KEY POOL: when two API keys (two free-tier accounts) are configured, every call is routed to the key with the most
 headroom (least wait for its per-minute budget, then most requests left today).  A retry prefers the OTHER key.  Each key
@@ -43,6 +44,7 @@ from pathlib import Path
 from typing import Any, Literal, TypeVar, overload
 from zoneinfo import ZoneInfo
 
+import anthropic
 from google.genai.errors import APIError as GeminiAPIError
 
 from research_analyst.config import settings
@@ -269,6 +271,8 @@ def _retryable(exc: BaseException) -> bool:
     code = _status_of(exc)
     if code is not None:
         return code == 429 or code == 408 or code >= 500
+    if isinstance(exc, anthropic.APIConnectionError):          # includes APITimeoutError; status errors handled above
+        return True
     return isinstance(exc, (OSError, TimeoutError)) or type(exc).__module__.startswith("httpx")
 
 
@@ -299,9 +303,12 @@ def _delay(attempt: int, exc: BaseException) -> float:
 _rr = itertools.count()          # tie-breaker so equally loaded keys alternate instead of one taking everything
 
 
-def _choose_key(model: str, est_tokens: int, limits: dict[str, int], avoid: str | None) -> tuple[str, str]:
-    """Pick the (key id, secret) with the most headroom for this call.  Raises when no key can serve it."""
-    keys = settings.gemini_keys
+def _choose_key(model: str, est_tokens: int, limits: dict[str, int], avoid: str | None,
+                keys: list[tuple[str, str]] | None = None) -> tuple[str, str]:
+    """Pick the (key id, secret) with the most headroom for this call.  Raises when no key can serve it.
+
+    ``keys`` defaults to the Gemini key pool; another provider passes its own (id, secret) list."""
+    keys = settings.gemini_keys if keys is None else keys
     if not keys:
         raise RuntimeError("GEMINI_API_KEY is not set")
     rpd = limits.get("rpd", 0)
@@ -328,16 +335,20 @@ def _choose_key(model: str, est_tokens: int, limits: dict[str, int], avoid: str 
     return scored[0][1], scored[0][2]
 
 
-def _run(model: str, est_tokens: int, call: Callable[[str], T], tokens_of: Callable[[T], int | None]) -> T:
+def _run(model: str, est_tokens: int, call: Callable[[str], T], tokens_of: Callable[[T], int | None],
+         keys: list[tuple[str, str]] | None = None) -> T:
     """Run ``call(api_key)`` for ``model`` on the best key under the limits, breakers and retry policy.
 
-    Raises RuntimeError when it cannot.  A retry prefers the other key (if any); the result's usage gets ``key_id``."""
+    Raises RuntimeError when it cannot.  A retry prefers the other key (if any); the result's usage gets ``key_id``.
+    ``keys`` defaults to the Gemini key pool; the Claude judge passes its own single credential, so it shares this exact
+    retry / backoff / circuit-breaker policy (its model has no entry in GEMINI_RATE_LIMITS, so no RPM/RPD limits apply)."""
+    pool = settings.gemini_keys if keys is None else keys
     limits = _limits_for(model)
     last: BaseException | None = None
     avoid: str | None = None
     failed_keys: set[str] = set()                # breaker counts one failure per exhausted CALL, not per attempt
     for attempt in range(1, _MAX_RETRIES + 1):
-        key_id, secret = _choose_key(model, est_tokens, limits, avoid)     # may raise DailyQuotaExceeded / circuit open
+        key_id, secret = _choose_key(model, est_tokens, limits, avoid, pool)   # may raise DailyQuotaExceeded / circuit open
         slot_name = f"{key_id}:{model}"
         try:
             _quota.reserve(key_id, model, limits.get("rpd", 0))
@@ -351,7 +362,7 @@ def _run(model: str, est_tokens: int, call: Callable[[str], T], tokens_of: Calla
         except DailyQuotaExceeded:
             metrics.inc("llm_error", model=model, status="daily_quota", key=key_id)
             avoid = key_id                                                # the other key may still have budget
-            if len(settings.gemini_keys) > 1 and attempt < _MAX_RETRIES:
+            if len(pool) > 1 and attempt < _MAX_RETRIES:
                 continue
             raise
         except Exception as exc:  # noqa: BLE001 — classified below
@@ -366,7 +377,7 @@ def _run(model: str, est_tokens: int, call: Callable[[str], T], tokens_of: Calla
                 logger.warning("%s[%s] retries exhausted (%d/%d): %s", model, key_id, attempt, _MAX_RETRIES, exc)
                 break
             # With a second key the retry can start at once on the other account; waiting only helps a single key.
-            wait = 0.0 if len(settings.gemini_keys) > 1 and attempt % 2 == 1 else _delay(attempt, exc)
+            wait = 0.0 if len(pool) > 1 and attempt % 2 == 1 else _delay(attempt, exc)
             metrics.inc("llm_retry", model=model, key=key_id)
             logger.warning("%s[%s] retryable error (attempt %d/%d) — waiting %.1fs: %s", model, key_id, attempt, _MAX_RETRIES, wait, exc)
             if wait:

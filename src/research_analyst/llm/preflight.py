@@ -41,7 +41,11 @@ def _list_models() -> list[str]:
 
 
 def configured_models() -> list[str]:
-    return list(dict.fromkeys(m for m in (settings.gemini_fast_model, settings.gemini_strong_model, settings.judge_model) if m))
+    """Gemini models this configuration will call (a Claude judge is not a Gemini model and is not checked here)."""
+    from research_analyst.llm.judge import judge_target  # noqa: PLC0415
+    provider, judge = judge_target()
+    extra = (judge,) if provider == "gemini" else ()
+    return list(dict.fromkeys(m for m in (settings.gemini_fast_model, settings.gemini_strong_model, *extra) if m))
 
 
 def check_models(force: bool = False) -> ModelCheck:

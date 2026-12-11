@@ -2,7 +2,7 @@
 core/usage.py — per-run token accounting, optional cost estimate and hard budget.
 
 Every LLM call's ``usage`` dict (from llm/client.py) is recorded under the research
-session id.  ``check`` enforces ``settings.token_budget_per_run`` BEFORE a call
+session id.  Gemini's thinking tokens are counted separately (``thinking_tokens``) and priced as output.  ``check`` enforces ``settings.token_budget_per_run`` BEFORE a call
 (tokens already spent; a single call can overshoot by its own size).
 """
 from __future__ import annotations
@@ -18,7 +18,17 @@ class BudgetExceeded(RuntimeError):
     """Raised before an LLM call when the run's token budget is already spent."""
 
 
-def _prices() -> dict[str, tuple[float, float]]:
+# Anthropic first-party list prices (USD per 1M input / output tokens; thinking is billed as output) for the Claude
+# judges.  Through Snowflake Cortex, Claude is billed in Snowflake credits instead: put your own rates in
+# LLM_PRICE_PER_1M_TOKENS to override these.  Gemini models are priced only when configured (free tier = $0).
+DEFAULT_PRICES: dict[str, tuple[float, float]] = {
+    "claude-opus-5-5": (4.00, 20.00),
+    "claude-sonnet-5-5": (2.00, 10.00),
+    "claude-haiku-5-5": (0.10, 0.50),
+}
+
+
+def _configured_prices() -> dict[str, tuple[float, float]]:
     raw = settings.llm_price_per_1m_tokens.strip()
     if not raw:
         return {}
@@ -28,16 +38,26 @@ def _prices() -> dict[str, tuple[float, float]]:
         return {}
 
 
+def _prices() -> dict[str, tuple[float, float]]:
+    """The configured price table on top of the Claude defaults (configured entries win)."""
+    return {**DEFAULT_PRICES, **_configured_prices()}
+
+
 def _blank() -> dict:
-    return {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0, "latency_s": 0.0}
+    return {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "thinking_tokens": 0, "total_tokens": 0, "latency_s": 0.0}
+
+
+def output_tokens(usage: dict) -> int:
+    """Tokens billed at the OUTPUT price: the visible answer plus the model's thinking tokens."""
+    return int(usage.get("completion_tokens") or 0) + int(usage.get("thinking_tokens") or 0)
 
 
 def estimate_cost(usage: dict) -> float | None:
-    """USD estimate for ONE call from the configured price table, or None if unpriced."""
+    """USD estimate for ONE call (or one usage bucket) from the configured price table, or None if unpriced."""
     p = _prices().get(str(usage.get("model")))
     if not p:
         return None
-    return round((usage.get("prompt_tokens") or 0) / 1e6 * p[0] + (usage.get("completion_tokens") or 0) / 1e6 * p[1], 8)
+    return round(int(usage.get("prompt_tokens") or 0) / 1e6 * p[0] + output_tokens(usage) / 1e6 * p[1], 8)
 
 
 class UsageTracker:
@@ -59,7 +79,8 @@ class UsageTracker:
     def record(self, session_id: str, agent: str, usage: dict) -> None:
         p = int(usage.get("prompt_tokens") or 0)
         c = int(usage.get("completion_tokens") or 0)
-        t = int(usage.get("total_tokens") or (p + c))
+        th = int(usage.get("thinking_tokens") or 0)
+        t = int(usage.get("total_tokens") or (p + c + th))
         model = str(usage.get("model") or "unknown")
         with self._lock:
             e = self._entry(session_id)
@@ -70,6 +91,7 @@ class UsageTracker:
                 bucket["calls"] += 1
                 bucket["prompt_tokens"] += p
                 bucket["completion_tokens"] += c
+                bucket["thinking_tokens"] = bucket.get("thinking_tokens", 0) + th   # .get: exports from older versions
                 bucket["total_tokens"] += t
                 bucket["latency_s"] = round(bucket["latency_s"] + float(usage.get("latency_s") or 0.0), 3)
             if usage.get("finish_reason") == "length":
@@ -98,11 +120,11 @@ class UsageTracker:
                    "by_model": by_model, "by_key": {k: dict(v) for k, v in e.get("by_key", {}).items()}, "truncated_calls": e["truncated_calls"],
                    "budget": settings.token_budget_per_run}
         prices = _prices()
-        if prices:
+        if _configured_prices() or any(m in DEFAULT_PRICES for m in by_model):   # no table, no Claude: cost unknown
             cost, unpriced = 0.0, []
             for m, v in by_model.items():
                 if m in prices:
-                    cost += v["prompt_tokens"] / 1e6 * prices[m][0] + v["completion_tokens"] / 1e6 * prices[m][1]
+                    cost += v["prompt_tokens"] / 1e6 * prices[m][0] + output_tokens(v) / 1e6 * prices[m][1]
                 else:
                     unpriced.append(m)
             out["estimated_cost_usd"] = round(cost, 6)

@@ -1,3 +1,4 @@
+<!-- golden-eval:start -->
 # Evaluation results
 
 - queries: **3** (each run once; paired comparison `debate` vs `no_debate`)
@@ -36,3 +37,22 @@
 | judge_unsupported_claims (↓ better) | 0 | 0 | 0 | 3 | 3 |
 
 > Small n, single run per query, LLM-extracted evidence: read these as directional, not significant.
+<!-- golden-eval:end -->
+
+<!-- judge-stress-test:start -->
+## Judge stress test: are deliberately damaged claims caught?
+
+- claims: **57** cited claims from saved runs that both claude-sonnet-5-5 and claude-opus-5-5 rated *supported* (of 150 checked); damaged copies: **183** (number 16, source_swap 57, negation 56, absolute 54)
+- damage: number changed in code · cited source swapped in code for an unrelated one from the same report · negation / absolute word added by claude-sonnet-5-5 (edit verified in code)
+- caught = rated *partial* or *unsupported*; wrongly flagged = an original rated *partial* or *unsupported*; [95% Wilson interval]
+- each judge used the pipeline's grounding-judge prompt, one claim per call; run 2026-12-10 12:05
+
+| judge | damaged caught | number | source swap | negation | absolute | originals wrongly flagged | errors | tokens | cost (USD) |
+|---|---|---|---|---|---|---|---|---|---|
+| Gemini fast (gemini-3.5-flash-lite) | 91% (166/183) [86–94] | 88% (14/16) | 100% (57/57) | 95% (53/56) | 78% (42/54) | 4% (2/57) [1–12] | 0 | 142,285 | unpriced |
+| claude-haiku-5-5 | 97% (178/183) [94–99] | 94% (15/16) | 100% (57/57) | 100% (56/56) | 93% (50/54) | 7% (4/57) [3–17] | 0 | 238,721 | $0.0413 |
+| claude-sonnet-5-5 | 98% (179/183) [95–99] | 94% (15/16) | 100% (57/57) | 100% (56/56) | 94% (51/54) | 2% (1/57) [0–9] | 0 | 225,359 | $0.6839 |
+| claude-opus-5-5 | 98% (180/183) [95–99] | 94% (15/16) | 100% (57/57) | 100% (56/56) | 96% (52/54) | 0% (0/57) [0–6] | 0 | 232,369 | $1.5239 |
+
+> Cost: Claude at Anthropic list prices per 1M tokens (Snowflake Cortex bills in credits; set LLM_PRICE_PER_1M_TOKENS for your rates); Gemini only if priced there. Building the test set (consensus + edits) cost $1.6128 (+ edits) more. Biases: the clean set is what Sonnet and Opus already agreed on, so their false-flag rates are optimistic; Sonnet wrote the negation/absolute edits.
+<!-- judge-stress-test:end -->
