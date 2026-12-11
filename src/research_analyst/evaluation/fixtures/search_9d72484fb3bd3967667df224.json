@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://lumichats.com/glossary/llm-benchmarks-evaluation",
+  "title": "LLM Benchmark Scores: MMLU, HumanEval, GSM8K by Model",
+  "snippet": "LLM Benchmarks \u2014 MMLU, HumanEval, HellaSwag & Real-World Evaluation.The industry increasingly combines automated benchmarks with human evaluation, A/B testing in production, and task-specific evaluation suites.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://clawcases.io/en/use-cases/benchmark-llms-with-lm-evaluation-harness-149",
+  "title": "Benchmark LLMs with lm-evaluation-harness... | ClawCases",
+  "snippet": "Benchmark large language models with lm-evaluation-harness, which evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag) using standardized prompts and metrics.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://ossaihub.com/glossary/llm-evaluation/",
+  "title": "What Is LLM Evaluation? Meaning, How It Works & Pitfalls | OSS AI Hub",
+  "snippet": "Modern evaluation uses automated benchmarks, LLM-as-judge comparisons, and human evaluation. How it works. Approaches: 1. Benchmark suites\u2014MMLU, GSM8K, HumanEval. 2. LLM-as-judge\u2014prompt GPT-4 to compare responses.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://www.aitmpl.com/component/skills/ai-research/evaluation-lm-evaluation-harness",
+  "title": "Evaluation Lm Evaluation Harness \u2014 Skills for Claude Code",
+  "snippet": "Evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag). Use when benchmarking model quality, comparing models, reporting academic results, or tracking training progress.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://www.linkedin.com/pulse/navigating-llm-maze-how-benchmarking-can-guide-you-right-kapil-uthra-tlauf?tl=en",
+  "title": "Navigating the LLM Maze: How Benchmarking Can Guide You to the...",
+  "snippet": "Benchmarks are essentially standardized tests that measure an LLM\u2019s performance on various tasks. They help us compare models on a level playing field, by evaluating how well a model understands and generates language, reasons through problems, or even writes code.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://www.opentrain.ai/tools/hf-eval-papers/benchmarks/either-gsm8k-or-math-500-or-mmlu/",
+  "title": "GSM8K Or MMLU Or MATH-500 Benchmark Papers | HFEPX",
+  "snippet": "Papers using GSM8K Or MMLU Or MATH-500 Benchmark Papers \u2014 evaluation methods, reported metrics, and human feedback protocols across 65 studies.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://affpapa.org/en/nevibecode/skills/evaluation-lm-evaluation-harness",
+  "title": "evaluation-lm-evaluation-harness \u2014 Claude Code skill for LLM...",
+  "snippet": "evaluation-lm-evaluation-harness \u2014 a Claude Code skill that runs language model evaluations across 60+ academic benchmarks, including MMLU, HumanEval, GSM8K, TruthfulQA, and HellaSwag.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://www.udemy.com/course/llm-benchmarking-frameworks-practice-tests/",
+  "title": "LLM Benchmarking Frameworks: Practice Tests",
+  "snippet": "Important benchmark datasets like MMLU, GSM8K, HumanEval, SQuAD, and TruthfulQA. Advanced evaluation methods including bias detection, hallucination testing, robustness analysis, and fairness evaluation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://hermesagent.org.cn/en/docs/user-guide/skills/bundled/mlops/mlops-evaluation-lm-evaluation-harness",
+  "title": "Evaluating Llms Harness \u2014 Evaluates LLMs... | Hermes Agent CN",
+  "snippet": "Evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag). Use when benchmarking model quality, comparing models, reporting academic results, or tracking training progress.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://claudeskills.info/skills/orchestra-research/ai-research-skills/evaluating-llms-harness/",
+  "title": "evaluating-llms-harness Skill by orchestra-research",
+  "snippet": "Evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag). Use when benchmarking model quality, comparing models, reporting academic results, or tracking training progress.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -55,6 +55,12 @@ class Settings(BaseSettings):
     snowflake_claude_route: Literal["sql", "messages"] = "sql"
     snowflake_warehouse: str = ""            # SQL route: warehouse for the statement; empty = the user's default
     snowflake_role: str = ""                 # SQL route: role for the statement; empty = the user's default
+    # Gemini models to serve through Snowflake Cortex AI_COMPLETE (same model, the PAT above) instead of the Gemini API,
+    # e.g. "gemini-3.8-flash".  Comma-separated; empty = every Gemini call goes to the Gemini API.
+    snowflake_models: str = ""
+    # When a Gemini API call fails (retries exhausted, circuit open, daily quota spent), retry the SAME model once through
+    # Snowflake Cortex.  A model the Snowflake role may not use (422) is remembered and not tried again.
+    snowflake_failover: bool = True
     # Claude judge effort ("low" | "medium" | "high" | "xhigh" | "max"); empty = the model's default.  Thinking is always
     # on for Claude 5.5 models and counts against max_tokens, so the client never asks for fewer than claude_min_max_tokens.
     judge_effort: str = ""
@@ -76,21 +82,33 @@ class Settings(BaseSettings):
     # Gemini 3 models take a thinking LEVEL (thinking_budget=0 is rejected): "", "minimal", "low", "medium", "high".
     # Empty = the model default.  Thinking tokens count against max_tokens, so lower it if answers get truncated.
     gemini_thinking_level: str = ""
+    # Per-agent overrides, "agent=value" pairs separated by commas, e.g.
+    #   AGENT_MODELS="planner=gemini-3.1-flash-lite,reader=gemini-3.1-flash-lite"
+    #   AGENT_THINKING_LEVELS="planner=minimal,reader=minimal,query_rewrite=minimal"
+    # Agents: planner, query_rewrite (the searcher's rewrite call), searcher (ReAct search), reader, synthesizer,
+    # critic, writer.  A model here replaces the agent's tier model; a thinking level replaces
+    # GEMINI_THINKING_LEVEL for that agent's calls only.  The judges are configured by JUDGE_* instead.
+    agent_models: str = ""
+    agent_thinking_levels: str = ""
 
     # ── LLM — generation defaults ─────────────────────────────────────────────
     llm_temperature: float = 0.2
     llm_max_tokens: int = 2048
 
     # ── LLM — retry / backoff ─────────────────────────────────────────────────
-    llm_max_retries: int = 4
+    # Attempts per call (the first try included).  8 = Google's backoff schedule below reaching ~2 minutes of total wait,
+    # the longest 503 "high demand" spell measured in our runs (evaluation/RESULTS.md, retry-cooldown).
+    llm_max_retries: int = 8
     llm_backoff_base: float = 2.0
     # One retry policy lives in llm/client.py (SDK-level retries are disabled so
     # attempts do not multiply).  Delays use jitter and honour Retry-After.
     llm_timeout_seconds: float = 45.0          # per HTTP request, both providers
     llm_retry_after_cap_seconds: float = 20.0  # never sleep longer than this on Retry-After
-    # Google's 503/504 "high demand" spikes last tens of seconds, so a 1-4 s backoff just burns requests: for 5xx the wait
-    # is this base x attempt (8 s, 16 s, 24 s ...) with jitter.
-    llm_overload_backoff_seconds: float = 8.0
+    # Exponential backoff as the Gemini troubleshooting guide recommends (ai.google.dev/gemini-api/docs/troubleshooting
+    # #retry-strategy): ~1 s before the first retry, doubling (2, 4, 8 s ...), each wait capped at 60 s, plus jitter.
+    # With 8 attempts the waits are 1+2+4+8+16+32+60 = 123 s.
+    llm_backoff_initial_seconds: float = 1.0
+    llm_backoff_max_seconds: float = 60.0
     # Circuit breaker: after N consecutive exhausted calls a provider is skipped
     # for the cooldown instead of making every call pay the full retry cost.
     llm_breaker_threshold: int = 3
@@ -177,11 +195,10 @@ class Settings(BaseSettings):
     search_mode: str = "fixed"
     react_max_steps: int = 4
     # ── Grounding judge (LLM) ──────────────────────────────────────────────────
-    # After the report is written, an LLM checks each cited claim against the passages of the sources it cites
-    # (supported / partial / unsupported).  Replaces the lexical label in the verify panel; the lexical score
+    # After the report is written, an LLM checks EVERY cited claim against the passages of the facts it rests on
+    # (supported / partial / unsupported); no claim cap.  Replaces the lexical label in the verify panel; the lexical score
     # is kept only to pick WHICH passage to show.  Falls back to lexical, disclosed, if the judge cannot run.
     grounding_judge: bool = True
-    grounding_judge_max_claims: int = 24
     grounding_judge_batch_size: int = 6
     # ── Research planner ──────────────────────────────────────────────────────
     # Number of sub-questions the Planner must produce.  Each sub-question costs
@@ -214,6 +231,25 @@ class Settings(BaseSettings):
     def strong_agents(self) -> frozenset[str]:
         """Names of the agents that use the STRONG (reasoning) model; everyone else uses the fast model."""
         return frozenset(a.strip() for a in self.gemini_strong_agents.split(",") if a.strip())
+
+    @property
+    def snowflake_model_set(self) -> frozenset[str]:
+        """Models served through Snowflake Cortex (SNOWFLAKE_MODELS); only when the Snowflake credentials are set."""
+        if not (self.snowflake_pat.strip() and self.snowflake_account_url.strip()):
+            return frozenset()
+        return frozenset(m.strip() for m in self.snowflake_models.split(",") if m.strip())
+
+    @property
+    def snowflake_ready(self) -> bool:
+        return bool(self.snowflake_pat.strip() and self.snowflake_account_url.strip())
+
+    def agent_model(self, agent: str) -> str | None:
+        """The model AGENT_MODELS sets for ``agent``, or None (use the tier's model)."""
+        return _pairs(self.agent_models).get(agent)
+
+    def agent_thinking(self, agent: str) -> str | None:
+        """The thinking level AGENT_THINKING_LEVELS sets for ``agent``, or None (use GEMINI_THINKING_LEVEL)."""
+        return _pairs(self.agent_thinking_levels).get(agent)
 
     @property
     def langfuse_url(self) -> str:
@@ -265,6 +301,16 @@ class _SettingsProxy:
 
 
 settings: Settings = cast(Settings, _SettingsProxy())
+
+
+def _pairs(raw: str) -> dict[str, str]:
+    """"a=x, b=y" -> {"a": "x", "b": "y"}; entries without "=" or with an empty side are ignored."""
+    out: dict[str, str] = {}
+    for item in raw.split(","):
+        key, sep, value = item.partition("=")
+        if sep and key.strip() and value.strip():
+            out[key.strip().lower()] = value.strip()
+    return out
 
 
 @contextmanager

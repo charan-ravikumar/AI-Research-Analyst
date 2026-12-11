@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do machine learning models improve computational efficiency compared to traditional numerical weather prediction?",
+  "url": "https://paperswithcode.co/paper/2307.10128",
+  "title": "The rise of data-driven weather forecasting... | Papers with Code",
+  "snippet": "Data-driven modeling based on machine learning (ML) is showing enormous potential for weather forecasting.A new NWP paradigm is emerging relying on inference from ML models and state-of-the-art analysis and reanalysis datasets for forecast initialization and model training.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models improve computational efficiency compared to traditional numerical weather prediction?",
+  "url": "https://salivity.github.io/ai/article/how-gnn-models-outperform-traditional-weather-prediction",
+  "title": "How GNN Models Outperform Traditional Weather Prediction - ai",
+  "snippet": "The Limits of Numerical Weather Prediction.Learning from Historical Data. Rather than calculating how the atmosphere should behave based on physical laws, GNN models learn how the atmosphere actually behaves by analyzing historical records.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models improve computational efficiency compared to traditional numerical weather prediction?",
+  "url": "https://research.mental-momentum.ai/r/machine-learning-weather-forecasting-ijl0v7",
+  "title": "Machine Learning for Weather Forecasting and Climate Modeling",
+  "snippet": "Machine learning weather models now match or exceed the accuracy of traditional physics-based models for medium-range forecasts while operating thousands of times faster. Pure AI models are not replacing physics-based systems...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models improve computational efficiency compared to traditional numerical weather prediction?",
+  "url": "https://jobasrfudutsinma.com/index.php/ojs-files/article/view/456",
+  "title": "Advancements in numerical weather prediction (NWP) using...",
+  "snippet": "The introduction of artificial intelligence and machine learning (AI/ML) methods has completely changed the nature of Numerical Weather Prediction (NWP). This paper is a systematic analysis of the level of AI-enhanced model excellence in forecasting skills as compared to...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models improve computational efficiency compared to traditional numerical weather prediction?",
+  "url": "https://www.ojobit.com/updates/the-ai-horizon:-how-machine-learning-is-reshaping-the-future-of-weather-forecasting",
+  "title": "The AI Horizon: How Machine Learning is Reshaping the... | OJOBIT",
+  "snippet": "Unlike traditional numerical weather prediction (NWP) models that rely on explicitly programmed physical equations to simulate atmospheric processes, AI models learn complex relationships directly from historical data. The key promises of this new system are twofold: faster forecasts...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models improve computational efficiency compared to traditional numerical weather prediction?",
+  "url": "https://link.springer.com/article/10.1007/s00703-024-01056-6",
+  "title": "Improving 2 m temperature forecasts of numerical weather prediction...",
+  "snippet": "Numerical weather prediction (NWP) models have evolved from simple to sophisticated simulations, forming the scientific basis for accurate temperature forecasting (Bauer et al. 2015). However, these models still encounter challenges...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models improve computational efficiency compared to traditional numerical weather prediction?",
+  "url": "https://www.linkedin.com/posts/aravindravichandran_there-are-many-reports-out-that-claim-ai-activity-7483104337406226432-EP3D",
+  "title": "There are many reports out that claim AI weather models are getting...",
+  "snippet": "Unlike numerical weather prediction (NWP) systems, which use mathematical equations, FastNet uses machine learning techniques to find historical patterns in weather data to forecast the next 10 days.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models improve computational efficiency compared to traditional numerical weather prediction?",
+  "url": "https://www.futurity.org/extreme-weather-artificial-intelligence-2273862/",
+  "title": "AI learns to predict extreme weather the old-school way - Futurity",
+  "snippet": "artificial intelligence. machine learning. prediction. weather.A deep learning computer system taught itself to accurately predict extreme weather events, like heat waves, up to five days in advance using minimal information about current weather conditions.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models improve computational efficiency compared to traditional numerical weather prediction?",
+  "url": "https://theconversation.com/ai-and-machine-learning-are-improving-weather-forecasts-but-they-wont-replace-human-experts-182498",
+  "title": "AI and machine learning are improving weather forecasts, but they...",
+  "snippet": "Unlike numerical weather prediction models, forecast systems that use machine learning are not constrained by the physical laws that govern the atmosphere.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models improve computational efficiency compared to traditional numerical weather prediction?",
+  "url": "https://dev.zoomradar.com/news/how-machine-learning-is-achieving-state-of-the-art-results-in-mid-range-weather-forecasting/",
+  "title": "Machine Learning in Mid-Range Weather Forecasting - Zoom Radar",
+  "snippet": "The Rise of Machine Learning in Weather Forecasting Weather forecasting has long relied on numerical weather prediction (NWP) models that simulate atmospheric dynamics through complex mathematical equations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

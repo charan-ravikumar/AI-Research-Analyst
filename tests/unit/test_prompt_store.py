@@ -106,7 +106,7 @@ def test_langfuse_prompts_flag_off_never_calls_langfuse(lf, monkeypatch):
 
 def test_every_system_prompt_of_the_pipeline_is_registered():
     names = set(prompt_sync.load_all())
-    assert {"planner-system", "reader-system", "synthesizer-system", "synthesizer-revision-system", "critic-system",
+    assert {"planner-system", "reader-quote-system", "synthesizer-system", "synthesizer-revision-system", "critic-system",
             "writer-system", "query-rewrite-system", "react-search-system", "grounding-judge-system"} <= names
 
 

@@ -1,0 +1,32 @@
+[
+ {
+  "sub_question": "In what ways does climate change and rising global temperatures impact insect survival and distribution?",
+  "url": "https://arxiv.org/abs/2410.12412v1",
+  "title": "The Reality of Climate Change: Evidence, Impacts and Engineering Solutions",
+  "snippet": "[2024] Climate change is one of the most significant global challenges, yet misconceptions persist regarding its causes and impact. This report addresses common myths surrounding climate change and presents scientific evidence to clarify its reality. Utilising data from NASA, NOAA, and the NSW government, this study provides evidence of rising global temperatures, melting ice sheets, rising sea levels, and extreme weather patterns in regions like New South Wales. The analysis demons",
+  "full_text": "Climate change is one of the most significant global challenges, yet misconceptions persist regarding its causes and impact. This report addresses common myths surrounding climate change and presents scientific evidence to clarify its reality. Utilising data from NASA, NOAA, and the NSW government, this study provides evidence of rising global temperatures, melting ice sheets, rising sea levels, and extreme weather patterns in regions like New South Wales. The analysis demonstrates the human-driven nature of climate change, primarily caused by increased carbon emissions. Engineering solutions, including renewable energy technologies, green buildings, and carbon capture methods, are essential to mitigating the effects of climate change. Future research should focus on improving the scalability of these technologies and addressing the broader impact on ecosystems and human societies.",
+  "passages": [],
+  "source_type": "arxiv",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways does climate change and rising global temperatures impact insect survival and distribution?",
+  "url": "https://arxiv.org/abs/0806.3418v1",
+  "title": "Some comments on the possible causes of climate change",
+  "snippet": "[2008] Climate change is an important current issue and there is much debate about the causes and effects. This article examines the changes in our climate, comparing the recent changes with those in the past. There have been changes in temperature, resulting in an average global rise over the last 300 years, as well as widespread melting of snow and ice, and rising global average sea level. There are many theories for the causes of the recent change in the climate, including some n",
+  "full_text": "Climate change is an important current issue and there is much debate about the causes and effects. This article examines the changes in our climate, comparing the recent changes with those in the past. There have been changes in temperature, resulting in an average global rise over the last 300 years, as well as widespread melting of snow and ice, and rising global average sea level. There are many theories for the causes of the recent change in the climate, including some natural and some human influenced. The most widely believed cause of the climate change is increasing levels of Greenhouse gases in the atmosphere and as the atmosphere plays an important role in making our planet inhabitable, it is important to understand it in order to protect it. However, there are other theories for the cause of climate change, the Sun and cosmic rays, for example, are felt by some to have a significant role to play. There is also well-established evidence that the three Milankovitch cycles change the amount and alter the distribution of sunlight over the Earth, heating and cooling it. There are many influences on our planet and they all have differing levels of impact. The purpose of this article is to review the present overall position and urge open, reasoned discussion of the problem.",
+  "passages": [],
+  "source_type": "arxiv",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "In what ways does climate change and rising global temperatures impact insect survival and distribution?",
+  "url": "https://arxiv.org/abs/2601.06408v1",
+  "title": "Scaling of Rainfall Intensity and Frequency with Rising Temperatures",
+  "snippet": "[2026] Global warming is projected to intensify the hydrological cycle, amplifying risks to ecosystems and society. While extreme rainfall appears to exhibit stronger sensitivity to global warming compared to mean rainfall rates, a unifying physical mechanism capable of explaining this systematic divergence has remained elusive. Here, we integrate theory and data from a global network of nearly 50,000 rain-gauge stations to unravel the rainfall intensity and frequency response to ri",
+  "full_text": "Global warming is projected to intensify the hydrological cycle, amplifying risks to ecosystems and society. While extreme rainfall appears to exhibit stronger sensitivity to global warming compared to mean rainfall rates, a unifying physical mechanism capable of explaining this systematic divergence has remained elusive. Here, we integrate theory and data from a global network of nearly 50,000 rain-gauge stations to unravel the rainfall intensity and frequency response to rising temperatures. We show that the distributions of wet-day rainfall depth exhibit self-similar shapes across diverse geographical regions and time periods. Combined with the temperature response of rainfall frequency, this consistently links mean and extreme precipitation at both local and global scales. We find that the most probable change in rainfall intensity follows Clausius-Clapeyron (CC) scaling with variations shaped by a fundamental hydrological constraint. This behavior reflects a dynamic intensification of updrafts in space and time, which produces localized heavy precipitation events enhancing atmospheric moisture depletion and hydrologic losses through runoff and percolation. The resulting reduction in evaporative fluxes slows the replenishment of atmospheric moisture, giving rise to the observed trade-off between rainfall frequency and intensity. These robust scaling laws for rainfall shifts with temperature are essential for climate projection and adaptation planning.",
+  "passages": [],
+  "source_type": "arxiv",
+  "quality": 0.0
+ }
+]

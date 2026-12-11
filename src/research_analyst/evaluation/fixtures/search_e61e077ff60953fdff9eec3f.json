@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023GL107377",
+  "title": "On Some Limitations of Current Machine Learning Weather ...On Some Limitations of Current Machine Learning Weather ...On Some Limitations of Current Machine Learning Weather ...Artificial intelligence for modeling and understanding ...Beyond the horizon: A comprehensive analysis of artificial ...AI for Extreme Event Modeling and Understanding ...Validating Deep-Learning Weather Forecast Models on Recent ...",
+  "snippet": "Jun 14, 2024 \u00b7 Machine Learning (ML) is having a profound impact in the domain of Weather and Climate Prediction. A recent development in this area has been the emergence of fully data-driven ML prediction models which routinely claim superior performance to that of traditional physics-based models. We examine some aspects of the forecasts produced by three of the leading current ML models, Pangu-Weather ... Key Points: Forecasts from Machine Learning (ML) models have energy spectra notably different from those of their training reanalysis fields and Numerical Weather Prediction models This results in overly smooth predictions and weather phenomena at spatial scales shorter than 300\u2013400 km are not properly represented Jun 14, 2024 \u00b7 Plain Language Summary Weather forecasting is undergoing a revolution with the recent emergence of machine learning (ML) models that can generate predictions in seconds, rather than hours, and ... Feb 24, 2025 \u00b7 Advanced global meteorological forecasting models powered by AI can rapidly process large data ensembles, providing more accurate probabilistic estimates even during extreme weather events. Dec 15, 2025 \u00b7 The field of Artificial Intelligence (AI)-based weather forecasting is growing rapidly, with continuous progress in model development, techniques, and performance improvements. This paper provides a comprehensive overview of AI-based weather forecasting models, focusing on their current status, challenges, and directions for further development. Here, AI improved weather forecasting, model emulation, parameter estimation, and the prediction of extreme events. However, the latter comes with specific challenges, such as developing accurate predictors from noisy, heterogeneous and limited annotated data. Significance statement With the performance of machine-learning-based weather forecasting models improving rapidly, thorough analyses are needed to ensure that their forecasts are accurate and reliable before deploying them in operational settings. Existing evaluations often reduce forecast performance to a few metrics, potentially obscuring rare but systematic errors. This is especially ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2023GL107377",
+  "title": "On Some Limitations of Current Machine Learning Weather ...",
+  "snippet": "Key Points: Forecasts from Machine Learning (ML) models have energy spectra notably different from those of their training reanalysis fields and Numerical Weather Prediction models This results in overly smooth predictions and weather phenomena at spatial scales shorter than 300\u2013400 km are not properly represented",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://www.researchgate.net/publication/381428063_On_Some_Limitations_of_Current_Machine_Learning_Weather_Prediction_Models",
+  "title": "On Some Limitations of Current Machine Learning Weather ...",
+  "snippet": "Jun 14, 2024 \u00b7 Plain Language Summary Weather forecasting is undergoing a revolution with the recent emergence of machine learning (ML) models that can generate predictions in seconds, rather than hours, and ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://www.nature.com/articles/s41467-025-56573-8",
+  "title": "Artificial intelligence for modeling and understanding ...Beyond the horizon: A comprehensive analysis of artificial ...AI for Extreme Event Modeling and Understanding ...Validating Deep-Learning Weather Forecast Models on Recent ...",
+  "snippet": "Feb 24, 2025 \u00b7 Advanced global meteorological forecasting models powered by AI can rapidly process large data ensembles, providing more accurate probabilistic estimates even during extreme weather events. Dec 15, 2025 \u00b7 The field of Artificial Intelligence (AI)-based weather forecasting is growing rapidly, with continuous progress in model development, techniques, and performance improvements. This paper provides a comprehensive overview of AI-based weather forecasting models, focusing on their current status, challenges, and directions for further development. Here, AI improved weather forecasting, model emulation, parameter estimation, and the prediction of extreme events. However, the latter comes with specific challenges, such as developing accurate predictors from noisy, heterogeneous and limited annotated data. Significance statement With the performance of machine-learning-based weather forecasting models improving rapidly, thorough analyses are needed to ensure that their forecasts are accurate and reliable before deploying them in operational settings. Existing evaluations often reduce forecast performance to a few metrics, potentially obscuring rare but systematic errors. This is especially ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0952197625023437",
+  "title": "Beyond the horizon: A comprehensive analysis of artificial ...",
+  "snippet": "Dec 15, 2025 \u00b7 The field of Artificial Intelligence (AI)-based weather forecasting is growing rapidly, with continuous progress in model development, techniques, and performance improvements. This paper provides a comprehensive overview of AI-based weather forecasting models, focusing on their current status, challenges, and directions for further development.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://arxiv.org/html/2406.20080v1",
+  "title": "AI for Extreme Event Modeling and Understanding ...",
+  "snippet": "Here, AI improved weather forecasting, model emulation, parameter estimation, and the prediction of extreme events. However, the latter comes with specific challenges, such as developing accurate predictors from noisy, heterogeneous and limited annotated data.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://arxiv.org/pdf/2404.17652",
+  "title": "Validating Deep-Learning Weather Forecast Models on Recent ...",
+  "snippet": "Significance statement With the performance of machine-learning-based weather forecasting models improving rapidly, thorough analyses are needed to ensure that their forecasts are accurate and reliable before deploying them in operational settings. Existing evaluations often reduce forecast performance to a few metrics, potentially obscuring rare but systematic errors. This is especially ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://frontaliereticino.ch/en/cross-border-articles/ai-weather-extreme-events/",
+  "title": "AI fails to predict extreme weather events: University of Geneva study",
+  "snippet": "In case of forecasts of extreme weather events, it is important to follow some guidelines to ensure safety and well-being. Here are some concrete steps: 1. Monitor forecasts: Use reliable sources such as the Swiss and Italian meteorological services to obtain updated information.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2023/rise-machine-learning-weather-forecasting",
+  "title": "The rise of machine learning in weather forecasting | ECMWF",
+  "snippet": "ML-based weather prediction models have developed rapidly over the last year with exciting results.How skilful are the latest ML-based weather forecasts? First, the headline scores of the released ML-based models hold up to independent evaluation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations of machine learning weather forecasting models when predicting extreme weather events or rare meteorological phenomena?",
+  "url": "https://medium.com/@tim293130/using-artificial-intelligence-to-predict-extreme-weather-events-42d175994e4d",
+  "title": "Using Artificial Intelligence to Predict Extreme Weather Events | by Tim",
+  "snippet": "Predicting extreme weather uses these two methods as a base and uses a specialized method which is different for each weather event.Traditional NWP models face significant limitations that become especially problematic when predicting extreme weather events",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

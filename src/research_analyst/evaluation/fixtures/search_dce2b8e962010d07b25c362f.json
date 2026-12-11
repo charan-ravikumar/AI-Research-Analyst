@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+  "title": "Retrieval-augmented generation - Wikipedia",
+  "snippet": "Retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources. With RAG, LLMs first refer to a specified set of documents, then respond to user queries.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://www.unite.ai/overcoming-llm-hallucinations-using-retrieval-augmented-generation-rag/",
+  "title": "Overcoming LLM Hallucinations Using Retrieval Augmented...",
+  "snippet": "Exploring the Solution for LLM Hallucinations: How Retrieval Augmented Generation (RAG) Works. In 2020, LLM researchers introduced a technique called Retrieval Augmented Generation (RAG) to mitigate LLM hallucinations by integrating an external data source.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://atlan.com/know/llm-hallucinations/",
+  "title": "LLM Hallucinations: Why They Happen and How to Reduce Them...",
+  "snippet": "Why LLM hallucinations happen. Hallucinations arise from training data limitations, knowledge cutoffs, ambiguous prompts, and \u2014 most critically in enterprise settings \u2014 retrieval context that is stale, conflicting, or ungoverned.What Is Retrieval-Augmented Generation (RAG)?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://www.linkedin.com/pulse/mitigating-hallucinations-large-language-models-role-suyash-sumaroo-2lvme",
+  "title": "Mitigating Hallucinations in Large Language Models: The Role of...",
+  "snippet": "Retrieval-Augmented Generation (RAG) represents a pivotal shift in the design and operation of Large Language Models (LLMs), addressing critical limitations such as the propensity for hallucinations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://zilliz.com/learn/build-rag-with-milvus-lite-llama3-and-llamaindex",
+  "title": "How to Build Retrieval Augmented Generation (RAG)... - Zilliz Learn",
+  "snippet": "Retrieval Augmented Generation (RAG) is a method for mitigating LLM hallucinations. Learn how to build a chatbot RAG with Milvus, Llama3, and LlamaIndex.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://www.singlestore.com/blog/llm-hallucinations-and-mitigation-strategies/",
+  "title": "LLM Hallucinations and Mitigation Strategies | Build AI-Enriched...",
+  "snippet": "Types of LLM hallucinations. LLM hallucination mitigation strategies. Prompting. Retrieval Augmented Generation (RAG). Mitigating hallucinations in your LLM apps with SingleStore. Start building now. Get started with SingleStore Helios today and receive $500 in credits.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://sharur7.medium.com/how-to-stop-llm-hallucinations-in-retrieval-augmented-generation-rag-5ef2894f9cd6",
+  "title": "How to Stop LLM Hallucinations in Retrieval-Augmented... | Medium",
+  "snippet": "Retrieval-Augmented Generation (RAG) is designed to mitigate this problem by grounding the LLM with external knowledge.Your retriever is the foundation of RAG. If the retrieval layer provides noisy or irrelevant results, hallucinations are almost guaranteed.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://www.scalegen.ai/blog-v1.0/addressing-llm-hallucination-with-rag-innovative-solutions",
+  "title": "LLMs in Production 102: Addressing LLM Hallucination with RAG",
+  "snippet": "Fixing LLM Hallucinations: The Mechanism of Retrieval Augmented Generation (RAG). Retrieval-Augmented Generation (RAG) is an innovative approach aimed at enhancing the performance of LLMs by seamlessly integrating external knowledge sources.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://ruxidata.com/community/llm-hallucination-mitigation-techniques",
+  "title": "Llm Hallucination Mitigation: 5 Proven... \u2014 Ruxi Data Community",
+  "snippet": "Retrieval-Augmented Generation (RAG) stands as a leading technique for enhancing the factual accuracy of LLM outputs. Unlike traditional LLMs that rely solely on their internal, pre-trained knowledge, RAG systems integrate an external retrieval step.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What is the role of Retrieval-Augmented Generation (RAG) in mitigating LLM hallucinations?",
+  "url": "https://sergicontre.github.io/sotsog.tech/posts/llm-hallucinations/",
+  "title": "Patterns to mitigate LLM hallucinations",
+  "snippet": "Mitigating hallucinations in LLMs with Retrieval-Augmented Generation. Patterns to mitigate LLM hallucinations. Contextual vector retrieval and generation pattern.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

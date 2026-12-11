@@ -56,3 +56,85 @@
 
 > Cost: Claude at Anthropic list prices per 1M tokens (Snowflake Cortex bills in credits; set LLM_PRICE_PER_1M_TOKENS for your rates); Gemini only if priced there. Building the test set (consensus + edits) cost $1.6128 (+ edits) more. Biases: the clean set is what Sonnet and Opus already agreed on, so their false-flag rates are optimistic; Sonnet wrote the negation/absolute edits.
 <!-- judge-stress-test:end -->
+
+<!-- citation-drift:start -->
+## Citation drift: deliberately swapped markers
+
+Each cited sentence of a saved report gets one of its [n] markers swapped for another source's number; the detector (grounding/drift.py, token containment against the sentences that cite the same number) should flag it. The report itself stands in for the draft, so the false-flag rate on untouched sentences is a floor.
+
+| report | swaps | caught | untouched sentences flagged |
+|---|---|---|---|
+| how-close-are-solid-state-batteries-to-commercial-electric-v | 27 | 27 (100%) | 0/27 |
+| what-are-the-main-applications-and-risks-of-large-language-m | 39 | 36 (92%) | 0/40 |
+| what-does-the-evidence-say-about-the-effect-of-remote-work-o | 29 | 27 (93%) | 0/29 |
+| what-is-the-current-state-of-crispr-based-gene-therapies-in- | 23 | 23 (100%) | 0/23 |
+| what-progress-has-been-made-in-quantum-error-correction-and- | 36 | 36 (100%) | 0/36 |
+| **all** | **154** | **149 (97%)** | **0/155** |
+<!-- citation-drift:end -->
+
+<!-- agent-profile:start -->
+## Where a report's tokens, calls and time go (per agent)
+
+Mean per report over 15 saved benchmark report(s), from each run's usage_summary. LLM seconds = summed call latency (parallel branches overlap, so it exceeds wall time); '–' = the saved summaries predate per-agent timing.
+
+| agent | calls | prompt tokens | output tokens | thinking tokens | share of tokens | LLM seconds |
+|---|---|---|---|---|---|---|
+| reader | 9.8 | 10,964 | 1,778 | 0 | 52% | 15.9 |
+| writer | 2.0 | 4,511 | 2,322 | 0 | 28% | 18.5 |
+| synthesizer | 4.4 | 2,998 | 919 | 0 | 16% | 6.5 |
+| searcher | 4.5 | 759 | 79 | 0 | 3% | 6.3 |
+| planner | 1.0 | 235 | 175 | 0 | 2% | 1.8 |
+
+Source: the 15 `cost_baseline` reports of `results/cost_latency_20261210-155225.json` (production pipeline without the review loop; fast agents on gemini-3.5-flash-lite, writer on gemini-3.8-flash).
+<!-- agent-profile:end -->
+<!-- retry-cooldown:start -->
+## Retry cooldown for Gemini 503 "high demand"
+
+Measured on the 2026-12-10 cost benchmark (45 runs, `gemini-3.5-flash-lite` on two free-tier keys), old policy: 4 attempts,
+an immediate switch to the other key on odd attempts, 8 s x attempt otherwise (about 12-16 s of total wait).
+
+| measurement | value |
+|---|---|
+| attempts / of them 503 | 422 / 129 (31%) |
+| 503 share in the worst minutes | 43-57%, with successes in the same minute (partial overload, not an outage) |
+| P(next attempt also 503), retries 1 -> 2 -> 3 -> 4 | 38% -> 40% -> 58% (retries inside the spike) |
+| longest spell with >= 50% 503s | ~2 minutes (15:07-15:08) |
+| calls that failed after all retries | 7 (each lost one research branch) |
+
+A 503 is the model overloaded for every account, so the second key fails alike: switching keys without waiting does not
+help (it still does for a 429, which is per account).  Google's retry strategy (ai.google.dev/gemini-api/docs/troubleshooting
+#retry-strategy): exponential backoff from ~1 s, doubling, with jitter, each wait capped at 60 s.  To outlast a ~120 s
+spell the waits must add up to at least 120 s: 1 + 2 + 4 + 8 + 16 + 32 + 60 = **123 s over 7 retries = 8 attempts**
+(`LLM_MAX_RETRIES=8`, `LLM_BACKOFF_INITIAL_SECONDS=1`, `LLM_BACKOFF_MAX_SECONDS=60`, up to +20% jitter).  A call that still
+fails is retried once on the same model through Snowflake when the role may use it (`SNOWFLAKE_FAILOVER`).
+<!-- retry-cooldown:end -->
+
+<!-- cost-latency:start -->
+## Cost and latency: cheaper settings for the planner, reader and query rewrite
+
+Baseline `cost_baseline`; a change is kept only if rubric completeness (share of each question's must-cover points covered) stays within 0.05 of the baseline and it is cheaper, or faster at both P95 and mean. Cost per report at Gemini list prices (pipeline only, not the evaluation judge), with the schema tokens Snowflake AI_COMPLETE adds removed so both routes count tokens alike. Latency = a report's summed LLM-call time (recorded per call, so cache replays keep it); P95 = 95th percentile.
+
+| config | change | reports | cost / report | vs baseline | P95 latency | mean latency | completeness | Δ completeness | keep? |
+|---|---|---|---|---|---|---|---|---|---|
+| cost_baseline | – | 15 | $0.0240 | – | 103s | 49s | 0.491 | – | baseline |
+| cheap_all | agent_models=planner=gemini-3.1-flash-lite,reader=gemini-3.1-flash-lite,query_rewrite=gemini-3.1-flash-lite | 15 | $0.0242 | +1% | 82s | 68s | 0.478 | -0.013 | **no** |
+| cheap_reader | agent_models=reader=gemini-3.1-flash-lite | 15 | $0.0246 | +3% | 94s | 61s | 0.524 | +0.033 | **no** |
+
+Run: 15 golden queries x 3 configs (`--sample-offset 100`), 2026-12-10, result file `results/cost_latency_20261210-155225.json`
+(a replay of the live run `cost_latency_20261210-145547.json` with the 7 branches that had failed on 503s filled in).
+Routes: `gemini-3.5-flash-lite` on the Gemini API (two free-tier keys); `gemini-3.8-flash` (writer, all configs) and
+`gemini-3.1-flash-lite` on Snowflake Cortex (`SNOWFLAKE_MODELS`), because both returned 503 on the Gemini API.
+
+**Result: no change is kept; the baseline settings stay.**
+
+* The cheaper model does make the agents before the writer cheaper: planner + searcher + reader + synthesizer cost
+  $0.0119 per report in the baseline and $0.0106 in `cheap_all` (schema tokens removed).
+* But 3.1 Flash-Lite keeps more facts (10.9 vs 9.8 reader calls per report, more sources), so the writer -- on the
+  far pricier `gemini-3.8-flash` ($3.75 / 1M output) -- writes ~13% longer reports: $0.0121 -> $0.0136.  Net: +1% to +3%.
+* Model time is longer on the Snowflake route (mean 68 s / 61 s vs 49 s); the P95 is within noise at 15 reports.
+  Live wall-clock P95 of the first run (132 s / 212 s / 62 s) was dominated by 503 backoff waits, not by the models.
+* Completeness moved by -0.013 / +0.033, inside the 0.05 band, so quality is not what rules these out.
+
+Where the money is: the writer is ~50-57% of a report's cost (one or two calls, but `gemini-3.8-flash` output).  The next
+lever is the writer, not the planner / reader / query rewrite.
+<!-- cost-latency:end -->

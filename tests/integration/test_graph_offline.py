@@ -6,7 +6,7 @@ import uuid
 import pytest
 from langgraph.types import Command
 
-from tests.helpers import FakeLLM, initial_state, make_search
+from tests.helpers import FakeLLM, initial_state, make_search, reader_answer
 
 N, R = 4, 3
 
@@ -34,7 +34,7 @@ def test_branch_failure_is_isolated(run_graph):
     def reader(prompt, n):
         if "aspect 2" in prompt[1]["content"]:
             raise RuntimeError("All LLM providers failed after retries.")
-        return json.dumps({"facts": [{"source": 1, "content": "A fact.", "confidence": 0.9}]})
+        return reader_answer(prompt, ("A fact.", "P1"))
 
     res = run_graph(FakeLLM(N, {"reader": reader}), make_search(R))
     assert len(res["draft"]) == N - 1                      # other branches survive
@@ -128,7 +128,7 @@ def test_reader_prompt_delimits_untrusted_snippet(run_graph):
     fake = FakeLLM(N)
     run_graph(fake, make_search(1, snippet=inj))
     sys_msg, user_msg = [p for r, p in fake.prompts if r == "reader"][0][:2]
-    assert "<source" in user_msg["content"] and "<text>" in user_msg["content"] and inj in user_msg["content"]
+    assert "<source" in user_msg["content"] and '<passage id="P1"' in user_msg["content"] and inj in user_msg["content"]
     assert "untrusted" in sys_msg["content"].lower()
 
 
@@ -157,10 +157,8 @@ def _cited_synth(prompt, n):
 
 
 def _reader_facts(prompt, n):
-    return json.dumps({"facts": [
-        {"source": 1, "content": "Machine learning shortens early drug screening cycles.", "confidence": 0.9},
-        {"source": 99, "content": "Unattributable claim.", "confidence": 0.9},      # bad source id -> discarded
-    ]})
+    return reader_answer(prompt, ("Machine learning shortens early drug screening cycles.", "P1"),
+                         ("Unattributable claim.", "P99"))                   # unknown passage id -> discarded
 
 
 def _echo_writer(prompt, n):
@@ -275,7 +273,7 @@ def test_reader_tries_the_next_batch_when_the_first_yields_no_facts(run_graph, m
         content = prompt[1]["content"]
         # make_search urls end in /0../5: only the SECOND batch (sources /3../5) contains usable facts
         if any(f"/{i}</url>" in content for i in (3, 4, 5)):
-            return json.dumps({"facts": [{"source": 1, "content": "A real fact.", "confidence": 0.9}]})
+            return reader_answer(prompt, ("A real fact.", "P1"))
         return json.dumps({"facts": []})
 
     fake = FakeLLM(N, {"reader": reader})
@@ -297,7 +295,7 @@ def test_reader_does_not_retry_when_the_first_batch_works(run_graph, monkeypatch
 # ── early-stop reading ────────────────────────────────────────────────────────
 
 def _facts(*contents):
-    return json.dumps({"facts": [{"source": 1, "content": c, "confidence": 0.9} for c in contents]})
+    return lambda prompt: reader_answer(prompt, *[(c, "P1") for c in contents])
 
 
 def _batch_reader(by_batch):
@@ -306,8 +304,8 @@ def _batch_reader(by_batch):
         content = prompt[1]["content"]
         for marker, answer in by_batch.items():
             if f"/{marker}</url>" in content:
-                return answer
-        return _facts()
+                return answer(prompt)
+        return _facts()(prompt)
     return reader
 
 
@@ -374,7 +372,8 @@ def _writer_with(marker_style):
     def writer(prompt, n):
         body = {"ascii": "[1]", "fullwidth": "【1】", "dagger": "【1†source】", "list": "[1, 1]", "none": ""}[marker_style]
         return (f"## Executive Summary\nMachine learning shortens early drug screening cycles considerably {body}.\n"
-                f"## Key Findings\n- Faster screening for many teams {body}\\n## Detailed Analysis\nMore detail follows here {body}.\n"
+                f"## Key Findings\n- Machine learning shortens drug screening for many teams {body}\\n## Detailed Analysis\n"
+                f"Early drug screening cycles are considerably shorter with machine learning {body}.\n"
                 "## Contradictions and Conflicting Evidence\nNone.\n## Knowledge Gaps and Limitations\n- limits").replace("\\n", "\n")
     return writer
 
@@ -457,3 +456,61 @@ def test_final_report_lists_only_cited_references_after_sanitising():
     report, body, removed, cited = finalize_report("## Executive Summary\nClaim [1](javascript:alert) and [2] [9].", refs)
     assert cited == {2} and removed == 1
     assert "[1]" not in report and "[2] B — https://b.example" in report
+
+
+# ── quote-anchored facts through the whole graph ─────────────────────────────
+
+def test_quote_verified_rate_is_reported_per_run_and_unverified_facts_are_dropped(run_graph):
+    def reader(prompt, n):
+        return reader_answer(prompt, ("An honest fact from the passage.", "P1"),
+                             ("An invented fact.", "P1", "Words that never appeared in any passage at all."))
+
+    res = run_graph(FakeLLM(N, {"reader": reader}), make_search(2))
+    stats = res["citation_stats"]
+    assert (stats["quotes"], stats["quotes_verified"], stats["quote_verified_rate"]) == (2 * N, N, 0.5)
+    assert all(f.quote and f.passage_id for f in res["extracted_facts"])
+    assert not any(f.content == "An invented fact." for f in res["extracted_facts"])
+    assert all("quotes=1/2" in r for r in res["routing_history"] if r.startswith("branch |"))
+
+
+def test_grounding_judge_reads_the_cited_passages_not_the_extracted_facts(run_graph):
+    def writer(prompt, n):
+        return ("## Executive Summary\nMachine learning shortened early drug screening for the teams studied [1].\n"
+                "## Key Findings\n- Screening with machine learning finished months sooner than before [1].\n"
+                "## Detailed Analysis\nTrials that used the models finished their screening stage early [1].\n"
+                "## Contradictions and Conflicting Evidence\nNone.\n## Knowledge Gaps and Limitations\n- limits")
+
+    fake = FakeLLM(N, {"reader": _reader_facts, "synth": _cited_synth, "writer": writer})
+    res = run_graph(fake, make_search(2, snippet="Screening trials finished two months sooner with the new models."))
+    assert res["cited_passage_ids"]
+    judge_user = [p for r, p in fake.prompts if r == "judge"][0][1]["content"]
+    evidence = judge_user.split("<evidence>")[1]
+    assert "Screening trials finished two months sooner" in evidence
+    assert "Machine learning shortens early drug screening cycles" not in evidence     # the Reader's paraphrase
+
+
+# ── citation drift: the Writer moves a marker onto a claim the draft never tied to that source ──
+
+_DRIFTED = ("## Executive Summary\nMachine learning shortens early drug screening cycles considerably [1].\n"
+            "## Key Findings\n- Quantum annealers will replace every classical supercomputer within a decade [1].\n"
+            "## Detailed Analysis\nEarly drug screening cycles are considerably shorter with machine learning [1].\n"
+            "## Contradictions and Conflicting Evidence\nNone.\n## Knowledge Gaps and Limitations\n- limits")
+_FIXED = _DRIFTED.replace("- Quantum annealers will replace every classical supercomputer within a decade [1].",
+                          "- Machine learning shortens drug screening for many teams [1].")
+
+
+def test_drifted_citations_trigger_one_writer_retry_with_the_problems(run_graph):
+    fake, res = _cited_graph(run_graph, lambda p, n: _DRIFTED if n == 1 else _FIXED)
+    assert fake.calls["writer"] == 2
+    retry = [p for r, p in fake.prompts if r == "writer"][1][-1]["content"]
+    assert "CITATION DRIFT" in retry and "Quantum annealers" in retry
+    stats = res["citation_stats"]
+    assert stats["drift_rate"] == 0.0 and stats["drift_flagged"] == 0 and stats["drift_checked"] == 3
+
+
+def test_drift_left_after_the_retry_is_flagged_in_citation_stats(run_graph):
+    fake, res = _cited_graph(run_graph, lambda p, n: _DRIFTED)
+    assert fake.calls["writer"] == 2                                  # one retry, then accept and flag
+    stats = res["citation_stats"]
+    assert stats["drift_flagged"] == 1 and stats["drift_rate"] == round(1 / 3, 3)
+    assert "Quantum annealers" in stats["citation_drift"][0]["sentence"] and stats["citation_drift"][0]["refs"] == [1]

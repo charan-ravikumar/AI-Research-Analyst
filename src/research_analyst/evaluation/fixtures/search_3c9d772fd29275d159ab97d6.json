@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://arxiv.org/html/2502.14318",
+  "title": "Line Goes Up? Inherent Limitations of Benchmarks for Evaluating...",
+  "snippet": "Scieval: A multi-level large language model evaluation benchmark for scientific research. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 38, pages 19053\u201319061, 2024.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://www.alphaxiv.org/abs/2508.15361",
+  "title": "A Survey on Large Language Model Benchmarks | alphaXiv",
+  "snippet": "Pixiu: a large language model, instruction data and evaluation benchmark for finance. In Proceedings of the 37th International Conference on Neural Information Processing Systems, pages 33469\u201333484, 2023.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://aclanthology.org/2024.findings-emnlp.30.pdf",
+  "title": "An Open-Source Data Contamination Report for Large Language...",
+  "snippet": "Data contamination in model evaluation has be-come increasingly prevalent with the growing popularity of large language models. It allows models to \"cheat\" via memorisation instead of displaying true capabilities.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://paperswithcode.co/paper/110249",
+  "title": "Benchmarking Large Language Models Under Data Contamination...",
+  "snippet": "In the era of evaluating large language models (LLMs), data contamination has become an increasingly prominent concern. To address this risk, LLM benchmarking has evolved\u2026",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://www.researchgate.net/publication/397420506_Benchmarking_Large_Language_Models_Under_Data_Contamination_A_Survey_from_Static_to_Dynamic_Evaluation",
+  "title": "Benchmarking Large Language Models Under Data Contamination...",
+  "snippet": "Large language models (LLMs) are pre-trained and post-trained on vast amounts of loosely curated data, raising the possibility that these models may have been trained on proprietary datasets or the same benchmarks used for evaluation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://www.projectpro.io/article/mmlu-benchmark/1162",
+  "title": "MMLU Benchmark: Definition, How to Run, Leaderboards, and Use...",
+  "snippet": "The MMLU (Massive Multitask Language Understanding) benchmark evaluates large language models across 57 subjects using multiple-choice questions, testing reasoning, knowledge, and generalization beyond single-task performance.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://www.deeplearning.ai/the-batch/the-problem-with-benchmark-contamination-in-ai/",
+  "title": "The Problem with Benchmark Contamination in AI",
+  "snippet": "Benchmark Tests Are Meaningless The problem with training data contamination in machine learning.Large language models are trained on datasets scraped from the web, which includes pages that contain answers to common questions that are used to test the models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://research.mental-momentum.ai/r/benchmark-contamination-large-language-ureujs",
+  "title": "Benchmark contamination in large language models",
+  "snippet": "Learn how benchmark contamination and training data leakage in large language models inflate AI test scores, masking the difference between memory and logic.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://www.edgepedia.org/language-model-benchmark",
+  "title": "Language model benchmark \u2014 Edgepedia",
+  "snippet": "A language model benchmark is a standardized collection of tasks, test data, and scoring rules used to measure language model performance, spanning tests like MMLU and SWE-bench.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://systems-analysis.info/md/eng/LLM_benchmarks.md",
+  "title": "systems-analysis.info/md/eng/LLM_benchmarks.md",
+  "snippet": "# Limitations and Current Issues - **Data Contamination**: The main threat to evaluation validity is the leakage of test data into training sets.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

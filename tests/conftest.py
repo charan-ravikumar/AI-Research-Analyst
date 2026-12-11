@@ -40,6 +40,7 @@ os.environ["JUDGE_EFFORT"] = ""
 os.environ["ANTHROPIC_API_KEY"] = ""             # never pick up real Claude / Snowflake credentials from .env
 os.environ["SNOWFLAKE_PAT"] = ""
 os.environ["SNOWFLAKE_ACCOUNT_URL"] = ""
+os.environ["SNOWFLAKE_MODELS"] = ""              # Cortex-routed Gemini tests opt in
 os.environ["REDIS_URL"] = "redis://127.0.0.1:1/0"   # unreachable on purpose
 os.environ["EXECUTION_MODE"] = "inline"          # job-system tests build their own store/worker
 
@@ -110,6 +111,7 @@ def reset_llm_state():
     _ax._cooldown_until = 0.0
     _ax._last_call = 0.0
     client._breaker.reset()
+    client._cortex_denied.clear()
     Path(os.environ["LLM_QUOTA_FILE"]).unlink(missing_ok=True)      # daily-request counter is per test
     Path(os.environ["RUNS_FILE"]).unlink(missing_ok=True)           # run history is per test
     from research_analyst.observability import metrics

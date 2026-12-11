@@ -14,3 +14,5 @@ class Fact(BaseModel):
     source_url: str
     source_title: str
     confidence: float = Field(ge=0.0, le=1.0)  # Reader's self-assessed confidence
+    quote: str = ""                             # verbatim words from the passage (verified in code)
+    passage_id: str = ""                        # Passage.id the quote was found in

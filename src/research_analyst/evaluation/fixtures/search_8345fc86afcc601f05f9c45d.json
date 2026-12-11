@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://en.wikipedia.org/wiki/Large_language_model",
+  "title": "Large language model - Wikipedia",
+  "snippet": "The majority of large models are language models or multimodal models with language capacity. Before the emergence of transformer-based models in 2017, some language models were considered large relative to the computational and data constraints of their time.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://aimultiple.com/ai-hallucination",
+  "title": "HALC-Bench: LLM Hallucination on Long-Context Retrieval Benchmark",
+  "snippet": "Hallucination rates across 26 top models range from 22% to 94% on this benchmark.23. The methodology drives this wide spread.A Survey on Large Language Model Hallucination via a Creativity Perspective.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://medium.com/@nvarshney97/the-hallucination-problem-of-large-language-models-5d7ab1b0f37f",
+  "title": "The Hallucination Problem of Large Language Models | Medium",
+  "snippet": "Hallucination in the context of language models refers to the generation of text or responses that seem syntactically sound, fluent, and\u2026Trusting Your Evidence: Hallucinate Less with Context-aware Decoding. How Language Model Hallucinations Can Snowball.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://arxiv.org/pdf/2505.23646",
+  "title": "Are Reasoning Models More Prone to Hallucination?",
+  "snippet": "Limitations. Broader Impact. LLM-as-a-Judge Template for the SimpleQA and TriviaQA. Licenses for existing assets. Details of Decoding Parameters.Large language models (LLMs) demonstrate their capability to solve complex tasks through long chain-of-thought (CoT) reasoning [33].",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1622292/full",
+  "title": "Frontiers | Survey and analysis of hallucinations in large language...",
+  "snippet": "Hallucination in Large Language Models (LLMs) refers to outputs that appear fluent and coherent but are factually incorrect, logically inconsistent, or entir...Large Language Models, hallucination, prompt engineering, model behavior, GPT-4, LLaMA, DeepSeek, attribution framework.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://www.linkedin.com/posts/ray-wang99_hallucination-rates-of-different-large-language-activity-7416413283584360448-HRTV",
+  "title": "Large Language Model Hallucination Rates Compared... | LinkedIn",
+  "snippet": "Hallucination rates of different large language models\u2014meaning the proportion of questions where the model gives an incorrect answer.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://hub.stabilarity.com/citation-hallucination-rates-in-llm-generated-research-a-2025-benchmark-across-10-models/",
+  "title": "Citation Hallucination Rates in LLM-Generated... - Stabilarity Hub",
+  "snippet": "Citation hallucination \u2014 the generation of fabricated scholarly references by large language models (LLMs) \u2014 poses a critical risk to the integrity of.Citation: Ivchenko, O. (2026). Citation Hallucination Rates in LLM-Generated Research: A 2025 Benchmark Across 10 Models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://github.com/showlab/Awesome-MLLM-Hallucination",
+  "title": "GitHub - showlab/Awesome-MLLM-Hallucination: A curated list of...",
+  "snippet": "Awesome MLLM Hallucination Awesome. Hallucination of Multimodal Large Language Models: A Survey. News! VaLiD Mitigating the Hallucination of Large Vision Language Models by Visual Layer Fusion Contrastive Decoding (Nov. 24, 2024).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://www.researchgate.net/publication/392505326_Mitigating_Hallucinations_in_Multi-modal_Large_Language_Models_via_Image_Token_Attention-Guided_Decoding",
+  "title": "Mitigating Hallucinations in Multi-modal Large Language Models via...",
+  "snippet": "Multimodal large language models (MLLMs) have achieved impressive performance in understanding and describing visual content, setting new state-of-the-art results on a variety of visual question answering (VQA) benchmarks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://www.hack2interview.com/company/zillow/question/explain-why-llms-produce-hallucinations/answer",
+  "title": "Explain why LLMs produce hallucinations \u2014 Zillow interview answer",
+  "snippet": "Build and return a structured, interview-ready response to Explain why LLMs produce hallucinations. Large language models (LLMs) are known to hallucinate\u2014that is, they sometimes produce fluent, confident answers that are factually incorrect or unsupported by any source.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

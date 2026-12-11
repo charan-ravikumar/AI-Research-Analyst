@@ -1,0 +1,22 @@
+[
+ {
+  "sub_question": "What are the projected market demand sectors and long-term growth forecasts for green hydrogen globally?",
+  "url": "https://arxiv.org/abs/2203.12426v1",
+  "title": "Impact of demand growth on decarbonizing India's electricity sector and the role for energy storage",
+  "snippet": "[2022] Global energy sector decarbonization efforts are contingent on technology choices for energy production and end-use in emerging markets such as India, where air conditioning is expected to be a major driver for electricity demand growth. Here, we use an integrated demand-supply framework to quantify the impacts of demand growth and temporal patterns on long-term electricity system evolution. Under projected renewables and Li-ion storage cost declines, our supply-demand modeli",
+  "full_text": "Global energy sector decarbonization efforts are contingent on technology choices for energy production and end-use in emerging markets such as India, where air conditioning is expected to be a major driver for electricity demand growth. Here, we use an integrated demand-supply framework to quantify the impacts of demand growth and temporal patterns on long-term electricity system evolution. Under projected renewables and Li-ion storage cost declines, our supply-demand modeling points to renewables contributing substantially (46-67%) to meet annual electricity demand in India by 2030. However, without appropriate policy measures to phase out existing coal generation, even such rapid adoption of renewable energy coupled with one or more technological levers such as low-cost energy storage and demand-side measures such as setting aggressive AC efficiency standards and deploying distribution level storage, are insufficient to reduce annual CO2 emissions in 2050 vs. 2020 because of the relatively higher growth rate of projected electricity demand over this period.",
+  "passages": [],
+  "source_type": "arxiv",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the projected market demand sectors and long-term growth forecasts for green hydrogen globally?",
+  "url": "https://arxiv.org/abs/1708.06704v1",
+  "title": "Unemployment: Study of Causes and Possible Solutions",
+  "snippet": "[2017] The following measures against unemployment are proposed: In the short term, to promote greater income for the poorest sectors. It is shown that this can be paid with the resulting increased production, without losing income to the other economic agents. In the mid term, the creation of ad-hoc companies for investment in projects profitable but long lasting. And in the long run, the abandonment of the competitive models. As these proposals go against current ideas (liberalisa",
+  "full_text": "The following measures against unemployment are proposed: In the short term, to promote greater income for the poorest sectors. It is shown that this can be paid with the resulting increased production, without losing income to the other economic agents. In the mid term, the creation of ad-hoc companies for investment in projects profitable but long lasting. And in the long run, the abandonment of the competitive models. As these proposals go against current ideas (liberalisation, labour market flexibility, free market, etc.), the statements are rigorously demonstrated, even at the risk of making the lecture harder. Part 1 explores the problem and uses a simple model and others heuristic arguments to create familiarity with macroeconomic models. Part 2 is a simplified summary of Macroeconomic Theory textbook. It serves as a review to the reader whose knowledge in economy are out of date, or as a first approximation to the topic if he or she does not have them. In the light of the theory, economic policies are evaluated for the Argentine case in the 90's. The work accepts the Keynesian explanation of unemployment (insufficient demand), but we disagree on its solution (public expenditure). Finally, in Part 3 we elaborate and justify the proposals.",
+  "passages": [],
+  "source_type": "arxiv",
+  "quality": 0.0
+ }
+]

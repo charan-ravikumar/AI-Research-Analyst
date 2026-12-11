@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://arxiv.org/html/2605.20591",
+  "title": "Do No Harm? Hallucination and Actor-Level Abuse in Web-Deployed...",
+  "snippet": "No existing study evaluates how developer choices drive clinical hallucination or abuse. To fill this gap, we present HAA-MedGPT, the first large-scale dataset and framework for detecting Hallucination and Actor-level Abuse in OpenAI-deployed Medical GPTs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://link.springer.com/article/10.1186/s12909-023-04698-z",
+  "title": "Revolutionizing healthcare: the role of artificial intelligence in clinical...",
+  "snippet": "AI-powered patient care. AI virtual healthcare assistance. With continuously increasing demands of health care services and limited resources worldwide, finding solutions to overcome these challenges is essential [82].",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11047988/",
+  "title": "The Role of AI in Hospitals and Clinics: Transforming Healthcare in...",
+  "snippet": "As healthcare systems around the world face challenges such as escalating costs, limited access, and growing demand for personalized care, artificial intelligence (AI) is emerging as a key force for transformation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://aimedicalstartup.com/risks-of-ai-in-healthcare/",
+  "title": "Risks of AI in Healthcare - AiMedicalStartup",
+  "snippet": "Generative AI, ChatGPT & LLM Risks in Healthcare. Explore how foundational models and GenAI tools pipeline critical risks into medical environments. Click or hover on any item to view its details.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://www.sap.com/resources/what-is-ai-bias",
+  "title": "What is AI bias? Causes, effects, and mitigation strategies | SAP",
+  "snippet": "AI bias refers to discrimination embedded in AI systems, resulting in unfair, or harmful results. Learn where it comes from and how to mitigate it.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://aimultiple.com/ai-bias",
+  "title": "Bias in AI: Examples and 6 Ways to Fix it",
+  "snippet": "2. Racial bias in healthcare risk algorithm. A health care risk-prediction algorithm that is used on more than 200 million U.S. citizens, demonstrated racial bias because it relied on a faulty metric for determining the need.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://www.johnsnowlabs.com/generative-ai-healthcare/",
+  "title": "Generative AI in Healthcare: Use Cases, Benefits, Challenges of...",
+  "snippet": "With solutions like FunctionalMind and advancements in AI-driven precision medicine, generative AI in healthcare is proving to be actively reshape patient care. Whether through AI-powered clinical agents or personalized functional medicine...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://www.scientificamerican.com/article/ai-chatbots-can-diagnose-medical-conditions-at-home-how-good-are-they/",
+  "title": "AI Chatbots Can Diagnose Medical Conditions at Home. How Good...",
+  "snippet": "Other solutions could involve LLM developers controlling the sources that the bots pull from or armies of fact-checkers manually addressing falsehoods as they see them, which would deter the bots from giving those answers in the future.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2023.1278186/full",
+  "title": "Frontiers | Your robot therapist is not your therapist: understanding the...",
+  "snippet": "Bias in AI algorithms. 7. Fostering autonomy: are psychological AI-chatbots enablers or disablers? 8. Measures to avoid the risk of therapeutic misconception.TM is a phenomenon that is widely discussed in research ethics when considering research studies and clinical trials.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias, hallucination, and clinical error manifest as risks in LLM-driven healthcare solutions?",
+  "url": "https://www.researchgate.net/publication/376393674_Med-HALT_Medical_Domain_Hallucination_Test_for_Large_Language_Models",
+  "title": "Med-HALT: Medical Domain Hallucination Test for Large Language...",
+  "snippet": "... Taxonomies distinguish intrinsic hallucination (contradicting the input) from extrinsic hallucination (making unverifiable claims) [27]. In healthcare specifically, hallucinated clinical details, fabricated citations, and incorrect medication dosages pose direct patient safety risks [28,29]. ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

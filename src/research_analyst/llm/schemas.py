@@ -29,7 +29,8 @@ class PlannerOut(BaseModel):
 
 
 class ReaderFact(BaseModel):
-    source: int
+    passage_id: str
+    quote: str
     content: str
     confidence: float
 

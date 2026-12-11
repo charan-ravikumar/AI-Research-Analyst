@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://arxiv.org/pdf/2601.03027",
+  "title": "Reducing Hallucinations in LLMs via Factuality-Aware ...",
+  "snippet": "Abstract Preference alignment methods such as RLHF and Direct Preference Optimization (DPO) improve instruction following, but they can also reinforce hallucinations when preference judgments reward fluency and confidence over factual correctness. We introduce F-DPO (Factuality-aware Direct Preference Optimization), a simple extension of DPO that uses only binary factuality labels. F-DPO (i ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://dev.to/soumia_g_9dc322fc4404cecd/reducing-llm-hallucinations-in-2026-lora-f-dpo-and-the-math-that-actually-works-50e0",
+  "title": "Reducing LLM Hallucinations in 2026: LoRA, F-DPO, and the ...",
+  "snippet": "May 17, 2026 \u00b7 RLHF and DPO can therefore actively increase hallucination if the preference data rewards fluency over truth. F-DPO, published in January 2026 and updated in April 2026, fixes this with a simple modification.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://aws.amazon.com/blogs/machine-learning/fine-tune-large-language-models-with-reinforcement-learning-from-human-or-ai-feedback/",
+  "title": "Fine-tune large language models with reinforcement learning ...",
+  "snippet": "Apr 4, 2025 \u00b7 In this post, we introduce a state-of-the-art method to fine-tune LLMs by reinforcement learning, reviewed the pros and cons of RLHF vs. RLAIF vs. DPO, and saw how to scale LLM fine-tuning efforts with RLAIF. We also see how to implement an end-to-end RLAIF pipeline on SageMaker using the Hugging Face Transformer and TRL libraries, and using either off-the-shelf toxicity reward models to align ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://arxiv.org/abs/2305.18290",
+  "title": "[2305.18290] Direct Preference Optimization: Your Language ...On-Policy Self-Alignment with Fine-grained Knowledge Feedback ...A hallucination detection and mitigation framework for ...LLM Fine-tuning Techniques 2026: From RLHF to Parameter ...",
+  "snippet": "May 29, 2023 \u00b7 Notably, fine-tuning with DPO exceeds PPO-based RLHF in ability to control sentiment of generations, and matches or improves response quality in summarization and single-turn dialogue while being substantially simpler to implement and train. In this paper, we present Reinforcement Learning for Hallucination (RLFH), an on-policy self-alignment approach that uses fine-grained feedback for hallucination mitigation. Our approach enables LLMs themselves to explore their own knowledge boundaries through fine-grained, onpolicy feedback. Dec 3, 2025 \u00b7 To enhance the factual consistency of automatically generated summaries, this chapter introduces a dedicated framework for the detection and mitigation of hallucinations. Jan 13, 2026 \u00b7 Research Date: January 13, 2026 Status: Active research area with ongoing developments Executive Summary LLM fine-tuning in 2026 has evolved into a mature ecosystem with clear trade-offs between computational cost, performance, and ease of implementation. Modern techniques fall into three main categories: alignment methods (RLHF, DPO) that train models to follow human preferences, parameter ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://aclanthology.org/2025.findings-acl.271.pdf",
+  "title": "On-Policy Self-Alignment with Fine-grained Knowledge Feedback ...",
+  "snippet": "In this paper, we present Reinforcement Learning for Hallucination (RLFH), an on-policy self-alignment approach that uses fine-grained feedback for hallucination mitigation. Our approach enables LLMs themselves to explore their own knowledge boundaries through fine-grained, onpolicy feedback.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://www.nature.com/articles/s41598-025-31075-1",
+  "title": "A hallucination detection and mitigation framework for ...",
+  "snippet": "Dec 3, 2025 \u00b7 To enhance the factual consistency of automatically generated summaries, this chapter introduces a dedicated framework for the detection and mitigation of hallucinations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://zylos.ai/research/2026-01-13-llm-fine-tuning-techniques/",
+  "title": "LLM Fine-tuning Techniques 2026: From RLHF to Parameter ...",
+  "snippet": "Jan 13, 2026 \u00b7 Research Date: January 13, 2026 Status: Active research area with ongoing developments Executive Summary LLM fine-tuning in 2026 has evolved into a mature ecosystem with clear trade-offs between computational cost, performance, and ease of implementation. Modern techniques fall into three main categories: alignment methods (RLHF, DPO) that train models to follow human preferences, parameter ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://github.com/ZhishanQ/Awesome-LVLM-Hallucination-Purshow",
+  "title": "GitHub - ZhishanQ/Awesome-LVLM-Hallucination-Purshow \u00b7 GitHub",
+  "snippet": "FOHE: Mitigating Fine-Grained Hallucination by Fine-Tuning Large Vision-Language Models with Caption Rewrites, (Wang et al.) use ChatGPT to post-hoc correction. RLHF-V: Towards Trustworthy MLLMs via Behavior Alignment from Fine-grained Correctional Human Feedback.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://studybullet.com/course/fine-tuning-llms-lora-rlhf-deployment-deep-dive/",
+  "title": "Fine-Tuning LLMs: LoRA, RLHF & Deployment... - StudyBullet.com",
+  "snippet": "Learn full fine-tuning, RLHF, and DPO to align model behavior with human preferences and safety goals. Deploy, evaluate, and maintain a fine-tuned model in production, including monitoring and rollback planning.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do fine-tuning approaches, such as RLHF and direct preference optimization, play in reducing factual errors in LLMs?",
+  "url": "https://arxiv.org/html/2506.11417",
+  "title": "Stop learning it all to mitigate visual hallucination, Focus on the...",
+  "snippet": "These hallucinations particularly undermine model reliability in practical applications requiring accurate object identification. To address this challenge, we propose TL-DPO, a preference learning approach that mitigates hallucinations by focusing on targeted areas where they occur.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -13,7 +13,7 @@ from research_analyst.jobs.checkpoint import RedisCheckpointSaver
 from research_analyst.jobs.worker import Worker
 from research_analyst.observability import runs
 from research_analyst.pipeline.graph import build_graph
-from tests.helpers import FakeLLM, make_search
+from tests.helpers import FakeLLM, make_search, reader_answer
 
 LEASE_MS = 600
 
@@ -79,7 +79,7 @@ class Gate:
             self.hits += 1
             if self.hits == 1:
                 self.release.wait(20)
-        return '{"facts": [{"source": 1, "content": "A fact.", "confidence": 0.9}]}'
+        return reader_answer(prompt, ("A fact.", "P1"))
 
 
 # ── the normal path ───────────────────────────────────────────────────────────

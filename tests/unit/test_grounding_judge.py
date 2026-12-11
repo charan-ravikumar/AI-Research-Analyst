@@ -125,10 +125,19 @@ def test_agent_with_no_cited_claims_skips_without_calling_the_llm(monkeypatch):
     assert cv["judge"]["status"] == "skipped" and "judge" not in fake.calls
 
 
-def test_claim_cap_limits_what_is_judged(monkeypatch):
-    monkeypatch.setattr(settings, "grounding_judge_max_claims", 1)
-    cv = run_agent(FakeLLM(overrides={"judge": lambda p, n: verdict_json((1, "supported", [1]))}), monkeypatch)
-    assert list(cv["verdicts"]) == ["1"] and cv["summary"]["total_claims"] == 3
+def test_every_claim_is_judged_there_is_no_cap(monkeypatch):
+    long_report = "## Key Findings\n" + "\n".join(
+        f"- Ceramic electrolyte sample number {i} conducts lithium ions at room temperature [1]." for i in range(30))
+    calls = []
+
+    def judge_all(p, n):
+        ids = [int(x) for x in __import__("re").findall(r"^(\d+)\. ", p[1]["content"], flags=__import__("re").M)]
+        calls.append(ids)
+        return verdict_json(*[(i, "supported", [1]) for i in ids])
+
+    monkeypatch.setattr(settings, "grounding_judge_batch_size", 6)
+    cv = run_agent(FakeLLM(overrides={"judge": judge_all}), monkeypatch, {**state(), "final_report": long_report})
+    assert len(cv["verdicts"]) == 30 and cv["summary"]["total_claims"] == 30 and len(calls) == 5
 
 
 # ── graph node ───────────────────────────────────────────────────────────────

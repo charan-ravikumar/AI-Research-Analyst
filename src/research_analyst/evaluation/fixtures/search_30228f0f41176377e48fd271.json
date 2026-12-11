@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://hub.edubirdie.com/examples/weather-forecasting-using-machine-learning/",
+  "title": "Advancements in Machine Learning for Weather Forecasting - Free...",
+  "snippet": "Machine Learning Techniques in Weather Forecasting.As the adoption of machine learning in weather forecasting grows, several challenges must be addressed. One major concern is the interpretability of ML models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://christophm.github.io/interpretable-ml-book/interpretability.html",
+  "title": "2 Interpretability \u2013 Interpretable Machine Learning",
+  "snippet": "By default, machine learning models pick up biases from the training data. This could make your machine learning models racist and discriminate against underrepresented groups. Interpretability is a useful debugging tool for detecting bias in machine learning models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://medium.com/@sujanbhattarai.jr/large-language-models-in-weather-forecasting-revolution-or-evolution-a927baf3bf76",
+  "title": "Large Language Models in Weather Forecasting... | Medium",
+  "snippet": "Traditional Numerical Weather Prediction (NWP) models like ECMWF\u2019s Integrated Forecasting System and NOAA\u2019s Global Forecast System solve the primitive equations \u2014 a set of partial differential equations derived from the Navier-Stokes equations governing fluid motion.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://www.linkedin.com/advice/3/how-can-you-ensure-interpretability-machine-learning-fdfse",
+  "title": "Interpretability in Machine Learning for Time-Series Forecasting",
+  "snippet": "Learn how to ensure interpretability in machine learning models for time-series forecasting, using four steps: model selection, feature engineering, interpretation methods, and evaluation and communication.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://aaqr.org/articles/aaqr-23-06-oa-0151",
+  "title": "Interpretable Machine Learning Approaches for Forecasting and...",
+  "snippet": "ABSTRACT Many studies use machine learning to predict atmospheric pollutant levels, prioritizing accuracy over interpretability. This systematic review will focus on reviewing studies that have utilized interpretable machine learning models to enhance interpretability while maintaining...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://www.researchgate.net/publication/348032815_Explainable_AI_A_Review_of_Machine_Learning_Interpretability_Methods",
+  "title": "(PDF) Explainable AI: A Review of Machine Learning Interpretability...",
+  "snippet": "An interpretable model does not necessarily translate to one that humans are able to. understand the internal logic of or its underlying processes. Therefore, regarding machine. learning systems, interpretability does not axiomatically entail explainability, or vice versa.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://www.analyticsvidhya.com/blog/2019/08/decoding-black-box-step-by-step-guide-interpretable-machine-learning-models-python/",
+  "title": "Interpretable Machine Learning | LIME In Machine Learning",
+  "snippet": "Interpretable machine learning is key to understanding how machine learning models work. In this article learn about LIME and python implementation of it.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://www.academia.edu/69173655/Machine_Learning_Interpretability_A_Science_rather_than_a_tool",
+  "title": "(PDF) Machine Learning Interpretability: A Science rather than a tool",
+  "snippet": "How does interpretability impact machine learning model usability in real-world applications?add.How does the LIME method enhance interpretability of machine learning models?add.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://www.mathworks.com/discovery/interpretability.html",
+  "title": "Interpretability - MATLAB & Simulink",
+  "snippet": "Learn about interpretability: how it works, why it matters, and how to use MATLAB to perform interpretability. Resources include videos, examples, and documentation covering interpretability and explainability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does the interpretability of machine learning models impact their adoption in operational weather forecasting?",
+  "url": "https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2025.1569716/full",
+  "title": "Frontiers | Transforming mining energy optimization: a review of...",
+  "snippet": "Machine learning models such as Artificial Neural Networks (ANNs), Reinforcement Learning (RL), and hybrid models can identify consumption patterns, forecast operational anomalies, and streamline the utilization of resources across the mining value chain.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

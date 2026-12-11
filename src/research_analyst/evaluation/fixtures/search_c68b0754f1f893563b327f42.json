@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://github.com/NishilBalar/Awesome-LVLM-Hallucination",
+  "title": "GitHub - NishilBalar/Awesome-LVLM-Hallucination: up-to-date...",
+  "snippet": "Hallu-PI: Evaluating Hallucination in Multi-modal Large Language Models within Perturbed Inputs (02 August, 2024). Constructed hallucination evaluation benchmark with perturbed inputs with 7 different purturbed scenarios. 12 SOTA MLLMs are benchmarked.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://arxiv.org/html/2603.19765v1",
+  "title": "FREAK: A Fine-grained Hallucination Evaluation Benchmark for...",
+  "snippet": "Abstract. Multimodal Large Language Models (MLLMs) suffer from hallucinations. Existing hallucination evaluation benchmarks are often limited by over-simplified tasks leading to saturated metrics...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://www.scribd.com/document/931129172/Meta-Research-Hallucination-Factuality",
+  "title": "HalluLens: Benchmarking LLM Hallucinations | PDF | Learning",
+  "snippet": "Halueval: A large-scale hallucination evaluation benchmark for large language models. In Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, pages 6449\u20136464, 2023b.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://ai-report.ca/arxiv-research-paper/diahalu--a-dialogue-level-hallucination-evaluation-benchmark-for-large--language-models",
+  "title": "DiaHalu: A Dialogue-level Hallucination Evaluation Benchmark for...",
+  "snippet": "Since large language models (LLMs) achieve significant success in recent years, the hallucination issue remains a challenge, numerous benchmarks are...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://awesome.ecosyste.ms/lists/showlab/awesome-mllm-hallucination",
+  "title": "Awesome-MLLM-Hallucination | Ecosyste.ms: Awesome",
+  "snippet": "Evaluating the Quality of Hallucination Benchmarks for Large Vision-Language Models.Long-Context Hallucination Evaluation for MultiModal Large Language Models. ![Star - hq/LongHalQA). Benchmarking Temporal Hallucinations in Vision LLMs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://qdata.github.io/deep2Read/fmrisk/L15/",
+  "title": "LLM Hallucination - About deep2Read",
+  "snippet": "Hallucination Evaluation Benchmarks.Hallucination in Large Vision-Language Models. LVLMs sometimes mix or miss parts of the visual context, as well as fail to understand temporal or logical connections between them.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://deepchecks.com/llm-hallucination-detection-and-mitigation-best-techniques/",
+  "title": "Must-Attend AI LLM Hallucination Detection And... | Deepchecks",
+  "snippet": "Metrics & Benchmarks for Hallucination Detection. Detection methods are only useful if you can measure them, but hallucinations aren\u2019t one-dimensional. A system can be helpful yet unfaithful, faithful yet incomplete, or technically correct yet poorly grounded in evidence.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1622292/full",
+  "title": "Frontiers | Survey and analysis of hallucinations in large language...",
+  "snippet": "3.3 Hallucination detection and evaluation benchmarks. Evaluating hallucination is a complex task. Traditional automatic metrics like BLEU, ROUGE, or METEOR are inadequate for assessing factual consistency (Maynez et al., 2020).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://paperswithcode.co/paper/2404.18930",
+  "title": "Hallucination of Multimodal Large Language Models: A Survey...",
+  "snippet": "A survey examines hallucination in multimodal large language models, detailing causes, evaluation methods, and mitigation strategies to enhance their reliability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://huggingface.co/papers/2607.20219.md",
+  "title": "huggingface.co/papers/2607.20219.md",
+  "snippet": "# 4.3 Evaluation Metrics We evaluate models on hallucination detection, span-level localization, factual verification, and explanation quality.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

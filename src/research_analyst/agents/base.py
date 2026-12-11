@@ -25,12 +25,12 @@ import json
 import time
 import traceback
 from abc import ABC, abstractmethod
-from collections.abc import Callable
+from collections.abc import Callable, Iterator
 from typing import Any, TypeVar
 from collections.abc import Mapping
 
 from research_analyst import llm
-from research_analyst.config import settings
+from research_analyst.config import override_settings, settings
 from research_analyst.observability import metrics, tracing
 from research_analyst.observability.logger import get_logger
 from research_analyst.observability import prompt_store
@@ -143,22 +143,26 @@ class BaseAgent(ABC):
         state: StateLike,
         schema: Any = _DEFAULT,
         on_text: Callable[[str], None] | None = None,
+        role: str | None = None,
     ) -> tuple[str, dict]:
         """
         Call the LLM with this agent's tier and auto-log the result.  ``schema`` (a Pydantic model class) makes the
         API return JSON of exactly that shape; it defaults to the agent's ``response_schema``, pass None to opt out.
         Runs the blocking llm.generate() in a thread so it doesn't stall the event loop.
+        ``role`` names the call for the per-agent settings (AGENT_MODELS / AGENT_THINKING_LEVELS); default: the agent.
         Returns (text, usage).
         """
         schema = self.response_schema if schema is _DEFAULT else schema
+        model, thinking = self._llm_choice(role)
         sys_text = next((m["content"] for m in prompt if m.get("role") == "system"), "") if isinstance(prompt, list) else (system or "")
 
         def call() -> tuple[str, dict]:
             extra = {"on_text": on_text} if on_text is not None else {}      # only the streaming caller passes it
             gen: Callable[..., Any] = llm.judge_generate if self.is_judge else llm.generate   # only judges may use Claude
-            return gen(prompt, tier=self.tier, system=system, return_usage=True,
-                       json_mode=self.json_mode or schema is not None, schema=schema,
-                       max_tokens=self.max_tokens, model=self.model, **extra)
+            with _thinking_scope(thinking):        # runs in the worker thread's own context: this call only
+                return gen(prompt, tier=self.tier, system=system, return_usage=True,
+                           json_mode=self.json_mode or schema is not None, schema=schema,
+                           max_tokens=self.max_tokens, model=model, **extra)
 
         return await self._instrumented(call, state=state, input_=prompt, sys_text=sys_text,
                                         params={"json_mode": self.json_mode, "schema": getattr(schema, "__name__", None)})
@@ -167,8 +171,11 @@ class BaseAgent(ABC):
         self, history: list, tools: list[llm.ToolSpec], *, system: str, state: StateLike,
     ) -> llm.ToolTurn:
         """One native function-calling turn (the model must answer with a call to one of ``tools``), fully traced."""
+        model, thinking = self._llm_choice(None)
+
         def call() -> tuple[llm.ToolTurn, dict]:
-            turn = llm.tool_turn(system, history, tools, tier=self.tier, max_tokens=self.max_tokens, model=self.model)
+            with _thinking_scope(thinking):
+                turn = llm.tool_turn(system, history, tools, tier=self.tier, max_tokens=self.max_tokens, model=model)
             return turn, turn.usage
 
         turn, _usage = await self._instrumented(
@@ -176,6 +183,14 @@ class BaseAgent(ABC):
             params={"tools": [t.name for t in tools]},
             output_of=lambda t: json.dumps([{"name": c.name, "args": c.args} for c in t.calls]) + (f" | {t.text}" if t.text else ""))
         return turn
+
+    def _llm_choice(self, role: str | None) -> tuple[str | None, str | None]:
+        """(model, thinking level) for one call: the per-agent settings for ``role`` (default: this agent), else the
+        agent's own ``model`` and the global thinking level.  Judges are configured by JUDGE_* and are not overridden."""
+        if self.is_judge:
+            return self.model, None
+        key = (role or self.name).lower()
+        return settings.agent_model(key) or self.model, settings.agent_thinking(key)
 
     async def _instrumented(
         self, call: Callable[[], tuple[Any, dict]], *, state: StateLike, input_: Any, sys_text: str,
@@ -268,3 +283,13 @@ class BaseAgent(ABC):
                     attempt=attempt,
                 )
         return None, last_error
+
+
+@contextlib.contextmanager
+def _thinking_scope(level: str | None) -> Iterator[None]:
+    """Apply a per-agent thinking level to the calls made inside the block (context-local: other calls unaffected)."""
+    if level is None:
+        yield
+        return
+    with override_settings(gemini_thinking_level="" if level.lower() == "default" else level):
+        yield

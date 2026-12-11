@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://mortalapps.com/quantum-computing/error-correction-and-scaling/scaling-bottlenecks/",
+  "title": "Scaling Bottlenecks | Error Correction & Scaling | Quantum ...",
+  "snippet": "Jun 10, 2026 \u00b7 Scaling to fault-tolerant quantum computing requires solving physical, thermal, and computational bottlenecks. Dilution refrigerators have extremely limited cooling power (approx. 20 uW) at the coldest 10mK stage. The wiring bottleneck arises because routing millions of metal coaxial cables conducts too much heat into the refrigerator.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://arxiv.org/html/2605.02861",
+  "title": "Opportunities and challenges in scaling quantum error ...",
+  "snippet": "$74$ physical qubits. In addition to these benchmarks, we estimate the pseudothreshold of codes to map the frontier of error detection on current and future quantum computers. Despite the challenges, our results show strong promise for scaling quantum error detection on hardware.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://arxiv.org/abs/2605.02861",
+  "title": "Opportunities and challenges in scaling quantum error ...Practical limits of error correction for quantum metrologySuperconducting Quantum Computing Bottlenecks and Scaling ...Quantum Computing Challenges: What Still Holds It BackQuantum Bottlenecks: Constraints in Quantum Systems",
+  "snippet": "May 4, 2026 \u00b7 We do so by performing a detailed benchmarking study on real and simulated noisy quantum computers, using the repetition code and triangular color code for memory experiments and logical computations with up to 74 physical qubits. Apr 20, 2021 \u00b7 Quantum metrology is an auspicious discipline of science where one makes high precision estimates of unknown parameters [1 \u2013 5]. The field has numerous applications, including spectroscopy [6, 7], magnetometry [8 \u2013 11], thermometry [12, 13] and gravimetry [14, 15]. It has been known that utilizing quantum resources including entanglement allows one to achieve a gain in precision when ... Nov 4, 2026 \u00b7 Why Is Scaling Superconducting Quantum Computing So Difficult? Scaling superconducting quantum computing involves increasing the number of physical qubits while maintaining the performance and reliability of the entire system. Sep 4, 2026 \u00b7 Why are useful machines still years away? These quantum computing challenges, from noise to scaling and talent, shape the realistic timeline. Quantum Bottlenecks are limiting structures that restrict the scalability of quantum systems by constraining state complexity, entanglement, control, and error-corrected computation. They emerge from phenomena such as exponentially small spectral gaps, routing and connectivity challenges, and classical control limitations that collectively impact performance. Addressing these bottlenecks ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://iopscience.iop.org/article/10.1088/1367-2630/abf533",
+  "title": "Practical limits of error correction for quantum metrology",
+  "snippet": "Apr 20, 2021 \u00b7 Quantum metrology is an auspicious discipline of science where one makes high precision estimates of unknown parameters [1 \u2013 5]. The field has numerous applications, including spectroscopy [6, 7], magnetometry [8 \u2013 11], thermometry [12, 13] and gravimetry [14, 15]. It has been known that utilizing quantum resources including entanglement allows one to achieve a gain in precision when ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://www.spinq.com/en/news-detail/superconducting-quantum-computing-bottlenecks",
+  "title": "Superconducting Quantum Computing Bottlenecks and Scaling ...",
+  "snippet": "Nov 4, 2026 \u00b7 Why Is Scaling Superconducting Quantum Computing So Difficult? Scaling superconducting quantum computing involves increasing the number of physical qubits while maintaining the performance and reliability of the entire system.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://thequantuminsider.com/2026/09/04/main-challenges-facing-quantum-computing/",
+  "title": "Quantum Computing Challenges: What Still Holds It Back",
+  "snippet": "Sep 4, 2026 \u00b7 Why are useful machines still years away? These quantum computing challenges, from noise to scaling and talent, shape the realistic timeline.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://www.emergentmind.com/topics/quantum-bottlenecks",
+  "title": "Quantum Bottlenecks: Constraints in Quantum Systems",
+  "snippet": "Quantum Bottlenecks are limiting structures that restrict the scalability of quantum systems by constraining state complexity, entanglement, control, and error-corrected computation. They emerge from phenomena such as exponentially small spectral gaps, routing and connectivity challenges, and classical control limitations that collectively impact performance. Addressing these bottlenecks ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://mortalapps.com/quantum-computing/quantum-hardware/scaling-challenges/",
+  "title": "Scaling Challenges | Quantum Hardware | Quantum... | MortalApps",
+  "snippet": "The scaling challenges of quantum hardware can be mathematically analyzed through several key engineering constraintsDue to error rates, we need error correction, which requires thousands of physical qubits to build a single reliable 'logical' qubit.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://www.linkedin.com/pulse/pragmatic-quantum-breakeven-convo-wgoogle-search-ai-ericson-tpbpe",
+  "title": "Pragmatic quantum breakeven (convo w/Google Search AI)",
+  "snippet": "(Quantum Wins Here).[ Error-Corrected Quantum ] Scaled Up Requires POLYNOMIAL Quantum Hardware Overhead. The Ultimate Calculation. This is why the mainstream scientific community concludes that quantum computers will win:",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary physical and engineering bottlenecks limiting the scaling of error-corrected systems?",
+  "url": "https://www.newfrontiermag.com/quantum-computing/three-hurdles-stand-between-today-s-quantum-computers-and-fault-tolerance",
+  "title": "Three Hurdles Stand Between Today's Quantum Computers and Fault...",
+  "snippet": "Quantum error correction, encoding information across many physical qubits into a single, more reliable logical qubit that detects and corrects errors in real time. System scaling and connectivity. Fault tolerance requires physical qubit counts\u2014from tens of thousands...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

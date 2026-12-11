@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://openai.com/index/hello-gpt-4o/",
+  "title": "Hello GPT-4o | OpenAI",
+  "snippet": "Model evaluations. As measured on traditional benchmarks, GPT\u20114o achieves GPT\u20114 Turbo-level performance on text, reasoning, and coding intelligence, while setting new high watermarks on multilingual, audio, and vision capabilities.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://engnovate.com/ugc-ielts-writing-task-1-essays/the-bar-chart-below-compares-the-performance-of-two-artificial-intelligence-models-04555046d63ed8d4/",
+  "title": "Band 6: The bar chart below compares the performance of two artificial...",
+  "snippet": "Our system will evaluate the answer based on this AI-generated description.The provided bar charts compares the performance between GPT-4o-mini and GPT-o1 in terms of metrics and datasets in a particular long-text generation work.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://hackernoon.com/unified-evaluation-method-for-lalms-using-gpt-4-in-audio-tasks",
+  "title": "Unified Evaluation Method for LALMs Using GPT-4 in... | HackerNoon",
+  "snippet": "To address this limitation, we offer the GPT-4 model rich meta-information of audio to replace audio input. Subsequently, we present questions and employ GPT-4 to evaluate the hypotheses produced by LALMs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://gptzero.me/",
+  "title": "AI Detector - Free AI Checker for ChatGPT, GPT-6 & Gemini",
+  "snippet": "GPTZero detects AI content from Claude, ChatGPT, GPT-5, GPT-6, Gemini, and checks writing quality to make every word worth reading.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://liner.com/review/split-and-merge-aligning-position-biases-in-llmbased-evaluators",
+  "title": "Split and Merge: Aligning Position Biases in LLM-based Evaluators...",
+  "snippet": "LLM-based evaluators are promising for assessing AI-generated answers but suffer from position bias, inconsistently favoring either the first or second answer. Even advanced models like GPT-4 are susceptible to position bias, leading to unreliable and costly evaluations...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://scholars.ln.edu.hk/en/publications/split-and-merge-aligning-position-biases-in-llm-based-evaluators",
+  "title": "Split and Merge: Aligning Position Biases in LLM-based Evaluators",
+  "snippet": "However, LLM-based evaluators exhibit position bias, or inconsistency, when used to evaluate candidate answers in pairwise comparisons, favoring either the first or second answer regardless of content.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://a2dgc.com/gpt-40-mini/",
+  "title": "GPT-40 Mini - A2DGC",
+  "snippet": "GPT-4o is OpenAI\u2019s latest LLM. The \u2018o\u2019 in GPT-4o stands for \u201comni\u201d\u2014Latin for \u201cevery\u201d\u2014referring to the fact that this new model can accept prompts that are a mixture of text, audio, images, and video. Previously, the ChatGPT interface used separate models for different content types.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://www.cnet.com/tech/services-and-software/openai-now-has-a-gpt-4o-mini-heres-why-that-matters/",
+  "title": "OpenAI Now Has a GPT-4o Mini. Here's Why That Matters - CNET",
+  "snippet": "GPT-4o Mini uses the same safety parameters as GPT-4o. However, The Verge reported that it\u2019s also the first model to use a safety technique called instruction hierarchy, which teaches the model to prioritize prompts from developers over third parties.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://arstechnica.com/information-technology/2025/04/annoyed-chatgpt-users-complain-about-bots-relentlessly-positive-tone/",
+  "title": "Annoyed ChatGPT users complain about... - Ars Technica",
+  "snippet": "Alternatively, if you\u2019re fed up with GPT-4o\u2019s love-bombing, subscribers can try other models available through ChatGPT, such as o3 or GPT-4.5, which are less sycophantic but have other advantages and tradeoffs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the limitations of relying on model-based evaluation, such as using GPT-4 to grade other models?",
+  "url": "https://www.lune.dev/questions/6383/why-does-gpt-sometimes-generate-detailed-article-info-from-a-url",
+  "title": "Why does GPT-4 sometimes generate detailed article info... - Lune.dev",
+  "snippet": "\"content\": 'Using JSON format, tell what \"country\" is the article about, what is the \"article date\" and provide a 100 word \"summary\" of it.' }, ] However, I understand that GPT-4 via the API doesn\u2019t have real-time internet access. For some URLs, the model responds with",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

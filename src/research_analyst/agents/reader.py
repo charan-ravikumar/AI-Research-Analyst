@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import asyncio
+from dataclasses import dataclass, field
 from typing import Any
 
 
@@ -10,7 +11,8 @@ from research_analyst.config import settings
 from research_analyst.llm.json_parse import parse_json
 from research_analyst.safety.sanitize import clean_untrusted, safe_url
 from research_analyst.llm.schemas import ReaderOut
-from research_analyst.models import Fact
+from research_analyst.grounding.quotes import quote_in_passage
+from research_analyst.models import Fact, Passage
 from research_analyst.models.search_result import SearchResult
 from research_analyst.retrieval.passages import tokenize
 from research_analyst.agents.prompts import reader as prompts
@@ -28,6 +30,10 @@ class ReaderAgent(BaseAgent):
 
     Reads  : state["current_sub_question"], state["search_results"]
     Writes : state["extracted_facts"]  (appended via operator.add reducer)
+
+    Quote-anchored: every source is shown as its passages (ids P1..Pn).  Each fact must come with the passage id and
+    a verbatim quote; code keeps the fact only if the normalised quote is found in that passage
+    (grounding/quotes.py).  ``reader_stats`` reports quotes / quotes_verified for the branch.
 
     Batching (one call per sub-question instead of one per source) cuts the Reader's
     LLM calls from N*R to N — the dominant cost and the cause of the Groq 429
@@ -112,16 +118,18 @@ class ReaderAgent(BaseAgent):
         do not count as new.
         """
         collected: list[Fact] = []
-        sources_read = calls = 0
+        sources_read = calls = quotes = verified = 0
         stopped = "no_more_sources"
         for i, batch in enumerate(batches):
             if i > 0:
                 self.log.info(f"reading the next {len(batch)} source(s)", step="reader_next_batch",
                               session_id=state["session_id"], iteration=state.get("iteration", 0))
-            new = await self._extract(batch, sub_question, state)
+            parsed = await self._extract(batch, sub_question, state)
             sources_read += len(batch)
             calls += 1
-            fresh = novel_facts(new, collected)
+            quotes += parsed.quotes
+            verified += parsed.verified
+            fresh = novel_facts(parsed.facts, collected)
             collected.extend(fresh)
             if len(collected) >= settings.reader_target_facts:
                 stopped = "enough_facts"
@@ -129,24 +137,25 @@ class ReaderAgent(BaseAgent):
             if i >= 1 and len(fresh) < settings.reader_min_new_facts:
                 stopped = "saturated"
                 break
-        return collected, {"sources_read": sources_read, "batches": calls, "stopped": stopped}
+        return collected, {"sources_read": sources_read, "batches": calls, "stopped": stopped,
+                           "quotes": quotes, "quotes_verified": verified}
 
     # ── private helpers ───────────────────────────────────────────────────────
 
     async def _extract(
         self, sources: list[SearchResult], sub_question: str, state: StateLike
-    ) -> list[Fact]:
+    ) -> ParsedFacts:
+        block, shown = _sources_block(sources)
         messages: list[dict] = [
-            {"role": "system", "content": resolve("reader-system").text},
-            {"role": "user", "content": prompts.USER.format(
-                sub_question=sub_question, sources_block=_sources_block(sources))},
+            {"role": "system", "content": resolve("reader-quote-system").text},
+            {"role": "user", "content": prompts.USER.format(sub_question=sub_question, sources_block=block)},
         ]
-        facts, _err = await self.generate_parsed(
-            messages, lambda raw: _parse_and_build_facts(raw, sub_question, sources, self.log, state), state,
+        parsed, _err = await self.generate_parsed(
+            messages, lambda raw: _parse_and_build_facts(raw, sub_question, shown, self.log, state), state,
             retry_message=prompts.RETRY, step="reader_parse_error", guard=self.sem,   # sem: rate control across branches
         )
-        if facts is not None:
-            return facts
+        if parsed is not None:
+            return parsed
 
         self.log.warning(
             f"no facts after 2 failed parse attempts for: {sub_question!r}",
@@ -154,21 +163,36 @@ class ReaderAgent(BaseAgent):
             session_id=state["session_id"],
             iteration=state.get("iteration", 0),
         )
-        return []
+        return ParsedFacts()
 
 
 # ── module-level helpers ──────────────────────────────────────────────────────
 
+@dataclass
+class ShownPassage:
+    """A passage as the Reader saw it in the prompt (label P<k>), with the source it belongs to."""
+    label: str
+    source: SearchResult
+    passage: Passage
+    text: str                       # the sanitised text that was shown: quotes are checked against this
+
+
+@dataclass
+class ParsedFacts:
+    facts: list[Fact] = field(default_factory=list)
+    quotes: int = 0                 # facts that named a real passage
+    verified: int = 0               # ... whose quote was found in it
+
+
 def _evidence_text(r: SearchResult) -> str:
-    text = r.full_text.strip() or r.snippet.strip()
-    return text[: settings.evidence_chars_per_source]
+    return r.evidence_text()[: settings.evidence_chars_per_source]
 
 
 def _source_batches(results: list[SearchResult]) -> list[list[SearchResult]]:
     """Usable sources, fetched pages first (richer evidence), capped at ``reader_max_sources`` and split into
     batches of ``reader_batch_size``."""
     usable = [r for r in results if _evidence_text(r)]
-    usable.sort(key=lambda r: 0 if r.full_text.strip() else 1)   # stable: keeps the Searcher's ranking
+    usable.sort(key=lambda r: 0 if r.passages else 1)            # stable: keeps the Searcher's ranking
     usable = usable[: max(1, settings.reader_max_sources)]
     k = max(1, settings.reader_batch_size)
     return [usable[i:i + k] for i in range(0, len(usable), k)]
@@ -187,57 +211,72 @@ def novel_facts(candidates: list[Fact], existing: list[Fact], threshold: float =
     return out
 
 
-def _sources_block(sources: list[SearchResult]) -> str:
-    return "\n\n".join(
-        prompts.SOURCE.format(
-            i=i,
-            title=clean_untrusted(r.title, 200),
-            url=safe_url(r.url),
-            text=clean_untrusted(_evidence_text(r), settings.evidence_chars_per_source),
-        )
-        for i, r in enumerate(sources, 1)
-    )
+def _sources_block(sources: list[SearchResult]) -> tuple[str, dict[str, ShownPassage]]:
+    """The prompt's <source> blocks, each with its passages labelled P1..Pn across the batch, and that label map."""
+    shown: dict[str, ShownPassage] = {}
+    blocks = []
+    for i, r in enumerate(sources, 1):
+        budget = settings.evidence_chars_per_source
+        parts = []
+        for p in r.reader_passages():
+            text = clean_untrusted(p.text, budget).strip()
+            if not text:
+                continue
+            budget -= len(text)
+            label = f"P{len(shown) + 1}"
+            shown[label] = ShownPassage(label, r, p, text)
+            heading = clean_untrusted(p.heading, 80).replace('"', "'").strip()
+            parts.append(prompts.PASSAGE.format(pid=label, heading=f' heading="{heading}"' if heading else "", text=text))
+            if budget <= 0:
+                break
+        blocks.append(prompts.SOURCE.format(i=i, title=clean_untrusted(r.title, 200), url=safe_url(r.url),
+                                            passages="\n".join(parts)))
+    return "\n\n".join(blocks), shown
 
 
 def _parse_and_build_facts(
     raw: str,
     sub_question: str,
-    sources: list[SearchResult],
+    shown: dict[str, ShownPassage],
     log: Any = None,
     state: Any = None,
-) -> list[Fact]:
-    """Parse {"facts": [...]} (a bare array is tolerated) into validated Fact objects."""
+) -> ParsedFacts:
+    """Parse {"facts": [...]} (a bare array is tolerated); keep a fact only if its quote is in the passage it names."""
     data = parse_json(raw)
     if isinstance(data, dict):
         data = data.get("facts", [])
     if not isinstance(data, list):
         raise ValueError(f"Expected {{'facts': [...]}}, got {type(data).__name__}")
 
-    facts: list[Fact] = []
-    bad_source = 0
+    out = ParsedFacts()
+    bad_passage = 0
     for i, item in enumerate(data):
         if not isinstance(item, dict):
             raise ValueError(f"Item {i} is not a JSON object: {item!r}")
-        try:
-            idx = int(item.get("source", 0))
-        except (TypeError, ValueError):
-            idx = 0
-        if not 1 <= idx <= len(sources):
-            bad_source += 1          # can't attribute a claim to a real source -> discard
+        sp = shown.get(str(item.get("passage_id", "")).strip().upper())
+        if sp is None:
+            bad_passage += 1         # can't anchor the claim to a passage that was shown -> discard
             continue
-        src = sources[idx - 1]
-        facts.append(Fact.model_validate({
+        out.quotes += 1
+        quote = str(item.get("quote") or "")
+        if not quote_in_passage(sp.text, quote):
+            continue
+        out.verified += 1
+        out.facts.append(Fact.model_validate({
             "sub_question": sub_question,
             "content": item.get("content", ""),
-            "source_url": src.url,
-            "source_title": src.title,
+            "source_url": sp.source.url,
+            "source_title": sp.source.title,
             "confidence": item.get("confidence", 0.5),
+            "quote": quote.strip(),
+            "passage_id": sp.passage.id,
         }))
-    if bad_source and log is not None and state is not None:
+    if log is not None and state is not None and (bad_passage or out.verified < out.quotes):
         log.warning(
-            f"discarded {bad_source} fact(s) with missing/invalid source id",
-            step="reader_bad_source",
+            f"discarded {bad_passage} fact(s) with a missing/unknown passage id and "
+            f"{out.quotes - out.verified} whose quote was not found in its passage",
+            step="reader_unverified",
             session_id=state["session_id"],
             iteration=state.get("iteration", 0),
         )
-    return facts
+    return out

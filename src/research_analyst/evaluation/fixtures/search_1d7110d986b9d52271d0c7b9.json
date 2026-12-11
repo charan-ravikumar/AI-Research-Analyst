@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://arxiv.org/pdf/2305.13169",
+  "title": "Measuring the Effects of Data Age, Domain Coverage",
+  "snippet": "Figure 1: The experimental pretraining curation pipeline includes three steps: sub-selecting data from C4 or the Pile, pretraining a language model, and evaluating its change in performance over several benchmarks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://aclanthology.org/2024.naacl-long.179.pdf",
+  "title": "A Pretrainer\u2019s Guide to Training Data",
+  "snippet": "rst pretrained language models to train exclusively on Common Crawl data. Multilingual versions of T5 (Xue et al., 2021) and BERT were trained on Common Crawl and Wikipedia, respectively.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://www.emergentmind.com/topics/multimodal-dataset-curation",
+  "title": "Multimodal Dataset Curation",
+  "snippet": "Discover how multimodal dataset curation dramatically improves large-scale model training by using automated filtering, robust alignment metrics, and strict quality control.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://en.papernotes.org/ICLR2026/llm_pretraining/rethinking_data_curation_in_llm_training_online_reweighting_offers_better_genera/",
+  "title": "[Paper Note] Rethinking Data Curation in LLM Training: Online...",
+  "snippet": "[ICLR 2026][LLM Pretraining][Data Curation] This paper unifies LLM data curation (selection) and data mixing into an.LLM Pretraining with Continuous Concepts. Lossless Vocabulary Reduction for Auto-Regressive Language Models. MrRoPE: Mixed-radix Rotary Position Embedding.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://wikidocs.net/358282",
+  "title": "Part_C_Pretraining_Strategies - DL Bible 23. Transfer Learning and...",
+  "snippet": "Large-scale data curation is another critical component of modern pretraining systems. Readers examine how data collection, filtering, deduplication, quality assessment, balancing, and governance influence model behavior.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://keylabs.ai/blog/curation-for-pretraining-annotating-data-for-large-foundation-models/",
+  "title": "Curation for Pretraining: Annotating Data | Keylabs",
+  "snippet": "Explore strategies for pretraining dataset curation to enhance the performance of foundation models in NLP and AI. Efficient data optimization insights.Understanding Pretraining Dataset Curation. Pretraining a model can be compared to raising a child.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1622292/full",
+  "title": "Frontiers | Survey and analysis of hallucinations in large language...",
+  "snippet": "While hallucination in Large Language Models (LLMs) is a well-recognized challenge, addressing the root cause of hallucination remains ambiguous. A single erroneous output may occur from a combination of unclear prompting, model architectural biases, training data limitations...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://openreview.net/forum?id=xqpkzMfmQ5",
+  "title": "Data curation via joint example selection further... | OpenReview",
+  "snippet": "Data curation is an essential component of large-scale pretraining.As performance improves by selecting from large super-batches, we also leverage recent advances in model approximation to reduce the computational overhead of scoring.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://www.linkedin.com/pulse/real-cost-training-language-models-lessons-from-building-david-borish-1ecdc",
+  "title": "The Real Cost of Training Language Models: Lessons from Building...",
+  "snippet": "Data Curation: The Underappreciated Superpower. Teams that excel at LLM training obsess over data quality more than architecture. Counterintuitively, using what seems like \"the highest quality data\" doesn't always yield stronger models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://www.shaip.com/blog/a-guide-large-language-model-llm/",
+  "title": "What is Large Language Models (LLM) - Top Use Cases, Datasets...",
+  "snippet": "Large Language Model (LLM). A text-focused transformer model trained on massive text corpora via self-supervised learning.Shaip Service. Pretraining Data Curation. High-quality, diverse, filtered text corpora; multilingual coverage; PII removal.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

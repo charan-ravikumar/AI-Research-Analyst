@@ -185,22 +185,21 @@ def _sql_error(resp: httpx.Response) -> SnowflakeSQLError:
     return SnowflakeSQLError(resp.status_code, msg or resp.reason_phrase)
 
 
-def _generate_sql(messages: list[dict], *, model: str, max_tokens: int, pat: str) -> tuple[str, dict]:
+def run_statement(statement: str, values: list[str], *, pat: str) -> Any:
+    """Run one SQL statement through the Snowflake SQL API with TEXT bind ``values`` (never spliced into the SQL) and
+    return the first cell.  Polls while the statement is still running.  Shared with llm/cortex_client.py."""
     base = account_base_url(settings.snowflake_account_url)
     headers = {"Authorization": f"Bearer {pat}", "X-Snowflake-Authorization-Token-Type": "PROGRAMMATIC_ACCESS_TOKEN",
-               "Content-Type": "application/json", "Accept": "application/json", "User-Agent": "research-analyst-judge/0.1"}
-    params = {"max_tokens": max(max_tokens, settings.claude_min_max_tokens)}
+               "Content-Type": "application/json", "Accept": "application/json", "User-Agent": "research-analyst/0.1"}
     body: dict[str, Any] = {
-        "statement": _AI_COMPLETE_SQL,
+        "statement": statement,
         "timeout": int(settings.anthropic_timeout_seconds),
-        "bindings": {"1": {"type": "TEXT", "value": model}, "2": {"type": "TEXT", "value": render_prompt(messages)},
-                     "3": {"type": "TEXT", "value": json.dumps(params)}},
+        "bindings": {str(i): {"type": "TEXT", "value": v} for i, v in enumerate(values, 1)},
     }
     if settings.snowflake_warehouse.strip():
         body["warehouse"] = settings.snowflake_warehouse.strip()
     if settings.snowflake_role.strip():
         body["role"] = settings.snowflake_role.strip()
-    t0 = time.perf_counter()
     with sql_client_factory() as http:
         resp = http.post(f"{base}/api/v2/statements", headers=headers, json=body)
         deadline = time.monotonic() + settings.anthropic_timeout_seconds
@@ -213,16 +212,22 @@ def _generate_sql(messages: list[dict], *, model: str, max_tokens: int, pat: str
     if resp.status_code != 200:
         raise _sql_error(resp)
     try:
-        cell = resp.json()["data"][0][0]
+        return resp.json()["data"][0][0]
     except (KeyError, IndexError, TypeError, ValueError) as exc:
         raise SnowflakeSQLError(502, f"unexpected AI_COMPLETE result ({type(exc).__name__}): {resp.text[:300]!r}") from exc
+
+
+def _generate_sql(messages: list[dict], *, model: str, max_tokens: int, pat: str) -> tuple[str, dict]:
+    params = {"max_tokens": max(max_tokens, settings.claude_min_max_tokens)}
+    t0 = time.perf_counter()
+    cell = run_statement(_AI_COMPLETE_SQL, [model, render_prompt(messages), json.dumps(params)], pat=pat)
     if cell is None:   # AI_COMPLETE gives SQL NULL, not an error, when Claude declines (e.g. a safety refusal)
         raise ClaudeRefusal(f"{model} declined the judge request (AI_COMPLETE returned NULL)")
     try:
         detail = json.loads(cell) if isinstance(cell, str) else cell
         text = str(detail["choices"][0]["messages"])
     except (KeyError, IndexError, TypeError, ValueError) as exc:
-        raise SnowflakeSQLError(502, f"unexpected AI_COMPLETE result ({type(exc).__name__}): {resp.text[:300]!r}") from exc
+        raise SnowflakeSQLError(502, f"unexpected AI_COMPLETE result ({type(exc).__name__}): {str(cell)[:300]!r}") from exc
     u = detail.get("usage") or {}
     prompt_t, completion_t = int(u.get("prompt_tokens") or 0), int(u.get("completion_tokens") or 0)
     usage = {"provider": PROVIDER, "endpoint": "snowflake-sql", "model": str(detail.get("model") or model),

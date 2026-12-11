@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://arxiv.org/html/2502.17521v2",
+  "title": "Benchmarking Large Language Models Under Data Contamination ...",
+  "snippet": "Abstract In the era of evaluating large language models (LLMs), data contamination has become an increasingly prominent concern. To address this data contamination risk, LLM benchmarking has evolved from a static to a dynamic paradigm. In this work, we conduct an in-depth analysis of existing static and dynamic benchmarks for evaluating LLMs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://arxiv.org/html/2406.04244v1",
+  "title": "Benchmark Data Contamination of Large Language Models: A Survey",
+  "snippet": "They found significant trends that suggest contamination, such as LLM pass rates, correlating with GitHub popularity and release dates of benchmarks. Their work contributes to the field by providing an open-source dataset, raw results, and an evaluation framework, which facilitates further research on BDC.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://aclanthology.org/2026.gem-main.50.pdf",
+  "title": "Are LLM Benchmarks Already Contaminated? A Systematic Review ...",
+  "snippet": "Abstract Large Language Models (LLMs) are trained on web-scale corpora, increasing the risk that benchmark test data appears in training sets and inflates reported performance. We present a systematic literature review of 55 studies on LLM benchmark contamination through late 2025.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://airisk.mit.edu/blog/risk-taxonomy-mitigation-and-assessment-benchmarks-of-large-language-model-systems",
+  "title": "Risk Taxonomy, Mitigation, and Assessment Benchmarks of Large ...",
+  "snippet": "Outlines mitigation strategies for each module. These include prompt design strategies to prevent harmful input, privacy-preserving techniques, methods to detoxify and debias training data, and defenses against various model attacks. Reviews prevalent benchmarks, aiming to facilitate the risk assessment of LLM systems.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://benchlm.ai/blog/posts/benchmark-reliability",
+  "title": "Are AI Benchmarks Reliable? The Data Contamination Problem",
+  "snippet": "Mar 18, 2026 \u00b7 Data contamination occurs when an LLM's training data includes questions or answers from the benchmark used to evaluate it. The model effectively memorizes test answers rather than demonstrating genuine capability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://files.sri.inf.ethz.ch/website/papers/dekoninck2024constat.pdf",
+  "title": "ConStat: Performance-Based Contamination Detection in Large ...",
+  "snippet": "Unfortunately, existing detection methods can be easily evaded and fail to quantify contamination. To overcome these limitations, we propose a novel definition of contamination as artificially inflated and non-generalizing benchmark performance instead of the inclusion of benchmark samples in the training data.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://llm-stats.com/blog/research/what-is-a-contaminated-llm",
+  "title": "What Is a Contaminated LLM? Detection, Famous Cases, 2026 Guide",
+  "snippet": "Apr 30, 2026 \u00b7 A complete guide to LLM benchmark contamination: how it happens, the five detection methods that work, the famous cases (GPT-4 on Codeforces, Phi/Mistral on GSM8K, BIG-Bench canary in Claude), and the 2026 benchmarks built to resist it.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://liner.com/review/survey-on-large-language-model-benchmarks",
+  "title": "A Survey on Large Language Model Benchmarks [Quick Review]",
+  "snippet": "The review examines the design motivations and limitations of each benchmark, covering aspects such as data sources, formats, volume, evaluation methods, and metrics. The authors highlight critical issues in current LLM benchmarks, including score inflation from data contamination...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://benchmarkingagents.com/what-these-benchmarks-miss/",
+  "title": "What LLM Benchmarks Don't Measure - Contamination, Saturation...",
+  "snippet": "Contamination note: For knowledge and coding benchmarks: is there known contamination? HumanEval, MMLU, and MBPP all have documented training-data overlap. A score on a contaminated benchmark is an upper bound, not a ground-truth capability estimate.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary limitations and vulnerabilities associated with current LLM benchmarks, such as data contamination?",
+  "url": "https://www.themoonlight.io/en/review/a-survey-on-large-language-model-benchmarks",
+  "title": "[Literature Review] A Survey on Large Language Model Benchmarks",
+  "snippet": "It identifies key challenges in current LLM evaluation, including inflated scores due to data contamination, unfairness from cultural and linguistic biases, and a lack of assessment for process credibility and dynamic environments. General Capabilities Benchmarks explore...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

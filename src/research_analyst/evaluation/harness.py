@@ -85,6 +85,21 @@ CONFIGS: dict[str, EvalConfig] = {c.name: c for c in [
     # A/B for the ReAct searcher vs "no_debate": same everything, only how candidates are found differs.
     # Its searches are recorded on first use then replayed, so react runs are repeatable.
     EvalConfig("react", {"debate_max_rounds": 0, "search_mode": "react", "grounding_judge": False}),
+    # Cost / latency (evaluation/cost_latency.py): "cost_baseline" is the production pipeline without the review loop;
+    # each "cheap_*" config changes ONE agent, "cheap_all" all three.  Gemini 3.5 Flash-Lite does not think by
+    # default, so the cheaper option for these agents is a cheaper model (3.1 Flash-Lite), or no LLM call at all for
+    # the query rewrite (rules).
+    EvalConfig("cost_baseline", {"debate_max_rounds": 0, "grounding_judge": False, "query_rewrite": "llm"}),
+    EvalConfig("cheap_planner", {"debate_max_rounds": 0, "grounding_judge": False, "query_rewrite": "llm",
+                                 "agent_models": "planner=gemini-3.1-flash-lite"}),
+    EvalConfig("cheap_reader", {"debate_max_rounds": 0, "grounding_judge": False, "query_rewrite": "llm",
+                                "agent_models": "reader=gemini-3.1-flash-lite"}),
+    EvalConfig("cheap_rewrite", {"debate_max_rounds": 0, "grounding_judge": False, "query_rewrite": "llm",
+                                 "agent_models": "query_rewrite=gemini-3.1-flash-lite"}),
+    EvalConfig("rules_rewrite", {"debate_max_rounds": 0, "grounding_judge": False, "query_rewrite": "rules"}),
+    EvalConfig("cheap_all", {"debate_max_rounds": 0, "grounding_judge": False, "query_rewrite": "llm",
+                             "agent_models": "planner=gemini-3.1-flash-lite,reader=gemini-3.1-flash-lite,"
+                                             "query_rewrite=gemini-3.1-flash-lite"}),
 ]}
 
 
@@ -263,6 +278,8 @@ class CachedLLM:
         sample = _SAMPLE.get()
         if sample:                                           # repeat 0 keeps the historical keys (existing cache stays valid)
             parts.append({"sample": sample})
+        if settings.gemini_thinking_level:                   # per-agent / global thinking level changes the answer
+            parts.append({"thinking": settings.gemini_thinking_level.lower()})
         p = self.dir / f"{_h(*parts)}.json"
         if p.exists():
             d = json.loads(p.read_text("utf-8"))
@@ -289,7 +306,7 @@ def fact_fidelity(state: dict, threshold: float = 0.6) -> dict:
     (catches Reader hallucination; lexical, not semantic)."""
     ev: dict[str, set[str]] = {}
     for r in state.get("search_results", []):
-        ev.setdefault(r.url, set()).update(tokenize(f"{r.full_text} {r.snippet}"))
+        ev.setdefault(r.url, set()).update(tokenize(f"{r.evidence_text()} {r.snippet}"))
     facts = state.get("extracted_facts", [])
     ok = 0
     for f in facts:
@@ -434,7 +451,8 @@ def _initial_state(query: str) -> ResearchState:
     return ResearchState(
         session_id=str(uuid.uuid4()), query=query, research_plan=None, sub_questions=[], search_results=[],
         react_traces=[], failed_sub_questions=[], extracted_facts=[], citations=[], contradictions=[], unresolved_gaps=[], gap_items=[],
-        draft=[], final_report="", iteration=0, routing_history=[], auto_approve_plan=True)
+        draft=[], quote_stats=[], cited_passage_ids=[], final_report="", iteration=0, routing_history=[],
+        auto_approve_plan=True)
 
 
 async def run_one(query: str, config: EvalConfig, *, must_cover: Sequence[str] = (), sample: int = 0,

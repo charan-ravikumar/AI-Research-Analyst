@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://www.researchgate.net/publication/391793835_Evaluating_Large_Language_Models_Frameworks_and_Methodologies_for_AIML_System_Testing",
+  "title": "Evaluating Large Language Models: Frameworks and ...",
+  "snippet": "Sep 30, 2024 \u00b7 This paper presents a comprehensive review of these evaluation methods for LLMs, focusing on three key dimensions: what to evaluate , where to evaluate , and how to evaluate .",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://link.springer.com/article/10.1007/s44196-026-01490-x",
+  "title": "Systematic Survey of Large Language Model Evaluation: Methods ...",
+  "snippet": "Jul 31, 2026 \u00b7 Large Language Models (LLMs) have rapidly reshaped research and practice in natural language processing, but methods for evaluating these systems have developed more slowly. In this survey we review work on LLM evaluation published between 2020 and 2025, drawing on 182 studies identified through a PRISMA 2020\u2013guided search of five major sources (ACL Anthology, IEEE Xplore, ACM Digital ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://www.researchgate.net/publication/390272225_Performance_Evaluation_of_Large_Language_Models_A_Comprehensive_Review",
+  "title": "Performance Evaluation of Large Language Models: A ...",
+  "snippet": "Mar 28, 2025 \u00b7 The review concludes with recommendations for developing more holistic evaluation methodologies and identifies interesting avenues for further study in this quickly developing discipline.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://ieeexplore.ieee.org/document/10925029",
+  "title": "Overview of the Comprehensive Evaluation of Large Language ...",
+  "snippet": "However, there is currently no clear methodology or unified technical standards for the comprehensive evaluation of large language models. In view of this, this paper will focus on the comprehensive evaluation of large language models, review the existing mainstream evaluation methods and standards.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://arxiv.org/abs/2310.19736",
+  "title": "[2310.19736] Evaluating Large Language Models: A ...Evaluating Large Language Models: A Comprehensive SurveyEvaluation of Large Language Models: Review of Metrics ...",
+  "snippet": "Oct 30, 2023 \u00b7 In addition to the comprehensive review on the evaluation methodologies and benchmarks on these three aspects, we collate a compendium of evaluations pertaining to LLMs' performance in specialized domains, and discuss the construction of comprehensive evaluation platforms that cover LLM evaluations on capabilities, alignment, safety, and ... In addition to the comprehensive review on the evaluation methodologies and benchmarks on these three aspects, we collate a compendium of evaluations pertaining to LLMs\u2019 performance in specialized domains, and discuss the construction of comprehensive evaluation platforms that cover LLM evaluations on capabilities, alignment, safety, and ... Apr 7, 2025 \u00b7 Large Language Models (LLMs) have revolutionized various domains, including finance, medicine, and education. This review paper provides a comprehensive survey of the key metrics and methodologies employed to evaluate LLMs. We discuss the importance of evaluation, explore a wide range of metrics covering aspects such as accuracy, coherence, relevance, and safety, and examine different ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://arxiv.org/html/2310.19736",
+  "title": "Evaluating Large Language Models: A Comprehensive Survey",
+  "snippet": "In addition to the comprehensive review on the evaluation methodologies and benchmarks on these three aspects, we collate a compendium of evaluations pertaining to LLMs\u2019 performance in specialized domains, and discuss the construction of comprehensive evaluation platforms that cover LLM evaluations on capabilities, alignment, safety, and ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://www.preprints.org/manuscript/202504.0369",
+  "title": "Evaluation of Large Language Models: Review of Metrics ...",
+  "snippet": "Apr 7, 2025 \u00b7 Large Language Models (LLMs) have revolutionized various domains, including finance, medicine, and education. This review paper provides a comprehensive survey of the key metrics and methodologies employed to evaluate LLMs. We discuss the importance of evaluation, explore a wide range of metrics covering aspects such as accuracy, coherence, relevance, and safety, and examine different ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://paperswithcode.co/paper/2407.21072",
+  "title": "Beyond Metrics: A Critical Analysis of the Variability in Large...",
+  "snippet": "An exploration of evaluation methodologies for large language models highlights their strengths, limitations, and impact on natural language processing.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://liner.com/review/evaluating-large-language-models-on-controlled-generation-tasks",
+  "title": "Evaluating Large Language Models on Controlled Generation Tasks...",
+  "snippet": "Proposed method. Proposed method. Figure 1: We test large language models on five controlled generation tasks with various control factors using automatic evaluation methods.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methodologies used to evaluate large language models, such as automated metrics and human evaluation?",
+  "url": "https://ai.plainenglish.io/evaluating-large-language-model-chatbots-for-decision-support-b02c85dba699",
+  "title": "Evaluating Large Language Model Chatbots for Decision Support",
+  "snippet": "Large Language Models (LLMs) and Knowledge GraphsEvaluating Large Language ModelsLLM Evaluation and Model Monitoring",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

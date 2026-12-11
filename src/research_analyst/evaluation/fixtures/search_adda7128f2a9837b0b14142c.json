@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://readmedium.com/learn-the-intuition-behind-llm-hallucination-88ee26759ed7",
+  "title": "Learn the Intuition behind LLM Hallucination",
+  "snippet": "While adjusting parameters like temperature and top_p can reduce the frequency of hallucinations, they cannot eliminate the issue entirely. Fine-tuning LLMs with domain-specific examples can shift token probabilities but still falls short in resolving ambiguity.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://www.dutchstartup.ai/en/tv/greedy-min-p-beam-search-how-llms-actually-pick-words-decoding-strategies-explai",
+  "title": "Greedy? Min-p? Beam Search? How LLMs Actually Pick Words\u2026 \u00b7 DS...",
+  "snippet": "Educational video explaining decoding strategies in LLMs, including greedy decoding, top-k, top-p (nucleus sampling), min-p sampling, and beam search. Practical demonstrations with GPT-2 show how these methods influence text generation output.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://factlen.com/news/how-temperature-and-nucleus-sampling-shape-language-model-output-29527-a927fce9",
+  "title": "How Temperature and Nucleus Sampling Shape Language Model...",
+  "snippet": "By adjusting temperature and nucleus sampling, engineers dictate the exact balance between predictable coherence and creative variance.3Nucleus sampling (Top-P) truncates the distribution, discarding the long tail of highly unlikely tokens to prevent hallucinations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://acikerisim.duzce.edu.tr/items/2a9b0175-4ade-47c6-aa13-19c82f394c35",
+  "title": "Evaluating the Impact of Temperature and Instruction Strategies on...",
+  "snippet": "This study systematically examines how temperature and system instruction strategies affect hallucination behavior in open-source LLMs executed through the Ollama framework.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://everestranking.com/uncovering-the-illusion-detecting-and-preventing-hallucinations-in-n8n-workflows/",
+  "title": "Uncovering the Illusion: Detecting and Preventing Hallucinations in...",
+  "snippet": "Parameter Tuning: Experiment with LLM parameters like temperature (creativity) and top_p (nucleus sampling) to observe their impact on hallucination frequency. Lower temperature generally reduces creativity and thus hallucinations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://www.medicalnewstoday.com/articles/319635",
+  "title": "Tactile hallucinations: Symptoms, causes, diagnosis, and treatment",
+  "snippet": "Tactile hallucinations that involve the sensation of insects crawling on, biting, or stinging the skin tend to occur in people that have used potent stimulants, such as cocaine, narcotics, and amphetamines. Alcohol intoxication can cause several forms of hallucination.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.733038/full",
+  "title": "Frontiers | Hallucinations: A Functional Network Model of How...",
+  "snippet": "Hallucinations are conscious perception-like experiences that are a common symptom of schizophrenia spectrum disorders (SSD).Aberrant connectivity of areas for decoding degraded speech in patients with auditory verbal hallucinations.Brain Struct. Funct.219581\u2013594.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://poloclub.github.io/transformer-explainer/",
+  "title": "Transformer Explainer: LLM Transformer Model Visually Explained",
+  "snippet": "Select top-k and top-p sampling methods to adjust sampling behavior during inference. Experiment with different values and see how the probability distribution changes and influences the model's predictions.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://www.responsibleaifoundation.com/post/a-research-review-of-why-hallucinations-exist-statistical-bounds-ecosystem-incentives",
+  "title": "A Research Review of \u201cWhy Language Models Hallucinate\u201d by OpenAI",
+  "snippet": "This review explores OpenAI\u2019s paper \u201cWhy Language Models Hallucinate\u201d (2023), which analyzes the statistical and systemic causes of hallucinations in large language models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding strategies such as temperature adjustment and top-p sampling impact the frequency of hallucinations?",
+  "url": "https://my.anwap.love/",
+  "title": "\u0421\u043a\u0430\u0447\u0430\u0442\u044c \u0444\u0438\u043b\u044c\u043c\u044b, \u0441\u0435\u0440\u0438\u0430\u043b\u044b, \u043c\u0443\u0437\u044b\u043a\u0443, \u0437\u043d\u0430\u043a\u043e\u043c\u0441\u0442\u0432\u0430 \u0438 \u043e\u0431\u0449\u0435\u043d\u0438\u0435 \u043d\u0430...",
+  "snippet": "\u0411\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u044b\u0435 \u0444\u0438\u043b\u044c\u043c\u044b, \u0441\u0435\u0440\u0438\u0430\u043b\u044b, \u043c\u0443\u0437\u044b\u043a\u0430 \u0438 \u043b\u0443\u0447\u0448\u0435\u0435 \u043e\u0431\u0449\u0435\u043d\u0438\u0435 \u0441 \u0430\u0434\u0435\u043a\u0432\u0430\u0442\u043d\u044b\u043c\u0438 \u0434\u0435\u0432\u0443\u0448\u043a\u0430\u043c\u0438 \u0438 \u043f\u0430\u0440\u043d\u044f\u043c\u0438.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

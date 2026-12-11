@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary economic barriers, including capital costs and levelized cost of hydrogen, currently facing the industry?",
+  "url": "https://en.wikipedia.org/wiki/Hydrogen_economy",
+  "title": "Hydrogen economy - Wikipedia",
+  "snippet": "A hydrogen economy was proposed by the University of Michigan to solve some of the negative effects of using hydrocarbon fuels where the carbon is released to the atmosphere (as carbon dioxide, carbon monoxide, unburnt hydrocarbons, etc.).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary economic barriers, including capital costs and levelized cost of hydrogen, currently facing the industry?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0360319925016234",
+  "title": "Techno-economic analysis of hydrogen production: Costs ...",
+  "snippet": "May 15, 2025 \u00b7 This study presents a comprehensive techno-economic analysis of gray, blue, and green hydrogen production pathways, evaluating their cost structures, \u2026",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary economic barriers, including capital costs and levelized cost of hydrogen, currently facing the industry?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S1364032125009116",
+  "title": "Advancing the hydrogen economy: Economic, technological, and ...",
+  "snippet": "Jan 1, 2026 \u00b7 Key discussions include economic and operational challenges, risk assessments, and policy frameworks necessary to establish a robust hydrogen economy. The study emphasizes the cost dynamics across various production methods, infrastructure needs for efficient storage and distribution, and the environmental implications of hydrogen technologies.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary economic barriers, including capital costs and levelized cost of hydrogen, currently facing the industry?",
+  "url": "https://www.researchgate.net/publication/389130182_Techno-Economic_Analysis_of_Hydrogen_Production_Costs_Policies_and_Scalability_in_the_Transition_to_Net-Zero",
+  "title": "Techno-Economic Analysis of Hydrogen Production: Costs ...",
+  "snippet": "Feb 16, 2025 \u00b7 This study presents a comprehensive techno-economic analysis of gray, blue, and green hydrogen production pathways, evaluating their cost structures, investment feasibility, infrastructure ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary economic barriers, including capital costs and levelized cost of hydrogen, currently facing the industry?",
+  "url": "https://link.springer.com/chapter/10.1007/978-981-95-8142-9_12",
+  "title": "Techno-Economic Analysis of Hydrogen Production Pathways ...",
+  "snippet": "Apr 1, 2026 \u00b7 This chapter examines the role of hydrogen in enabling a low-carbon energy transition through a techno-economic analysis of hydrogen production pathways and the broader supply chain, including storage, transport, and end-use distribution. It evaluates key economic,...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary economic barriers, including capital costs and levelized cost of hydrogen, currently facing the industry?",
+  "url": "https://www.iea.org/reports/global-hydrogen-review-2026/cost-acceptability",
+  "title": "Cost acceptability - Global Hydrogen Review 2026 - IEA",
+  "snippet": "The factors with the most influence on the maximum acceptable hydrogen cost are energy and carbon prices. Applications where energy has a larger weight in total product cost, like refining and ammonia, in regions with high energy prices, like the European Union, have the highest maximum acceptable hydrogen costs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary economic barriers, including capital costs and levelized cost of hydrogen, currently facing the industry?",
+  "url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/review24/p204_james_2024_o.pdf?sfvrsn=652b4e65_3",
+  "title": "Hydrogen Production Cost and Performance Analysis",
+  "snippet": "\u2022 Estimate the cost of \\( \\text{H}_2 \\) based on state-of-the-art technology at central production facilities (50-500 tons per day) and measure the cost impact of technological improvements in \\( \\text{H}_2 \\) production technologies. \u2022 Evaluate the cost drivers and recommend to DOE the technical areas needing improvement for each technology.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary economic barriers, including capital costs and levelized cost of hydrogen, currently facing the industry?",
+  "url": "https://link.springer.com/article/10.1007/s10098-026-03635-0",
+  "title": "Toward sustainable on-site green hydrogen: techno-economic and...",
+  "snippet": "Levelized hydrogen costs are similar for the two categories across all scenarios.Two sensitivity plots compare net present cost and levelized cost of hydrogen as parameters vary from 60 to 140 percent. Both costs decrease most sharply as the discount rate increases.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary economic barriers, including capital costs and levelized cost of hydrogen, currently facing the industry?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630012/",
+  "title": "Production of hydrogen from offshore wind in China and...",
+  "snippet": "The levelized cost of hydrogen (LCOH) is calculated as the weighted average cost for the cumulative quantity of hydrogen. Data for the three transport mechanisms are represented by solid curves with different colors.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary economic barriers, including capital costs and levelized cost of hydrogen, currently facing the industry?",
+  "url": "https://findingspress.org/article/82207-an-economic-analysis-of-energy-storage-systems-participating-in-resilient-power-markets",
+  "title": "An Economic Analysis of Energy Storage Systems Participating in...",
+  "snippet": "The cost of hydrogen ESS capital dominates the LCC due to the high-power converter costs. Therefore, with lower cycling, the levelized cost of storage (LCOS) for hydrogen storage decreases.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]
