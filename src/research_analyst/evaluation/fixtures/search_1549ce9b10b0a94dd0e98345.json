@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://arxiv.org/html/2602.07319",
+  "title": "Beyond Accuracy: Risk-Sensitive Evaluation of Hallucinated Medical...",
+  "snippet": "Large language models (LLMs) are increasingly used in patient-facing medical question answering, where users seek guidance about symptoms, medications, and decisions about when to seek care.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11815294/",
+  "title": "The Clinicians\u2019 Guide to Large Language Models: A General...",
+  "snippet": "Large language models (LLMs) are artificial intelligence tools that have the prospect of profoundly changing how we practice all aspects of medicine.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://www.languagescientific.com/danger-of-ai-hallucinations-medical-scientific-translation/",
+  "title": "The Danger of AI Hallucinations in Medical & Scientific Translation",
+  "snippet": "Patient safety, clinical accuracy, regulatory compliance, and scientific integrity should never rely on an estimated or predicted meaning, probability-based language models, or non-traceable, machine-generated output.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://arkangel.ai/en/resources/blog/large-language-models-in-healthcare-navigating-promise-and-l",
+  "title": "Large Language Models in Healthcare: Navigating... - Arkangel AI",
+  "snippet": "In a clinical context, hallucinations can become safety events if they influence care decisions, documentation, or patient instructions. Examples of healthcare-relevant hallucination risks include: Fabricating citations, guidelines, or contraindications.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://sonishsivarajkumar.medium.com/grounded-but-misguided-mitigating-hallucinations-in-clinical-llms-and-rag-systems-using-electronic-af0bf936d304",
+  "title": "Grounded but Misguided: Mitigating Hallucinations in Clinical LLMs...",
+  "snippet": "Hallucinations pose direct risks to patient safety, potentially leading to diagnostic errors, incorrect treatment suggestions (e.g., contraindicated medications), or delays in appropriate care.[10, 11, 17, 18]...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://aclanthology.org/2025.emnlp-main.143/",
+  "title": "MedHallu: A Comprehensive Benchmark for Detecting Medical...",
+  "snippet": "In the medical domain, this poses serious risks to patient safety and clinical decision-making. To address this, we introduce MedHallu, one of the the first benchmark specifically designed for medical hallucination detection.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://www.linkedin.com/pulse/hallucination-ai-powered-healthcare-how-address-medical-errors-ouege",
+  "title": "Hallucination in AI-Powered Healthcare: How to Address Medical...",
+  "snippet": "Unlike hallucinations in general AI applications, medical hallucinations pose severe risks, such as: Misdiagnosis or delayed diagnosis, leading to improper treatment decisions.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://www.gooalsocial.com/blogs/view/19780/validating-large-language-model-llm-clinical-reasoning-ensuring-safety",
+  "title": "Validating Large Language Model (LLM) Clinical... | Gooal Social",
+  "snippet": "The healthcare landscape is currently witnessing a seismic shift as Large Language Models (LLMs) are integrated into clinical workflows. These advanced algorithms are designed to assist clinicians by summarizing patient histories, suggesting potential diagnoses...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://www.johnsnowlabs.com/beyond-hallucinations-medical-llm-deployment-challenges/",
+  "title": "Beyond Hallucinations: The Deployment... - John Snow Labs",
+  "snippet": "Beyond Hallucinations: The Deployment Challenges that Determine Whether Clinical AI Succeeds or Fails.Even factually accurate large language models operating on incomplete or misleading data produce clinically invalid outputs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical accuracy risks, such as hallucinations, associated with using LLMs in medicine?",
+  "url": "https://lrc.perdanauniversity.edu.my/sdi/beyond-accuracy-risk-sensitive-evaluation-of-hallucinated-medical-advice/",
+  "title": "Beyond Accuracy: Risk-Sensitive Evaluation of Hallucinated Medical...",
+  "snippet": "We propose a risk-sensitive evaluation framework that quantifies hallucinations through the presence of risk-bearing language, including treatment directives, contraindications, urgency cues, and mentions of high-risk medications.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

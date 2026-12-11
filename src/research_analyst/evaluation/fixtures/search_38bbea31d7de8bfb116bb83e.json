@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do human evaluation protocols compare to automated benchmarks in terms of reliability, bias, and cost?",
+  "url": "https://algoroq.io/compare-tech/llm-evaluation-benchmarks/",
+  "title": "Automated LLM Benchmarks vs Human Evaluation: What... | Algoroq",
+  "snippet": "Use human evaluation for deployment decisions, safety evaluation, and assessing subjective quality dimensions that automated metrics cannot reliably measure. Bottom Line. Automated benchmarks are necessary but insufficient.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation protocols compare to automated benchmarks in terms of reliability, bias, and cost?",
+  "url": "https://news.skrew.ai/5-llm-benchmarking-methods-measure-ai-quality/",
+  "title": "5 LLM Benchmarking Methods That Go Beyond Subjective Quality",
+  "snippet": "Discover 5 systematic LLM benchmarking methods to measure AI quality objectively, from standardized tests to human evaluation frameworks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation protocols compare to automated benchmarks in terms of reliability, bias, and cost?",
+  "url": "https://mljourney.com/llm-evaluation-beyond-benchmarks-how-to-measure-what-actually-matters/",
+  "title": "LLM Evaluation Beyond Benchmarks: How to Measure... - ML Journey",
+  "snippet": "Use automated metrics where they are valid, and supplement with human evaluation where automated metrics do not capture the dimensions that matter most. LLM-as-Judge: Scaling Quality Evaluation. Human evaluation is accurate but expensive and slow.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation protocols compare to automated benchmarks in terms of reliability, bias, and cost?",
+  "url": "https://weareshaip.medium.com/llm-benchmarking-reimagined-put-human-judgment-back-in-6cf27b7890b8",
+  "title": "LLM Benchmarking, Reimagined: Put Human Judgment... | Medium",
+  "snippet": "What LLM Benchmarking Really Measures. Automated metrics and leaderboards are fast and repeatable.The Case for Human Evaluation in LLM Benchmarks. Some qualities remain stubbornly human: tone, helpfulness, subtle correctness, cultural appropriateness, and risk.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation protocols compare to automated benchmarks in terms of reliability, bias, and cost?",
+  "url": "https://chatbotscape.com/academy/read-llm-benchmarks-before-choosing-chatbot-model",
+  "title": "LLM Benchmarks vs Your Own Evaluation: How to... \u2014 Chatbotscape",
+  "snippet": "How to Read LLM Benchmarks Before Choosing a Chatbot Model (and the Test to Run Instead). Quick answer: Use public benchmarks and leaderboards to shortlist two or three models, not to pick the winner.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation protocols compare to automated benchmarks in terms of reliability, bias, and cost?",
+  "url": "https://benchlm.ai/",
+  "title": "LLM Leaderboard & AI Model Benchmarks \u2014 Dec 2026 | BenchLM",
+  "snippet": "Compare 1147 AI models across 860 benchmarks, with 220 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.Give your AI the current model rankings. Ask which model fits a task, what it costs, or how a new release compares.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation protocols compare to automated benchmarks in terms of reliability, bias, and cost?",
+  "url": "https://en.papernotes.org/ICLR2026/llm_evaluation/benchmarking_overton_pluralism_in_llms/",
+  "title": "[Paper Note] Benchmarking Overton Pluralism in LLMs",
+  "snippet": "ICLR 2026 LLM Evaluation Overton Pluralism LLM Bias benchmark Viewpoint Coverage Automated Evaluation.Previous political bias evaluations (e.g., Model Slant) only allowed for pairwise comparisons (e.g., \"A is more pluralistic than B\") without knowing the distance to the ideal.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation protocols compare to automated benchmarks in terms of reliability, bias, and cost?",
+  "url": "https://www.techinterview.org/post/3233460107/how-to-evaluate-an-llm-benchmarks-human-eval-and-red-teaming/",
+  "title": "How to Evaluate an LLM: Benchmarks, Human Eval, and Red-Teaming",
+  "snippet": "1. Benchmark-Based Evaluation (Automated). 2. LLM-as-Judge Evaluation.Position bias: judges favor the first option in pairwise comparisons. Verbosity bias: longer answers are rated higher regardless of quality. Self-enhancement bias: GPT-4 rates GPT-4 outputs higher.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation protocols compare to automated benchmarks in terms of reliability, bias, and cost?",
+  "url": "https://llm-stats.com/benchmarks",
+  "title": "AI & LLM Benchmarks 2026: Rankings, Scores & Results",
+  "snippet": "Compare AI and LLM benchmarks across reasoning, coding, math, vision, tool use, and long context. Explore live model leaderboards, scores, methodology, and limitations.Compare composite indexes first, then open individual evaluations for score provenance, coverage, and methodology.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation protocols compare to automated benchmarks in terms of reliability, bias, and cost?",
+  "url": "https://uvasrg.github.io/tmlr-inference-time-methods-for-llm-reliability/",
+  "title": "TMLR: Inference-time Methods for LLM Reliability | Security Research...",
+  "snippet": "Pitfalls in Evaluating Inference-time Methods for Improving LLM Reliability.Mike also produced some nice graphs showing how the distrobution of benchmarks and models used in LLM reliability evaluations has changed over time.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

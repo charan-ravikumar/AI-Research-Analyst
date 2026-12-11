@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://hyper.ai/en/news/28124",
+  "title": "Machine Learning vs. Numerical Weather Prediction: How... | HyperAI",
+  "snippet": "Numerical weather forecasting is the mainstream method of weather forecasting. It uses numerical integration to solve the state of the earth system grid by grid, which is a process of deductive reasoning.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://www.researchgate.net/publication/408106724_Otter_Weather_Skillful_and_Computationally_Efficient_Medium-Range_Weather_Forecasting",
+  "title": "(PDF) Otter Weather: Skillful and Computationally Efficient...",
+  "snippet": "Weather forecasting traditionally relies on numerical weather prediction (NWP) systems that integrate global observations, data assimilation (DA), and physics-based models.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://theconversation.com/ai-and-machine-learning-are-improving-weather-forecasts-but-they-wont-replace-human-experts-182498",
+  "title": "AI and machine learning are improving weather forecasts, but they...",
+  "snippet": "Today, weather forecasters\u2019 primary tools are numerical weather prediction models. These models use observations of the current state of the atmosphere from sources such as weather stations, weather balloons and satellites, and solve equations that govern the motion of air.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://www.infoplaza.com/en/blog/ai-weather-forecasting-nwp-vs-mlwp-models",
+  "title": "AI and weather forecasting: NWP vs MLWP models",
+  "snippet": "NWP vs Machine Learning Weather Prediction (MLWP). NWP models lie at the basis of today\u2019s weather forecasts.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://salivity.github.io/ai/article/how-gnn-models-outperform-traditional-weather-prediction",
+  "title": "How GNN Models Outperform Traditional Weather Prediction - ai",
+  "snippet": "Traditional Numerical Weather Prediction relies on solving complex partial differential equations that govern fluid dynamics and thermodynamics in the atmosphere. Running these simulations requires massive supercomputers that take hours to generate a single forecast.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://arxiv.org/html/2605.01599",
+  "title": "Cast3: Translating numerical weather prediction principles into...",
+  "snippet": "Since the first numerical weather prediction (NWP) by Charney et al.We generate forecast ensembles using a 20-step sampling trajectory. This configuration strikes an optimal balance between generation speed and the accuracy of the atmospheric energy spectrum.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://www.indiatoday.in/science/story/could-ai-solve-the-weather-prediction-dilemma-countries-rush-to-find-out-2760540-2025-07-24",
+  "title": "Could AI solve the weather prediction dilemma? - India Today",
+  "snippet": "Huawei\u2019s Pangu-Weather, a Chinese initiative, employs a 3D Earth-specific transformer architecture for forecasting up to seven days. It excels in predicting tropical cyclone tracks and extreme events with high resolution and efficiency.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://papersgraph.com/research-papers/can-deep-learning-beat-numerical-weather-prediction",
+  "title": "Can deep learning beat numerical weather prediction?",
+  "snippet": "There is some evidence that better weather forecasts can be produced by introducing big data mining and neural networks into the weather prediction workflow.Probabilistic spatiotemporal wind speed forecasting based on a variational Bayesian deep learning model.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://www.academia.edu/82518216/Machine_learning_based_algorithms_for_weather_forecasting",
+  "title": "(PDF) Machine learning-based algorithms for weather forecasting",
+  "snippet": "Machine learning improves weather forecasting accuracy compared to traditional numerical weather prediction methods. The text aims to develop an efficient predictive model for forecasting various weather conditions.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary advantages of machine learning models over traditional numerical weather prediction (NWP) systems in terms of computational speed and resource efficiency?",
+  "url": "https://www.pass.maths.org/can-artificial-intelligence-help-predict-weather",
+  "title": "Can artificial intelligence help predict the weather? | plus.maths.org",
+  "snippet": "NWP versus ML forecast. Left: The 1-hour prediction using NOAA's NWP forecast (1-hour is the limit of this system). Centre: The ground truth, i.e., what the models were trying to predict. Right: The predictions made by the machine learning model built by the Google Research team.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

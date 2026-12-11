@@ -1,0 +1,72 @@
+[
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13561442/",
+  "title": "Exploring Bias in Medical Applications of Large Language ...",
+  "snippet": "Large language models (LLMs) are increasingly applied in health care for clinical decision-making, education, and patient communication. However, bias in LLM outputs may exacerbate health care disparities and compromise trust. Despite rapid ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0149291826002316",
+  "title": "Decoding Algorithmic Inequity: Reversing the Generative AI ...",
+  "snippet": "Aug 1, 2026 \u00b7 As adoption expands globally and more healthcare systems contribute data, increasingly representative datasets may improve model generalizability, fairness, and performance across diverse patient populations, reducing prevailing inequities in clinical outcomes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2501001",
+  "title": "Automation Bias in Large Language Model\u2013Assisted Diagnostic ...",
+  "snippet": "Apr 23, 2026 \u00b7 Abstract Background Large language models (LLMs) have the potential to improve clinical reasoning, but can also hallucinate, generating plausible but false information that risks patient harm. This risk is amplified by automation bias, the tendency to over-rely on automated outputs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://www.researchgate.net/publication/390545121_Bias_in_Large_Language_Models_Across_Clinical_Applications_A_Systematic_Review",
+  "title": "(PDF) Bias in Large Language Models Across Clinical ...",
+  "snippet": "Apr 3, 2025 \u00b7 Solutions to mitigate bias must be implemented with care, which include the collection of large and diverse data sets, statistical debiasing methods, thorough model evaluation, emphasis on model ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://www.nature.com/articles/s41551-023-01056-8",
+  "title": "Algorithmic fairness in artificial intelligence for medicine ...",
+  "snippet": "Jun 28, 2023 \u00b7 This Perspective discusses fairness in machine learning and how algorithmic biases arising in clinical workflows can cause healthcare disparities.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://www.nature.com/articles/s44528-026-00041-2",
+  "title": "A scoping review of bias in large AI models for medicine and ...",
+  "snippet": "Oct 17, 2026 \u00b7 To elucidate how medical bias arises in practical applications of large AI models, we introduce a scenario-based categorization that mirrors typical use cases in real-world medicine and healthcare ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do algorithmic bias and lack of representativeness in training data affect the performance of large language models across diverse patient populations?",
+  "url": "https://arxiv.org/abs/2504.02917",
+  "title": "[2504.02917] Bias in Large Language Models Across Clinical ...",
+  "snippet": "Apr 3, 2025 \u00b7 Background: Large language models (LLMs) are rapidly being integrated into healthcare, promising to enhance various clinical tasks. However, concerns exist regarding their potential for bias, which could compromise patient care and exacerbate health inequities. This systematic review investigates the prevalence, sources, manifestations, and clinical implications of bias in LLMs. Methods: We ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

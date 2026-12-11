@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the current hybrid approaches that combine numerical weather prediction with machine learning to mitigate the limitations of both systems?",
+  "url": "https://www.researchgate.net/figure/Horizontal-grid-of-a-global-numerical-weather-prediction-model-and-enlarged-area-covered_fig2_3438588",
+  "title": "figure 3. Horizontal grid of a global numerical weather prediction...",
+  "snippet": "Due to increasing wind power penetration, the need for and usage of wind power prediction systems have increased. At the same time, much research has been done in this field, which has led to a significant increase in the prediction accuracy recently.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current hybrid approaches that combine numerical weather prediction with machine learning to mitigate the limitations of both systems?",
+  "url": "https://aosc.umd.edu/research/numerical-weather-prediction-and-atmospheric-dynamics",
+  "title": "Numerical Weather Prediction, Data Assimilation & Atmospheric...",
+  "snippet": "Daryl Kleist research interests include data assimilation, numerical weather prediction, atmospheric predictability, targeted observing, data thinning and forecast sensitivity.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current hybrid approaches that combine numerical weather prediction with machine learning to mitigate the limitations of both systems?",
+  "url": "https://theconversation.com/ai-and-machine-learning-are-improving-weather-forecasts-but-they-wont-replace-human-experts-182498",
+  "title": "AI and machine learning are improving weather forecasts, but they...",
+  "snippet": "Unlike numerical weather prediction models, forecast systems that use machine learning are not constrained by the physical laws that govern the atmosphere.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current hybrid approaches that combine numerical weather prediction with machine learning to mitigate the limitations of both systems?",
+  "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+  "title": "Learn Intro to Machine Learning Tutorials | Kaggle",
+  "snippet": "Learn the core ideas in machine learning, and build your first models.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current hybrid approaches that combine numerical weather prediction with machine learning to mitigate the limitations of both systems?",
+  "url": "https://developers.google.com/machine-learning/crash-course",
+  "title": "Machine Learning | Google for Developers",
+  "snippet": "Each Machine Learning Crash Course module is self-contained, so if you have prior experience in machine learning, you can skip directly to the topics you want to learn.These modules cover fundamental techniques and best practices for working with machine learning data.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current hybrid approaches that combine numerical weather prediction with machine learning to mitigate the limitations of both systems?",
+  "url": "https://pingax.com/disaster-response-flood-prediction/",
+  "title": "AI For Disaster Response: Flood Prediction Case Studies - Pingax",
+  "snippet": "The limitations of traditional flood prediction methods \u2013 often based on historical hydrological data, basic meteorological forecasts, and manual monitoring \u2013 become painfully clear in the face of these complexities.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current hybrid approaches that combine numerical weather prediction with machine learning to mitigate the limitations of both systems?",
+  "url": "https://www.ijert.org/flood-prediction-using-logistic-regression-for-kerala-state",
+  "title": "Flood Prediction using Logistic Regression for Kerala State \u2013 IJERT",
+  "snippet": "It uses a Machine learning approach-Supervised Learning known as Logistic Regression.Ortiz-Garc\u00c3a, E.; Salcedo-Sanz, S.; Casanova-Mateo, C. Accurate precipitation prediction with support vector classifiers: A study including novel predictive variables and observational data.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current hybrid approaches that combine numerical weather prediction with machine learning to mitigate the limitations of both systems?",
+  "url": "https://advance.automator.ai/weather-hourly-forecast",
+  "title": "Understanding the precision of weather hourly forecast systems",
+  "snippet": "Numerical Weather Prediction Models and Grid ResolutionDeterministic vs. Probabilistic Hourly ForecastsMachine Learning for Refining Hourly Predictions",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current hybrid approaches that combine numerical weather prediction with machine learning to mitigate the limitations of both systems?",
+  "url": "https://www.mathnasium.com/math-centers/mullicahill/news/how-math-used-weather-forecasting",
+  "title": "How Math Is Used In Weather Forecasting",
+  "snippet": "Numerical weather prediction uses mathematical models of the atmosphere and oceans to predict the weather based on current weather conditions.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current hybrid approaches that combine numerical weather prediction with machine learning to mitigate the limitations of both systems?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1696423/full",
+  "title": "Frontiers | Artificial intelligence in financial market prediction...",
+  "snippet": "The study discusses the development of hybrid prediction models, stock market machine learning systems, and AI-driven investment portfolio management. The potential of quantum computing enhances portfolio analysis, fraud detection, optimization...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary clinical applications of large language models in patient care and diagnostics?",
+  "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare",
+  "title": "Artificial intelligence in healthcare - Wikipedia",
+  "snippet": "Artificial intelligence in healthcare refers to the application of artificial intelligence (AI) to medical and healthcare data in areas including disease diagnosis, treatment planning,[1] patient monitoring, drug development,[2] and clinical decision support systems.[3][4][5].",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models in patient care and diagnostics?",
+  "url": "https://paperswithcode.co/paper/2311.12882",
+  "title": "LLMs-Healthcare : Current Applications and Challenges of Large...",
+  "snippet": "Our review provides insight into the applications of Large Language Models (LLMs) in healthcare, specifically focusing on diagnostic and treatment-related functionalities.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models in patient care and diagnostics?",
+  "url": "https://jlgn.io/blog/llms-healthcare-current-applications-and-challenges-of-large-language-models",
+  "title": "LLMs-Healthcare : Current Applications and Challenges of Large...",
+  "snippet": "They organize applications by specialty and by function, with particular attention to diagnostic and treatment-related roles. The paper highlights examples where models can support literature synthesis, clinical note generation, patient education, triage, and specialty-specific tasks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models in patient care and diagnostics?",
+  "url": "https://www.metadvice.com/2025/01/05/llms-in-healthcare/",
+  "title": "Large Language Models in Healthcare \u2013 Metadvice",
+  "snippet": "The remarkable progress made with Large Language Models (LLMs) during 2024 warrants a short discussion about how they might be used in Healthcare, barriers that need to be overcome, together with a reality check that bluntly finds GPT-4 inadequate for primary care usage in Sweden.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models in patient care and diagnostics?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976008/",
+  "title": "Policing the Boundary Between Responsible and Irresponsible Placing...",
+  "snippet": "The debate on the appropriate use of LLM-HAs is primarily driven by polarizing research findings, illustrated by reports on the accuracy of LLMs in clinical decision-support tasks.Evaluation and mitigation of the limitations of large language models in clinical decision-making.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models in patient care and diagnostics?",
+  "url": "https://itslibres.edu.mx/uploaded-files/GxLsEW/9GF289/large__language_models-in-healthcare.pdf",
+  "title": "Large Language Models In Healthcare",
+  "snippet": "Large language models can improve patient communication by generating personalized health advice and educational materials. This can help patients better understand their conditions and treatment options, leading to increased patient satisfaction and better health outcomes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models in patient care and diagnostics?",
+  "url": "https://app.cochat.ai/papers/10.1038/s41591-025-03727-2",
+  "title": "Benchmark evaluation of DeepSeek large language models in...",
+  "snippet": "Large language models (LLMs) are increasingly transforming medical applications.Multidisciplinary blinded randomized expert evaluation of large language models for clinical diagnosis and management.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models in patient care and diagnostics?",
+  "url": "https://www.jmir.org/2024/1/e52399/citations",
+  "title": "Journal of Medical Internet Research - Potential of Large Language...",
+  "snippet": "Background: A large language model (LLM) is a machine learning model inferred from text data that captures subtle patterns of language use in context. Modern LLMs are based on neural network architectures that incorporate transformer methods.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models in patient care and diagnostics?",
+  "url": "https://arxiv.org/html/2605.19173",
+  "title": "Prompting language influences diagnostic reasoning and accuracy of...",
+  "snippet": "This study investigates diagnostic reasoning and clinical diagnosis across medical and medical-surgical specialties. Disciplines with a primarily technical focus (radiology, clinical biology, anatomical pathology and nuclear medicine) and purely surgical fields were excluded.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models in patient care and diagnostics?",
+  "url": "https://www.researchgate.net/figure/Current-applications-and-perspectives-of-large-language-models-in-medicine-The-battery_fig2_378287759",
+  "title": "Current applications and perspectives of large language models in...",
+  "snippet": "Large language models (LLMs) have significantly impacted various fields with their ability to understand and generate human\u2010like text. This study explores the potential benefits and limitations of integrating LLMs, such as ChatGPT, into haematology practices.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

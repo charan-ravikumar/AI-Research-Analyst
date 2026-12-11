@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://arxiv.org/html/2401.01313v2",
+  "title": "A Comprehensive Survey of Hallucination Mitigation Techniques in...",
+  "snippet": "Hallucination mitigation in LLMs represents a multifaceted challenge addressed through a spectrum of innovative techniques. The methodologies discussed, ranging from post-generation refinement to supervised fine-tuning...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://www.researchgate.net/publication/377081841_A_Comprehensive_Survey_of_Hallucination_Mitigation_Techniques_in_Large_Language_Models",
+  "title": "(PDF) A Comprehensive Survey of Hallucination Mitigation...",
+  "snippet": "retrieval-augmented generation approaches, (Kang. et al.,2023) introduces the EVER framework. Unlike existing methods that rectify hallucinations.supervised \ufb01ne-tuning, underscore the gravity of. the hallucination issue and the pressing need for. comprehensive solutions.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://www.unite.ai/tackling-hallucination-in-large-language-models-a-survey-of-cutting-edge-techniques/",
+  "title": "Tackling Hallucination in Large Language Models: A Survey of...",
+  "snippet": "Notable Hallucination Mitigation Techniques. Retrieval Augmented Generation. Retrieval augmented generation enhances LLMs by retrieving and conditioning text generation on external evidence documents, rather than relying solely on the model\u2019s implicit knowledge.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://www.youtube.com/watch?v=00Q0G84kq3M",
+  "title": "RAG vs. Fine Tuning - YouTube",
+  "snippet": "Retrieval Augmented Generation.RAG vs Fine-Tuning vs Prompt Engineering: Optimizing AI Models. IBM Technology. 747 \u0445\u0438\u0459. \u043f\u0440\u0435 1 \u0433\u043e\u0434.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://www.emergentmind.com/papers/2401.01313",
+  "title": "Mitigating Hallucinations in LLMs: A Survey",
+  "snippet": "How do retrieval-augmented generation models compare to self-refinement techniques in mitigating hallucinations across different domains? What are the current limitations of using knowledge graphs for hallucination mitigation in large language models?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://pspac.info/index.php/dlbh/article/view/355",
+  "title": "Mitigating hallucinations in large language models...",
+  "snippet": "Hallucination, Retrieval-Augmented Generation, Large Language Models, Dense Retrieval, Hybrid RAG, Faithfulness, NLP Evaluation.This paper presents a systematic comparative study of Retrieval-Augmented Generation (RAG) techniques as a mitigation strategy.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://www.mdpi.com/2673-2688/6/10/260",
+  "title": "From Illusion to Insight: A Taxonomic Survey of Hallucination...",
+  "snippet": "Comparing human-written vs. hallucinated text, human responses show lower LID (more structured), highlighting a divergence between LLM generations and human-like output.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://www.databricks.com/blog/what-is-retrieval-augmented-generation",
+  "title": "What is Retrieval Augmented Generation (RAG)? | Databricks",
+  "snippet": "Retrieval augmented generation is an AI pattern that improves large language model answers by first retrieving relevant documents from external data sources and then feeding that context into the model.Less control than fine-tuning. Retrieval augmented generation (RAG).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1622292/full",
+  "title": "Frontiers | Survey and analysis of hallucinations in large language...",
+  "snippet": "Integrating knowledge retrieval into generation workflows (e.g., Retrieval-Augmented Generation, RAG) has shown promising results in hallucination mitigation (Lewis et al., 2020). Grounded pretraining also strengthens output alignment with real-world facts (Zhang et al., 2023).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning in its effectiveness at reducing factual errors?",
+  "url": "https://www.kukarella.com/news/llms-fine-tuning-or-rag-for-multi-hop-questions-p1768305604",
+  "title": "LLMs: Fine-Tuning or RAG for Multi-Hop Questions?",
+  "snippet": "The study compared unsupervised fine-tuning, supervised fine-tuning, and Retrieval-Augmented Generation (RAG) for multi-hop question answering. Experiments used three 7-billion-parameter open-source LLMs on QASC and a new 2024 Wikipedia event dataset.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

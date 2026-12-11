@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://techoclip.com/post/machine-learning-weather-prediction-accuracy",
+  "title": "Machine Learning in Weather Prediction: Accuracy Like... - TechoClip",
+  "snippet": "How AI and machine learning are revolutionizing weather forecasting with unprecedented accuracy and saving lives.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/new-research-shows-ai-can-produce-trustworthy-physically-realistic-weather-forecasts-",
+  "title": "New research shows AI can produce trustworthy, physically realistic...",
+  "snippet": "Guiding AI weather models to better preserve physical consistency during training could be the key to addressing limitations of future AI forecasts, according to new research from the Met Office and the Alan Turing Institute.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://aiwranglers.org/foundation/xxii-generative-models-for-weather-prediction/39-generative-models-for-weather-prediction/",
+  "title": "39 Generative Models for Weather Prediction | AI Wranglers",
+  "snippet": "Weather Forecasting as Sampling from a Chaotic Distribution Weather forecasting is fundamentally a problem of sampling from a chaotic conditional probability distribution. Given the current atmospheric state.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://hiro.solutions/harnessing-ai-for-weather-forecasting-improving-accuracy-wit",
+  "title": "AI for Weather Forecasting: Boosting Accuracy with ML",
+  "snippet": "Harnessing AI for Weather Forecasting: Improving Accuracy with Machine Learning. How machine learning amplifies traditional numerical weather prediction (NWP), reduces uncertainty for real-time operations, and delivers interpretable, auditable forecasts for consumers and businesses.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://hrovatin.github.io/posts/weather/",
+  "title": "Placing your bets in weather forecasting | Karin Hrovatin",
+  "snippet": "Brief introduction of weather forecasting strategies. Traditionally, weather forecasting relies on Numerical Weather Prediction (NWP) systems. They use the current weather state as input and apply the laws of physics (e.g., fluid dynamics and thermodynamics)...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://lacuna.tiptreesystems.com/work/physxai-a-theoretical-framework-for-diagnosing-physical",
+  "title": "PhysXAI: A Theoretical Framework for Diagnosing Physical",
+  "snippet": "Modern machine learning models for global weather forecasting achieve remarkable predictive accuracy, yet they frequently produce states that violate fundamental physical laws, including conservation of mass, hydrostatic balance, or spectral energy scaling.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://liveaiwire.com/2026/11/ai-weather-forecasts-met-office-fastnet-physics.html",
+  "title": "AI Weather Forecasts: The Met Office Test",
+  "snippet": "AI weather forecasts must explain what the sky can do. Traditional numerical weather prediction begins with measurements and uses mathematical representations of atmospheric physics to calculate how conditions might change.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2023/rise-machine-learning-weather-forecasting",
+  "title": "The rise of machine learning in weather forecasting | ECMWF",
+  "snippet": "Pangu-Weather and the IFS produce comparably accurate forecasts and share a forecast \u201cbust\u201d near the end of January. However, scores can be optimised, and ML models are trained to do exactly this. Pangu-Weather and FourCastNet were trained to minimise RMSE.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://anthonywest.co.uk/research/ai-weather-climate-prediction",
+  "title": "AI in Weather and Climate Prediction | Anthony West",
+  "snippet": "f21. Weather forecasting in a changing climate: the rise of AI and Machine learning?2025-11. Demonstrates that adding conservation-law constraints to FuXi reduces forecast error and corrects the drizzle bias, directly addressing the physical-consistency critique.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://oscholar.cn/paper/310230",
+  "title": "FuXi-2.0: Advancing machine learning weather forecasting model for...",
+  "snippet": "Machine learning (ML) models have become increasingly valuable in weather forecasting, providing forecasts that not only lower computational costs but often match or exceed the accuracy of traditional numerical weather prediction (NWP) models.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

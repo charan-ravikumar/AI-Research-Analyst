@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://github.com/showlab/Awesome-MLLM-Hallucination",
+  "title": "GitHub - showlab/Awesome-MLLM-Hallucination: A curated list of...",
+  "snippet": "Dynamic Correction Decoding for Hallucination Mitigation (Oct.ICD Mitigating Hallucinations in Large Vision-Language Models with Instruction Contrastive Decoding (ACL 2024, Mar.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://arxiv.org/html/2604.25642v1",
+  "title": "Prefill-Time Intervention for Mitigating Hallucination in Large...",
+  "snippet": "Abstract. Large Vision-Language Models (LVLMs) have achieved remarkable progress in visual-textual understanding, yet their reliability is critically undermined by hallucinations, i.e., the generation of factually incorrect or inconsistent responses.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://www.preprints.org/manuscript/202510.0540",
+  "title": "A Survey on Hallucination in Large Language Models... | Preprints.org",
+  "snippet": "Advanced Decoding and Intervention: Modify the decoding process or directly intervene in the model\u2019s internal activations [135], including recent approaches that use internal-state signals to detect or suppress hallucination during generation [36,130].",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://www.researchgate.net/publication/377081841_A_Comprehensive_Survey_of_Hallucination_Mitigation_Techniques_in_Large_Language_Models",
+  "title": "(PDF) A Comprehensive Survey of Hallucination Mitigation...",
+  "snippet": "Ever: Mitigating hallucination in large language mod-. els through real-time veri\ufb01cation and recti\ufb01cation.2023. Self-contradictory hallucinations. of large language models: Evaluation, detection and. mitigation. Baolin Peng, Michel Galley, Pengcheng He, Hao Cheng",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://www.alphaxiv.org/overview/2604.25642",
+  "title": "Prefill-Time Intervention for Mitigating Hallucination in Large...",
+  "snippet": "Prefill-Time Intervention (PTI) is a new paradigm that mitigates hallucination in Large Vision-Language Models (LVLMs) by steering the Key-Value (KV) cache during the prefill stage.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://zifuwan.github.io/ONLY/",
+  "title": "ONLY: One-Layer Intervention Sufficiently Mitigates Hallucinations...",
+  "snippet": "Our method mitigates hallucination with only 0.07$\\times$ extra time.Recent Large Vision-Language Models (LVLMs) have introduced a new paradigm for understanding and reasoning about image input through textual responses.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12425127/",
+  "title": "Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with...",
+  "snippet": "Mitigating object hallucinations in large vision-language models through visual contrastive decoding. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 13872\u201313882, 2024.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://liner.com/review/monitoring-decoding-mitigating-hallucination-via-evaluating-factuality-partial-response-during",
+  "title": "Monitoring Decoding: Mitigating Hallucination via Evaluating the...",
+  "snippet": "We propose Monitoring Decoding (MD), a novel framework that provides targeted interventions to tokens during the generation process to enhance factuality, effectively identifying and correcting hallucinated content.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1622292/full",
+  "title": "Frontiers | Survey and analysis of hallucinations in large language...",
+  "snippet": "Hallucination in Large Language Models (LLMs) refers to outputs that appear fluent and coherent but are factually incorrect, logically inconsistent, or entirely fabricated.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://medium.com/@nvarshney97/the-hallucination-problem-of-large-language-models-5d7ab1b0f37f",
+  "title": "The Hallucination Problem of Large Language Models | Medium",
+  "snippet": "Hallucination in the context of language models refers to the generation of text or responses that seem syntactically sound, fluent, and natural but are factually incorrect, nonsensical, or unfaithful to the provided source input.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

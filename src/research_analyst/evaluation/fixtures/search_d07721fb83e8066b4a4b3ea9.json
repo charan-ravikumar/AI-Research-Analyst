@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://www.johnsnowlabs.com/generative-ai-healthcare/",
+  "title": "Generative AI in Healthcare: Use Cases, Benefits, Challenges of...",
+  "snippet": "We facilitate secure data handling and compliance with healthcare data regulations, making it easier for enterprises to manage risk. Bias and Fairness. Challenge: They can learn and incorporate biases from their training data and resulting in unfair or biased decisions in patient care.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1874603/full",
+  "title": "Frontiers | Trustworthy and efficient generative AI and large language...",
+  "snippet": "Large Language Models (LLMs) are a specific implementation of generative AI that have between billions and trillions of parameters, are pre-trained on a broad spectrum of internet-scale data and are able to follow generic prompts. These models have been described by Bommasani et al.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11047988/",
+  "title": "The Role of AI in Hospitals and Clinics: Transforming Healthcare in the...",
+  "snippet": "Ethical considerations and challenges of AI integration, such as privacy, bias, and data security, are addressed, followed by a look at the future of AI in healthcare, considering its potential to improve patient outcomes and respond to global health crises.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://www.chinagp.net/EN/abstract/abstract8426.shtml",
+  "title": "The Application of Large Language Models in Primary Healthcare...",
+  "snippet": "Key words: Large language model, General practice, Primary healthcare services, Health equity, Health education, Chronic disease management.A survey of large language models for healthcare\uff1afrom data, technology\uff0cand applications to accountability and ethics[EB/OL].",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://hackernoon.com/how-large-language-models-impact-data-security-in-rag-applications",
+  "title": "How Large Language Models Impact Data Security in... | HackerNoon",
+  "snippet": "Large Language Model (LLM) applications require user data privacy to comply with policies and to foster user loyalty. Enterprises can effectively manage LLMs' risks by taking stringent security measures, meeting compliance, and following key principles.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://www.linkedin.com/pulse/navigating-challenges-deploying-large-language-models-tiarne-hawkins-u1euc",
+  "title": "Navigating the Challenges of Deploying Large Language Models at...",
+  "snippet": "Data & Technical Challenges. Data Quantity and Quality: Ensuring sufficient high-quality data to train large language models effectively. Factuality and Hallucinations: Addressing the potential for LLMs to generate coherent but factually incorrect information.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://www.themoonlight.io/en/review/a-comprehensive-survey-of-large-language-models-and-multimodal-large-language-models-in-medicine",
+  "title": "[Literature Review] A Comprehensive Survey of Large Language...",
+  "snippet": "This paper is a comprehensive survey focusing on the applications of large language models(LLMs) and multimodal large language models(MLLMs) in the medical field. It meticulously examines their evolution, technical foundations, practical applications, existing challenges...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://proton.me/blog/deepseek",
+  "title": "Using DeepSeek? Here's why your privacy is at stake | Proton | Proton",
+  "snippet": "Regulators want to know what data DeepSeek collects, where it is stored, and whether it complies with EU privacy laws like GDPR. Ireland\u2019s DPC has also requested details on how DeepSeek processes data from Irish users.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://post.parliament.uk/research-briefings/post-pn-0738/",
+  "title": "AI and Mental Healthcare \u2013 ethical and regulatory... - POST",
+  "snippet": "This POSTnote summarises the ethical implications and regulatory considerations for deploying Artificial Intelligence (AI) in mental healthcare. Documents to download.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and regulatory compliance challenges of deploying large language models in healthcare settings?",
+  "url": "https://www.youtube.com/watch?v=PDpWDojO2yk",
+  "title": "Mutillidae: How to Solve the \"Show hints in security level 5\" Challeng...",
+  "snippet": "Author: Jeremy Druin Twitter: @webpwnized Description: One of the challenges built into Mutillidae is showing hints in security level 5. When the system is switched into security level 5, hints that are normally displayed disappear. Also the \"Toggle Hints\" button vanishes as well.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

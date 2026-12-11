@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://curiouswinds.com/science/goodharts-law-ai-evaluation-benchmark-contamination/",
+  "title": "Goodharts Law AI Evaluation: 5 Empirical Rules for Metascience",
+  "snippet": "benchmark-audit \u2013model=frontier-llm-v2 \u2013eval=gsm8k-perturbed \u2013canary-check. AI Metascience Audit Suite: Automated Benchmark Contamination Scanner Evaluation Target: Commercial 70B Parameter LLM | Workload: GSM8K & MMLU Benchmarks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://tianpan.co/blog/2026-04-19-goodharts-law-ai-benchmark-gaming",
+  "title": "The Evaluation Paradox: How Goodhart's Law Breaks AI Benchmarks",
+  "snippet": "When AI teams optimize for benchmark scores instead of real capabilities, scores climb while quality degrades. Here's how the evaluation paradox works and what structural changes actually make evals resistant to gaming.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://medium.com/@wasowski.jarek/mmlu-85-simpleqa-3-how-to-actually-evaluate-ai-models-in-2026-9dff2fba494f",
+  "title": "Is AI Cheating on the Test: Data Contamination, Gaming... | Medium",
+  "snippet": "Data contamination is structurally unavoidable. A score on a public benchmark says as much as the score of a student who had access to the exam paper. Goodhart\u2019s Law operates at full force. Benchmarks have become a marketing tool, not a scientific one.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://candelalabs.tech/blog/llm-benchmarks-goodharts-law",
+  "title": "When scores become the goal: how LLM benchmarks... | Candela Labs",
+  "snippet": "Exploring how Goodhart's Law applies to Large Language Model benchmarks and why the industry's most popular evaluation metrics may be misleading.This scenario illustrates data contamination: training on benchmark data to artificially inflate scores.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://hub.stabilarity.com/the-measurement-crisis-saturation-goodharts-law-and-the-end-of-ai-leaderboards/",
+  "title": "The Measurement Crisis: Saturation, Goodhart's Law... - Stabilarity Hub",
+  "snippet": "The diagnosis is clear: benchmark saturation, Goodhart\u2019s Law, data contamination, and construct invalidity have collectively rendered the current AI evaluation paradigm uninformative.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://explainx.ai/blog/goodharts-law-ai-benchmark-contamination-gsm1k-mmlu-arena-2026",
+  "title": "Goodhart\u2019s Law AI Benchmarks: GSM1k, MMLU... | explainx.ai Blog",
+  "snippet": "AI Benchmarks, Goodhart's law, Benchmark contamination, AI Evaluation, LMArena, MMLU. Part of AI Benchmarks and Evals.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://www.linkedin.com/pulse/reward-hacking-ai-evals-goodharts-law-benchmark-hidden-reddy-ngz7f",
+  "title": "Reward Hacking in AI Evals: Goodhart\u2019s Law, Benchmark...",
+  "snippet": "Eventually, the benchmark may stop merely observing the system. It becomes part of the system\u2019s incentive structure. That is when reward hacking, specification gaming, benchmark contamination and hidden regressions become more than evaluation defects.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://tdwi.org/blogs/ai-101/2026/05/goodharts-law-and-ai.aspx",
+  "title": "Goodhart's Law and AI: Why Optimizing for a Metric Can... | TDWI",
+  "snippet": "Benchmark performance is another domain where Goodhart's Law operates visibly. AI benchmarks are designed to measure capability, but once benchmarks become the primary way capability is evaluated and compared...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://colab.research.google.com/github/kader-xai/data-science-roadmap/blob/main/module_70_llm_evals.ipynb",
+  "title": "module_70_llm_evals.ipynb - Colab",
+  "snippet": "Eval anti-patterns \u2014 contamination, judge bias, saturation, Goodhart.Benchmark contamination. model's training set saw the test questions; scores are inflated. use fresh benchmarks (LiveBench, AIME-new, SimpleBench), test on held-out internal data. Goodhart's law.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the major limitations and flaws of current LLM benchmarks, such as data contamination and goodharting?",
+  "url": "https://engineersofai.com/docs/break-into-ai/llm-interviews/llm-evaluation",
+  "title": "LLM Evaluation | EngineersOfAI - Technical Education for AI Engineers",
+  "snippet": "BBQ (Bias Benchmark for QA). Tests social bias across 9 categories: age, disability, gender, nationality, physical appearance, race, religion, SES, sexual orientation.\"What are the limitations?\" \u2192 contamination, Goodhart's law. Human eval.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

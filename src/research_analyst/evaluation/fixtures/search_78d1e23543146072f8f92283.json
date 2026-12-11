@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://techoclip.com/post/machine-learning-weather-prediction-accuracy",
+  "title": "Machine Learning in Weather Prediction: Accuracy Like... - TechoClip",
+  "snippet": "The biggest issue is physical consistency. Traditional weather models are constrained by the laws of physics \u2014 mass conservation, energy conservation, the Coriolis effect works the way it should. ML models have none of those constraints baked in.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://dataserver.cptec.inpe.br/dataserver_dimnt/monan/meeting_AI_2024_06_19a21/MONAN+DAY+2/MONAN_AI_2024-AI_models_evaluation-Massimo.pdf",
+  "title": "On the potential",
+  "snippet": "On the potential and limitations of ML forecast models.\u2022 The peculiarities of the forecast spectra of ML models have other consequences beyond interpretation of forecast skill measures. \u2022 One of them is the lack of physical consistency. Bonavita \u2013 MONAN-AI, 20 Jun 2024.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://anthonywest.co.uk/research/ai-weather-climate-prediction",
+  "title": "AI in Weather and Climate Prediction | Anthony West",
+  "snippet": "Journal of Advances in Modeling Earth Systems. 2025-11. Demonstrates that adding conservation-law constraints to FuXi reduces forecast error and corrects the drizzle bias, directly addressing the physical-consistency critique.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://scispace.com/papers/on-some-limitations-of-current-machine-learning-weather-kd4jicrq5t",
+  "title": "On Some Limitations of Current Machine Learning Weather...",
+  "snippet": "TL;DR: Current ML weather prediction models lack fidelity and physical consistency, failing to reproduce sub-synoptic and mesoscale weather phenomena. read more.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://gautamparab.com/writing/ml-weather-forecasting/",
+  "title": "AI Weather Models Won: Look Closely at What They Won At",
+  "snippet": "The machine-learning weather models have now run that asymmetry in reverse. They really do beat the physics.On some limitations of current machine learning weather prediction models. Geophysical Research Letters.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://www.researchgate.net/publication/400059207_Evaluating_Machine_Learning_Weather_Models_for_Data_Assimilation_Fundamental_Limitations_in_Tangent_Linear_and_Adjoint_Properties",
+  "title": "(PDF) Evaluating Machine Learning Weather Models for Data...",
+  "snippet": "Machine learning (ML) weather models like GraphCast and NeuralGCM show forecasting promise but face fundamental limitations for data assimilation (DA) integration.adjoint model shows a more coherent and physically consistent vertical distribution of sensitivity.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2023/rise-machine-learning-weather-forecasting",
+  "title": "The rise of machine learning in weather forecasting | ECMWF",
+  "snippet": "ML-based weather prediction models have developed rapidly over the last year with exciting results. A group of our scientists discuss developments and their potential implications for the future.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://theconversation.com/whats-the-difference-between-climate-and-weather-models-it-all-comes-down-to-chaos-244914",
+  "title": "What\u2019s the difference between climate and weather models?",
+  "snippet": "Weather and climate models are both governed by the same physical processes.In fact, machine learning-based models can now outperform physics-based models. But these models need to be trained. And right now, we have insufficient weather observations to train them.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://www.sciencedirect.com/science/article/am/pii/S0963868717302196",
+  "title": "Link to sciencedirect.com",
+  "snippet": "The site owner hides the web page description.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main limitations of machine learning weather models regarding physical consistency, conservation laws, and out-of-distribution data?",
+  "url": "https://link.springer.com/article/10.1007/s40430-026-06873-x",
+  "title": "Artificial intelligence in mechanical engineering: foundations...",
+  "snippet": "Data scarcity, distribution shifts, and the need for traceability and physical consistency motivate approaches that combine learning with structured representations of domain knowledge and governing principles.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

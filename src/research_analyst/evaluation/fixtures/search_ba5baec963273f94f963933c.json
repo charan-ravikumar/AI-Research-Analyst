@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://www.nordquantique.com/articles/tesseract-code-breakthrough/",
+  "title": "Breaking New Ground with the Tesseract Code - Nord Quantique",
+  "snippet": "Advancing Error Correction with Multimode Bosonic Codes. Bosonic codes harness photons in quantum modes (bosonic modes) to encode quantum information efficiently while providing the means to correct natural errors through inherent photon redundancy.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://postquantum.com/quantum-computing/logical-qubits/",
+  "title": "The Rise of Logical Qubits: How Quantum Computers Fight Errors",
+  "snippet": "The answer is quantum error correction (QEC) codes. These are schemes that encode one qubit of quantum information into a larger entangled state of many qubits in such a way that certain errors can be detected and fixed. There are various families of QEC codes, each with pros and cons.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://www.javacodegeeks.com/2025/04/quantum-error-correction-in-2025-progress-and-persistent-challenges.html",
+  "title": "Quantum Error Correction in 2025: Progress and... - Java Code Geeks",
+  "snippet": "Difficult to integrate with traditional qubit-based processors. In 2025, bosonic codes have seen experimental success in quantum communication and memory, but their use in full-scale computation is still limited. 4. The Elusive Dream: Topological Quantum Error Correction.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://www.emergentmind.com/topics/bosonic-codes",
+  "title": "Bosonic Codes: Quantum Error Correction",
+  "snippet": "Bosonic codes are quantum error-correcting codes that exploit the intrinsic redundancy and large Hilbert space of bosonic modes (such as quantum harmonic oscillators or microwave cavities) to protect quantum information against noise.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://www.itechguides.com/the-quantum-race-exploring-alternative-qubit-modalities/",
+  "title": "Alternative Qubit Modalities: Who Is Winning the Quantum Race?",
+  "snippet": "Alternative qubit modalities have no verified universal winner as of August 16, 2026. Compare superconducting, trapped-ion, neutral-atom, photonic, silicon-spin, topological, bosonic, and annealing approaches by logical-qubit potential, speed, fidelity, scaling, and cost.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://entangledfuture.com/learn/quantum-error-correction-2026/",
+  "title": "Quantum Error Correction Breakthroughs in 2026 | QN",
+  "snippet": "For a code to be effective, the stabilizers must be able to detect any single-qubit error. The complexity of the stabilizer measurements determines the depth of the quantum circuit and the potential for error propagation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://arxiv.org/pdf/2010.08699",
+  "title": "Bosonic quantum error correction codes in superconducting...",
+  "snippet": "Compared with qubits, harmonic oscillators or bosonic modes provide an alternative route towards uni-versal quantum computation. The bosonic modes are ben-ecial to quantum information processing in four aspects.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://www.youtube.com/watch?v=q4wOhKNxDxs",
+  "title": "Autonomous Quantum Error Correction in a Bosonic Qubit - YouTube",
+  "snippet": "Using the Hamming Error Correcting Code To Correct Quantum Errors.We will further discuss the role of dissipation engineering as a resource-efficient alternative or supplement to active QEC in bosonic qubits and logic gates.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://www.edgepedia.org/bosonic-error-correction",
+  "title": "Bosonic error correction \u2014 Edgepedia",
+  "snippet": "Bosonic error correction is a quantum error correction strategy that encodes logical qubits into the infinite-dimensional Hilbert space of a bosonic mode, such as a microwave cavity or an optical mode, rather than into many two-level physical qubits.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://www.researchgate.net/publication/348601073_Bosonic_quantum_error_correction_codes_in_superconducting_quantum_circuits",
+  "title": "(PDF) Bosonic quantum error correction codes in superconducting...",
+  "snippet": "Therefore, quantum error correction (QEC) that can protect quantum information against noise is vital for universal and scalable quantum computation.Compared with. qubits, harmonic oscillators or bosonic modes provide an alternative. route towards universal quantum computation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

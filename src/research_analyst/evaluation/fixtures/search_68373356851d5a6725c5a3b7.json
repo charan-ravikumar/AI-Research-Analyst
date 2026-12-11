@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://pulsegeek.com/articles/human-vs-automated-prompt-evaluation-cost-bias-and-speed-compared/",
+  "title": "Human vs Automated Prompt Evaluation Compared - PulseGeek",
+  "snippet": "Choosing between human and automated prompt evaluation shapes your roadmap, spend, and product risk profile. This comparison focuses on the practical tradeoffs that determine how quickly you can iterate and how much you can trust your results.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://gigatester.com/how-to-test-llm-applications/",
+  "title": "How to Test LLM Applications: Step-by-Step Guide... - GigaTester",
+  "snippet": "How Is Testing LLM Applications Different from Traditional Software Testing? Core Steps: How to Test LLM Applications (Step-by-Step Framework). Advanced Testing: Security, Bias, and Robustness in LLM Applications.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://mljourney.com/how-to-evaluate-llm-outputs-without-ground-truth-labels/",
+  "title": "How to Evaluate LLM Outputs Without Ground Truth... - ML Journey",
+  "snippet": "Human evaluation remains necessary for calibrating automated evaluators, for assessing quality dimensions that are difficult to capture in rubrics (naturalness, brand voice, appropriateness of tone in sensitive situations), and for making final deployment decisions on major model updates.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://ginno.net/how-to-evaluate-llms-human-ratings-benchmarks-and-real-world-tests",
+  "title": "How to Evaluate LLMs: Human Ratings, Benchmarks, and Real-World...",
+  "snippet": "The Foundation: Automated Benchmarks and Standardized Tests. Automated benchmarks are the starting point for any serious evaluation. They provide objective, reproducible scores that allow you to compare models side-by-side quickly.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://weareshaip.medium.com/llm-benchmarking-reimagined-put-human-judgment-back-in-6cf27b7890b8",
+  "title": "LLM Benchmarking, Reimagined: Put Human Judgment... | Medium",
+  "snippet": "Automated metrics & static test sets.The Case for Human Evaluation in LLM Benchmarks. Some qualities remain stubbornly human: tone, helpfulness, subtle correctness, cultural appropriateness, and risk.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://latitude.so/blog/test-llm-prompts-bias",
+  "title": "How to test LLM prompts for bias | Latitude",
+  "snippet": "Use Tools for Automated Evaluation. Once you\u2019ve interpreted your bias metrics, automation can help you maintain consistency in evaluations, especially as your models evolve. Tools like LangFair - a Python toolkit - can handle use-case-specific assessments.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://www.confident-ai.com/blog/llm-testing-in-2024-top-methods-and-strategies",
+  "title": "LLM Testing in 2026: Top Methods and Strategies - Confident AI",
+  "snippet": "LLM testing in 2026 spans unit-testing prompts, end-to-end evals, and regression tests. Learn the top methods, strategies, and best practices for testing LLMs at scale.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://seattleskeptics.org/how-to-build-human-in-the-loop-evaluation-pipelines-for-llms",
+  "title": "How to Build Human-in-the-Loop Evaluation Pipelines for LLMs",
+  "snippet": "Standard automated evaluation relies solely on algorithms or metrics to score model outputs, which can miss nuance and bias. HITL integrates human experts into the process, using them to review edge cases, calibrate automated judges, and provide feedback for retraining.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://speedscale.com/blog/llm-testing/",
+  "title": "LLM Testing in 2025: Methods and Strategies | Speedscale",
+  "snippet": "LLM testing is absolutely critical to ensure that your model is generating relevant responses whose actual output can be trusted. This testing should ensure a variety of metrics both qualitative and quantitative. Key Reasons for LLM Testing.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and automated metrics compare in terms of reliability and bias in LLM testing?",
+  "url": "https://www.udemy.com/course/mastering-llm-evaluation-build-reliable-scalable-ai-systems/",
+  "title": "Mastering LLM Evaluation: Build Reliable Scalable AI Systems",
+  "snippet": "Discover how synthetic data enables scalable llm evaluation, stress testing edge cases, and early failure detection through templated prompts and automated pipelines.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

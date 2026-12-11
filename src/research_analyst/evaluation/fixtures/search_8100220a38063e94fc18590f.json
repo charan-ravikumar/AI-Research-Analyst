@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://arkangel.ai/resources/blog/large-language-models-in-healthcare-navigating-promise-and-l",
+  "title": "Large Language Models in Healthcare: Navigating... - Arkangel AI",
+  "snippet": "Key risks include: Bias in clinical recommendations or communication tone across demographic groups. Underperformance for rare diseases, pediatric populations, pregnancy, or complex comorbidities.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://hitechub.com/large-language-model-safety-and-security-in-healthcare/",
+  "title": "Large Language Model Safety and Security in Healthcare - Hitechub",
+  "snippet": "Suggested meta description: Browse research references on artificial intelligence in healthcare, medical AI, large language models, clinical decision support, cybersecurity, bias, safety, and responsible implementation.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://airisk.mit.edu/ai-incidents/1164-google-healthcare-ai-model-med-gemini-allegedly",
+  "title": "Google Healthcare AI Model Med\u2011Gemini Allegedly Produces...",
+  "snippet": "Large language model hallucinations and sensitivity to prompt engineering are well-known, established technical limitations. Impact by dimension. Physical security: Negligible.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://healthpoint.com/data-and-information/are-we-rushing-ai-into-clinics-without-proof/",
+  "title": "Are We Rushing AI Into Clinics Without Proof? | HealthPoint",
+  "snippet": "Large language models, imaging AI, decision support, and workflow tools now permeate primary care, specialty clinics, emergency departments, telehealth, and patient apps.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://www.researchgate.net/publication/394844166_Identifying_large_language_model_hallucinations_in_health_communication",
+  "title": "Identifying large language model hallucinations in health...",
+  "snippet": "Large Language Models (LLMs) are increasingly used in industrial monitoring and decision support, yet they remain prone to process-control hallucinations\u2014diagnoses and explanations that sound plausible but conflict with physical constraints, sensor data, or plant dynamics.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://antarctic-labs.com/tower-of-babel/library/pmc-13628037",
+  "title": "Retrieve-Then-Verify for Evaluating Evidence Support and...",
+  "snippet": "Such models write smooth medical text that may lack support in source papers. The team test three models on judging bias risk in trial reports. They use ninety-seven trials whose human ratings are fully known. For each claim a model makes, they fetch matching passages from the trial text.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://glorikian.com/language-models/",
+  "title": "Your Next Doctor is a Chatbot? Language Models, Google...",
+  "snippet": "Large language models and the applications and interfaces being built around them are already changing the business of search.And this model could be biased and they could provide they have hallucination basically, so they can produce answers that they are harmful.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://app.cochat.ai/papers/10.1227/neuprac.0000000000000244",
+  "title": "Large Language Model Hallucinations in Spine Surgery...",
+  "snippet": "large language models, hallucinations, spinal surgery, citation accuracy, reference verification, OpenEvidence, ChatGPT, Claude, Gemini, Copilot, health misinformation, patient safety. About these checks.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://www.linkedin.com/posts/willydev_why-language-models-hallucinate-openai-activity-7370887204350353408-htT4",
+  "title": "Why large language models hallucinate and how to fix it | LinkedIn",
+  "snippet": "We argue that language models hallucinate because the training and evaluation procedures reward guessing over acknowledging uncertainty, and we analyze the statistical causes of hallucinations in the modern training pipeline.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://www.tiktok.com/discover/open-ai-in-healthcare-ai-hallucinations",
+  "title": "Open Ai in Healthcare Ai Hallucinations | TikTok",
+  "snippet": "Explore risks of AI in healthcare \u2014 hallucinations, biased training data, black-box models, and why transparency and guardrails matter for patient safety.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://en.wikipedia.org/wiki/Quantum_error_correction",
+  "title": "Quantum error correction - Wikipedia",
+  "snippet": "A quantum error-correcting code makes quantum computation and quantum communication practical by providing a way for a sender and receiver to simulate a noiseless qubit channel given a noisy qubit channel whose noise conforms to a particular error model.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://arxiv.org/pdf/2505.06082",
+  "title": "Algebraic Topology Principles behind Topological Quantum ...",
+  "snippet": "Jan 21, 2026 \u00b7 We further give a topological construction of qudit TQEC codes on general two-dimensional cell complexes using group presentation complexes, which unifies and extends several known quantum LDPC and homological-product-like constructions within a single geometric language.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://www.nature.com/articles/s41567-025-03011-7",
+  "title": "Quantum logic with bosonic error correction - Nature Physics",
+  "snippet": "Aug 21, 2025 \u00b7 The most commonly pursued quantum error-correction schemes encode quantum information using multiple two-level qubits. Now, two logical qubits have been encoded in the infinite-dimensional bosonic ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://arxiv.org/html/2211.03094v2",
+  "title": "Low-overhead quantum error correction codes with a cyclic ...",
+  "snippet": "Oct 28, 2024 \u00b7 Here, we propose a resource-efficient scaling of a five-qubit perfect code with cyclic stabilizers for small distances on the ring architecture, which takes into account the topological features of the superconducting platform.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://www.nature.com/articles/s41586-025-08642-7",
+  "title": "Hardware-efficient quantum error correction via concatenated ...",
+  "snippet": "Feb 26, 2025 \u00b7 We study the performance and scaling of the logical qubit memory, finding that the phase-flip correcting repetition code operates below the threshold.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://iopscience.iop.org/article/10.1088/2058-9565/ab98a5",
+  "title": "Towards scalable bosonic quantum error correction - IOPscience",
+  "snippet": "Jul 9, 2020 \u00b7 For superconducting devices one can view the difference between bosonic encoding versus the regular transmon qubit encoding [6] as an interchange between the roles played by the anharmonic and the harmonic oscillator. Using transmon qubits to store information, resonators are used as couplers and for read-out.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://link.aps.org/doi/10.1103/kx3b-4nrp",
+  "title": "Quantum Error Correction beyond : Spin, Bosonic, and ...",
+  "snippet": "Feb 27, 2026 \u00b7 Abstract We develop a framework for constructing quantum error-correcting codes and logical gates for three types of spaces\u2014composite permutation-invariant spaces of many qubits or qudits, composite constant-excitation Fock state spaces of many bosonic modes, and monolithic nuclear state spaces of atoms, ions, and molecules.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://link.springer.com/article/10.1140/epjqt/s40507-016-0042-8",
+  "title": "Methodology for bus layout for topological quantum error ...",
+  "snippet": "Mar 9, 2016 \u00b7 Most quantum computing architectures can be realized as two-dimensional lattices of qubits that interact with each other. We take transmon qubits and transmission line resonators as promising candidates for qubits and couplers; we use them as basic building elements of a quantum code. We then propose a simple framework to determine the optimal experimental layout to realize quantum codes. We ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://arxiv.org/pdf/2211.05714",
+  "title": "Bosonic coding: introduction and use",
+  "snippet": "I review bosonic quantum memories, characterizing them as either bosonic stabilizer or bosonic Fock-state codes. I then enumerate various applications of bosonic encodings, four of which circumvent no-go theorems due to the intrinsic innite-dimensionality of bosonic systems.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What alternative paradigms, such as topological qubits or bosonic codes, are being developed to bypass the scaling limitations of traditional active error correction?",
+  "url": "https://builtin.com/hardware/quantum-computing",
+  "title": "Quantum Computing: What It Is and How It Works | Built In",
+  "snippet": "The chip uses a technique called bosonic error correction, which involves increasing the energy in a quantum system to reduce errors instead of increasing the number of qubits. This approach could cut the costs of error correction by up to 90 percent, according to some estimates.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What ethical and regulatory frameworks currently govern the integration of large language models in clinical settings?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S258975002400061X",
+  "title": "Ethical and regulatory challenges of large language models in ...",
+  "snippet": "Jun 1, 2024 \u00b7 With the rapid growth of interest in and use of large language models (LLMs) across various industries, we are facing some crucial and profound ethical concerns, especially in the medical field. The unique technical architecture and purported emergent abilities of LLMs differentiate them substantially from other artificial intelligence (AI) models and natural language processing techniques ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What ethical and regulatory frameworks currently govern the integration of large language models in clinical settings?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12086438/",
+  "title": "Large Language Models in Medicine: Clinical Applications ...",
+  "snippet": "This study presents a comprehensive review of the clinical applications, technical challenges, and ethical considerations associated with using large language models (LLMs) in medicine. A literature survey of peer-reviewed articles, technical ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What ethical and regulatory frameworks currently govern the integration of large language models in clinical settings?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12195640/",
+  "title": "Ethical Integration of Artificial Intelligence in Healthcare ...",
+  "snippet": "The integration of large language models into clinical workflows is creating new opportunities for automated documentation, patient communication, and knowledge synthesis.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What ethical and regulatory frameworks currently govern the integration of large language models in clinical settings?",
+  "url": "https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models",
+  "title": "WHO releases AI ethics and governance guidance for large ...",
+  "snippet": "Jan 18, 2024 \u00b7 WHO new guidance on the ethics and governance of large multi-modal models (LMMs) \u2013 a type of fast growing generative artificial intelligence (AI) technology with applications across health care.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What ethical and regulatory frameworks currently govern the integration of large language models in clinical settings?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2589750025001396",
+  "title": "A practical framework for operationalising responsible and ...",
+  "snippet": "Mar 1, 2026 \u00b7 In this Viewpoint, we present a community-based, actionable framework for responsible and ethical development, deployment, and integration of AI-based solutions in health care, emphasising bias mitigation and clinical evidence generation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What ethical and regulatory frameworks currently govern the integration of large language models in clinical settings?",
+  "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2025.1653631/full",
+  "title": "A systematic review of ethical considerations of large ...",
+  "snippet": "Sep 11, 2025 \u00b7 We also synthesize identified challenges, outline future research directions and include a provisional ethical integration framework to guide clinicians, developers, and policymakers in the responsible integration of LLMs into clinical workflows.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What ethical and regulatory frameworks currently govern the integration of large language models in clinical settings?",
+  "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1955958/full",
+  "title": "Frontiers | A framework for safe, ethical, and trustworthy AI ...",
+  "snippet": "Oct 14, 2026 \u00b7 A framework for safe, ethical, and trustworthy AI deployment and integration in hospitals: a systematic review and regulatory gap analysis with emphasis on the U.S. regulatory context",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What ethical and regulatory frameworks currently govern the integration of large language models in clinical settings?",
+  "url": "https://arxiv.org/html/2601.03578",
+  "title": "PsychEthicsBench: Evaluating Large Language Models Against...",
+  "snippet": "The increasing integration of large language models (LLMs) into mental health applications necessitates robust frameworks for evaluating professional safety alignment.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What ethical and regulatory frameworks currently govern the integration of large language models in clinical settings?",
+  "url": "https://link.springer.com/article/10.1007/s44250-024-00168-5",
+  "title": "Integration of large language models in Nigeria's healthcare: doctors...",
+  "snippet": "The advent of large language models (LLMs) like ChatGPT has the potential to revolutionize healthcare, offering opportunities for improved patient engagement, clinical decision support, and administrative efficiency.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What ethical and regulatory frameworks currently govern the integration of large language models in clinical settings?",
+  "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1545420/full",
+  "title": "Frontiers | The integration of AI in nursing: addressing current...",
+  "snippet": "Artificial intelligence is increasingly influencing healthcare, providing transformative opportunities and challenges for nursing practice. This review critically evaluates the integration of AI in nursing, focusing on its current applications, limitations, and areas that require further investigation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]
