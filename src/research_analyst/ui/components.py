@@ -93,8 +93,9 @@ def render_run_summary(usage: dict, elapsed_s: float | None = None, key: str = "
     if cost is not None:
         c4.metric("Estimated cost", f"${cost:.4f}", help="Estimated from the configured LLM_PRICE_PER_1M_TOKENS table.")
     else:
-        c4.metric("Cost", "$0 (free tier)", help="This deployment runs on free-tier API keys. Tokens are counted; set "
-                  "LLM_PRICE_PER_1M_TOKENS (USD per 1M input/output tokens, per model) to see a paid-rate estimate.")
+        c4.metric("Cost", "not priced", help="No price is configured for these models, so no estimate is shown "
+                  "(on free-tier keys a run costs $0). Tokens are counted; set LLM_PRICE_PER_1M_TOKENS (USD per 1M "
+                  "input/output tokens, per model) to see an estimate.")
     with st.expander("Usage breakdown", expanded=False):
         st.json({"by_agent": usage.get("by_agent"), "by_model": usage.get("by_model"),
                  "truncated_calls": usage.get("truncated_calls"), "token_budget": usage.get("budget") or "off"},

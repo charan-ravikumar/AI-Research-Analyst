@@ -31,7 +31,7 @@ def _live_panel() -> None:
     if snap:
         st.progress(snap["fraction"], text=f"{int(snap['fraction'] * 100)}% — {snap['label']}")
         st.caption(f"{snap['branches_done']} of {snap['n_branches']} sub-questions researched · elapsed {_elapsed(snap)} · "
-                   "typically 3–6 minutes · percentage is approximate")
+                   "typically 1–2 minutes (3–6 on free-tier keys) · percentage is approximate")
         if snap.get("stream"):
             st.markdown('<div class="live-label">Writing the report — live draft</div>', unsafe_allow_html=True)
             with st.container(key="livedraft"):

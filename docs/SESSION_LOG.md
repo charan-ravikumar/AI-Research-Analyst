@@ -477,3 +477,14 @@ Branch `feature/eval-fixes-and-hardening`.
   force-pushed with a lease on their pre-rewrite commit.
 - Commit IDs quoted in this repo's docs and results were updated to the rewritten IDs (e.g. `main` before the
   quote-anchoring work is now `caa57ea`; the 2026-12-10 after-pipeline `7e20d6b`; the 2026-12-11 code `cfed610`).
+
+## Step 23: Deployed app content brought up to date
+
+- **Sample reports:** the five gallery entries (from 2026-11-24, older models, no verified quotes) were regenerated
+  with `scripts/generate_gallery.py` on the current pipeline: `gemini-3.5-flash` fast / `gemini-3.8-flash` writer
+  through Snowflake Cortex, Claude Haiku grounding judge, prices set so each entry shows an estimated cost.
+  Per report: 94–122 s, 37k–61k tokens, est. $0.059–$0.108; judge: 54–76% of cited claims supported.
+- **About tab:** PDF full text for top arXiv papers, verbatim-quote check in Read, drift + per-claim judge in Check,
+  Snowflake Cortex serving/failover, Claude judge; "~75% more" now says it came from a 3-query comparison; run time
+  "1–2 minutes (3–6 on free-tier keys)" here and in the progress captions.
+- **Cost metric:** without a configured price it now says "not priced" instead of "$0 (free tier)".

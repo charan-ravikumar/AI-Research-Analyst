@@ -1,487 +1,1196 @@
 {
  "id": "how-close-are-solid-state-batteries-to-commercial-electric-v",
  "question": "How close are solid-state batteries to commercial electric vehicles, and what challenges remain?",
- "generated_at": "2026-11-24",
+ "generated_at": "2026-12-11",
  "models": {
-  "fast": "openai/gpt-oss-20b",
-  "strong": "openai/gpt-oss-120b"
+  "fast": "gemini-3.5-flash",
+  "strong": "gemini-3.8-flash"
  },
  "review_loop": false,
- "seconds": 88.6,
+ "seconds": 108.3,
  "usage": {
-  "total_tokens": 20769,
-  "calls": 21,
-  "estimated_cost_usd": null,
+  "total_tokens": 52186,
+  "calls": 32,
+  "estimated_cost_usd": 0.087021,
   "by_agent": {
    "planner": {
     "calls": 1,
-    "prompt_tokens": 311,
-    "completion_tokens": 173,
-    "total_tokens": 484
+    "prompt_tokens": 379,
+    "completion_tokens": 203,
+    "thinking_tokens": 0,
+    "total_tokens": 582,
+    "latency_s": 4.047
    },
    "searcher": {
     "calls": 5,
-    "prompt_tokens": 1299,
-    "completion_tokens": 137,
-    "total_tokens": 1436
+    "prompt_tokens": 1166,
+    "completion_tokens": 85,
+    "thinking_tokens": 0,
+    "total_tokens": 1251,
+    "latency_s": 10.88
    },
    "reader": {
-    "calls": 9,
-    "prompt_tokens": 8264,
-    "completion_tokens": 1533,
-    "total_tokens": 9797
+    "calls": 13,
+    "prompt_tokens": 17759,
+    "completion_tokens": 2453,
+    "thinking_tokens": 0,
+    "total_tokens": 20212,
+    "latency_s": 36.381
    },
    "synthesizer": {
     "calls": 5,
-    "prompt_tokens": 3900,
-    "completion_tokens": 1687,
-    "total_tokens": 5587
+    "prompt_tokens": 4376,
+    "completion_tokens": 1531,
+    "thinking_tokens": 0,
+    "total_tokens": 5907,
+    "latency_s": 18.234
    },
    "writer": {
     "calls": 1,
-    "prompt_tokens": 1934,
-    "completion_tokens": 1531,
-    "total_tokens": 3465
+    "prompt_tokens": 2075,
+    "completion_tokens": 1744,
+    "thinking_tokens": 0,
+    "total_tokens": 3819,
+    "latency_s": 15.281
+   },
+   "grounding_judge": {
+    "calls": 7,
+    "prompt_tokens": 13126,
+    "completion_tokens": 7289,
+    "thinking_tokens": 0,
+    "total_tokens": 20415,
+    "latency_s": 34.518
    }
   },
   "by_model": {
-   "openai/gpt-oss-120b": {
-    "calls": 7,
-    "prompt_tokens": 6145,
-    "completion_tokens": 3391,
-    "total_tokens": 9536
+   "gemini-3.5-flash": {
+    "calls": 24,
+    "prompt_tokens": 23680,
+    "completion_tokens": 4272,
+    "thinking_tokens": 0,
+    "total_tokens": 27952,
+    "latency_s": 69.542
    },
-   "openai/gpt-oss-20b": {
-    "calls": 14,
-    "prompt_tokens": 9563,
-    "completion_tokens": 1670,
-    "total_tokens": 11233
+   "gemini-3.8-flash": {
+    "calls": 1,
+    "prompt_tokens": 2075,
+    "completion_tokens": 1744,
+    "thinking_tokens": 0,
+    "total_tokens": 3819,
+    "latency_s": 15.281
+   },
+   "claude-haiku-5-5": {
+    "calls": 7,
+    "prompt_tokens": 13126,
+    "completion_tokens": 7289,
+    "thinking_tokens": 0,
+    "total_tokens": 20415,
+    "latency_s": 34.518
    }
   },
   "truncated_calls": 0
  },
- "report": "## Executive Summary\nSolid‑state battery technology for automotive applications is currently at Technology Readiness Level 4, indicating laboratory validation and prototype development, with industry players targeting higher readiness levels by the mid‑2020s [1][2][3]. While the technology promises higher energy density and longer cycle life, significant challenges remain in scaling manufacturing, securing supply chains, and meeting regulatory and safety certification requirements before commercial electric‑vehicle deployment can occur [7][8][9][10][11][12].\n\n## Key Findings\n- All three sources concur that solid‑state batteries for cars are at TRL 4, with CATL aiming for TRL 7‑8 by 2027 [1][2][3].  \n- Major automakers (Ford, BMW, Nissan, Toyota, Volkswagen) have announced investments but lack concrete rollout timelines or prototype milestones [4].  \n- Chinese automaker Chery plans to unveil a solid‑state battery prototype by 2026, providing a near‑term benchmark [5].  \n- Hyundai Motor Group targets mass‑market solid‑state EVs within a few years, though precise dates remain vague [6].  \n- Solid‑state batteries are reported to offer higher energy density and improved cycle life compared with conventional lithium‑ion cells [7].  \n- Scaling challenges include high capital costs, rigid centralized production lines, vulnerable global supply chains, and the need for advanced smart‑manufacturing feedback loops [8][9][10][11].  \n- Regulatory and supply‑chain hurdles, such as delayed production targets (e.g., Toyota’s shift from 2020 to 2027) and the need to build a new component supply chain, further impede commercialization [12][1].\n\n## Detailed Analysis\nAll three sources agree that solid‑state battery technology for automotive use is presently at Technology Readiness Level 4, meaning it is still in the laboratory validation and prototype development stage. CAT TL specifically reports its own all‑solid‑state battery at TRL 4 and has set a target to advance to TRL 7‑8 by 2027, which would correspond to a system prototype demonstrated in a real‑world environment [1][2][3].\n\nFord and BMW publicly announced major investments in solid‑state electric‑vehicle battery technology in the spring of 2023, signalling their strategic interest in the emerging technology but without specifying concrete rollout dates or prototype demonstrations [4]. Nissan, Toyota and Volkswagen are also reported to be exploring solid‑state battery development, indicating a broader industry commitment, yet the available information does not include explicit timelines or prototype milestones for these three manufacturers [4]. In contrast, Chinese automaker Chery has disclosed a concrete target: it plans to unveil a solid‑state battery prototype by 2026, providing a clear short‑term benchmark for the technology’s commercialization [5]. Hyundai Motor Group is taking a distinct, pragmatic approach, with statements that it aims to bring mass‑market solid‑state electric vehicles to market within a few years, suggesting a near‑term production horizon, although precise dates and prototype details remain vague [6].\n\nSolid‑state batteries are reported to deliver higher energy density than conventional lithium‑ion batteries, indicating a greater amount of stored energy per unit mass or volume [7]. In addition, they exhibit an improved cycle life, meaning they can endure more charge‑discharge cycles before capacity degradation becomes significant, compared with traditional lithium‑ion cells [7]. While these advantages suggest superior overall performance, the available facts do not provide specific quantitative metrics for charge‑rate capability, nor do they detail exact energy‑density values or lifespan figures for either technology.\n\nMass adoption of advanced manufacturing technologies is hindered by several interrelated technical and systemic barriers. High upfront capital expenditures and the rigidity of traditional centralized production lines limit the ability to adapt to evolving market demands, creating a financial obstacle to scaling new processes [8]. In addition, the reliance on complex global supply chains that are vulnerable to economic fluctuations and political instability further complicates large‑scale deployment, as disruptions can impede material availability and increase lead times [8]. Environmental and efficiency concerns also arise from waste and over‑manufacturing of uniform products that do not satisfy diverse consumer needs, underscoring the need for more adaptable, demand‑driven production methods [8]. From a technical standpoint, achieving the vision of smart manufacturing requires fast, reliable feedback loops that span long distances among mobile robots, remote sensors, and human operators; without such communication fidelity, the system cannot maintain the precision and responsiveness needed for large‑scale operation [9]. Existing wireless control solutions are being evaluated for their capacity to ensure closed‑loop stability, a critical factor for maintaining consistent performance in distributed manufacturing environments [9]. Moreover, scaling emerging material systems such as solid‑state batteries presents specific challenges; extracting generalizable lessons about scalability is essential to accelerate their transition from laboratory prototypes to mass‑manufactured products [10]. Finally, a broader set of industry challenges—including process inefficiencies, workforce skill gaps, and cost pressures—collectively influence the overall efficiency and market viability of manufacturing innovations [11].\n\nToyota’s public schedule illustrates how regulatory and development hurdles can push commercialization timelines back, with its solid‑state cell production target slipping from 2020 to 2027, highlighting the uncertainty surrounding approval and scaling processes [12]. While solid‑state batteries promise intrinsic safety advantages over liquid‑electrolyte cells, which could ease regulatory scrutiny, they remain at a relatively low Technology Readiness Level—level four on a nine‑point scale—meaning they are still confined to laboratory validation and prototype engineering, limiting immediate mass‑production and certification prospects [12][1]. Supply‑chain considerations further complicate the rollout: the elimination of graphite anodes could reduce dependence on Chinese‑controlled raw materials, potentially easing geopolitical risks, yet the broader supply chain for solid‑state components is still being built, as evidenced by the China All‑Solid‑State Battery Collaborative Innovation Platform’s goal to establish a competitive supply chain by 2030 [12][1]. Meanwhile, CATL’s pilot production of 500 Wh/kg solid‑state cells demonstrates progress toward commercial viability, but pilot scale does not yet translate to full‑scale manufacturing capacity, meaning that both regulatory approval pathways and the maturation of a reliable supply chain will be critical determinants of when solid‑state batteries can be widely deployed in EVs [1].\n\n## Contradictions and Conflicting Evidence\nNo contradictions were identified across sources.\n\n## Knowledge Gaps and Limitations\n- Open question: What are the TRL assessments for solid‑state battery programs at other major automotive or battery manufacturers?  \n- Open question: What specific development milestones or prototype dates have Ford, BMW, Nissan, Toyota, and Volkswagen set for solid‑state batteries?  \n- Open question: What are the specific charge‑rate capabilities (e.g., C‑rate) of current solid‑state batteries compared to lithium‑ion batteries?  \n- Open question: How do material stability issues of emerging technologies like solid‑state batteries specifically impact long‑term reliability and cost in mass production?  \n- Open question: How will specific safety certification standards for solid‑state batteries influence their market entry timeline?  \n- Open question: What technical milestones must be achieved to progress from TRL 4 to TRL 7‑8 for automotive solid‑state batteries?\n\n## References\n\n[1] CATL tempers near-term expectations for solid-state Batteries — https://www.electrive.com/2026/06/15/catl-tempers-near-term-expectations-for-solid-state-batteries/\n[2] The BrightVolt Take: Solid-State’s 2027 Is Not a Car - BrightVolt — https://brightvolt.net/solid-state-battery-2027-reality/\n[3] The Battery War Intensifies: BYD and CATL Vie for Solid-State... — https://latamobility.com/en/the-battery-war-intensifies-byd-and-catl-vie-for-solid-state-leadership-with-nearly-identical-timelines/\n[4] Daimler, Stellantis Join Solid-State EV Battery Frenzy — https://cleantechnica.com/2021/12/01/mercedes-benz-stellantis-catch-solid-state-ev-battery-fever/\n[5] Huge update on groundbreaking EV tech: Timeline for solid-state... — https://www.carsguide.com.au/car-news/huge-update-on-groundbreaking-ev-tech-timeline-for-solid-state-batteries-pushed-back-as\n[6] Hyundai's First Solid State EV - What? When? Where? - YouTube — https://www.youtube.com/watch?v=gqahjabt5jU\n[7] A comprehensive review of solid-state batteries - ScienceDirect — https://www.sciencedirect.com/science/article/pii/S0306261925002764\n[8] Computational Fabrication and Assembly for In Situ Manufacturing — https://arxiv.org/abs/2405.12436v1\n[9] Wireless Control for Smart Manufacturing: Recent Approaches and Open Challenges — https://arxiv.org/abs/2010.09087v1\n[10] Manufacturing scalability implications of materials choice in ... — https://www.sciencedirect.com/science/article/pii/S2542435120305699\n[11] 13 Key Manufacturing Industry Challenges Of 2026 — https://www.softwaresuggest.com/blog/manufacturing-industry-challenges/\n[12] What Are Solid-State Batteries, and Why Do They Matter for EVs? — https://www.caranddriver.com/features/a63306863/solid-state-batteries-evs-explained/",
+ "report": "## Executive Summary\n\nSolid-state batteries are advancing toward automotive integration through near-term pilot programs and automaker roadmaps targeting initial vehicle deployment between 2024 and 2027, though broader market penetration remains long-term with projections estimating only a 10% share of global electric vehicle and storage demand by 2035 [1][2][8][9][10]. The commercial transition is primarily constrained by material science challenges, including dendrite growth, void formation, secondary interfacial phases, and high interfacial resistance [3][4][5]. Furthermore, difficult manufacturing economics and early-stage production yield steep current costs of $500 to $1,000 per kWh, which are significantly higher than mature, cost-effective lithium-ion batteries [6][7].\n\n## Key Findings\n\n- Changan plans to debut a functional prototype vehicle with solid-state batteries by late 2025, conduct validation testing in 2026, and advance toward mass production in 2027 [1].\n- Solid-state batteries are projected to account for approximately 10% of global electric vehicle and energy storage battery demand by 2035 [2].\n- Dendrites and lithium filaments can propagate through void spaces in the electrode, electrolyte, and interfaces, causing short-circuits and mechanical degradation [3][4].\n- High interfacial resistance hinders performance, worsened during operation by secondary interfacial phases with inferior ionic conductivity [3][5].\n- Solid-state battery costs currently range from $500 to $1,000 per kWh, with forecasts estimating a decrease to $300–$500 per kWh by 2027 and $150–$250 per kWh by 2030 [6].\n- Mature lithium-ion batteries currently maintain lower production costs and higher cost-effectiveness for mainstream applications [6].\n- Toyota is the corporate leader in solid-state battery patents, targeting integration within two years while also aiming for production vehicles by 2027 [8][9].\n- Nissan is investing in pilot manufacturing lines, and QuantumScape aimed to introduce its solid-state battery technology in 2024 [9][10].\n- Solid Power operates pre-pilot and roll-to-roll production lines, supplying 20 Ah solid-state cells for validation to Ford and BMW [11][12].\n- Samsung SDI operates its dedicated \"S-Line\" pilot production facility at its R&D Centre in Suwon, South Korea [11].\n- Factorial's Solstice all-solid-state platform aims for an energy density of up to 450 Wh/kg—an ~80% increase over conventional lithium-ion—and exhibits thermal stability up to 194°F (90°C) [14].\n\n## Detailed Analysis\n\n### Commercialization Timelines and Global Market Projections\nAutomakers and suppliers are pursuing structured roadmaps to bring solid-state batteries to the electric vehicle market, balancing individual near-term milestones with extended global adoption timelines [1][2]. For example, Changan has outlined a plan to reveal a functional prototype vehicle equipped with solid-state batteries by the end of 2025 [1]. This milestone will be followed by vehicle validation testing in 2026 and a step-by-step transition toward all-solid-state mass production by 2027 [1]. Across the broader market, widespread adoption will take longer to achieve substantial volume, with forecasts projecting that solid-state technology will comprise roughly 10% of the total demand for electric vehicle and energy storage batteries by 2035 [2]. While initial mass production could emerge in the late 2020s, capturing a double-digit global market share is anticipated to require an additional decade [2].\n\n### Technical and Interfacial Material Challenges\nThe mass production and operation of solid-state cells remain impeded by material science obstacles occurring within the electrolyte materials and across cell interfaces [3][4]. A major physical issue involves the growth of dendrites and lithium filaments, which infiltrate void spaces present inside the electrode, the electrolyte, and their connecting boundary [3][4]. This filament propagation causes mechanical degradation and short-circuits [3][4]. Furthermore, void spaces located within cell components and along interfaces degrade the overall electrochemical and mechanical integrity of the cell [4]. Battery performance is also limited by elevated interfacial resistance, which intensifies during regular charge-discharge cycling as secondary interfacial phases develop and exhibit inferior lithium ionic conductivity [3][5].\n\n### Manufacturing Economics and Cost Projections\nSolid-state batteries are currently restricted by challenging manufacturing economics and limited early-stage production capacity, which together drive premium market pricing [6][7]. Present solid-state battery production costs range between $500 and $1,000 per kWh [6]. In contrast, existing lithium-ion batteries benefit from mature manufacturing processes and reduced production costs, remaining the cost-effective choice for mainstream applications [6]. The cost gap is anticipated to narrow over time, with solid-state cell prices projected to fall to $300–$500 per kWh by 2027 and decline further to $150–$250 per kWh by 2030 [6].\n\n### Automotive Industry Landscape and Pilot Facilities\nAutomakers and battery developers are actively deploying pilot infrastructure to refine processes and validate technology [9][11]. Holding the leading position in patent ownership, Toyota plans to incorporate solid-state cells into vehicles within two years, while targeting production vehicles by 2027 [8][9]. Concurrently, Nissan is directing capital into dedicated pilot manufacturing lines, and Volkswagen-backed QuantumScape set an objective to introduce its technology in 2024 [9][10]. Pilot lines have also been established by Solid Power and QuantumScape [11]. Solid Power runs a pre-pilot line for electric vehicle cells, a roll-to-roll line in Colorado producing prototype all-solid-state lithium metal cells, and has delivered 20 Ah cells to BMW and Ford for validation [11][12]. In addition, Samsung SDI has constructed a dedicated solid-state pilot line, the \"S-Line,\" at its Suwon R&D Centre in South Korea [11].\n\n### Performance Metrics: Energy Density and Thermal Stability\nThe widespread adoption of electric vehicles relies on satisfying key criteria, including cost, safety, energy density, cycle life, and charge and discharge rates [13]. Solid-state batteries are engineered to surpass traditional lithium-ion metrics to meet these industry requirements [14]. As an illustration, Factorial's Solstice all-solid-state platform targets an energy density of up to 450 Wh/kg, offering an increase of roughly 80% compared to standard lithium-ion cells [14]. Furthermore, the Solstice platform demonstrates elevated thermal stability at temperatures reaching up to 194°F (90°C) [14]. Fulfilling both enhanced energy density and high thermal stability is essential for satisfying the performance and safety benchmarks demanded by commercial automotive integration [13][14].\n\n## Contradictions and Conflicting Evidence\n\n- Toyota is reported to plan on using solid-state cells in its vehicles within two years, which contradicts the claim that it is targeting solid-state production vehicles by 2027.\n\n## Knowledge Gaps and Limitations\n\n- Open question: What are the specific solid-state battery commercialization timelines and projected mass-production years for other major global automakers besides Changan?\n- Open question: What specific chemical compositions or coatings can prevent the formation of secondary interfacial phases during high-rate cycling?\n- Open question: What are the specific technical or material bottlenecks preventing solid-state battery manufacturing from scaling to match the capacity of lithium-ion production lines?\n- Open question: What is the specific patent count or ranking of other leading automotive manufacturers and startups besides Toyota?\n- Open question: What specific cycle life benchmarks (number of charge-discharge cycles) must solid-state batteries achieve to receive regulatory approval for commercial EVs?\n- Open question: What technical or manufacturing bottlenecks must be resolved between Changan's 2026 validation phase and its planned 2027 mass production?\n\n## References\n\n[1] Three Major Automakers Reveal R&D Progress Within Two Days... — https://news.metal.com/newscontent/103195482-three-major-automakers-reveal-rd-progress-within-two-days-accelerating-mass-production-of-all-solid-state-batteries-amid\n[2] Global Electric Vehicle Sales Set for Record-Breaking Year, Even as... — https://about.bnef.com/insights/clean-transport/global-electric-vehicle-sales-set-for-record-breaking-year-even-as-us-market-slows-sharply-bloombergnef-finds/\n[3] Novel engineering method enables low-temp sodium metal battery — https://eng.umd.edu/news/story/novel-engineering-method-enables-lowtemp-sodium-metal-battery\n[4] Frontiers | Fundamentals of Electrolytes for Solid-State Batteries... — https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2020.00111/full\n[5] Solid‐State Li–Metal Batteries: Challenges and Horizons of Oxide... — https://ecm.mit.edu/pubs/articles/10.1002_aenm.202002689.pdf\n[6] Solid State Battery vs Lithium Ion: Complete Technical Comparison — https://wesbattery.com/guides-solid-state-battery-vs-lithium-ion/\n[7] Sodium-Ion Battery 2026 Tesla Rejects Solid-State as $55... — https://elonbuzz.com/sodium-ion-battery-2026-tesla-rejects-solid-state-as-55-aluminum-ion-shocks-ev-world/\n[8] Can QuantumScape and Factorial Energy mass-produce solid-state... — https://www.scientificamerican.com/article/can-quantumscape-and-factorial-energy-mass-produce-solid-state-batteries/\n[9] Donut Lab Proves Solid-State Battery Isn't a Supercap | The Tech Buzz — https://www.techbuzz.ai/articles/donut-lab-proves-solid-state-battery-isn-t-a-supercap\n[10] Ford, BMW lead $130 million investing round in solid-state battery... — https://auto.economictimes.indiatimes.com/news/auto-components/ford-bmw-lead-130-million-investing-round-in-solid-state-battery-startup/82372566\n[11] Solid-state battery mass production takes off | EVs and Beyond — https://evsandbeyond.co.nz/solid-state-battery-mass-production-takes-off/\n[12] Solid State Batteries - They're Everywhere! - CleanTechnica — https://cleantechnica.com/2020/12/11/solid-state-batteries-theyre-everywhere-theyre-everywhere/\n[13] Revolutionary New Battery Tech Holds 3X More Charge — https://www.idropnews.com/news/revolutionary-new-battery-tech-holds-3x-charge/33472/\n[14] 6 of the world's 10 biggest automakers are betting on this solid-state... — https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/",
  "references": [
   {
    "n": 1,
-   "url": "https://www.electrive.com/2026/06/15/catl-tempers-near-term-expectations-for-solid-state-batteries/",
-   "title": "CATL tempers near-term expectations for solid-state Batteries"
+   "url": "https://news.metal.com/newscontent/103195482-three-major-automakers-reveal-rd-progress-within-two-days-accelerating-mass-production-of-all-solid-state-batteries-amid",
+   "title": "Three Major Automakers Reveal R&D Progress Within Two Days..."
   },
   {
    "n": 2,
-   "url": "https://brightvolt.net/solid-state-battery-2027-reality/",
-   "title": "The BrightVolt Take: Solid-State’s 2027 Is Not a Car - BrightVolt"
+   "url": "https://about.bnef.com/insights/clean-transport/global-electric-vehicle-sales-set-for-record-breaking-year-even-as-us-market-slows-sharply-bloombergnef-finds/",
+   "title": "Global Electric Vehicle Sales Set for Record-Breaking Year, Even as..."
   },
   {
    "n": 3,
-   "url": "https://latamobility.com/en/the-battery-war-intensifies-byd-and-catl-vie-for-solid-state-leadership-with-nearly-identical-timelines/",
-   "title": "The Battery War Intensifies: BYD and CATL Vie for Solid-State..."
+   "url": "https://eng.umd.edu/news/story/novel-engineering-method-enables-lowtemp-sodium-metal-battery",
+   "title": "Novel engineering method enables low-temp sodium metal battery"
   },
   {
    "n": 4,
-   "url": "https://cleantechnica.com/2021/12/01/mercedes-benz-stellantis-catch-solid-state-ev-battery-fever/",
-   "title": "Daimler, Stellantis Join Solid-State EV Battery Frenzy"
+   "url": "https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2020.00111/full",
+   "title": "Frontiers | Fundamentals of Electrolytes for Solid-State Batteries..."
   },
   {
    "n": 5,
-   "url": "https://www.carsguide.com.au/car-news/huge-update-on-groundbreaking-ev-tech-timeline-for-solid-state-batteries-pushed-back-as",
-   "title": "Huge update on groundbreaking EV tech: Timeline for solid-state..."
+   "url": "https://ecm.mit.edu/pubs/articles/10.1002_aenm.202002689.pdf",
+   "title": "Solid‐State Li–Metal Batteries: Challenges and Horizons of Oxide..."
   },
   {
    "n": 6,
-   "url": "https://www.youtube.com/watch?v=gqahjabt5jU",
-   "title": "Hyundai's First Solid State EV - What? When? Where? - YouTube"
+   "url": "https://wesbattery.com/guides-solid-state-battery-vs-lithium-ion/",
+   "title": "Solid State Battery vs Lithium Ion: Complete Technical Comparison"
   },
   {
    "n": 7,
-   "url": "https://www.sciencedirect.com/science/article/pii/S0306261925002764",
-   "title": "A comprehensive review of solid-state batteries - ScienceDirect"
+   "url": "https://elonbuzz.com/sodium-ion-battery-2026-tesla-rejects-solid-state-as-55-aluminum-ion-shocks-ev-world/",
+   "title": "Sodium-Ion Battery 2026 Tesla Rejects Solid-State as $55..."
   },
   {
    "n": 8,
-   "url": "https://arxiv.org/abs/2405.12436v1",
-   "title": "Computational Fabrication and Assembly for In Situ Manufacturing"
+   "url": "https://www.scientificamerican.com/article/can-quantumscape-and-factorial-energy-mass-produce-solid-state-batteries/",
+   "title": "Can QuantumScape and Factorial Energy mass-produce solid-state..."
   },
   {
    "n": 9,
-   "url": "https://arxiv.org/abs/2010.09087v1",
-   "title": "Wireless Control for Smart Manufacturing: Recent Approaches and Open Challenges"
+   "url": "https://www.techbuzz.ai/articles/donut-lab-proves-solid-state-battery-isn-t-a-supercap",
+   "title": "Donut Lab Proves Solid-State Battery Isn't a Supercap | The Tech Buzz"
   },
   {
    "n": 10,
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435120305699",
-   "title": "Manufacturing scalability implications of materials choice in ..."
+   "url": "https://auto.economictimes.indiatimes.com/news/auto-components/ford-bmw-lead-130-million-investing-round-in-solid-state-battery-startup/82372566",
+   "title": "Ford, BMW lead $130 million investing round in solid-state battery..."
   },
   {
    "n": 11,
-   "url": "https://www.softwaresuggest.com/blog/manufacturing-industry-challenges/",
-   "title": "13 Key Manufacturing Industry Challenges Of 2026"
+   "url": "https://evsandbeyond.co.nz/solid-state-battery-mass-production-takes-off/",
+   "title": "Solid-state battery mass production takes off | EVs and Beyond"
   },
   {
    "n": 12,
-   "url": "https://www.caranddriver.com/features/a63306863/solid-state-batteries-evs-explained/",
-   "title": "What Are Solid-State Batteries, and Why Do They Matter for EVs?"
+   "url": "https://cleantechnica.com/2020/12/11/solid-state-batteries-theyre-everywhere-theyre-everywhere/",
+   "title": "Solid State Batteries - They're Everywhere! - CleanTechnica"
+  },
+  {
+   "n": 13,
+   "url": "https://www.idropnews.com/news/revolutionary-new-battery-tech-holds-3x-charge/33472/",
+   "title": "Revolutionary New Battery Tech Holds 3X More Charge"
+  },
+  {
+   "n": 14,
+   "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/",
+   "title": "6 of the world's 10 biggest automakers are betting on this solid-state..."
   }
  ],
  "citation_stats": {
-  "claim_sentences": 21,
-  "cited": 18,
-  "uncited": 3,
+  "claim_sentences": 30,
+  "cited": 23,
+  "uncited": 7,
   "weakly_supported": 0,
   "unknown_markers": 0,
-  "cited_ratio": 0.857,
-  "report_claim_sentences": 30,
-  "report_cited": 27,
-  "report_cited_ratio": 0.9,
+  "cited_ratio": 0.767,
+  "report_claim_sentences": 14,
+  "report_cited": 14,
+  "report_cited_ratio": 1.0,
   "invalid_markers_removed": 0,
-  "sources_cited": 12,
-  "sources_consulted": 12
+  "sources_cited": 14,
+  "sources_consulted": 15,
+  "quotes": 23,
+  "quotes_verified": 23,
+  "quote_verified_rate": 1.0,
+  "facts_content_replaced": 1,
+  "drift_checked": 39,
+  "drift_flagged": 6,
+  "drift_rate": 0.154,
+  "citation_drift": [
+   {
+    "sentence": "Solid-state batteries are advancing toward automotive integration through near-term pilot programs and automaker roadmaps targeting initial vehicle deployment between 2024 and 2027, though broader market penetration remains long-term with p",
+    "refs": [
+     1,
+     8,
+     9,
+     10
+    ],
+    "scores": {
+     "1": 0.167,
+     "2": 0.278,
+     "8": 0.167,
+     "9": 0.167,
+     "10": 0.139
+    }
+   },
+   {
+    "sentence": "The commercial transition is primarily constrained by material science challenges, including dendrite growth, void formation, secondary interfacial phases, and high interfacial resistance [3][4][5].",
+    "refs": [
+     3,
+     4
+    ],
+    "scores": {
+     "3": 0.176,
+     "4": 0.118,
+     "5": 0.294
+    }
+   },
+   {
+    "sentence": "Automakers and suppliers are pursuing structured roadmaps to bring solid-state batteries to the electric vehicle market, balancing individual near-term milestones with extended global adoption timelines [1][2].",
+    "refs": [
+     1
+    ],
+    "scores": {
+     "1": 0.19,
+     "2": 0.286
+    }
+   },
+   {
+    "sentence": "While initial mass production could emerge in the late 2020s, capturing a double-digit global market share is anticipated to require an additional decade [2].",
+    "refs": [
+     2
+    ],
+    "scores": {
+     "2": 0.059
+    }
+   },
+   {
+    "sentence": "The mass production and operation of solid-state cells remain impeded by material science obstacles occurring within the electrolyte materials and across cell interfaces [3][4].",
+    "refs": [
+     3,
+     4
+    ],
+    "scores": {
+     "3": 0.111,
+     "4": 0.167
+    }
+   },
+   {
+    "sentence": "Battery performance is also limited by elevated interfacial resistance, which intensifies during regular charge-discharge cycling as secondary interfacial phases develop and exhibit inferior lithium ionic conductivity [3][5].",
+    "refs": [
+     3
+    ],
+    "scores": {
+     "3": 0.15,
+     "5": 0.5
+    }
+   }
+  ]
  },
  "coverage": [],
  "open_questions": [
   {
-   "text": "What are the TRL assessments for solid‑state battery programs at other major automotive or battery manufacturers?",
-   "sub_question": "What is the current technology readiness level (TRL) of solid-state batteries for automotive applications?"
+   "text": "What are the specific solid-state battery commercialization timelines and projected mass-production years for other major global automakers besides Changan?",
+   "sub_question": "What is the current timeline and projected commercialization date for solid-state batteries in mass-market electric vehicles according to major automakers?"
   },
   {
-   "text": "What specific development milestones or prototype dates have Ford, BMW, Nissan, Toyota, and Volkswagen set for solid‑state batteries?",
-   "sub_question": "Which automotive manufacturers have announced timelines or prototypes using solid-state batteries?"
+   "text": "What specific chemical compositions or coatings can prevent the formation of secondary interfacial phases during high-rate cycling?",
+   "sub_question": "What are the primary material science and engineering challenges preventing the mass production of solid-state battery cells?"
   },
   {
-   "text": "What are the specific charge‑rate capabilities (e.g., C‑rate) of current solid‑state batteries compared to lithium‑ion batteries?",
-   "sub_question": "What performance metrics (energy density, charge rate, lifespan) do solid-state batteries currently achieve compared to lithium‑ion batteries?"
+   "text": "What are the specific technical or material bottlenecks preventing solid-state battery manufacturing from scaling to match the capacity of lithium-ion production lines?",
+   "sub_question": "How do the manufacturing costs and scalability of solid-state batteries compare to current lithium-ion battery technologies?"
   },
   {
-   "text": "How do material stability issues of emerging technologies like solid‑state batteries specifically impact long‑term reliability and cost in mass production?",
-   "sub_question": "What technical challenges (materials stability, manufacturing scalability, cost) are identified as barriers to mass adoption?"
+   "text": "What is the specific patent count or ranking of other leading automotive manufacturers and startups besides Toyota?",
+   "sub_question": "Which automotive manufacturers and battery startups are currently leading in solid-state battery patents and pilot production lines?"
   },
   {
-   "text": "How will specific safety certification standards for solid‑state batteries influence their market entry timeline?",
-   "sub_question": "What regulatory, safety, and supply‑chain factors could affect the commercialization timeline of solid-state batteries in EVs?"
+   "text": "What specific cycle life benchmarks (number of charge-discharge cycles) must solid-state batteries achieve to receive regulatory approval for commercial EVs?",
+   "sub_question": "What safety, energy density, and cycle life benchmarks must solid-state batteries meet to achieve regulatory approval for commercial EVs?"
   },
   {
-   "text": "What technical milestones must be achieved to progress from TRL 4 to TRL 7‑8 for automotive solid‑state batteries?",
-   "sub_question": "What is the current technology readiness level (TRL) of solid-state batteries for automotive applications?"
+   "text": "What technical or manufacturing bottlenecks must be resolved between Changan's 2026 validation phase and its planned 2027 mass production?",
+   "sub_question": "What is the current timeline and projected commercialization date for solid-state batteries in mass-market electric vehicles according to major automakers?"
   }
  ],
- "contradictions": [],
+ "contradictions": [
+  "Toyota is reported to plan on using solid-state cells in its vehicles within two years, which contradicts the claim that it is targeting solid-state production vehicles by 2027."
+ ],
  "verify": {
   "claims": [
    {
     "id": 1,
-    "text": "Solid‑state battery technology for automotive applications is currently at Technology Readiness Level 4, indicating laboratory validation and prototype development, with industry players targeting higher readiness levels by the mid‑2020s.",
+    "text": "Solid-state batteries are advancing toward automotive integration through near-term pilot programs and automaker roadmaps targeting initial vehicle deployment between 2024 and 2027, though broader market penetration remains long-term with projections estimating only a 10% share of global electric vehicle and storage demand by 2035.",
     "refs": [
      1,
      2,
-     3
+     8,
+     9,
+     10
     ]
    },
    {
     "id": 2,
-    "text": "While the technology promises higher energy density and longer cycle life, significant challenges remain in scaling manufacturing, securing supply chains, and meeting regulatory and safety certification requirements before commercial electric‑vehicle deployment can occur.",
+    "text": "The commercial transition is primarily constrained by material science challenges, including dendrite growth, void formation, secondary interfacial phases, and high interfacial resistance.",
     "refs": [
-     7,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "id": 3,
+    "text": "Furthermore, difficult manufacturing economics and early-stage production yield steep current costs of $500 to $1,000 per kWh, which are significantly higher than mature, cost-effective lithium-ion batteries.",
+    "refs": [
+     6,
+     7
+    ]
+   },
+   {
+    "id": 4,
+    "text": "Changan plans to debut a functional prototype vehicle with solid-state batteries by late 2025, conduct validation testing in 2026, and advance toward mass production in 2027.",
+    "refs": [
+     1
+    ]
+   },
+   {
+    "id": 5,
+    "text": "Solid-state batteries are projected to account for approximately 10% of global electric vehicle and energy storage battery demand by 2035.",
+    "refs": [
+     2
+    ]
+   },
+   {
+    "id": 6,
+    "text": "Dendrites and lithium filaments can propagate through void spaces in the electrode, electrolyte, and interfaces, causing short-circuits and mechanical degradation.",
+    "refs": [
+     3,
+     4
+    ]
+   },
+   {
+    "id": 7,
+    "text": "High interfacial resistance hinders performance, worsened during operation by secondary interfacial phases with inferior ionic conductivity.",
+    "refs": [
+     3,
+     5
+    ]
+   },
+   {
+    "id": 8,
+    "text": "Solid-state battery costs currently range from $500 to $1,000 per kWh, with forecasts estimating a decrease to $300–$500 per kWh by 2027 and $150–$250 per kWh by 2030.",
+    "refs": [
+     6
+    ]
+   },
+   {
+    "id": 9,
+    "text": "Mature lithium-ion batteries currently maintain lower production costs and higher cost-effectiveness for mainstream applications.",
+    "refs": [
+     6
+    ]
+   },
+   {
+    "id": 10,
+    "text": "Toyota is the corporate leader in solid-state battery patents, targeting integration within two years while also aiming for production vehicles by 2027.",
+    "refs": [
      8,
+     9
+    ]
+   },
+   {
+    "id": 11,
+    "text": "Nissan is investing in pilot manufacturing lines, and QuantumScape aimed to introduce its solid-state battery technology in 2024.",
+    "refs": [
      9,
-     10,
+     10
+    ]
+   },
+   {
+    "id": 12,
+    "text": "Solid Power operates pre-pilot and roll-to-roll production lines, supplying 20 Ah solid-state cells for validation to Ford and BMW.",
+    "refs": [
      11,
      12
     ]
    },
    {
-    "id": 3,
-    "text": "All three sources concur that solid‑state batteries for cars are at TRL 4, with CATL aiming for TRL 7‑8 by 2027.",
-    "refs": [
-     1,
-     2,
-     3
-    ]
-   },
-   {
-    "id": 4,
-    "text": "Major automakers (Ford, BMW, Nissan, Toyota, Volkswagen) have announced investments but lack concrete rollout timelines or prototype milestones.",
-    "refs": [
-     4
-    ]
-   },
-   {
-    "id": 5,
-    "text": "Chinese automaker Chery plans to unveil a solid‑state battery prototype by 2026, providing a near‑term benchmark.",
-    "refs": [
-     5
-    ]
-   },
-   {
-    "id": 6,
-    "text": "Hyundai Motor Group targets mass‑market solid‑state EVs within a few years, though precise dates remain vague.",
-    "refs": [
-     6
-    ]
-   },
-   {
-    "id": 7,
-    "text": "Solid‑state batteries are reported to offer higher energy density and improved cycle life compared with conventional lithium‑ion cells.",
-    "refs": [
-     7
-    ]
-   },
-   {
-    "id": 8,
-    "text": "Scaling challenges include high capital costs, rigid centralized production lines, vulnerable global supply chains, and the need for advanced smart‑manufacturing feedback loops.",
-    "refs": [
-     8,
-     9,
-     10,
-     11
-    ]
-   },
-   {
-    "id": 9,
-    "text": "Regulatory and supply‑chain hurdles, such as delayed production targets (e.g., Toyota’s shift from 2020 to 2027) and the need to build a new component supply chain, further impede commercialization.",
-    "refs": [
-     12,
-     1
-    ]
-   },
-   {
-    "id": 10,
-    "text": "CAT TL specifically reports its own all‑solid‑state battery at TRL 4 and has set a target to advance to TRL 7‑8 by 2027, which would correspond to a system prototype demonstrated in a real‑world environment.",
-    "refs": [
-     1,
-     2,
-     3
-    ]
-   },
-   {
-    "id": 11,
-    "text": "Ford and BMW publicly announced major investments in solid‑state electric‑vehicle battery technology in the spring of 2023, signalling their strategic interest in the emerging technology but without specifying concrete rollout dates or prototype demonstrations.",
-    "refs": [
-     4
-    ]
-   },
-   {
-    "id": 12,
-    "text": "Nissan, Toyota and Volkswagen are also reported to be exploring solid‑state battery development, indicating a broader industry commitment, yet the available information does not include explicit timelines or prototype milestones for these three manufacturers.",
-    "refs": [
-     4
-    ]
-   },
-   {
     "id": 13,
-    "text": "In contrast, Chinese automaker Chery has disclosed a concrete target: it plans to unveil a solid‑state battery prototype by 2026, providing a clear short‑term benchmark for the technology’s commercialization.",
+    "text": "Samsung SDI operates its dedicated \"S-Line\" pilot production facility at its R&D Centre in Suwon, South Korea.",
     "refs": [
-     5
+     11
     ]
    },
    {
     "id": 14,
-    "text": "Hyundai Motor Group is taking a distinct, pragmatic approach, with statements that it aims to bring mass‑market solid‑state electric vehicles to market within a few years, suggesting a near‑term production horizon, although precise dates and prototype details remain vague.",
+    "text": "Factorial's Solstice all-solid-state platform aims for an energy density of up to 450 Wh/kg—an ~80% increase over conventional lithium-ion—and exhibits thermal stability up to 194°F (90°C).",
+    "refs": [
+     14
+    ]
+   },
+   {
+    "id": 15,
+    "text": "Automakers and suppliers are pursuing structured roadmaps to bring solid-state batteries to the electric vehicle market, balancing individual near-term milestones with extended global adoption timelines.",
+    "refs": [
+     1,
+     2
+    ]
+   },
+   {
+    "id": 16,
+    "text": "For example, Changan has outlined a plan to reveal a functional prototype vehicle equipped with solid-state batteries by the end of 2025.",
+    "refs": [
+     1
+    ]
+   },
+   {
+    "id": 17,
+    "text": "This milestone will be followed by vehicle validation testing in 2026 and a step-by-step transition toward all-solid-state mass production by 2027.",
+    "refs": [
+     1
+    ]
+   },
+   {
+    "id": 18,
+    "text": "Across the broader market, widespread adoption will take longer to achieve substantial volume, with forecasts projecting that solid-state technology will comprise roughly 10% of the total demand for electric vehicle and energy storage batteries by 2035.",
+    "refs": [
+     2
+    ]
+   },
+   {
+    "id": 19,
+    "text": "While initial mass production could emerge in the late 2020s, capturing a double-digit global market share is anticipated to require an additional decade.",
+    "refs": [
+     2
+    ]
+   },
+   {
+    "id": 20,
+    "text": "The mass production and operation of solid-state cells remain impeded by material science obstacles occurring within the electrolyte materials and across cell interfaces.",
+    "refs": [
+     3,
+     4
+    ]
+   },
+   {
+    "id": 21,
+    "text": "A major physical issue involves the growth of dendrites and lithium filaments, which infiltrate void spaces present inside the electrode, the electrolyte, and their connecting boundary.",
+    "refs": [
+     3,
+     4
+    ]
+   },
+   {
+    "id": 22,
+    "text": "This filament propagation causes mechanical degradation and short-circuits.",
+    "refs": [
+     3,
+     4
+    ]
+   },
+   {
+    "id": 23,
+    "text": "Furthermore, void spaces located within cell components and along interfaces degrade the overall electrochemical and mechanical integrity of the cell.",
+    "refs": [
+     4
+    ]
+   },
+   {
+    "id": 24,
+    "text": "Battery performance is also limited by elevated interfacial resistance, which intensifies during regular charge-discharge cycling as secondary interfacial phases develop and exhibit inferior lithium ionic conductivity.",
+    "refs": [
+     3,
+     5
+    ]
+   },
+   {
+    "id": 25,
+    "text": "Solid-state batteries are currently restricted by challenging manufacturing economics and limited early-stage production capacity, which together drive premium market pricing.",
+    "refs": [
+     6,
+     7
+    ]
+   },
+   {
+    "id": 26,
+    "text": "Present solid-state battery production costs range between $500 and $1,000 per kWh.",
     "refs": [
      6
     ]
    },
    {
-    "id": 15,
-    "text": "Solid‑state batteries are reported to deliver higher energy density than conventional lithium‑ion batteries, indicating a greater amount of stored energy per unit mass or volume.",
+    "id": 27,
+    "text": "In contrast, existing lithium-ion batteries benefit from mature manufacturing processes and reduced production costs, remaining the cost-effective choice for mainstream applications.",
     "refs": [
-     7
+     6
     ]
    },
    {
-    "id": 16,
-    "text": "In addition, they exhibit an improved cycle life, meaning they can endure more charge‑discharge cycles before capacity degradation becomes significant, compared with traditional lithium‑ion cells.",
+    "id": 28,
+    "text": "The cost gap is anticipated to narrow over time, with solid-state cell prices projected to fall to $300–$500 per kWh by 2027 and decline further to $150–$250 per kWh by 2030.",
     "refs": [
-     7
+     6
     ]
    },
    {
-    "id": 17,
-    "text": "High upfront capital expenditures and the rigidity of traditional centralized production lines limit the ability to adapt to evolving market demands, creating a financial obstacle to scaling new processes.",
+    "id": 29,
+    "text": "Automakers and battery developers are actively deploying pilot infrastructure to refine processes and validate technology.",
     "refs": [
-     8
+     9,
+     11
     ]
    },
    {
-    "id": 18,
-    "text": "In addition, the reliance on complex global supply chains that are vulnerable to economic fluctuations and political instability further complicates large‑scale deployment, as disruptions can impede material availability and increase lead times.",
+    "id": 30,
+    "text": "Holding the leading position in patent ownership, Toyota plans to incorporate solid-state cells into vehicles within two years, while targeting production vehicles by 2027.",
     "refs": [
-     8
-    ]
-   },
-   {
-    "id": 19,
-    "text": "Environmental and efficiency concerns also arise from waste and over‑manufacturing of uniform products that do not satisfy diverse consumer needs, underscoring the need for more adaptable, demand‑driven production methods.",
-    "refs": [
-     8
-    ]
-   },
-   {
-    "id": 20,
-    "text": "From a technical standpoint, achieving the vision of smart manufacturing requires fast, reliable feedback loops that span long distances among mobile robots, remote sensors, and human operators; without such communication fidelity, the system cannot maintain the precision and responsiveness needed for large‑scale operation.",
-    "refs": [
+     8,
      9
     ]
    },
    {
-    "id": 21,
-    "text": "Existing wireless control solutions are being evaluated for their capacity to ensure closed‑loop stability, a critical factor for maintaining consistent performance in distributed manufacturing environments.",
+    "id": 31,
+    "text": "Concurrently, Nissan is directing capital into dedicated pilot manufacturing lines, and Volkswagen-backed QuantumScape set an objective to introduce its technology in 2024.",
     "refs": [
-     9
-    ]
-   },
-   {
-    "id": 22,
-    "text": "Moreover, scaling emerging material systems such as solid‑state batteries presents specific challenges; extracting generalizable lessons about scalability is essential to accelerate their transition from laboratory prototypes to mass‑manufactured products.",
-    "refs": [
+     9,
      10
     ]
    },
    {
-    "id": 23,
-    "text": "Finally, a broader set of industry challenges—including process inefficiencies, workforce skill gaps, and cost pressures—collectively influence the overall efficiency and market viability of manufacturing innovations.",
+    "id": 32,
+    "text": "Pilot lines have also been established by Solid Power and QuantumScape.",
     "refs": [
      11
     ]
    },
    {
-    "id": 24,
-    "text": "Toyota’s public schedule illustrates how regulatory and development hurdles can push commercialization timelines back, with its solid‑state cell production target slipping from 2020 to 2027, highlighting the uncertainty surrounding approval and scaling processes.",
+    "id": 33,
+    "text": "Solid Power runs a pre-pilot line for electric vehicle cells, a roll-to-roll line in Colorado producing prototype all-solid-state lithium metal cells, and has delivered 20 Ah cells to BMW and Ford for validation.",
     "refs": [
+     11,
      12
     ]
    },
    {
-    "id": 25,
-    "text": "While solid‑state batteries promise intrinsic safety advantages over liquid‑electrolyte cells, which could ease regulatory scrutiny, they remain at a relatively low Technology Readiness Level—level four on a nine‑point scale—meaning they are still confined to laboratory validation and prototype engineering, limiting immediate mass‑production and certification prospects.",
+    "id": 34,
+    "text": "In addition, Samsung SDI has constructed a dedicated solid-state pilot line, the \"S-Line,\" at its Suwon R&D Centre in South Korea.",
     "refs": [
-     12,
-     1
+     11
     ]
    },
    {
-    "id": 26,
-    "text": "Supply‑chain considerations further complicate the rollout: the elimination of graphite anodes could reduce dependence on Chinese‑controlled raw materials, potentially easing geopolitical risks, yet the broader supply chain for solid‑state components is still being built, as evidenced by the China All‑Solid‑State Battery Collaborative Innovation Platform’s goal to establish a competitive supply chain by 2030.",
+    "id": 35,
+    "text": "The widespread adoption of electric vehicles relies on satisfying key criteria, including cost, safety, energy density, cycle life, and charge and discharge rates.",
     "refs": [
-     12,
-     1
+     13
     ]
    },
    {
-    "id": 27,
-    "text": "Meanwhile, CATL’s pilot production of 500 Wh/kg solid‑state cells demonstrates progress toward commercial viability, but pilot scale does not yet translate to full‑scale manufacturing capacity, meaning that both regulatory approval pathways and the maturation of a reliable supply chain will be critical determinants of when solid‑state batteries can be widely deployed in EVs.",
+    "id": 36,
+    "text": "Solid-state batteries are engineered to surpass traditional lithium-ion metrics to meet these industry requirements.",
     "refs": [
-     1
+     14
+    ]
+   },
+   {
+    "id": 37,
+    "text": "As an illustration, Factorial's Solstice all-solid-state platform targets an energy density of up to 450 Wh/kg, offering an increase of roughly 80% compared to standard lithium-ion cells.",
+    "refs": [
+     14
+    ]
+   },
+   {
+    "id": 38,
+    "text": "Furthermore, the Solstice platform demonstrates elevated thermal stability at temperatures reaching up to 194°F (90°C).",
+    "refs": [
+     14
+    ]
+   },
+   {
+    "id": 39,
+    "text": "Fulfilling both enhanced energy density and high thermal stability is essential for satisfying the performance and safety benchmarks demanded by commercial automotive integration.",
+    "refs": [
+     13,
+     14
     ]
    }
   ],
   "evidence": {
    "1": {
-    "title": "CATL tempers near-term expectations for solid-state Batteries",
-    "url": "https://www.electrive.com/2026/06/15/catl-tempers-near-term-expectations-for-solid-state-batteries/",
-    "text": "In an interview with the magazine Caijing, CATL Group CEO Robin Zeng explained that the commercialisation of solid-state batteries in vehicles still requires technological breakthroughs and that several manufacturing parameters must be addressed. Zeng considers mass commercialisation by 2030 unlikely and expects that initial applications will only be feasible for vehicles priced above 250,000 yuan (nearly €32,000 euros).\n…\nAccording to company statements, CATL’s all-solid-state technology is currently at level four of the nine-level Technology Readiness Level (TRL) scale. This classification means that CATL is still focused on laboratory validation and prototype development for solid-state batteries. Meanwhile, CATL has been working for years towards producing its first small batch of solid-state batteries by 2027.\n…\nThe patent itself does not include a timeline, but a report at the time",
+    "title": "Three Major Automakers Reveal R&D Progress Within Two Days...",
+    "url": "https://news.metal.com/newscontent/103195482-three-major-automakers-reveal-rd-progress-within-two-days-accelerating-mass-production-of-all-solid-state-batteries-amid",
+    "text": "With advantages such as high energy density, long lifespan, and safety, solid-state batteries have become a key focus for R&D among major automakers and battery manufacturers. The recent announcements within two days by three major OEMs, including Mercedes-Benz, Chery, and Dongfeng VOYAH, regarding their R&D progress indicate that the mass production and vehicle integration timetable for all-solid-state batteries is quietly accelerating amidst \"uncertainties.\"\n…\nAlthough the optimal technological route for solid-state batteries has yet to be determined, to gain a first-mover advantage in the market, automakers such as BYD and Changan have recently announced their respective timetables for solid-state battery mass production. Changan recently responded to investors on its interactive platform, stating that the prototype of its \"Golden Bell Shield\" all-solid-state battery was unveiled at t",
     "facts": [
-     "CATL’s all‑solid‑state battery technology is currently at Technology Readiness Level (TRL) 4, indicating laboratory validation and prototype development.",
-     "The China All‑Solid‑State Battery Collaborative Innovation Platform (CASIP) aims to develop and produce competitive solid‑state batteries and establish a supply chain by 2030.",
-     "All‑solid‑state chemistry is currently at level four on the nine‑point Technology Readiness Level scale, indicating it remains restricted to laboratory validation and prototype engineering phases.",
-     "CATL has begun pilot production of solid‑state batteries with an energy density of 500 Wh/kg."
+     "Changan plans to debut a functional prototype vehicle with solid-state batteries by the end of 2025, conduct vehicle validation in 2026, and gradually advance the mass production of all-solid-state batteries in 2027."
+    ],
+    "passages": [
+     {
+      "id": "37d388:4253",
+      "heading": "",
+      "text": "Although the optimal technological route for solid-state batteries has yet to be determined, to gain a first-mover advantage in the market, automakers such as BYD and Changan have recently announced their respective timetables for solid-state battery mass production. Changan recently responded to investors on its interactive platform, stating that the prototype of its \"Golden Bell Shield\" all-solid-state battery was unveiled at the \"Beidou Tianshu 2.0\" launch event on February 9. According to the plan, the company will debut a functional prototype vehicle equipped with solid-state batteries by the end of 2025, conduct vehicle validation in 2026, and gradually advance mass production of all-solid-state batteries in 2027.",
+      "quotes": [
+       "According to the plan, the company will debut a functional prototype vehicle equipped with solid-state batteries by the end of 2025, conduct vehicle validation in 2026, and gradually advance mass production of all-solid-state batteries in 2027."
+      ]
+     }
     ]
    },
    "2": {
-    "title": "The BrightVolt Take: Solid-State’s 2027 Is Not a Car - BrightVolt",
-    "url": "https://brightvolt.net/solid-state-battery-2027-reality/",
-    "text": "Solid-state batteries are not arriving in 2027. What arrives in 2027, if the schedules hold, is a trial production line — a few thousand cells built to prove the process works, not a battery you can buy in a car. CATL and BYD, which between them make most of the world’s EV batteries, both now target that date. Both also say the mass-market product is past 2030.\n…\nA proof of concept, at small volume, at laboratory-adjacent readiness. CATL rates its own all-solid-state technology at level 4 on the nine-point technology-readiness scale — validated in the lab, not yet built at scale. Its stated goal for 2027 is TRL 7 to 8: a system prototype demonstrated in a real environment. That is real progress, and it is still two rungs short of TRL 9, the level at which you actually sell the thing.\n…\nBattery timelines have been beaten before, from the wrong direction. Sodium-ion went from curiosity to ",
+    "title": "Global Electric Vehicle Sales Set for Record-Breaking Year, Even as...",
+    "url": "https://about.bnef.com/insights/clean-transport/global-electric-vehicle-sales-set-for-record-breaking-year-even-as-us-market-slows-sharply-bloombergnef-finds/",
+    "text": "London and New York, June 18, 2025 – BloombergNEF’s annual Electric Vehicle Outlook (EVO) expects nearly 22 million battery electric and plug-in hybrid vehicle sales this year, up 25% from 2024, as the cost of lithium-ion batteries falls and production of more affordable EV models ramp up. China accounts for nearly two thirds of those sales, followed by Europe at 17% and the US at 7%. Further, plug-in electric vehicles are set to account for one in four vehicles sold globally this year, a remarkable growth from just a few years ago when less than 5% of global vehicle sales were electric vehicles.\n…\n“Despite significant leaps in EV adoption globally, stable and comprehensive policy still matters in advancing it further, said Aleksandra O’Donovan, head of electric vehicles at BloombergNEF. “Automakers that lose sight of the longer-term trend towards electrification – supported by falling b",
     "facts": [
-     "CATL rates its all‑solid‑state technology at TRL 4 and aims to reach TRL 7–8 by 2027, which would represent a system prototype demonstrated in a real environment."
+     "Solid-state batteries are projected to make up 10% of the global demand for electric vehicle and energy storage batteries by the year 2035."
+    ],
+    "passages": [
+     {
+      "id": "c78415:6118",
+      "heading": "",
+      "text": "- Solid-state batteries are now being commercialized and are expected to account for 10% of global EV and energy storage battery demand by 2035. These next-generation batteries offer significant advantages ",
+      "quotes": [
+       "Solid-state batteries are now being commercialized and are expected to account for 10% of global EV and energy storage battery demand by 2035."
+      ]
+     }
     ]
    },
    "3": {
-    "title": "The Battery War Intensifies: BYD and CATL Vie for Solid-State...",
-    "url": "https://latamobility.com/en/the-battery-war-intensifies-byd-and-catl-vie-for-solid-state-leadership-with-nearly-identical-timelines/",
-    "text": "However, CATL has been careful to temper expectations about immediate commercialization. Robin Zeng Yuqun stated that solid-state technology is currently at Level 4 on a nine-point Technology Readiness Level (TRL) scale—meaning it is still in lab validation and prototype development.\n…\nWho will Win the Race?\nOne of the biggest hurdles to bringing solid-state batteries to the mass market is price. Both CATL and BYD believe the first solid-state cells will carry significantly higher production costs than conventional lithium-ion cells, so initial commercial applications will be reserved for high-end vehicles.\n…\nRobin Zeng noted that early integration will be limited to automotive platforms priced above 250,000 yuan (roughly $37,000 USD). BYD, while not offering concrete figures, indicated its first solid-state batteries will also debut in its premium models first.",
+    "title": "Novel engineering method enables low-temp sodium metal battery",
+    "url": "https://eng.umd.edu/news/story/novel-engineering-method-enables-lowtemp-sodium-metal-battery",
+    "text": "Batteries are at the heart of everything these days: communication, transportation, home goods, and so much more; thus, the need for safe, inexpensive, long-lasting batteries persists. Scientists across the globe constantly mix and match battery chemistries, looking for the perfect recipe that will fit the bill. Sodium (Na), a naturally occurring and abundant material, has been studied widely as a practical choice in next-gen energy storage. Na-batteries, having similar qualities of lithium-ion batteries, provide a safe, attractive alternative to Li-ion batteries, although Na-batteries are not without challenges. Dendrite formation, in particular, remains a hazard as does high interfacial resistance between solid electrolytes and electrodes.\n…\n“This battery chemistry suppresses the Na dendrite formation, while maintaining robust interfacial contacts, lower electronic conduction, and prev",
     "facts": [
-     "Solid‑state battery technology is currently at Technology Readiness Level 4, meaning it is still in lab validation and prototype development."
+     "Dendrite formation and high interfacial resistance between solid electrolytes and electrodes are major challenges in solid-state battery development."
+    ],
+    "passages": [
+     {
+      "id": "425521:74",
+      "heading": "Novel engineering method enables low-temp sodium metal battery",
+      "text": "Batteries are at the heart of everything these days: communication, transportation, home goods, and so much more; thus, the need for safe, inexpensive, long-lasting batteries persists. Scientists across the globe constantly mix and match battery chemistries, looking for the perfect recipe that will fit the bill. Sodium (Na), a naturally occurring and abundant material, has been studied widely as a practical choice in next-gen energy storage. Na-batteries, having similar qualities of lithium-ion batteries, provide a safe, attractive alternative to Li-ion batteries, although Na-batteries are not without challenges. Dendrite formation, in particular, remains a hazard as does high interfacial resistance between solid electrolytes and electrodes.",
+      "quotes": [
+       "Dendrite formation, in particular, remains a hazard as does high interfacial resistance between solid electrolytes and electrodes."
+      ]
+     }
     ]
    },
    "4": {
-    "title": "Daimler, Stellantis Join Solid-State EV Battery Frenzy",
-    "url": "https://cleantechnica.com/2021/12/01/mercedes-benz-stellantis-catch-solid-state-ev-battery-fever/",
-    "text": "Reduced lifecycle impacts and the potential for squeezing more value out of the global lithium supply is also a consideration.\nThe devil is in the details, though. Engineering a solid material to do what a liquid does is not as easy as it looks. As recently as 2017, the cost of solid-state lithium-ion batteries seemed prohibitive.\n…\nNevertheless, the US Department of Energy was already anticipating that a solid-state EV battery would soon win the cost-cutting race. By 2019, solid-state batteries were beginning to drift across the CleanTechnica radar, and in May of 2020, the Energy Department’s Oak Ridge National Laboratory had come up with a slim but powerful solid electrolyte composed of a ceramic-based material for function and a plastic material for durability.\n…\nThings seem to have happened pretty fast since last then. Ford and BMW announced significant investments in solid-state EV ",
+    "title": "Frontiers | Fundamentals of Electrolytes for Solid-State Batteries...",
+    "url": "https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2020.00111/full",
+    "text": "Manufacturing Solid-State Batteries. Void space in electrode, electrolyte, and electrode–electrolyte interface can promote lithium filament growth, resulting in short-circuit and mechanical degradation.",
     "facts": [
-     "Ford and BMW announced significant investments in solid‑state EV battery technology in spring 2023.",
-     "Nissan, Toyota, and Volkswagen are among the automakers dipping into solid‑state technology."
+     "Void spaces within the electrode, electrolyte, and electrode-electrolyte interface can lead to lithium filament growth, causing short-circuits and mechanical degradation in solid-state batteries."
+    ],
+    "passages": [
+     {
+      "id": "ad44ad:0",
+      "heading": "search snippet",
+      "text": "Manufacturing Solid-State Batteries. Void space in electrode, electrolyte, and electrode–electrolyte interface can promote lithium filament growth, resulting in short-circuit and mechanical degradation.",
+      "quotes": [
+       "Void space in electrode, electrolyte, and electrode–electrolyte interface can promote lithium filament growth, resulting in short-circuit and mechanical degradation."
+      ]
+     }
     ]
    },
    "5": {
-    "title": "Huge update on groundbreaking EV tech: Timeline for solid-state...",
-    "url": "https://www.carsguide.com.au/car-news/huge-update-on-groundbreaking-ev-tech-timeline-for-solid-state-batteries-pushed-back-as",
-    "text": "2026 Chery solid-state battery prototype. Tim Gibson. News Journalist.Increased safety of solid-state was one of the key advantages over other conventional batteries. Next year is a big year for solid-state, particularly in China, with several manufacturers introducing prototypes.",
+    "title": "Solid‐State Li–Metal Batteries: Challenges and Horizons of Oxide...",
+    "url": "https://ecm.mit.edu/pubs/articles/10.1002_aenm.202002689.pdf",
+    "text": "In the solid-based systems, the formation of sec-ondary interfacial phases with inferior Li ionic conductivity may be detrimental to the operation of solid-state batteries if the interfacial resistance gradually increases upon cell opera-tion and battery cycling, which...",
     "facts": [
-     "Chery plans to introduce a solid‑state battery prototype in 2026."
+     "The formation of secondary interfacial phases with inferior lithium ionic conductivity can increase interfacial resistance during cell operation and cycling, which is detrimental to solid-state batteries."
+    ],
+    "passages": [
+     {
+      "id": "b138ab:0",
+      "heading": "search snippet",
+      "text": "In the solid-based systems, the formation of sec-ondary interfacial phases with inferior Li ionic conductivity may be detrimental to the operation of solid-state batteries if the interfacial resistance gradually increases upon cell opera-tion and battery cycling, which...",
+      "quotes": [
+       "In the solid-based systems, the formation of sec-ondary interfacial phases with inferior Li ionic conductivity may be detrimental to the operation of solid-state batteries if the interfacial resistance gradually increases upon cell opera-tion and battery cycling"
+      ]
+     }
     ]
    },
    "6": {
-    "title": "Hyundai's First Solid State EV - What? When? Where? - YouTube",
-    "url": "https://www.youtube.com/watch?v=gqahjabt5jU",
-    "text": "Is Hyundai secretly winning the solid-state battery race by playing the long game? While other automakers make bold headlines promising mass-market solid-state EVs within a couple of years, Hyundai Motor Group is taking a radically different, pragmatic approach.",
+    "title": "Solid State Battery vs Lithium Ion: Complete Technical Comparison",
+    "url": "https://wesbattery.com/guides-solid-state-battery-vs-lithium-ion/",
+    "text": "Current solid state battery production costs $500-1,000/kWh, with near-term projections (2027) suggesting $300-500/kWh and mid-term targets (2030) of $150-250/kWh. Manufacturing remains in early stages with limited production capacity, explaining the current premium for solid state battery technology.\nCost Reduction Roadmap: Future Price Trajectory\n…\nAs solid state battery manufacturing scales and processes improve, costs are projected to decline significantly, affecting electric vehicle battery technology comparison and other applications.\nProjected Cost Reduction Timeline:\n…\nThe comparison between solid state batteries and lithium-ion batteries reveals two technologies optimized for different requirements and market segments. Lithium-ion batteries, with their mature technology and lower costs, remain ideal for mainstream applications where proven performance and cost-effectiveness are ",
     "facts": [
-     "Other automakers are promising mass‑market solid‑state electric vehicles within a couple of years.",
-     "Hyundai Motor Group is taking a radically different, pragmatic approach to solid‑state batteries."
+     "Current solid-state battery production costs range from $500 to $1,000 per kWh, with projected costs expected to decrease to $300-500 per kWh by 2027 and $150-250 per kWh by 2030.",
+     "Solid-state battery manufacturing is currently in its early stages with limited production capacity, which accounts for its premium pricing.",
+     "Lithium-ion batteries feature mature technology and lower costs, making them highly cost-effective for mainstream applications compared to solid-state alternatives."
+    ],
+    "passages": [
+     {
+      "id": "ab3191:11022",
+      "heading": "Current Cost Structure (2025-2026): Market Pricing",
+      "text": "Current solid state battery production costs $500-1,000/kWh, with near-term projections (2027) suggesting $300-500/kWh and mid-term targets (2030) of $150-250/kWh. Manufacturing remains in early stages with limited production capacity, explaining the current premium for solid state battery technology.\nCost Reduction Roadmap: Future Price Trajectory",
+      "quotes": [
+       "Current solid state battery production costs $500-1,000/kWh, with near-term projections (2027) suggesting $300-500/kWh and mid-term targets (2030) of $150-250/kWh.",
+       "Manufacturing remains in early stages with limited production capacity, explaining the current premium for solid state battery technology."
+      ]
+     },
+     {
+      "id": "ab3191:13744",
+      "heading": "Conclusion: Making Informed Technology Decisions",
+      "text": "The comparison between solid state batteries and lithium-ion batteries reveals two technologies optimized for different requirements and market segments. Lithium-ion batteries, with their mature technology and lower costs, remain ideal for mainstream applications where proven performance and cost-effectiveness are paramount. Solid state batteries, with their superior energy density, charging speed, and safety, are emerging as the optimal choice for premium applications where performance and reliability justify higher costs.",
+      "quotes": [
+       "Lithium-ion batteries, with their mature technology and lower costs, remain ideal for mainstream applications where proven performance and cost-effectiveness are paramount."
+      ]
+     }
     ]
    },
    "7": {
-    "title": "A comprehensive review of solid-state batteries - ScienceDirect",
-    "url": "https://www.sciencedirect.com/science/article/pii/S0306261925002764",
-    "text": "May 15, 2025 · Although Li-ion battery technology has been investigated for many years, a major breakthrough, the invention of solid-state batteries, has only recently arrived. It offers better safety, higher energy density, and improved cycle life.",
+    "title": "Sodium-Ion Battery 2026 Tesla Rejects Solid-State as $55...",
+    "url": "https://elonbuzz.com/sodium-ion-battery-2026-tesla-rejects-solid-state-as-55-aluminum-ion-shocks-ev-world/",
+    "text": "How Current Lithium-Ion Batteries Compare.The Massive Cost Problem Crushing Solid-State Batteries. Despite their performance potential, solid-state batteries are struggling against brutal manufacturing economics. Current Lithium-Ion Costs.",
     "facts": [
-     "Solid‑state batteries offer higher energy density than conventional lithium‑ion batteries.",
-     "Solid‑state batteries have improved cycle life compared to lithium‑ion batteries.",
-     "Solid‑state batteries provide better safety than lithium‑ion batteries."
+     "Solid-state batteries are currently facing difficult manufacturing economics despite their potential for high performance."
+    ],
+    "passages": [
+     {
+      "id": "204f8d:0",
+      "heading": "search snippet",
+      "text": "How Current Lithium-Ion Batteries Compare.The Massive Cost Problem Crushing Solid-State Batteries. Despite their performance potential, solid-state batteries are struggling against brutal manufacturing economics. Current Lithium-Ion Costs.",
+      "quotes": [
+       "Despite their performance potential, solid-state batteries are struggling against brutal manufacturing economics."
+      ]
+     }
     ]
    },
    "8": {
-    "title": "Computational Fabrication and Assembly for In Situ Manufacturing",
-    "url": "https://arxiv.org/abs/2405.12436v1",
-    "text": "Fabrication today relies on disparate, large machines spread across industrial facilities. These are operated by domain experts to construct and assemble artefacts in sequential steps from large numbers of parts. This traditional, centralized mass manufacturing paradigm is characterized by large capital costs and inflexibility to changing needs, complex global supply chains hinged on economic and political stability, and waste and over-manufacturing of uniform artefacts that fail to meet the technical and personal needs of today's diverse individuals and use cases. Today, these challenges are particularly severe at points of need, such as the space environment. The space environment is remote and unpredictable, and the ability to manufacture in situ offers unique opportunities to address new challenges as they arise. However, the challenges faced in space are often mirrored on Earth. In ",
+    "title": "Can QuantumScape and Factorial Energy mass-produce solid-state...",
+    "url": "https://www.scientificamerican.com/article/can-quantumscape-and-factorial-energy-mass-produce-solid-state-batteries/",
+    "text": "Central to battery design is the choice of electrolyte—typically a ceramic, a sulfide, a polymer or some combination. A polymer can be easier to manufacture but comes with conductivity challenges; a sulfide is more conductive but requires careful dry-room manufacturing; a ceramic oxide is the hardest to process at thin dimensions and high volumes but, Holme wagers, the most rewarding. “The bet we made was to pick the material that has the best material properties,” he says. “But it’s brittle and very, very challenging to make.”\n…\nJust don’t call it a battery maker. After reworking its business model in 2024, QuantumScape is now a technology licensor with a vision of doing for batteries something akin to what Nvidia did for chips: develop the architecture, let partners manufacture at scale. Alongside a partnership with Honda, its primary path to gigawatt-hour production runs through Power",
     "facts": [
-     "Large capital costs and inflexibility to changing needs are identified as barriers to mass adoption of traditional centralized mass manufacturing.",
-     "Complex global supply chains hinged on economic and political stability are cited as a challenge to mass adoption.",
-     "Waste and over-manufacturing of uniform artefacts that fail to meet diverse needs are highlighted as barriers to mass adoption."
+     "Solid-state electrolyte materials present distinct manufacturing challenges: polymers face conductivity issues, sulfides require careful dry-room manufacturing, and ceramic oxides are highly difficult to process at thin dimensions and high volumes.",
+     "“The bet we made was to pick the material that has the best material properties,” he says. “But it’s brittle and very, very challenging to make.”",
+     "Toyota holds the most corporate patents for solid-state batteries and plans to begin using solid-state cells in its vehicles within two years."
+    ],
+    "passages": [
+     {
+      "id": "4bb46e:6263",
+      "heading": "On supporting science journalism",
+      "text": "Central to battery design is the choice of electrolyte—typically a ceramic, a sulfide, a polymer or some combination. A polymer can be easier to manufacture but comes with conductivity challenges; a sulfide is more conductive but requires careful dry-room manufacturing; a ceramic oxide is the hardest to process at thin dimensions and high volumes but, Holme wagers, the most rewarding. “The bet we made was to pick the material that has the best material properties,” he says. “But it’s brittle and very, very challenging to make.”",
+      "quotes": [
+       "A polymer can be easier to manufacture but comes with conductivity challenges; a sulfide is more conductive but requires careful dry-room manufacturing; a ceramic oxide is the hardest to process at thin dimensions and high volumes but, Holme wagers, the most rewarding.",
+       "“The bet we made was to pick the material that has the best material properties,” he says. “But it’s brittle and very, very challenging to make.”"
+      ]
+     },
+     {
+      "id": "4bb46e:1175",
+      "heading": "",
+      "text": "But amid the noise, the race is speeding up. Announcements are tumbling out of China, Japan, South Korea and the U.S. as battery makers move from lab to factory. Toyota, which holds the most corporate patents, says solid-state cells will finally start appearing in its cars within two years. Chinese companies, which already make more than 80 percent of the world’s lithium-ion batteries, have begun shipping semisolid-state cells.",
+      "quotes": [
+       "Toyota, which holds the most corporate patents, says solid-state cells will finally start appearing in its cars within two years."
+      ]
+     }
     ]
    },
    "9": {
-    "title": "Wireless Control for Smart Manufacturing: Recent Approaches and Open Challenges",
-    "url": "https://arxiv.org/abs/2010.09087v1",
-    "text": "Smart manufacturing aims to overcome the limitations of today's rigid assembly lines by making the material flow and manufacturing process more flexible, versatile, and scalable. The main economic drivers are higher resource and cost efficiency as the manufacturers can more quickly adapt to changing market needs and also increase the lifespan of their production sites. The ability to close feedback loops fast and reliably over long distances among mobile robots, remote sensors, and human operators is a key enabler for smart manufacturing. Thus, this article provides a perspective on control and coordination over wireless networks. Based on an analysis of real-world use cases, we identify the main technical challenges that need to be solved to close the large gap between the current state of the art in industry and the vision of smart manufacturing. We discuss to what extent existing cont",
+    "title": "Donut Lab Proves Solid-State Battery Isn't a Supercap | The Tech Buzz",
+    "url": "https://www.techbuzz.ai/articles/donut-lab-proves-solid-state-battery-isn-t-a-supercap",
+    "text": "Multiple automotive manufacturers are racing to secure solid-state battery supply chains, with Toyota targeting solid-state production vehicles by 2027 and Nissan investing heavily in pilot manufacturing lines.",
     "facts": [
-     "The main technical challenges to close the large gap between current industry state and the vision of smart manufacturing include the need for fast and reliable feedback loops over long distances among mobile robots, remote sensors, and human operators.",
-     "Existing control-over-wireless solutions are evaluated for their ability to address challenges such as closed-loop stability in smart manufacturing."
+     "Toyota is targeting solid-state production vehicles by 2027, while Nissan is investing heavily in pilot manufacturing lines for solid-state batteries."
+    ],
+    "passages": [
+     {
+      "id": "7ae3f2:0",
+      "heading": "search snippet",
+      "text": "Multiple automotive manufacturers are racing to secure solid-state battery supply chains, with Toyota targeting solid-state production vehicles by 2027 and Nissan investing heavily in pilot manufacturing lines.",
+      "quotes": [
+       "Multiple automotive manufacturers are racing to secure solid-state battery supply chains, with Toyota targeting solid-state production vehicles by 2027 and Nissan investing heavily in pilot manufacturing lines."
+      ]
+     }
     ]
    },
    "10": {
-    "title": "Manufacturing scalability implications of materials choice in ...",
-    "url": "https://www.sciencedirect.com/science/article/pii/S2542435120305699",
-    "text": "Mar 17, 2021 · In doing so, we hope that generalizable lessons about scalability can be extracted and applied to subsequent challenges in solid-state battery development, thereby accelerating their scale up to manufacturing.",
+    "title": "Ford, BMW lead $130 million investing round in solid-state battery...",
+    "url": "https://auto.economictimes.indiatimes.com/news/auto-components/ford-bmw-lead-130-million-investing-round-in-solid-state-battery-startup/82372566",
+    "text": "Solid-state Battery: Carmakers are racing to develop EVs amid tightening CO2 emission standards in Europe and China.Another solid-state battery startup is Volkswagen -backed QuantumScape, which aims to introduce its battery in 2024.",
     "facts": [
-     "The article discusses extracting generalizable lessons about scalability to accelerate the scale-up of solid-state batteries to manufacturing."
+     "Volkswagen-backed solid-state battery startup QuantumScape aims to introduce its battery in 2024."
+    ],
+    "passages": [
+     {
+      "id": "02fcd8:0",
+      "heading": "search snippet",
+      "text": "Solid-state Battery: Carmakers are racing to develop EVs amid tightening CO2 emission standards in Europe and China.Another solid-state battery startup is Volkswagen -backed QuantumScape, which aims to introduce its battery in 2024.",
+      "quotes": [
+       "Another solid-state battery startup is Volkswagen -backed QuantumScape, which aims to introduce its battery in 2024."
+      ]
+     }
     ]
    },
    "11": {
-    "title": "13 Key Manufacturing Industry Challenges Of 2026",
-    "url": "https://www.softwaresuggest.com/blog/manufacturing-industry-challenges/",
-    "text": "Multiple manufacturing industry challenges affect efficiency and market costs. We have highlighted 13 key problems in manufacturing and offered solutions too.",
+    "title": "Solid-state battery mass production takes off | EVs and Beyond",
+    "url": "https://evsandbeyond.co.nz/solid-state-battery-mass-production-takes-off/",
+    "text": "“Companies like QuantumScape and Solid Power have established pilot production lines to refine manufacturing processes. For instance, QuantumScape has reported progress in scaling up its lithium-metal SSB technology, while Solid Power has opened a pre-pilot line to develop EV-specific cells.\n…\n“Samsung SDI has constructed a pilot production line, known as ‘S-Line’, at its R&D Centre in Suwon, South Korea. This facility focuses on developing advanced solid-state battery technologies, including cathode and solid electrolyte production systems.,” says He.\n…\n“Solid Power operates a roll-to-roll production line in Colorado, producing prototype all-solid-state lithium metal batteries. Strategic partners like BMW are currently validating these prototypes. Solid Power plans to scale up its operations and achieve full mass production by 2030.”",
     "facts": [
-     "The article highlights 13 key manufacturing industry challenges that affect efficiency and market costs."
+     "QuantumScape and Solid Power have established pilot production lines to refine their manufacturing processes for solid-state batteries.",
+     "Solid Power has opened a pre-pilot production line to develop electric vehicle-specific solid-state battery cells.",
+     "Samsung SDI has constructed a solid-state battery pilot production line called 'S-Line' at its R&D Centre in Suwon, South Korea.",
+     "Solid Power operates a roll-to-roll production line in Colorado to produce prototype all-solid-state lithium metal batteries."
+    ],
+    "passages": [
+     {
+      "id": "575944:934",
+      "heading": "Solid-state battery mass production takes off",
+      "text": "“Companies like QuantumScape and Solid Power have established pilot production lines to refine manufacturing processes. For instance, QuantumScape has reported progress in scaling up its lithium-metal SSB technology, while Solid Power has opened a pre-pilot line to develop EV-specific cells.",
+      "quotes": [
+       "QuantumScape and Solid Power have established pilot production lines to refine manufacturing processes.",
+       "Solid Power has opened a pre-pilot line to develop EV-specific cells."
+      ]
+     },
+     {
+      "id": "575944:2632",
+      "heading": "Solid-state battery mass production takes off",
+      "text": "“Samsung SDI has constructed a pilot production line, known as ‘S-Line’, at its R&D Centre in Suwon, South Korea. This facility focuses on developing advanced solid-state battery technologies, including cathode and solid electrolyte production systems.,” says He.",
+      "quotes": [
+       "Samsung SDI has constructed a pilot production line, known as ‘S-Line’, at its R&D Centre in Suwon, South Korea."
+      ]
+     },
+     {
+      "id": "575944:3319",
+      "heading": "Solid-state battery mass production takes off",
+      "text": "“Solid Power operates a roll-to-roll production line in Colorado, producing prototype all-solid-state lithium metal batteries. Strategic partners like BMW are currently validating these prototypes. Solid Power plans to scale up its operations and achieve full mass production by 2030.”",
+      "quotes": [
+       "Solid Power operates a roll-to-roll production line in Colorado, producing prototype all-solid-state lithium metal batteries."
+      ]
+     }
     ]
    },
    "12": {
-    "title": "What Are Solid-State Batteries, and Why Do They Matter for EVs?",
-    "url": "https://www.caranddriver.com/features/a63306863/solid-state-batteries-evs-explained/",
-    "text": "The next big battery advance may be solid-state cells, long a Holy Grail for battery engineers all over the world. They offer the lure of greater energy density, faster recharging, and better safety than cells with liquid electrolytes. Some do away entirely with today’s graphite anodes—a substance whose processing and supply is controlled entirely by Chinese producers.\n…\nToyota has long been a proponent of solid-state cells. It has said it believes EVs will not be suitable for mass adoption until solid-state batteries arrive. But even mighty Toyota has struggled to get solid-state cells into production. It first showed a prototype solid-state cell 15 years ago, in December 2010. Through most of the 2010s, it said it would put solid-state cells into production by 2020. In late 2023, the company announced that date had slipped to 2027.\n…\nWill the Chinese play a role? \"I don't think [pure s",
+    "title": "Solid State Batteries - They're Everywhere! - CleanTechnica",
+    "url": "https://cleantechnica.com/2020/12/11/solid-state-batteries-theyre-everywhere-theyre-everywhere/",
+    "text": "Solid Power solid state cells can be manufactured at commercial scale using industry standard lithium-ion roll-to-roll production equipment. The 20 Ah cells are currently being validated by Solid Power’s automotive partners, including Ford and BMW.",
     "facts": [
-     "Toyota announced that the target date for putting solid‑state cells into production had slipped from 2020 to 2027.",
-     "Solid‑state batteries are said to offer better safety than cells with liquid electrolytes.",
-     "Eliminating graphite anodes in solid‑state batteries would free manufacturers from needing a material currently controlled entirely by Chinese producers."
+     "Solid Power's 20 Ah solid-state cells are currently being validated by its automotive partners, which include Ford and BMW."
+    ],
+    "passages": [
+     {
+      "id": "91a343:0",
+      "heading": "search snippet",
+      "text": "Solid Power solid state cells can be manufactured at commercial scale using industry standard lithium-ion roll-to-roll production equipment. The 20 Ah cells are currently being validated by Solid Power’s automotive partners, including Ford and BMW.",
+      "quotes": [
+       "The 20 Ah cells are currently being validated by Solid Power’s automotive partners, including Ford and BMW."
+      ]
+     }
     ]
+   },
+   "13": {
+    "title": "Revolutionary New Battery Tech Holds 3X More Charge",
+    "url": "https://www.idropnews.com/news/revolutionary-new-battery-tech-holds-3x-charge/33472/",
+    "text": "The tech in question is an all-solid-state battery cell that’s low-cost, noncombustible, fast-charging and has a long cycle life and high energy density, according to a press release. The battery cell was developed by a UT engineering team led by 94-year-old Professor John Goodenough, who notably, was one of the original co-inventors of the very first lithium-ion battery. The breakthrough was also spearheaded by senior research fellow Maria Helena Braga, and the team described the new battery tech in a peer-reviewed paper in Energy & Environmental Science.\n…\n“Cost, safety, energy density, rates of charge and discharge, and cycle life are critical for battery-driven cars to be more widely adopted. We believe our discovery solves many of the problems that are inherent in today’s batteries,” Goodenough said of the tech’s potential for electric vehicles.\n…\nThe team’s new battery cells have b",
+    "facts": [
+     "Cost, safety, energy density, rates of charge and discharge, and cycle life are critical factors for the widespread adoption of battery-driven electric vehicles."
+    ],
+    "passages": [
+     {
+      "id": "bc7c61:803",
+      "heading": "Toggle Dark Mode",
+      "text": "“Cost, safety, energy density, rates of charge and discharge, and cycle life are critical for battery-driven cars to be more widely adopted. We believe our discovery solves many of the problems that are inherent in today’s batteries,” Goodenough said of the tech’s potential for electric vehicles.",
+      "quotes": [
+       "“Cost, safety, energy density, rates of charge and discharge, and cycle life are critical for battery-driven cars to be more widely adopted."
+      ]
+     }
+    ]
+   },
+   "14": {
+    "title": "6 of the world's 10 biggest automakers are betting on this solid-state...",
+    "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/",
+    "text": "Factorial aims to commercialize solid-state EV batteries\nUS-based Factorial Energy has been at the forefront of solid- and semi-solid-state battery development.\nAfter securing another partnership on Tuesday, Factorial has now secured agreements with six of the top 10 global automakers to advance its Solstice all-solid-state EV battery platform.\n…\nFactorial is now working with Stellantis, Mercedes-Benz, Hyundai, Kia, and two other top 10 global OEMs, which have yet to be disclosed.\nCombined, the six global automakers accounted for 49% of the electric vehicle market in Europe and the US last year.\n…\nAccording to Factorial, its Solstice all-solid-state EV battery platform is designed for a potential energy density of up to 450 Wh/kg, or about 80% higher energy density than traditional lithium-ion batteries. It also remains stable at temperatures up to 194°F (90°C).",
+    "facts": [
+     "Factorial's Solstice all-solid-state EV battery platform is designed to potentially achieve an energy density of up to 450 Wh/kg, which is approximately 80% higher than traditional lithium-ion batteries.",
+     "Factorial's Solstice all-solid-state EV battery platform remains stable at temperatures up to 194°F (90°C)."
+    ],
+    "passages": [
+     {
+      "id": "51874a:0",
+      "heading": "search snippet",
+      "text": "According to Factorial, its Solstice all-solid-state EV battery platform is designed for a potential energy density of up to 450 Wh/kg, or about 80% higher energy density than traditional lithium-ion batteries. It also remains stable at temperatures up to 194°F (90°C).",
+      "quotes": [
+       "According to Factorial, its Solstice all-solid-state EV battery platform is designed for a potential energy density of up to 450 Wh/kg, or about 80% higher energy density than traditional lithium-ion batteries.",
+       "It also remains stable at temperatures up to 194°F (90°C)."
+      ]
+     }
+    ]
+   }
+  },
+  "verdicts": {
+   "verdicts": {
+    "1": {
+     "verdict": "supported",
+     "supporting_refs": [
+      1,
+      2,
+      8,
+      9,
+      10
+     ],
+     "reason": "Sources cover 2024–2027 automaker timelines (QuantumScape 2024, Toyota 2027) and the 10% share by 2035 projection."
+    },
+    "2": {
+     "verdict": "partial",
+     "supporting_refs": [
+      3,
+      4,
+      5
+     ],
+     "reason": "All four mechanisms are named, but no source says these are the primary constraint on commercialization; source 3 is about sodium batteries."
+    },
+    "3": {
+     "verdict": "supported",
+     "supporting_refs": [
+      6,
+      7
+     ],
+     "reason": "Source 6 gives $500–1,000/kWh current costs and says lithium-ion is mature and lower-cost."
+    },
+    "4": {
+     "verdict": "partial",
+     "supporting_refs": [
+      1
+     ],
+     "reason": "Source 1 gives the late-2025 prototype and 2026 validation, but its mass-production text is truncated and the 2027 date is not shown."
+    },
+    "5": {
+     "verdict": "supported",
+     "supporting_refs": [
+      2
+     ],
+     "reason": "Source 2 states solid-state batteries are expected to account for 10% of global EV and storage demand by 2035."
+    },
+    "6": {
+     "verdict": "supported",
+     "supporting_refs": [
+      4
+     ],
+     "reason": "Source 4 says void space promotes lithium filament growth, causing short-circuit and mechanical degradation; source 3 adds dendrites as a hazard."
+    },
+    "7": {
+     "verdict": "partial",
+     "supporting_refs": [
+      5
+     ],
+     "reason": "Source 5 says secondary phases with inferior ionic conductivity 'may be' detrimental if interfacial resistance rises; the claim states this as fact without the hedge."
+    },
+    "8": {
+     "verdict": "supported",
+     "supporting_refs": [
+      6
+     ],
+     "reason": "Source 6 gives current $500-1,000/kWh, 2027 projection $300-500/kWh, and 2030 target $150-250/kWh."
+    },
+    "9": {
+     "verdict": "supported",
+     "supporting_refs": [
+      6
+     ],
+     "reason": "Source 6 says mature lithium-ion has lower costs and remains ideal for mainstream applications on cost-effectiveness."
+    },
+    "10": {
+     "verdict": "supported",
+     "supporting_refs": [
+      8,
+      9
+     ],
+     "reason": "Source 8 says Toyota holds the most patents and cells appear in cars within two years; source 9 gives a 2027 production-vehicle target."
+    },
+    "11": {
+     "verdict": "supported",
+     "supporting_refs": [
+      9,
+      10
+     ],
+     "reason": "Source 9 says Nissan is investing in pilot manufacturing lines; source 10 says QuantumScape aims to introduce its battery in 2024."
+    },
+    "12": {
+     "verdict": "supported",
+     "supporting_refs": [
+      11,
+      12
+     ],
+     "reason": "Source 11 describes Solid Power's pre-pilot and roll-to-roll lines with BMW validating; source 12 describes 20 Ah cells validated by Ford and BMW."
+    },
+    "13": {
+     "verdict": "supported",
+     "supporting_refs": [
+      11
+     ],
+     "reason": "Source 11 states Samsung SDI built the 'S-Line' pilot line at its R&D Centre in Suwon."
+    },
+    "14": {
+     "verdict": "supported",
+     "supporting_refs": [
+      14
+     ],
+     "reason": "Source 14 gives up to 450 Wh/kg, about 80% above lithium-ion, and stability up to 194°F (90°C); 'aims for' is a close paraphrase of 'designed for'."
+    },
+    "15": {
+     "verdict": "partial",
+     "supporting_refs": [
+      1,
+      2
+     ],
+     "reason": "Sources show automaker timetables and commercialization expectations, but not the 'balancing near-term milestones with extended global timelines' framing."
+    },
+    "16": {
+     "verdict": "supported",
+     "supporting_refs": [
+      1
+     ],
+     "reason": "Source 1 says Changan will debut a functional prototype vehicle with solid-state batteries by the end of 2025."
+    },
+    "17": {
+     "verdict": "partial",
+     "supporting_refs": [
+      1
+     ],
+     "reason": "Source 1 confirms 2026 vehicle validation and gradual mass-production advance, but the passage is truncated and does not show the 2027 date."
+    },
+    "18": {
+     "verdict": "partial",
+     "supporting_refs": [
+      2
+     ],
+     "reason": "Source 2 gives the 10% of EV and energy storage battery demand by 2035 figure, but nothing about adoption taking longer to reach volume."
+    },
+    "19": {
+     "verdict": "partial",
+     "supporting_refs": [
+      2
+     ],
+     "reason": "Source gives 10% of demand by 2035, but says nothing about late-2020s mass production or an additional decade."
+    },
+    "20": {
+     "verdict": "partial",
+     "supporting_refs": [
+      3,
+      4
+     ],
+     "reason": "Source 4 ties voids in electrolyte and interfaces to failure; source 3 is about sodium batteries and is truncated, so 'mass production impeded' is not stated."
+    },
+    "21": {
+     "verdict": "supported",
+     "supporting_refs": [
+      4,
+      3
+     ],
+     "reason": "Source 4 says voids in electrode, electrolyte and interface promote lithium filament growth; source 3 notes dendrite formation as a hazard."
+    },
+    "22": {
+     "verdict": "supported",
+     "supporting_refs": [
+      4
+     ],
+     "reason": "Source 4 states filament growth results in short-circuit and mechanical degradation."
+    },
+    "23": {
+     "verdict": "partial",
+     "supporting_refs": [
+      4
+     ],
+     "reason": "Source 4 supports mechanical degradation from voids but does not mention degradation of electrochemical integrity."
+    },
+    "24": {
+     "verdict": "supported",
+     "supporting_refs": [
+      5,
+      3
+     ],
+     "reason": "Source 5 describes inferior-conductivity interfacial phases and rising interfacial resistance during cycling; source 3 notes high interfacial resistance."
+    },
+    "25": {
+     "verdict": "supported",
+     "supporting_refs": [
+      6,
+      7
+     ],
+     "reason": "Source 6 says limited capacity explains the premium; source 7 describes brutal manufacturing economics holding back solid-state batteries."
+    },
+    "26": {
+     "verdict": "supported",
+     "supporting_refs": [
+      6
+     ],
+     "reason": "Source 6 states current production costs of $500-1,000/kWh."
+    },
+    "27": {
+     "verdict": "supported",
+     "supporting_refs": [
+      6
+     ],
+     "reason": "Source 6 says lithium-ion has mature technology and lower costs and remains ideal for mainstream applications."
+    },
+    "28": {
+     "verdict": "supported",
+     "supporting_refs": [
+      6
+     ],
+     "reason": "Source 6 gives $300-500/kWh for 2027 and $150-250/kWh for 2030, though it calls them projections and targets rather than a forecast of a narrowing gap."
+    },
+    "29": {
+     "verdict": "supported",
+     "supporting_refs": [
+      9,
+      11
+     ],
+     "reason": "Source 9 cites Nissan's pilot manufacturing lines; source 11 cites pilot production lines at QuantumScape, Solid Power and Samsung SDI."
+    },
+    "30": {
+     "verdict": "supported",
+     "supporting_refs": [
+      8,
+      9
+     ],
+     "reason": "Source 8 says Toyota holds the most patents and cells will appear in cars within two years; source 9 says Toyota targets production vehicles by 2027."
+    },
+    "31": {
+     "verdict": "supported",
+     "supporting_refs": [
+      9,
+      10
+     ],
+     "reason": "Source 9 cites Nissan investing in pilot lines; source 10 says QuantumScape aims to introduce its battery in 2024."
+    },
+    "32": {
+     "verdict": "supported",
+     "supporting_refs": [
+      11
+     ],
+     "reason": "Source 11 states that QuantumScape and Solid Power have established pilot production lines."
+    },
+    "33": {
+     "verdict": "supported",
+     "supporting_refs": [
+      11,
+      12
+     ],
+     "reason": "Source 11 covers the pre-pilot line, Colorado roll-to-roll prototypes and BMW validation; source 12 gives 20 Ah cells validated by Ford and BMW."
+    },
+    "34": {
+     "verdict": "supported",
+     "supporting_refs": [
+      11
+     ],
+     "reason": "Source 11 describes Samsung SDI's 'S-Line' pilot production line at its Suwon R&D Centre."
+    },
+    "35": {
+     "verdict": "supported",
+     "supporting_refs": [
+      13
+     ],
+     "reason": "Source 13 quotes that cost, safety, energy density, charge/discharge rates and cycle life are critical for wider EV adoption."
+    },
+    "36": {
+     "verdict": "partial",
+     "supporting_refs": [
+      14
+     ],
+     "reason": "Source 14 only describes one company's (Factorial's) design targets, such as 80% higher energy density, not a general claim about solid-state batteries meeting requirements."
+    },
+    "37": {
+     "verdict": "supported",
+     "supporting_refs": [
+      14
+     ],
+     "reason": "Source 14 states the Solstice platform is designed for up to 450 Wh/kg, about 80% higher than traditional lithium-ion."
+    },
+    "38": {
+     "verdict": "supported",
+     "supporting_refs": [
+      14
+     ],
+     "reason": "Source 14 says the platform remains stable at temperatures up to 194°F (90°C), matching the claim's figure."
+    },
+    "39": {
+     "verdict": "partial",
+     "supporting_refs": [
+      13,
+      14
+     ],
+     "reason": "Source 13 calls energy density and safety critical for EV adoption, but neither source addresses thermal stability or automotive integration benchmarks specifically."
+    }
+   },
+   "summary": {
+    "supported": 28,
+    "partial": 11,
+    "unsupported": 0,
+    "judged": 39,
+    "total_claims": 39,
+    "supported_ratio": 0.718
+   },
+   "judge": {
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "endpoint": "snowflake-sql",
+    "status": "ok",
+    "error": ""
    }
   }
  }

@@ -1,167 +1,247 @@
 {
  "id": "what-is-the-current-state-of-crispr-based-gene-therapies-in-",
  "question": "What is the current state of CRISPR-based gene therapies in clinical use?",
- "generated_at": "2026-11-24",
+ "generated_at": "2026-12-11",
  "models": {
-  "fast": "openai/gpt-oss-20b",
-  "strong": "openai/gpt-oss-120b"
+  "fast": "gemini-3.5-flash",
+  "strong": "gemini-3.8-flash"
  },
  "review_loop": false,
- "seconds": 131.4,
+ "seconds": 94.5,
  "usage": {
-  "total_tokens": 20968,
-  "calls": 22,
-  "estimated_cost_usd": null,
+  "total_tokens": 37212,
+  "calls": 27,
+  "estimated_cost_usd": 0.059215,
   "by_agent": {
    "planner": {
     "calls": 1,
-    "prompt_tokens": 311,
-    "completion_tokens": 245,
-    "total_tokens": 556
+    "prompt_tokens": 377,
+    "completion_tokens": 179,
+    "thinking_tokens": 0,
+    "total_tokens": 556,
+    "latency_s": 3.664
    },
    "searcher": {
-    "calls": 5,
-    "prompt_tokens": 1340,
-    "completion_tokens": 148,
-    "total_tokens": 1488
+    "calls": 6,
+    "prompt_tokens": 1354,
+    "completion_tokens": 86,
+    "thinking_tokens": 0,
+    "total_tokens": 1440,
+    "latency_s": 16.887
    },
    "reader": {
-    "calls": 10,
-    "prompt_tokens": 8598,
-    "completion_tokens": 1651,
-    "total_tokens": 10249
+    "calls": 9,
+    "prompt_tokens": 11610,
+    "completion_tokens": 1317,
+    "thinking_tokens": 0,
+    "total_tokens": 12927,
+    "latency_s": 22.676
    },
    "synthesizer": {
     "calls": 5,
-    "prompt_tokens": 4082,
-    "completion_tokens": 1473,
-    "total_tokens": 5555
+    "prompt_tokens": 3672,
+    "completion_tokens": 1124,
+    "thinking_tokens": 0,
+    "total_tokens": 4796,
+    "latency_s": 15.82
    },
    "writer": {
     "calls": 1,
-    "prompt_tokens": 1800,
-    "completion_tokens": 1320,
-    "total_tokens": 3120
+    "prompt_tokens": 1589,
+    "completion_tokens": 1251,
+    "thinking_tokens": 0,
+    "total_tokens": 2840,
+    "latency_s": 11.179
+   },
+   "grounding_judge": {
+    "calls": 5,
+    "prompt_tokens": 9669,
+    "completion_tokens": 4984,
+    "thinking_tokens": 0,
+    "total_tokens": 14653,
+    "latency_s": 25.634
    }
   },
   "by_model": {
-   "openai/gpt-oss-120b": {
-    "calls": 7,
-    "prompt_tokens": 6193,
-    "completion_tokens": 3038,
-    "total_tokens": 9231
+   "gemini-3.5-flash": {
+    "calls": 21,
+    "prompt_tokens": 17013,
+    "completion_tokens": 2706,
+    "thinking_tokens": 0,
+    "total_tokens": 19719,
+    "latency_s": 59.047
    },
-   "openai/gpt-oss-20b": {
-    "calls": 15,
-    "prompt_tokens": 9938,
-    "completion_tokens": 1799,
-    "total_tokens": 11737
+   "gemini-3.8-flash": {
+    "calls": 1,
+    "prompt_tokens": 1589,
+    "completion_tokens": 1251,
+    "thinking_tokens": 0,
+    "total_tokens": 2840,
+    "latency_s": 11.179
+   },
+   "claude-haiku-5-5": {
+    "calls": 5,
+    "prompt_tokens": 9669,
+    "completion_tokens": 4984,
+    "thinking_tokens": 0,
+    "total_tokens": 14653,
+    "latency_s": 25.634
    }
   },
   "truncated_calls": 0
  },
- "report": "## Executive Summary\nThe FDA’s approval of Casgevy in December 2023 marks the first U.S. clearance of a CRISPR‑based therapy, establishing a regulatory foothold for gene editing in clinical practice [1]. While five additional CRISPR candidates are in Phase III trials and delivery platforms such as LNPs and viral vectors are being refined, substantial gaps remain regarding efficacy outcomes, long‑term safety, and broader regulatory and ethical frameworks [2][5][7][9][12].\n\n## Key Findings\n- Casgevy, a CRISPR‑Cas9 cell‑based therapy for sickle cell disease, received FDA approval in December 2023, the first CRISPR‑based therapeutic cleared in the United States [1].  \n- Five CRISPR‑based therapeutic candidates are currently advancing through Phase III clinical trials, indicating a growing late‑stage pipeline across multiple indications [2].  \n- Clinical testing is concentrated on hematologic disorders—sickle cell disease and transfusion‑dependent β‑thalassemia—with regulatory approvals already granted for CRISPR‑Cas9 treatments in these areas [3][4].  \n- Ongoing trials are expanding the scope to cancers and infectious diseases, reflecting an increasingly diverse therapeutic landscape beyond hematology [4].  \n- Lipid nanoparticle (LNP) delivery is a prominent non‑viral platform used for base‑editing or CRISPR‑Cas9 delivery to hepatocytes (e.g., Verve 101, CTX310) and for in‑vivo generation of CAR T cells, showing favorable safety and efficacy profiles compared with viral approaches [5][6].  \n- Viral vectors (adenovirus, lentivirus, AAV) remain widely employed for CRISPR delivery across disease areas, but are associated with safety challenges such as immune reactions that limit repeat dosing [7][8].  \n- Non‑viral alternatives (nanoparticles, exosomes) are being explored for reduced immunogenicity and repeat‑dose tolerance, though many remain in early development stages [7][8].  \n- Efficacy data for CRISPR gene therapy trials are limited; no specific primary endpoints or results have been reported, preventing direct comparison with standard‑of‑care treatments [7].  \n- Regulatory, ethical, and manufacturing challenges—including high therapy costs, equity concerns, and the need for robust bioethical frameworks—shape the path toward broader clinical adoption [7][9][10][11][12].  \n\n## Detailed Analysis\nThe regulatory milestone of Casgevy’s FDA approval in December 2023 provides the first concrete example of a CRISPR‑based therapy reaching the market in the United States, signaling that the regulatory pathway for gene‑editing products is now operational [1]. Complementing this approval, the field’s pipeline includes five candidates in Phase III trials, suggesting that multiple late‑stage investigations are poised to evaluate efficacy and safety across a range of indications [2].\n\nCurrent clinical efforts are heavily weighted toward hematologic disorders. Both sickle cell disease and transfusion‑dependent β‑thalassemia have already secured regulatory approval for CRISPR‑Cas9‑based treatments, underscoring the early therapeutic focus on blood‑related conditions [3][4]. Beyond hematology, the landscape is expanding to include cancer and infectious disease indications, indicating a strategic broadening of CRISPR applications [4].\n\nDelivery technology is a critical determinant of therapeutic success. Lipid nanoparticles (LNPs) have emerged as a leading non‑viral delivery system, facilitating the transport of base editors or CRISPR‑Cas9 components to hepatocytes in cardiovascular programs such as Verve 101 and CTX310, and enabling in‑vivo generation of CAR T cells via mRNA delivery to CD8+ T cells, thereby circumventing ex‑vivo manipulation [5][6]. Clinical studies of LNP‑mediated genome editors report favorable safety and efficacy, including improved payload expression and reduced immunogenicity relative to viral vectors [5]. Nonetheless, viral vectors—particularly adenoviruses, lentiviruses, and AAV—remain prevalent due to their high delivery efficiency across disease areas, including cancer and broader gene‑therapy applications [7][8]. These viral platforms, however, present notable safety concerns such as immune reactions and adverse effects that restrict repeat dosing and raise tolerability issues [7].\n\nDespite the progress in delivery and trial advancement, the available data provide limited insight into efficacy outcomes. No specific primary endpoints or efficacy results have been disclosed for CRISPR‑based cancer therapies or other indications, precluding direct comparisons with existing standard‑of‑care treatments [7]. This evidentiary gap underscores the necessity for rigorous clinical evaluation before widespread adoption.\n\nThe trajectory toward broader clinical use is further complicated by intertwined regulatory, ethical, and manufacturing challenges. Streamlining manufacturing and delivery processes is essential to reduce costs and improve accessibility, yet the high price of the first approved CRISPR therapy highlights significant economic barriers for patients and health systems [7][9]. Ethical considerations extend beyond cost, encompassing concerns about genetic discrimination, human enhancement, and societal impacts, prompting calls for robust bioethical frameworks and global health equity measures [9][11][12]. Collaborative efforts among academia, industry, and regulatory bodies are advocated to align scientific innovation with regulatory standards and facilitate translation of research into approved treatments [7].\n\n## Contradictions and Conflicting Evidence\nNo contradictions were identified across sources.\n\n## Knowledge Gaps and Limitations\n- Open question: What are the specific names and target diseases of the five CRISPR‑based candidates currently in Phase III trials?  \n- Open question: What specific cancer types are being targeted in CRISPR clinical trials?  \n- Open question: How do the long‑term safety outcomes of LNP‑mediated genome editing compare with those of AAV‑mediated delivery in human patients?  \n- Open question: What specific primary efficacy endpoints (e.g., overall survival, progression‑free survival) have been reported in completed CRISPR gene therapy trials?  \n- Open question: What specific regulatory frameworks are being developed to evaluate the safety and efficacy of next‑generation CRISPR approaches such as base and prime editing?  \n- Open question: Have any other regulatory agencies besides the FDA approved CRISPR‑based gene therapies as of 2024?\n\n## References\n\n[1] CRISPR gene editing - Wikipedia — https://en.wikipedia.org/wiki/CRISPR_gene_editing\n[2] Frontiers | Advances in CRISPR-Cas technology and its applications... — https://www.frontiersin.org/journals/genome-editing/articles/10.3389/fgeed.2024.1509924/full\n[3] CRISPR-Cas9-mediated therapeutics: Current clinical trials ... — https://www.sciencedirect.com/science/article/pii/S2162253126000302\n[4] Therapeutic applications of CRISPR-Cas9 gene editing - PMC — https://pmc.ncbi.nlm.nih.gov/articles/PMC12748150/\n[5] Recent Developments in Lipid Nanoparticle-Mediated Delivery of... — https://pmc.ncbi.nlm.nih.gov/articles/PMC13212821/\n[6] Lipid nanoparticles that engineer CAR T cells in vivo could unlock... — https://phys.org/news/2025-06-lipid-nanoparticles-car-cells-vivo.html\n[7] Comprehensive review of CRISPR-based gene editing: mechanisms... — https://link.springer.com/article/10.1186/s12943-023-01925-5\n[8] Frontiers | CRISPR Gene Therapy: Applications, Limitations, and... — https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2020.01387/full\n[9] Affordable Pricing of CRISPR Treatments is a Pressing Ethical... — https://pubmed.ncbi.nlm.nih.gov/39392045/\n[10] Frontiers | CRISPR/Cas9-Based therapeutics as a promising strategy... — https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2025.1578138/full\n[11] Frontiers | Beyond human limits: the ethical, social, and regulatory... — https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1595213/full\n[12] What is Genome Editing: Techniques & Applications | Synthego — https://www.synthego.com/learn/genome-editing-engineering/",
+ "report": "## Executive Summary\nThe clinical landscape of CRISPR-based gene therapies is anchored by Casgevy (exagamglogene autotemcel), a CRISPR-Cas9 therapeutic approved by the US FDA and the UK MHRA for sickle cell disease and transfusion-dependent beta-thalassemia following regulatory milestones in December 2023 [1][2]. Beyond approved applications, candidates targeting progressive conditions like hereditary transthyretin amyloidosis are being advanced, though translation continues to be impeded by major delivery bottlenecks, immunogenicity, and safety events, such as a patient death in a November 2022 Duchenne muscular dystrophy trial [2][3][4][6]. To address scalability constraints inherent to current personalized treatments, the field is actively pursuing specialized platforms for off-the-shelf cell and gene therapies [7].\n\n## Key Findings\n- Casgevy (exagamglogene autotemcel) is a landmark approved therapeutic utilizing CRISPR-Cas9 technology that has obtained regulatory clearances from the US FDA and UK MHRA [1][2].\n- Initial regulatory milestones were achieved in December 2023, approving Casgevy for two severe genetic blood conditions: sickle cell disease (SCD) and transfusion-dependent beta-thalassemia (TDT) [1][2].\n- Biotechnology companies, including Alnylam, are advancing CRISPR-based therapeutics for hereditary transthyretin amyloidosis, a condition characterized by neurodegenerative and cardiac complications, though their exact clinical trial phases remain unspecified [2].\n- Host immune responses directed against the bacterial-derived Cas gene and Cas protein represent a primary obstacle in clinical trials, especially during in vivo delivery [3].\n- A CRISPR clinical trial targeting a rare Duchenne muscular dystrophy (DMD) mutation resulted in a patient fatality due to toxicity in November 2022 [4].\n- Unintended off-target genomic modifications have historically posed a major safety barrier for genetic engineering technologies regarding human germline modifications [5].\n- Viral delivery vectors carry substantial risks of immunotoxicity and insertional oncogenesis, whereas physical alternatives like microinjection are technically challenging and limited exclusively to ex vivo use [3][6].\n- Specialized platforms designed for off-the-shelf therapies are being actively developed to standardize, streamline, and scale manufacturing beyond customized, patient-specific models [7].\n\n## Detailed Analysis\nThe regulatory translation of CRISPR-based gene therapies reached a critical milestone with the authorization of Casgevy (exagamglogene autotemcel), which utilizes CRISPR-Cas9 technology [1][2]. Securing clearances from major regulatory bodies—specifically the United States Food and Drug Administration (FDA) and the United Kingdom Medicines and Healthcare products Regulatory Agency (UKMHRA)—Casgevy established itself as a pioneering clinical therapeutic upon achieving initial milestones in December 2023 [1][2]. The therapy is specifically approved to treat two severe genetic blood disorders: sickle cell disease (SCD) and transfusion-dependent beta-thalassemia (TDT) [1][2]. \n\nBeyond approved hematologic treatments, therapeutic development continues for other debilitating conditions [2]. For instance, biotechnology firms such as Alnylam are actively advancing CRISPR-based approaches targeting hereditary transthyretin amyloidosis, a progressive disorder marked by severe cardiac and neurodegenerative complications [2]. Nevertheless, available records do not indicate the exact clinical trial phases for these specific therapeutic candidates, leaving it unclear which interventions have formally advanced to Phase III evaluation [2].\n\nDespite clinical milestones, the therapeutic application of CRISPR-Cas systems faces considerable delivery and safety obstacles [3][4][6]. Host immune recognition of the bacterial-derived Cas gene and Cas protein constitutes a primary challenge in clinical trials, particularly during in vivo delivery where the body generates immune responses against the foreign protein [3]. The severe nature of these clinical risks was demonstrated in November 2022, when toxicity resulted in a patient's death during a CRISPR trial targeting a rare Duchenne muscular dystrophy (DMD) mutation [4]. Furthermore, in the context of human germline modifications, unintended off-target genomic changes have historically acted as a primary safety barrier [5].\n\nDelivery mechanisms introduce additional operational bottlenecks [3][6]. Viral vectors, while widely adopted for their superior delivery efficiency, entail severe risks including insertional oncogenesis and immunotoxicity, requiring rigorous pre-clinical safety assessments [3][6]. Conversely, physical non-viral mechanisms present distinct constraints; microinjection remains technically demanding and is restricted entirely to ex vivo environments, precluding its application for direct in vivo delivery [6]. In response to these delivery and processing complexities, industry efforts are focusing on specialized manufacturing platforms [7]. These initiatives aim to standardize, streamline, and scale production by creating off-the-shelf cell and gene therapies, thereby shifting the field away from labor-intensive, patient-specific manufacturing frameworks [7].\n\n## Contradictions and Conflicting Evidence\nNo contradictions were identified across sources.\n\n## Knowledge Gaps and Limitations\n- No usable evidence could be extracted for sub-question \"What are the primary medical conditions and genetic diseases currently being targeted by clinical-stage CRISPR therapies?\".\n- Open question: Has Casgevy received regulatory approval from the European Medicines Agency (EMA) specifically, and if so, on what date?\n- Open question: Which specific CRISPR-based therapeutics for hereditary transthyretin amyloidosis have officially entered Phase III clinical trials?\n- Open question: Which specific genetic disorders, such as sickle cell disease or beta-thalassemia, currently have active phase II or phase III clinical trials utilizing CRISPR-Cas9 technology?\n- Open question: What specific biological mechanisms triggered the fatal toxicity in the November 2022 Duchenne muscular dystrophy CRISPR trial?\n- Open question: What specific pricing strategies and reimbursement models are healthcare systems implementing to manage the high costs of approved CRISPR therapies?\n- Open question: Are there any other CRISPR-based gene therapies besides Casgevy that have received regulatory approval from the FDA or EMA by 2026?\n\n## References\n\n[1] CRISPR-Cas9-mediated therapeutics: Current clinical trials ... — https://www.sciencedirect.com/science/article/pii/S2162253126000302\n[2] CRISPR Therapeutics in 2026: Where Clinical... | TimesWriter — https://timeswriter.com/longevity/crispr-therapeutics-2026\n[3] CRISPR-Cas systems: Overview, innovations and applications in... — https://pmc.ncbi.nlm.nih.gov/articles/PMC7508700/\n[4] Nine diseases that CRISPR technology could cure — https://www.labiotech.eu/in-depth/crispr-technology-cure-disease/\n[5] Chapter 11 Germline Gene Therapy in the Era of Precise Genome... — https://link.springer.com/chapter/10.1007/978-3-319-60684-2_11\n[6] Frontiers | CRISPR Gene Therapy: Applications, Limitations, and... — https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2020.01387/full\n[7] Cell and gene therapy regulatory, pricing, and reimbursement ... — https://pmc.ncbi.nlm.nih.gov/articles/PMC9998493/",
  "references": [
   {
    "n": 1,
-   "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing",
-   "title": "CRISPR gene editing - Wikipedia"
-  },
-  {
-   "n": 2,
-   "url": "https://www.frontiersin.org/journals/genome-editing/articles/10.3389/fgeed.2024.1509924/full",
-   "title": "Frontiers | Advances in CRISPR-Cas technology and its applications..."
-  },
-  {
-   "n": 3,
    "url": "https://www.sciencedirect.com/science/article/pii/S2162253126000302",
    "title": "CRISPR-Cas9-mediated therapeutics: Current clinical trials ..."
   },
   {
+   "n": 2,
+   "url": "https://timeswriter.com/longevity/crispr-therapeutics-2026",
+   "title": "CRISPR Therapeutics in 2026: Where Clinical... | TimesWriter"
+  },
+  {
+   "n": 3,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7508700/",
+   "title": "CRISPR-Cas systems: Overview, innovations and applications in..."
+  },
+  {
    "n": 4,
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12748150/",
-   "title": "Therapeutic applications of CRISPR-Cas9 gene editing - PMC"
+   "url": "https://www.labiotech.eu/in-depth/crispr-technology-cure-disease/",
+   "title": "Nine diseases that CRISPR technology could cure"
   },
   {
    "n": 5,
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13212821/",
-   "title": "Recent Developments in Lipid Nanoparticle-Mediated Delivery of..."
+   "url": "https://link.springer.com/chapter/10.1007/978-3-319-60684-2_11",
+   "title": "Chapter 11 Germline Gene Therapy in the Era of Precise Genome..."
   },
   {
    "n": 6,
-   "url": "https://phys.org/news/2025-06-lipid-nanoparticles-car-cells-vivo.html",
-   "title": "Lipid nanoparticles that engineer CAR T cells in vivo could unlock..."
-  },
-  {
-   "n": 7,
-   "url": "https://link.springer.com/article/10.1186/s12943-023-01925-5",
-   "title": "Comprehensive review of CRISPR-based gene editing: mechanisms..."
-  },
-  {
-   "n": 8,
    "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2020.01387/full",
    "title": "Frontiers | CRISPR Gene Therapy: Applications, Limitations, and..."
   },
   {
-   "n": 9,
-   "url": "https://pubmed.ncbi.nlm.nih.gov/39392045/",
-   "title": "Affordable Pricing of CRISPR Treatments is a Pressing Ethical..."
-  },
-  {
-   "n": 10,
-   "url": "https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2025.1578138/full",
-   "title": "Frontiers | CRISPR/Cas9-Based therapeutics as a promising strategy..."
-  },
-  {
-   "n": 11,
-   "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1595213/full",
-   "title": "Frontiers | Beyond human limits: the ethical, social, and regulatory..."
-  },
-  {
-   "n": 12,
-   "url": "https://www.synthego.com/learn/genome-editing-engineering/",
-   "title": "What is Genome Editing: Techniques & Applications | Synthego"
+   "n": 7,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998493/",
+   "title": "Cell and gene therapy regulatory, pricing, and reimbursement ..."
   }
  ],
  "citation_stats": {
-  "claim_sentences": 18,
+  "claim_sentences": 20,
   "cited": 15,
-  "uncited": 3,
+  "uncited": 5,
   "weakly_supported": 0,
   "unknown_markers": 0,
-  "cited_ratio": 0.833,
-  "report_claim_sentences": 28,
-  "report_cited": 23,
-  "report_cited_ratio": 0.821,
+  "cited_ratio": 0.75,
+  "report_claim_sentences": 26,
+  "report_cited": 26,
+  "report_cited_ratio": 1.0,
   "invalid_markers_removed": 0,
-  "sources_cited": 12,
-  "sources_consulted": 13
+  "sources_cited": 7,
+  "sources_consulted": 7,
+  "quotes": 11,
+  "quotes_verified": 11,
+  "quote_verified_rate": 1.0,
+  "facts_content_replaced": 0,
+  "drift_checked": 26,
+  "drift_flagged": 6,
+  "drift_rate": 0.231,
+  "citation_drift": [
+   {
+    "sentence": "Beyond approved applications, candidates targeting progressive conditions like hereditary transthyretin amyloidosis are being advanced, though translation continues to be impeded by major delivery bottlenecks, immunogenicity, and safety eve",
+    "refs": [
+     2,
+     3,
+     6
+    ],
+    "scores": {
+     "2": 0.1,
+     "3": 0.067,
+     "4": 0.333,
+     "6": 0.067
+    }
+   },
+   {
+    "sentence": "Viral delivery vectors carry substantial risks of immunotoxicity and insertional oncogenesis, whereas physical alternatives like microinjection are technically challenging and limited exclusively to ex vivo use [3][6].",
+    "refs": [
+     3
+    ],
+    "scores": {
+     "3": 0.105,
+     "6": 0.474
+    }
+   },
+   {
+    "sentence": "Beyond approved hematologic treatments, therapeutic development continues for other debilitating conditions [2].",
+    "refs": [
+     2
+    ],
+    "scores": {
+     "2": 0.2
+    }
+   },
+   {
+    "sentence": "Despite clinical milestones, the therapeutic application of CRISPR-Cas systems faces considerable delivery and safety obstacles [3][4][6].",
+    "refs": [
+     6
+    ],
+    "scores": {
+     "3": 0.231,
+     "4": 0.231,
+     "6": 0.154
+    }
+   },
+   {
+    "sentence": "Delivery mechanisms introduce additional operational bottlenecks [3][6].",
+    "refs": [
+     3,
+     6
+    ],
+    "scores": {
+     "3": 0.167,
+     "6": 0.167
+    }
+   },
+   {
+    "sentence": "In response to these delivery and processing complexities, industry efforts are focusing on specialized manufacturing platforms [7].",
+    "refs": [
+     7
+    ],
+    "scores": {
+     "7": 0.3
+    }
+   }
+  ]
  },
- "coverage": [],
+ "coverage": [
+  "No usable evidence could be extracted for sub-question \"What are the primary medical conditions and genetic diseases currently being targeted by clinical-stage CRISPR therapies?\"."
+ ],
  "open_questions": [
   {
-   "text": "What are the specific names and target diseases of the five CRISPR‑based candidates currently in Phase III trials?",
-   "sub_question": "Which CRISPR-based gene therapy candidates have received regulatory approval or are in Phase III clinical trials as of 2024?"
+   "text": "Has Casgevy received regulatory approval from the European Medicines Agency (EMA) specifically, and if so, on what date?",
+   "sub_question": "Which CRISPR-based gene therapies have received regulatory approval from agencies like the FDA or EMA?"
   },
   {
-   "text": "What specific cancer types are being targeted in CRISPR clinical trials?",
-   "sub_question": "What therapeutic indications (diseases or conditions) are being targeted by CRISPR gene therapies currently in clinical testing?"
+   "text": "Which specific CRISPR-based therapeutics for hereditary transthyretin amyloidosis have officially entered Phase III clinical trials?",
+   "sub_question": "What clinical trials are currently in Phase III for CRISPR-based therapeutics?"
   },
   {
-   "text": "How do the long‑term safety outcomes of LNP‑mediated genome editing compare with those of AAV‑mediated delivery in human patients?",
-   "sub_question": "What delivery methods (e.g., viral vectors, lipid nanoparticles, ex vivo cell editing) are most commonly used in these clinical programs and what are their reported safety profiles?"
+   "text": "Which specific genetic disorders, such as sickle cell disease or beta-thalassemia, currently have active phase II or phase III clinical trials utilizing CRISPR-Cas9 technology?",
+   "sub_question": "What are the primary medical conditions and genetic diseases currently being targeted by clinical-stage CRISPR therapies?"
   },
   {
-   "text": "What specific primary efficacy endpoints (e.g., overall survival, progression‑free survival) have been reported in completed CRISPR gene therapy trials?",
-   "sub_question": "What efficacy outcomes and primary endpoints have been reported for CRISPR gene therapy trials to date, and how do they compare to existing standard‑of‑care treatments?"
+   "text": "What specific biological mechanisms triggered the fatal toxicity in the November 2022 Duchenne muscular dystrophy CRISPR trial?",
+   "sub_question": "What are the key safety, efficacy, and delivery challenges observed in recent clinical applications of CRISPR?"
   },
   {
-   "text": "What specific regulatory frameworks are being developed to evaluate the safety and efficacy of next‑generation CRISPR approaches such as base and prime editing?",
-   "sub_question": "What regulatory, ethical, and manufacturing challenges are influencing the progression of CRISPR gene therapies toward broader clinical adoption?"
+   "text": "What specific pricing strategies and reimbursement models are healthcare systems implementing to manage the high costs of approved CRISPR therapies?",
+   "sub_question": "How are healthcare systems addressing the manufacturing and pricing challenges of approved CRISPR therapies?"
   },
   {
-   "text": "Have any other regulatory agencies besides the FDA approved CRISPR‑based gene therapies as of 2024?",
-   "sub_question": "Which CRISPR-based gene therapy candidates have received regulatory approval or are in Phase III clinical trials as of 2024?"
+   "text": "Are there any other CRISPR-based gene therapies besides Casgevy that have received regulatory approval from the FDA or EMA by 2026?",
+   "sub_question": "Which CRISPR-based gene therapies have received regulatory approval from agencies like the FDA or EMA?"
   }
  ],
  "contradictions": [],
@@ -169,179 +249,196 @@
   "claims": [
    {
     "id": 1,
-    "text": "The FDA’s approval of Casgevy in December 2023 marks the first U.S. clearance of a CRISPR‑based therapy, establishing a regulatory foothold for gene editing in clinical practice.",
+    "text": "The clinical landscape of CRISPR-based gene therapies is anchored by Casgevy (exagamglogene autotemcel), a CRISPR-Cas9 therapeutic approved by the US FDA and the UK MHRA for sickle cell disease and transfusion-dependent beta-thalassemia following regulatory milestones in December 2023.",
     "refs": [
-     1
+     1,
+     2
     ]
    },
    {
     "id": 2,
-    "text": "While five additional CRISPR candidates are in Phase III trials and delivery platforms such as LNPs and viral vectors are being refined, substantial gaps remain regarding efficacy outcomes, long‑term safety, and broader regulatory and ethical frameworks.",
+    "text": "Beyond approved applications, candidates targeting progressive conditions like hereditary transthyretin amyloidosis are being advanced, though translation continues to be impeded by major delivery bottlenecks, immunogenicity, and safety events, such as a patient death in a November 2022 Duchenne muscular dystrophy trial.",
     "refs": [
      2,
-     5,
-     7,
-     9,
-     12
+     3,
+     4,
+     6
     ]
    },
    {
     "id": 3,
-    "text": "Casgevy, a CRISPR‑Cas9 cell‑based therapy for sickle cell disease, received FDA approval in December 2023, the first CRISPR‑based therapeutic cleared in the United States.",
+    "text": "To address scalability constraints inherent to current personalized treatments, the field is actively pursuing specialized platforms for off-the-shelf cell and gene therapies.",
     "refs": [
-     1
+     7
     ]
    },
    {
     "id": 4,
-    "text": "Five CRISPR‑based therapeutic candidates are currently advancing through Phase III clinical trials, indicating a growing late‑stage pipeline across multiple indications.",
+    "text": "Casgevy (exagamglogene autotemcel) is a landmark approved therapeutic utilizing CRISPR-Cas9 technology that has obtained regulatory clearances from the US FDA and UK MHRA.",
     "refs": [
+     1,
      2
     ]
    },
    {
     "id": 5,
-    "text": "Clinical testing is concentrated on hematologic disorders—sickle cell disease and transfusion‑dependent β‑thalassemia—with regulatory approvals already granted for CRISPR‑Cas9 treatments in these areas.",
+    "text": "Initial regulatory milestones were achieved in December 2023, approving Casgevy for two severe genetic blood conditions: sickle cell disease (SCD) and transfusion-dependent beta-thalassemia (TDT).",
     "refs": [
-     3,
-     4
+     1,
+     2
     ]
    },
    {
     "id": 6,
-    "text": "Ongoing trials are expanding the scope to cancers and infectious diseases, reflecting an increasingly diverse therapeutic landscape beyond hematology.",
-    "refs": [
-     4
-    ]
-   },
-   {
-    "id": 7,
-    "text": "Lipid nanoparticle (LNP) delivery is a prominent non‑viral platform used for base‑editing or CRISPR‑Cas9 delivery to hepatocytes (e.g., Verve 101, CTX310) and for in‑vivo generation of CAR T cells, showing favorable safety and efficacy profiles compared with viral approaches.",
-    "refs": [
-     5,
-     6
-    ]
-   },
-   {
-    "id": 8,
-    "text": "Viral vectors (adenovirus, lentivirus, AAV) remain widely employed for CRISPR delivery across disease areas, but are associated with safety challenges such as immune reactions that limit repeat dosing.",
-    "refs": [
-     7,
-     8
-    ]
-   },
-   {
-    "id": 9,
-    "text": "Non‑viral alternatives (nanoparticles, exosomes) are being explored for reduced immunogenicity and repeat‑dose tolerance, though many remain in early development stages.",
-    "refs": [
-     7,
-     8
-    ]
-   },
-   {
-    "id": 10,
-    "text": "Efficacy data for CRISPR gene therapy trials are limited; no specific primary endpoints or results have been reported, preventing direct comparison with standard‑of‑care treatments.",
-    "refs": [
-     7
-    ]
-   },
-   {
-    "id": 11,
-    "text": "Regulatory, ethical, and manufacturing challenges—including high therapy costs, equity concerns, and the need for robust bioethical frameworks—shape the path toward broader clinical adoption.",
-    "refs": [
-     7,
-     9,
-     10,
-     11,
-     12
-    ]
-   },
-   {
-    "id": 12,
-    "text": "The regulatory milestone of Casgevy’s FDA approval in December 2023 provides the first concrete example of a CRISPR‑based therapy reaching the market in the United States, signaling that the regulatory pathway for gene‑editing products is now operational.",
-    "refs": [
-     1
-    ]
-   },
-   {
-    "id": 13,
-    "text": "Complementing this approval, the field’s pipeline includes five candidates in Phase III trials, suggesting that multiple late‑stage investigations are poised to evaluate efficacy and safety across a range of indications.",
+    "text": "Biotechnology companies, including Alnylam, are advancing CRISPR-based therapeutics for hereditary transthyretin amyloidosis, a condition characterized by neurodegenerative and cardiac complications, though their exact clinical trial phases remain unspecified.",
     "refs": [
      2
     ]
    },
    {
-    "id": 14,
-    "text": "Both sickle cell disease and transfusion‑dependent β‑thalassemia have already secured regulatory approval for CRISPR‑Cas9‑based treatments, underscoring the early therapeutic focus on blood‑related conditions.",
+    "id": 7,
+    "text": "Host immune responses directed against the bacterial-derived Cas gene and Cas protein represent a primary obstacle in clinical trials, especially during in vivo delivery.",
     "refs": [
-     3,
+     3
+    ]
+   },
+   {
+    "id": 8,
+    "text": "A CRISPR clinical trial targeting a rare Duchenne muscular dystrophy (DMD) mutation resulted in a patient fatality due to toxicity in November 2022.",
+    "refs": [
      4
     ]
    },
    {
-    "id": 15,
-    "text": "Beyond hematology, the landscape is expanding to include cancer and infectious disease indications, indicating a strategic broadening of CRISPR applications.",
-    "refs": [
-     4
-    ]
-   },
-   {
-    "id": 16,
-    "text": "Lipid nanoparticles (LNPs) have emerged as a leading non‑viral delivery system, facilitating the transport of base editors or CRISPR‑Cas9 components to hepatocytes in cardiovascular programs such as Verve 101 and CTX310, and enabling in‑vivo generation of CAR T cells via mRNA delivery to CD8+ T cells, thereby circumventing ex‑vivo manipulation.",
-    "refs": [
-     5,
-     6
-    ]
-   },
-   {
-    "id": 17,
-    "text": "Clinical studies of LNP‑mediated genome editors report favorable safety and efficacy, including improved payload expression and reduced immunogenicity relative to viral vectors.",
+    "id": 9,
+    "text": "Unintended off-target genomic modifications have historically posed a major safety barrier for genetic engineering technologies regarding human germline modifications.",
     "refs": [
      5
     ]
    },
    {
-    "id": 18,
-    "text": "Nonetheless, viral vectors—particularly adenoviruses, lentiviruses, and AAV—remain prevalent due to their high delivery efficiency across disease areas, including cancer and broader gene‑therapy applications.",
+    "id": 10,
+    "text": "Viral delivery vectors carry substantial risks of immunotoxicity and insertional oncogenesis, whereas physical alternatives like microinjection are technically challenging and limited exclusively to ex vivo use.",
     "refs": [
-     7,
-     8
+     3,
+     6
+    ]
+   },
+   {
+    "id": 11,
+    "text": "Specialized platforms designed for off-the-shelf therapies are being actively developed to standardize, streamline, and scale manufacturing beyond customized, patient-specific models.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "id": 12,
+    "text": "The regulatory translation of CRISPR-based gene therapies reached a critical milestone with the authorization of Casgevy (exagamglogene autotemcel), which utilizes CRISPR-Cas9 technology.",
+    "refs": [
+     1,
+     2
+    ]
+   },
+   {
+    "id": 13,
+    "text": "Securing clearances from major regulatory bodies—specifically the United States Food and Drug Administration (FDA) and the United Kingdom Medicines and Healthcare products Regulatory Agency (UKMHRA)—Casgevy established itself as a pioneering clinical therapeutic upon achieving initial milestones in December 2023.",
+    "refs": [
+     1,
+     2
+    ]
+   },
+   {
+    "id": 14,
+    "text": "The therapy is specifically approved to treat two severe genetic blood disorders: sickle cell disease (SCD) and transfusion-dependent beta-thalassemia (TDT).",
+    "refs": [
+     1,
+     2
+    ]
+   },
+   {
+    "id": 15,
+    "text": "Beyond approved hematologic treatments, therapeutic development continues for other debilitating conditions.",
+    "refs": [
+     2
+    ]
+   },
+   {
+    "id": 16,
+    "text": "For instance, biotechnology firms such as Alnylam are actively advancing CRISPR-based approaches targeting hereditary transthyretin amyloidosis, a progressive disorder marked by severe cardiac and neurodegenerative complications.",
+    "refs": [
+     2
+    ]
+   },
+   {
+    "id": 17,
+    "text": "Nevertheless, available records do not indicate the exact clinical trial phases for these specific therapeutic candidates, leaving it unclear which interventions have formally advanced to Phase III evaluation.",
+    "refs": [
+     2
+    ]
+   },
+   {
+    "id": 18,
+    "text": "Despite clinical milestones, the therapeutic application of CRISPR-Cas systems faces considerable delivery and safety obstacles.",
+    "refs": [
+     3,
+     4,
+     6
     ]
    },
    {
     "id": 19,
-    "text": "These viral platforms, however, present notable safety concerns such as immune reactions and adverse effects that restrict repeat dosing and raise tolerability issues.",
+    "text": "Host immune recognition of the bacterial-derived Cas gene and Cas protein constitutes a primary challenge in clinical trials, particularly during in vivo delivery where the body generates immune responses against the foreign protein.",
     "refs": [
-     7
+     3
     ]
    },
    {
     "id": 20,
-    "text": "No specific primary endpoints or efficacy results have been disclosed for CRISPR‑based cancer therapies or other indications, precluding direct comparisons with existing standard‑of‑care treatments.",
+    "text": "The severe nature of these clinical risks was demonstrated in November 2022, when toxicity resulted in a patient's death during a CRISPR trial targeting a rare Duchenne muscular dystrophy (DMD) mutation.",
+    "refs": [
+     4
+    ]
+   },
+   {
+    "id": 21,
+    "text": "Furthermore, in the context of human germline modifications, unintended off-target genomic changes have historically acted as a primary safety barrier.",
+    "refs": [
+     5
+    ]
+   },
+   {
+    "id": 22,
+    "text": "Delivery mechanisms introduce additional operational bottlenecks.",
+    "refs": [
+     3,
+     6
+    ]
+   },
+   {
+    "id": 23,
+    "text": "Viral vectors, while widely adopted for their superior delivery efficiency, entail severe risks including insertional oncogenesis and immunotoxicity, requiring rigorous pre-clinical safety assessments.",
+    "refs": [
+     3,
+     6
+    ]
+   },
+   {
+    "id": 24,
+    "text": "Conversely, physical non-viral mechanisms present distinct constraints; microinjection remains technically demanding and is restricted entirely to ex vivo environments, precluding its application for direct in vivo delivery.",
+    "refs": [
+     6
+    ]
+   },
+   {
+    "id": 25,
+    "text": "In response to these delivery and processing complexities, industry efforts are focusing on specialized manufacturing platforms.",
     "refs": [
      7
     ]
    },
    {
-    "id": 21,
-    "text": "Streamlining manufacturing and delivery processes is essential to reduce costs and improve accessibility, yet the high price of the first approved CRISPR therapy highlights significant economic barriers for patients and health systems.",
-    "refs": [
-     7,
-     9
-    ]
-   },
-   {
-    "id": 22,
-    "text": "Ethical considerations extend beyond cost, encompassing concerns about genetic discrimination, human enhancement, and societal impacts, prompting calls for robust bioethical frameworks and global health equity measures.",
-    "refs": [
-     9,
-     11,
-     12
-    ]
-   },
-   {
-    "id": 23,
-    "text": "Collaborative efforts among academia, industry, and regulatory bodies are advocated to align scientific innovation with regulatory standards and facilitate translation of research into approved treatments.",
+    "id": 26,
+    "text": "These initiatives aim to standardize, streamline, and scale production by creating off-the-shelf cell and gene therapies, thereby shifting the field away from labor-intensive, patient-specific manufacturing frameworks.",
     "refs": [
      7
     ]
@@ -349,111 +446,352 @@
   ],
   "evidence": {
    "1": {
-    "title": "CRISPR gene editing - Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing",
-    "text": "In addition, clinical trials to cure beta thalassemia and sickle cell disease in human patients using CRISPR-Cas9 technology have shown promising results.[197][198] In December 2023, the US Food and Drug Administration (FDA) approved the first cell-based gene therapies for treating sickle cell disease, Casgevy and Lyfgenia. Casgevy is the first FDA approved gene therapy to use the CRISPR-Cas9 technology and works by modifying a patient's hematopoietic stem cells.[199]\n…\nIn February 2022, a phase 1 trial was conducted in which one patient volunteer received treatment.[204][208]\n…\n- 1 2 Bahrain News Agency (2023-12-02). \"CASGEVY receives Bahrain approval for treatment, marking it the second country in the world\". BNA. Retrieved 2025-07-25.\n- 1 2 Telegraph (2024-08-08). \"Roll out of revolutionary gene-editing therapy is 'an historic moment\". Telegraph. Retrieved 2025-07-25.",
-    "facts": [
-     "The FDA approved Casgevy, a CRISPR‑Cas9 cell‑based gene therapy for sickle cell disease, in December 2023."
-    ]
-   },
-   "2": {
-    "title": "Frontiers | Advances in CRISPR-Cas technology and its applications...",
-    "url": "https://www.frontiersin.org/journals/genome-editing/articles/10.3389/fgeed.2024.1509924/full",
-    "text": "CRISPR-based therapeutics have evolved rapidly, with several candidates progressing through clinical trials and some nearing regulatory approval. These therapies are being developed to target a range of genetic and complex diseases through precise gene editing, which aims to correct underlying pathogenic mutations at the genomic level.\n…\nMost trials are categorised under Phase 1, with 33 focusing primarily on early-phase safety and dosage assessments. A notable number of trials, 21, span both Phase 1 and Phase 2, indicating a combined evaluation of initial safety and preliminary efficacy. Fewer trials bridge Phase 2 and Phase 3, with only two trials covering both exploratory and confirmatory phases. Trials solely in Phase 3 are less common, with five studies dedicated to large-scale confirmation of efficacy and safety. Lastly, 36 clinical trials show no clear information in the databases",
-    "facts": [
-     "According to the review, five CRISPR‑based therapeutic studies are currently in Phase III clinical trials, focusing on large‑scale confirmation of efficacy and safety."
-    ]
-   },
-   "3": {
     "title": "CRISPR-Cas9-mediated therapeutics: Current clinical trials ...",
     "url": "https://www.sciencedirect.com/science/article/pii/S2162253126000302",
     "text": "Mar 12, 2026 · In this comprehensive review, we present an overview of the therapeutic development that includes the earliest days of research using CRISPR-Cas9 technology, clinical trials, UKMHRA/FDA-approved therapeutics (Casgevy), and the CRISPR-Cas9 technology approved for the therapy of SCD and TDT.",
     "facts": [
-     "CRISPR-Cas9 technology has been approved for the therapy of sickle cell disease (SCD) and transfusion-dependent β-thalassemia (TDT)."
+     "Casgevy is a CRISPR-Cas9-based therapeutic approved by the FDA and UKMHRA for the treatment of sickle cell disease (SCD) and transfusion-dependent beta-thalassemia (TDT)."
+    ],
+    "passages": [
+     {
+      "id": "0ce795:0",
+      "heading": "search snippet",
+      "text": "Mar 12, 2026 · In this comprehensive review, we present an overview of the therapeutic development that includes the earliest days of research using CRISPR-Cas9 technology, clinical trials, UKMHRA/FDA-approved therapeutics (Casgevy), and the CRISPR-Cas9 technology approved for the therapy of SCD and TDT.",
+      "quotes": [
+       "In this comprehensive review, we present an overview of the therapeutic development that includes the earliest days of research using CRISPR-Cas9 technology, clinical trials, UKMHRA/FDA-approved therapeutics (Casgevy), and the CRISPR-Cas9 technology approved for the therapy of SCD and TDT."
+      ]
+     }
+    ]
+   },
+   "2": {
+    "title": "CRISPR Therapeutics in 2026: Where Clinical... | TimesWriter",
+    "url": "https://timeswriter.com/longevity/crispr-therapeutics-2026",
+    "text": "As of Q2 2026, four CRISPR-based therapies have received regulatory approval in major markets: Casgevy (exagamglogene autotemcel) — Approved December 2023 for sickle cell disease and transfusion-dependent beta-thalassemia.",
+    "facts": [
+     "As of the second quarter of 2026, the CRISPR-based therapy Casgevy (exagamglogene autotemcel) has received regulatory approval in major markets, having been approved in December 2023 for sickle cell disease and transfusion-dependent beta-thalassemia.",
+     "Alnylam and other companies are advancing CRISPR-based therapeutic approaches for hereditary transthyretin amyloidosis, a progressive neurodegenerative and cardiac condition."
+    ],
+    "passages": [
+     {
+      "id": "f3394b:0",
+      "heading": "search snippet",
+      "text": "As of Q2 2026, four CRISPR-based therapies have received regulatory approval in major markets: Casgevy (exagamglogene autotemcel) — Approved December 2023 for sickle cell disease and transfusion-dependent beta-thalassemia.",
+      "quotes": [
+       "As of Q2 2026, four CRISPR-based therapies have received regulatory approval in major markets: Casgevy (exagamglogene autotemcel) — Approved December 2023 for sickle cell disease and transfusion-dependent beta-thalassemia.",
+       "Hereditary transthyretin amyloidosis — Alnylam and others advancing CRISPR-based approaches for this progressive neurodegenerative and cardiac condition."
+      ]
+     }
+    ]
+   },
+   "3": {
+    "title": "CRISPR-Cas systems: Overview, innovations and applications in...",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7508700/",
+    "text": "In addition, viral vectors, such as adenovirus, adeno-associated virus (AAV) and lentivirus viral vectors, are being widely used for both in vitro/ex vivo and in vivo delivery due to their high delivery efficiency. They are commonly used for gene delivery in gene therapy, and some of them have been approved for clinical use [245], [246]. However, safety issue of viral vectors is still a major problem needed to be solved in pre-clinical trials. Therefore, researchers have turned their attention to non-viral vectors, for instance, liposomes, polymers and nanoparticles [247]. Based on the advantages of safety, availability and cost-effectiveness, they are becoming a hotspot for the delivery of CRISPR-Cas components [248].\n…\nSince the components of CRISPR-Cas systems are derived from bacteria, host immune response to Cas gene and Cas protein is regarded as one of the most important challenge",
+    "facts": [
+     "The safety of viral vectors remains a major challenge that needs to be addressed in pre-clinical trials for CRISPR-Cas delivery.",
+     "Host immune responses to the bacterial-derived Cas gene and Cas protein represent one of the most significant challenges in clinical trials of CRISPR-Cas systems.",
+     "In vivo delivery of CRISPR-Cas components has been shown to trigger immune responses against the Cas protein."
+    ],
+    "passages": [
+     {
+      "id": "2caba8:41267",
+      "heading": "5.2. Delivery methods",
+      "text": "In addition, viral vectors, such as adenovirus, adeno-associated virus (AAV) and lentivirus viral vectors, are being widely used for both in vitro/ex vivo and in vivo delivery due to their high delivery efficiency. They are commonly used for gene delivery in gene therapy, and some of them have been approved for clinical use [245], [246]. However, safety issue of viral vectors is still a major problem needed to be solved in pre-clinical trials. Therefore, researchers have turned their attention to non-viral vectors, for instance, liposomes, polymers and nanoparticles [247]. Based on the advantages of safety, availability and cost-effectiveness, they are becoming a hotspot for the delivery of CRISPR-Cas components [248].",
+      "quotes": [
+       "However, safety issue of viral vectors is still a major problem needed to be solved in pre-clinical trials."
+      ]
+     },
+     {
+      "id": "2caba8:42532",
+      "heading": "5.3. Immunogenicity",
+      "text": "Since the components of CRISPR-Cas systems are derived from bacteria, host immune response to Cas gene and Cas protein is regarded as one of the most important challenges in the clinical trials of CRISPR-Cas system [156], [252]. It was found that in vivo delivery of CRISPR-Cas components can elicit immune responses against the Cas protein [252], [253]. Furthermore, researchers also found that there were anti-Cas9 antibodies and anti-Cas9 T cells existing in healthy hu",
+      "quotes": [
+       "Since the components of CRISPR-Cas systems are derived from bacteria, host immune response to Cas gene and Cas protein is regarded as one of the most important challenges in the clinical trials of CRISPR-Cas system,.",
+       "It was found that in vivo delivery of CRISPR-Cas components can elicit immune responses against the Cas protein,."
+      ]
+     }
     ]
    },
    "4": {
-    "title": "Therapeutic applications of CRISPR-Cas9 gene editing - PMC",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12748150/",
-    "text": "A CRISPR-based therapy is currently approved for treatment of both sickle-cell anemia and transfusion-dependent β-thalassemia but clinical trials for CRISPR-based therapeutics include a much broader range of targets. CRISPR-Cas9 is being explored to treat cancer, infectious disease, and more.",
+    "title": "Nine diseases that CRISPR technology could cure",
+    "url": "https://www.labiotech.eu/in-depth/crispr-technology-cure-disease/",
+    "text": "However, a CRISPR trial run by the Boston non-profit Cure Rare Disease targeting a rare DMD mutation resulted in the death of a patient owing to toxicity back in November 2022. Further research is needed to ensure the safety of the drug to treat the disease.",
     "facts": [
-     "A CRISPR-based therapy is currently approved for treatment of both sickle-cell anemia and transfusion-dependent β-thalassemia.",
-     "Clinical trials for CRISPR-based therapeutics include targets such as cancer and infectious disease."
+     "A CRISPR clinical trial targeting a rare Duchenne muscular dystrophy (DMD) mutation resulted in a patient's death due to toxicity in November 2022."
+    ],
+    "passages": [
+     {
+      "id": "eb9f93:0",
+      "heading": "search snippet",
+      "text": "However, a CRISPR trial run by the Boston non-profit Cure Rare Disease targeting a rare DMD mutation resulted in the death of a patient owing to toxicity back in November 2022. Further research is needed to ensure the safety of the drug to treat the disease.",
+      "quotes": [
+       "However, a CRISPR trial run by the Boston non-profit Cure Rare Disease targeting a rare DMD mutation resulted in the death of a patient owing to toxicity back in November 2022."
+      ]
+     }
     ]
    },
    "5": {
-    "title": "Recent Developments in Lipid Nanoparticle-Mediated Delivery of...",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13212821/",
-    "text": "Beyond TTR, a new generation of cardiovascular gene editing candidates use LNPs to deliver base-editing or CRISPR-Cas9 components to hepatocytes to durably reduce atherogenic lipoproteins [115]. Verve 101, an in vivo base-editing therapy targeting PCSK9, is being evaluated for heterozygous familial hypercholesterolemia and high atherosclerotic risk, and early clinical summaries emphasize LNP-mediated liver delivery as a central feature [116, 119]. Additional programs such as CTX310 (ANGPTL3 editing) similarly rely on systemic ionizable LNPs to enable one-time or infrequently dosed interventions for cardiovascular risk reduction, reflecting a broader shift toward LNP-delivered genome editors in common diseases [117].\n…\nNanoplasmid DNA vectors represent an intermediate strategy that preserves plasmid manufacturability while minimizing immunogenicity. These vectors employ ultra-short bacter",
+    "title": "Chapter 11 Germline Gene Therapy in the Era of Precise Genome...",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-319-60684-2_11",
+    "text": "Until recently, unintended off-target changes in the genome caused by classical genetic engineering technologies were seen as a major safety obstacle for using them for human germline modifications. The very recent rapid progress in increasing the precision of genome editing by CRISPR-Cas 9 in order to minimize off-target changes will bring the technology in the near future to the acceptable safety level ready to use for clinical trials, but only in those cases when a mutant, disease causing DNA sequence is corrected to a healthy wild-type.\n…\n- Corrigan-Curray J, O’ Reilly M, Kohn DB et al (2015) Genome editing technologies: defining a path to clinic. Mol Ther 23(5):796–806\n- Cox DBT, Platt RJ, Zhang F (2015) Therapeutic genome editing: prospects and challenges. Nat Med 21(2):121–131\n- Davis BD (1970) Prospects for genetic intervention in man. Science 170:1279–1283\n…\n- Reardon S (2016) F",
     "facts": [
-     "Lipid nanoparticles (LNPs) are used to deliver base-editing or CRISPR‑Cas9 components to hepatocytes in cardiovascular gene editing candidates such as Verve 101 and CTX310.",
-     "Clinical studies of LNP‑delivered genome editors have demonstrated favorable safety and efficacy, with improved expression and reduced immunogenicity."
+     "Unintended off-target genomic changes have historically been a major safety obstacle for applying genetic engineering technologies to human germline modifications."
+    ],
+    "passages": [
+     {
+      "id": "ec24fc:749",
+      "heading": "Abstract",
+      "text": "Until recently, unintended off-target changes in the genome caused by classical genetic engineering technologies were seen as a major safety obstacle for using them for human germline modifications. The very recent rapid progress in increasing the precision of genome editing by CRISPR-Cas 9 in order to minimize off-target changes will bring the technology in the near future to the acceptable safety level ready to use for clinical trials, but only in those cases when a mutant, disease causing DNA sequence is corrected to a healthy wild-type.",
+      "quotes": [
+       "Until recently, unintended off-target changes in the genome caused by classical genetic engineering technologies were seen as a major safety obstacle for using them for human germline modifications."
+      ]
+     }
     ]
    },
    "6": {
-    "title": "Lipid nanoparticles that engineer CAR T cells in vivo could unlock...",
-    "url": "https://phys.org/news/2025-06-lipid-nanoparticles-car-cells-vivo.html",
-    "text": "The method using targeted lipid nanoparticles (tLNPs) is designed to deliver messenger RNA specifically to CD8+ T cells.Targeted lipid nanoparticles enable in vivo generation of functional CAR T cells without requiring ex vivo cell manipulation or integrating viral vectors.",
+    "title": "Frontiers | CRISPR Gene Therapy: Applications, Limitations, and...",
+    "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2020.01387/full",
+    "text": "The delivery modality of CRISPR tools greatly influences its safety and therapeutic efficacy. While traditional gene therapy utilizing viruses have been scrutinized for the risk of immunotoxicity and insertional oncogenesis, AAV vectors remain a key delivery vehicle for CRISPR gene therapy and continues to be extensively used for its high efficiency of delivery (92). The CRISPR toolkit can be packaged as plasmid DNA encoding its components, including Cas9 and gRNA, or can be delivered as mRNA of Cas9 and gRNA. Nucleic acids of CRISPR can be packaged in AAV vectors for delivery or introduced to target cells via electroporation/nucleofection or microinjection, with the latter methods averting virus-associated risks. However, microinjection can be technically challenging and is only suited for ex vivo delivery.\n…\nOnce the delivery modality is selected, CRISPR/Cas9 edits can be facilitated e",
     "facts": [
-     "Targeted lipid nanoparticles (tLNPs) are designed to deliver messenger RNA specifically to CD8+ T cells, enabling in vivo generation of functional CAR T cells without requiring ex vivo cell manipulation or integrating viral vectors."
+     "Traditional viral delivery vectors carry risks of immunotoxicity and insertional oncogenesis, though adeno-associated virus (AAV) vectors remain widely used due to their high delivery efficiency.",
+     "Microinjection is a delivery method for CRISPR that is technically challenging and limited only to ex vivo applications."
+    ],
+    "passages": [
+     {
+      "id": "6b7da2:26086",
+      "heading": "Delivery of CRISPR Gene Therapy",
+      "text": "The delivery modality of CRISPR tools greatly influences its safety and therapeutic efficacy. While traditional gene therapy utilizing viruses have been scrutinized for the risk of immunotoxicity and insertional oncogenesis, AAV vectors remain a key delivery vehicle for CRISPR gene therapy and continues to be extensively used for its high efficiency of delivery (92). The CRISPR toolkit can be packaged as plasmid DNA encoding its components, including Cas9 and gRNA, or can be delivered as mRNA of Cas9 and gRNA. Nucleic acids of CRISPR can be packaged in AAV vectors for delivery or introduced to target cells via electroporation/nucleofection or microinjection, with the latter methods averting virus-associated risks. However, microinjection can be technically challenging and is only suited for ex vivo delivery.",
+      "quotes": [
+       "While traditional gene therapy utilizing viruses have been scrutinized for the risk of immunotoxicity and insertional oncogenesis, AAV vectors remain a key delivery vehicle for CRISPR gene therapy and continues to be extensively used for its high efficiency of delivery (92).",
+       "However, microinjection can be technically challenging and is only suited for ex vivo delivery."
+      ]
+     }
     ]
    },
    "7": {
-    "title": "Comprehensive review of CRISPR-based gene editing: mechanisms...",
-    "url": "https://link.springer.com/article/10.1186/s12943-023-01925-5",
-    "text": "Ethical considerations, such as germline editing, should also be thoroughly debated and regulated to avoid unintended consequences [297]. As of the current date, several CRISPR-based personalized cancer therapies are in various stages of preclinical and clinical trials [298]. While the successful preclinical studies in retinoblastoma and leukemia are promising, it's essential to understand that the transition from preclinical to clinical settings can present new challenges [299]. Rigorous clinical trials are necessary to assess the safety and efficacy of these therapies in human patients [295]. To make CRISPR-based personalized cancer therapies widely accessible, several factors need consideration [301]. First, research and development efforts should focus on optimizing the efficiency, accuracy, and safety of the CRISPR system [300].\n…\nStreamlining the manufacturing and delivery processe",
+    "title": "Cell and gene therapy regulatory, pricing, and reimbursement ...",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998493/",
+    "text": "On the manufacturing side, firms are working on developing manufacturing platforms that will streamline the whole manufacturing process in a compact way: e.g., manufacturing technologies for off-the-shelf cell and gene therapies are pitched for the standardization and scale-up of the manufacturing process.",
     "facts": [
-     "Viral vectors, such as adenoviruses and lentiviruses, are among the most commonly used delivery methods for CRISPR‑based cancer therapy.",
-     "These viral vectors can cause immune reactions and other adverse effects, representing significant safety challenges.",
-     "Non‑viral delivery methods, including nanoparticles and exosomes, are being explored as potentially safer alternatives, but they remain in early stages of development.",
-     "Clinical trials exploring the potential of CRISPR-based cancer therapy are currently in their early development stages.",
-     "Rigorous clinical trials are essential to validate the safety and efficacy of CRISPR-based approaches before they can be implemented in standard cancer care.",
-     "Streamlining the manufacturing and delivery processes of CRISPR components could reduce costs and increase accessibility."
+     "To address manufacturing challenges, firms are developing platforms to streamline, standardize, and scale up the manufacturing process, such as technologies for off-the-shelf cell and gene therapies."
+    ],
+    "passages": [
+     {
+      "id": "1bfd9e:0",
+      "heading": "search snippet",
+      "text": "On the manufacturing side, firms are working on developing manufacturing platforms that will streamline the whole manufacturing process in a compact way: e.g., manufacturing technologies for off-the-shelf cell and gene therapies are pitched for the standardization and scale-up of the manufacturing process.",
+      "quotes": [
+       "On the manufacturing side, firms are working on developing manufacturing platforms that will streamline the whole manufacturing process in a compact way: e.g., manufacturing technologies for off-the-shelf cell and gene therapies are pitched for the standardization and scale-up of the manufacturing process."
+      ]
+     }
     ]
+   }
+  },
+  "verdicts": {
+   "verdicts": {
+    "1": {
+     "verdict": "supported",
+     "supporting_refs": [
+      1,
+      2
+     ],
+     "reason": "Source 2 gives the Dec 2023 approval for SCD and TDT; source 1 names Casgevy as FDA- and UK MHRA-approved."
+    },
+    "2": {
+     "verdict": "partial",
+     "supporting_refs": [
+      3,
+      4,
+      6
+     ],
+     "reason": "Delivery, immunogenicity, and the Nov 2022 DMD trial death are backed, but no passage mentions hereditary transthyretin amyloidosis candidates."
+    },
+    "3": {
+     "verdict": "supported",
+     "supporting_refs": [
+      7
+     ],
+     "reason": "Source 7 describes off-the-shelf cell and gene therapy manufacturing platforms pursued for standardization and scale-up."
+    },
+    "4": {
+     "verdict": "supported",
+     "supporting_refs": [
+      1,
+      2
+     ],
+     "reason": "Casgevy is described as a CRISPR-Cas9 approved therapy, with FDA and UK MHRA approval stated across the two sources."
+    },
+    "5": {
+     "verdict": "supported",
+     "supporting_refs": [
+      1,
+      2
+     ],
+     "reason": "Source 2 states approval in December 2023 for SCD and TDT; source 1 confirms the SCD and TDT approval."
+    },
+    "6": {
+     "verdict": "unsupported",
+     "supporting_refs": [
+      2
+     ],
+     "reason": "Source 2 does not mention Alnylam, transthyretin amyloidosis, or its neurodegenerative and cardiac complications."
+    },
+    "7": {
+     "verdict": "partial",
+     "supporting_refs": [
+      3
+     ],
+     "reason": "Source calls host immune response 'one of the most important challenges' with in vivo immune responses noted; 'primary obstacle' is stronger."
+    },
+    "8": {
+     "verdict": "supported",
+     "supporting_refs": [
+      4
+     ],
+     "reason": "Source reports a Cure Rare Disease CRISPR trial for a rare DMD mutation caused a patient death from toxicity in November 2022."
+    },
+    "9": {
+     "verdict": "supported",
+     "supporting_refs": [
+      5
+     ],
+     "reason": "Source states unintended off-target genomic changes were seen as a major safety obstacle for human germline modification."
+    },
+    "10": {
+     "verdict": "partial",
+     "supporting_refs": [
+      6
+     ],
+     "reason": "Viral immunotoxicity and insertional oncogenesis risks are stated, but the claim that microinjection is limited exclusively to ex vivo use is not in the passage, which is truncated."
+    },
+    "11": {
+     "verdict": "supported",
+     "supporting_refs": [
+      7
+     ],
+     "reason": "Source describes off-the-shelf manufacturing platforms pitched for standardization and scale-up of the process."
+    },
+    "12": {
+     "verdict": "supported",
+     "supporting_refs": [
+      1,
+      2
+     ],
+     "reason": "Sources confirm Casgevy (exagamglogene autotemcel) is an approved CRISPR-Cas9 therapy, approved December 2023 for SCD and TDT; 'critical milestone' is interpretive."
+    },
+    "13": {
+     "verdict": "partial",
+     "supporting_refs": [
+      1,
+      2
+     ],
+     "reason": "Source 2 gives a December 2023 approval for Casgevy, and source 1 mentions FDA/UKMHRA approval, but no source links the December 2023 date to both agencies."
+    },
+    "14": {
+     "verdict": "supported",
+     "supporting_refs": [
+      1,
+      2
+     ],
+     "reason": "Both sources state Casgevy is approved for sickle cell disease and transfusion-dependent beta-thalassemia."
+    },
+    "15": {
+     "verdict": "unsupported",
+     "supporting_refs": [],
+     "reason": "The cited source passage says nothing about ongoing development for other conditions beyond approved hematologic treatments."
+    },
+    "16": {
+     "verdict": "unsupported",
+     "supporting_refs": [],
+     "reason": "The cited passage does not mention Alnylam, transthyretin amyloidosis, or any CRISPR approach for it."
+    },
+    "17": {
+     "verdict": "unsupported",
+     "supporting_refs": [],
+     "reason": "The passage is silent on trial phases; it does not establish that records lack this information or discuss Phase III status."
+    },
+    "18": {
+     "verdict": "supported",
+     "supporting_refs": [
+      3,
+      4,
+      6
+     ],
+     "reason": "Sources describe delivery problems (viral vector safety, immune responses to Cas proteins) and safety issues including a trial patient death from toxicity."
+    },
+    "19": {
+     "verdict": "supported",
+     "supporting_refs": [
+      3
+     ],
+     "reason": "Source 3 states host immune response to Cas protein is a major clinical challenge and in vivo delivery elicits immune responses."
+    },
+    "20": {
+     "verdict": "supported",
+     "supporting_refs": [
+      4
+     ],
+     "reason": "Source 4 reports a patient death from toxicity in a rare DMD mutation CRISPR trial in November 2022."
+    },
+    "21": {
+     "verdict": "supported",
+     "supporting_refs": [
+      5
+     ],
+     "reason": "Source 5 says off-target changes were seen as a major safety obstacle for human germline modification, though 'primary' is slightly stronger than 'major'."
+    },
+    "22": {
+     "verdict": "partial",
+     "supporting_refs": [
+      3,
+      6
+     ],
+     "reason": "Sources say delivery modality affects safety and efficacy, but nothing about 'operational bottlenecks'."
+    },
+    "23": {
+     "verdict": "supported",
+     "supporting_refs": [
+      3,
+      6
+     ],
+     "reason": "Sources note high efficiency of viral vectors, immunotoxicity and insertional oncogenesis risks, and that safety issues need pre-clinical attention."
+    },
+    "24": {
+     "verdict": "unsupported",
+     "supporting_refs": [
+      6
+     ],
+     "reason": "Source 6 is truncated and does not say microinjection is technically demanding or restricted entirely to ex vivo use."
+    },
+    "25": {
+     "verdict": "partial",
+     "supporting_refs": [
+      7
+     ],
+     "reason": "Source says firms are developing manufacturing platforms, but says nothing about 'specialized' platforms or a response to delivery and processing complexities."
+    },
+    "26": {
+     "verdict": "partial",
+     "supporting_refs": [
+      7
+     ],
+     "reason": "Source supports standardization, streamlining, scale-up, and off-the-shelf therapies, but not the shift away from labor-intensive, patient-specific manufacturing."
+    }
    },
-   "8": {
-    "title": "Frontiers | CRISPR Gene Therapy: Applications, Limitations, and...",
-    "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2020.01387/full",
-    "text": "Almost two decades after these cases, gene therapy returned in clinical trials with reengineered viruses designed with safety in mind. Current clinical approaches are being scrutinized for evidence of insertional mutagenesis and adverse immunogenic reactions (15–18). Non-viral vectors have been used as an alternative method for gene delivery, which have reduced immunogenicity compared to their viral counterparts and therefore greater tolerance for repeated administration. A concern is whether these methods can be optimized to provide equivalent efficiency of gene delivery to that provided by viruses (19).\n…\nThe delivery modality of CRISPR tools greatly influences its safety and therapeutic efficacy. While traditional gene therapy utilizing viruses have been scrutinized for the risk of immunotoxicity and insertional oncogenesis, AAV vectors remain a key delivery vehicle for CRISPR gene th",
-    "facts": [
-     "AAV vectors remain a key delivery vehicle for CRISPR gene therapy and continue to be extensively used for its high efficiency of delivery.",
-     "Non-viral vectors have been used as an alternative method for gene delivery, which have reduced immunogenicity compared to their viral counterparts and therefore greater tolerance for repeated administration."
-    ]
+   "summary": {
+    "supported": 14,
+    "partial": 7,
+    "unsupported": 5,
+    "judged": 26,
+    "total_claims": 26,
+    "supported_ratio": 0.538
    },
-   "9": {
-    "title": "Affordable Pricing of CRISPR Treatments is a Pressing Ethical...",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/39392045/",
-    "text": "First, we explain why this first-of-its-kind CRISPR therapy might be so expensive. We then analyze the ethical issues of equity and global health of early CRISPR treatments. Next, we discuss potential solutions to lower the prices of CRISPR gene therapies.",
-    "facts": [
-     "The first-of-its-kind CRISPR therapy is expected to be very expensive.",
-     "Ethical issues of equity and global health are highlighted as concerns for early CRISPR treatments."
-    ]
-   },
-   "10": {
-    "title": "Frontiers | CRISPR/Cas9-Based therapeutics as a promising strategy...",
-    "url": "https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2025.1578138/full",
-    "text": "10.1 Bioethical concerns, regulatory approvals, and safety considerations\nWhile CRISPER/Cas9 holds significant potential for targeting genes linked to Alzheimer’s disease (AD), its clinical application raises a number of bioethical, regulatory, and safety concerns (Rafii et al., 2022; Rahimi et al., 2024; Zhai, 2024).\n10.1.1 Germline editing\n…\nThe potential to “edit” genetic material may raise concerns about the possibility of genetic discrimination with implications for insurance issues, or even the creation of genetic “haves” and “have-nots,” especially in terms of access to cutting-edge therapies. Hence, these concerns remain particularly relevant in the clinical use of gene editing for AD, where access to advanced therapies could become a societal issue (Rafii et al., 2022).\n…\nWhile CRISPR/Cas9 presents a revolutionary approach to genetic interventions for Alzheimer’s disease, ensuri",
-    "facts": [
-     "CRISPR/Cas9 clinical application for Alzheimer’s disease raises bioethical, regulatory, and safety concerns.",
-     "Potential genetic discrimination and inequitable access to advanced therapies are concerns in the clinical use of gene editing for Alzheimer’s disease."
-    ]
-   },
-   "11": {
-    "title": "Frontiers | Beyond human limits: the ethical, social, and regulatory...",
-    "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1595213/full",
-    "text": "The scope and potential consequences of human enhancement demand an in-depth discussion regarding the societal acceptance of such interventions and the boundaries that must be established for their ethical use. The rapid advancements of fields such as AI and bioengineering, gene therapies pose substantial challenges for policymakers (3). Designing a regulatory framework that ensures safety, equity and ethical oversight of these innovations is an urgent need. This is particularly imperative in the contemporary landscape, where technological innovation and its global dissemination occur at unprecedented speeds and can potentially outpace ethical and regulatory safeguards.\n…\nBeyond therapeutic applications, gene editing technologies like CRISPR-Cas9 have opened the door to enhancing human abilities. CRISPR allows precise modifications of DNA sequences, enabling scientists to potentially enh",
-    "facts": [
-     "Gene editing technologies like CRISPR-Cas9 raise significant ethical questions regarding human enhancement."
-    ]
-   },
-   "12": {
-    "title": "What is Genome Editing: Techniques & Applications | Synthego",
-    "url": "https://www.synthego.com/learn/genome-editing-engineering/",
-    "text": "2026 - CRISPR Gene Editing Moves Toward Broader Clinical Applications: By 2026, CRISPR-based therapies had become an established clinical reality, while next-generation approaches such as base editing and prime editing continued to expand what could be edited.",
-    "facts": [
-     "By 2026, CRISPR-based therapies had become an established clinical reality.",
-     "Next-generation approaches such as base editing and prime editing continued to expand what could be edited."
-    ]
+   "judge": {
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "endpoint": "snowflake-sql",
+    "status": "ok",
+    "error": ""
    }
   }
  }
