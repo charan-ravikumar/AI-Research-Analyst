@@ -464,3 +464,7 @@ Branch `feature/eval-fixes-and-hardening`.
   (still in history at f113031); package renamed `ai-research-analyst`; `requirements.txt` regenerated (it lacked
   `anthropic`).
 - Tests: 654 pass; ruff and mypy clean.
+
+## Step 21: Merge to main
+
+- Merged PR #4 (`feature/eval-fixes-and-hardening`) into `main` with a merge commit; no conflicts.
