@@ -63,6 +63,7 @@ class BaseAgent(ABC):
     response_schema: Any = None      # Pydantic model class: structured output enforced by the API
     max_tokens: int | None = None    # None -> settings.llm_max_tokens
     model: str | None = None         # explicit model for this agent (None = chosen by tier)
+    is_judge: bool = False               # True: calls go to llm.judge_generate (JUDGE_PROVIDER: Gemini or Claude)
     budget_exempt: bool = False          # True: never blocked by settings.token_budget_per_run (Writer)
 
     def __init__(self) -> None:
@@ -154,9 +155,10 @@ class BaseAgent(ABC):
 
         def call() -> tuple[str, dict]:
             extra = {"on_text": on_text} if on_text is not None else {}      # only the streaming caller passes it
-            return llm.generate(prompt, tier=self.tier, system=system, return_usage=True,  # type: ignore[call-overload]
-                                json_mode=self.json_mode or schema is not None, schema=schema,
-                                max_tokens=self.max_tokens, model=self.model, **extra)
+            gen: Callable[..., Any] = llm.judge_generate if self.is_judge else llm.generate   # only judges may use Claude
+            return gen(prompt, tier=self.tier, system=system, return_usage=True,
+                       json_mode=self.json_mode or schema is not None, schema=schema,
+                       max_tokens=self.max_tokens, model=self.model, **extra)
 
         return await self._instrumented(call, state=state, input_=prompt, sys_text=sys_text,
                                         params={"json_mode": self.json_mode, "schema": getattr(schema, "__name__", None)})
@@ -199,6 +201,7 @@ class BaseAgent(ABC):
                 model=usage.get("model"),
                 usage_details={k: v for k, v in {
                     "input": usage.get("prompt_tokens"), "output": usage.get("completion_tokens"),
+                    "output_reasoning": usage.get("thinking_tokens"),
                     "total": usage.get("total_tokens")}.items() if v is not None},
                 cost_details={"total": cost} if cost is not None else None,
                 metadata={"agent": self.name, "prompt_version": prompt_version,

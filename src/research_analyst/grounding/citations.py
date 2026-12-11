@@ -21,7 +21,7 @@ import re
 from typing import Any
 from collections.abc import Iterable, Sequence
 
-from research_analyst.safety.sanitize import clean_untrusted
+from research_analyst.safety.sanitize import clean_untrusted, sanitize_report_markdown, strip_numeric_citations
 from research_analyst.retrieval.passages import tokenize
 
 _FACT_GROUP = re.compile(r"\[\s*(F\d+(?:\s*[,;]\s*F\d+)*)\s*\]")
@@ -33,12 +33,12 @@ _MIN_SHARED_TOKENS = 2
 
 
 _OPEN, _CLOSE = "【〔［", "】〕］"
-_DAGGER = re.compile(r"\[(\d+)†[^\]]*\]")
+_DAGGER = re.compile(r"\[(\d+)†[^\[\]\n]*\]")   # suffix stops at a bracket / line end, never eats a later marker
 _LIST = re.compile(r"\[(\d+(?:\s*[,;，、]\s*\d+)+)\]")
 _RANGE = re.compile(r"\[(\d+)\s*[-–—]\s*(\d+)\]")
 
 
-def normalize_citation_brackets(text: str, max_ref: int | None = None) -> str:
+def normalize_citation_brackets(text: str, max_ref: int | None = None, *, expand_lists: bool = True) -> str:
     """Models do not reliably emit ASCII ``[1]``.  Seen in a real run: gpt-oss wrote ``【1】`` for every citation,
     which silently erased all of them downstream.  Normalise at every LLM boundary:
 
@@ -48,12 +48,16 @@ def normalize_citation_brackets(text: str, max_ref: int | None = None) -> str:
       [1-3]                -> [1][2][3]          (small ranges only)
 
     ``max_ref`` limits list/range expansion to plausible reference numbers, so ``[2020, 2021]`` is untouched.
+    ``expand_lists=False`` only fixes bracket shapes and never expands lists or ranges: before the References exist
+    there is no ``max_ref``, and expanding there would turn ``[2021, 2022]`` into two bogus markers.
     Markers like [S:ab12cd] / [F2] are never altered."""
     for o in _OPEN:
         text = text.replace(o, "[")
     for c in _CLOSE:
         text = text.replace(c, "]")
     text = _DAGGER.sub(r"[\1]", text)
+    if not expand_lists:
+        return text
 
     def expand_list(m: re.Match) -> str:
         nums = [int(n) for n in re.findall(r"\d+", m.group(1))]
@@ -190,7 +194,11 @@ def verify_numbered(report: str, valid: set[int]) -> tuple[str, int]:
         removed += 1
         return ""
 
-    return _NUM.sub(repl, report), removed
+    while True:                    # removing one can expose another: "[[7]9]" -> "[9]"
+        out = _NUM.sub(repl, report)
+        if out == report:
+            return out, removed
+        report = out
 
 
 def cited_numbers(text: str) -> set[int]:
@@ -201,7 +209,14 @@ def render_references(refs: Sequence[dict], cited: set[int]) -> str:
     used = [r for r in refs if r["n"] in cited]
     if not used:
         return "## References\n\n_No claim in this report carries a source citation._"
-    return "## References\n\n" + "\n".join(f"[{r['n']}] {r['title']} — {r['url']}" for r in used)
+    return "## References\n\n" + "\n".join(f"[{r['n']}] {_ref_text(r['title'])} — {_ref_text(r['url'])}" for r in used)
+
+
+def _ref_text(value: object) -> str:
+    """A title / URL from the web, made safe for one References line: no numeric markers, no line breaks,
+    no Markdown images / raw HTML, and no square brackets at all (a title's "[2023]" would read as a citation)."""
+    t = strip_numeric_citations(sanitize_report_markdown(str(value or ""))).replace("[", "(").replace("]", ")")
+    return re.sub(r"\s+", " ", t).strip() or "(untitled)"
 
 
 def analyze(sections: Sequence[str], facts: Iterable) -> dict:

@@ -93,3 +93,24 @@ def test_report_citation_stats_ignore_the_disclosure_sections():
             "## Contradictions and Conflicting Evidence\nSources disagree about the commercial timeline for 2027.\n"
             "## Knowledge Gaps and Limitations\n- Open question: how will recycling work at scale for these cells?\n")
     assert cz.report_citation_stats(body) == {"report_claim_sentences": 3, "report_cited": 2, "report_cited_ratio": 0.667}
+
+
+# ── regressions: list expansion before References exist; nested / web-sourced markers ──
+
+def test_normalize_without_list_expansion_keeps_years_and_fixes_shapes():
+    text = "Spending rose [2021, 2022] and [2019-2020]; see 【F1】 and [3†L5]."
+    assert cz.normalize_citation_brackets(text, expand_lists=False) == \
+        "Spending rose [2021, 2022] and [2019-2020]; see [F1] and [3]."
+    assert cz.normalize_citation_brackets("[1, 2] [2-3]", expand_lists=False) == "[1, 2] [2-3]"
+    assert cz.normalize_citation_brackets("[1, 2] [2-3]") == "[1][2] [2][3]"      # default unchanged
+
+
+def test_verify_numbered_removes_markers_exposed_by_a_removal():
+    assert cz.verify_numbered("x [[7]9] y [1]", {1}) == ("x  y [1]", 2)
+
+
+def test_reference_titles_cannot_add_markers_or_lines():
+    refs = [{"n": 1, "url": "https://a.example", "title": "Review [2] of [2023] trials\n## Injected ![i](http://x)"}]
+    out = cz.render_references(refs, {1})
+    line = out.splitlines()[-1]
+    assert line == "[1] Review of (2023) trials ## Injected — https://a.example"

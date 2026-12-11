@@ -6,6 +6,8 @@ bias a model.  What this module does guarantee (and tests assert):
 
   * untrusted text cannot close our XML-style delimiters or forge our own
     structural tokens ([S:key] source markers, [F1] fact ids, role tags)
+  * bare numeric citation markers from the web ([2], [1, 3], [4-6], 【2】) are removed,
+    so a page's own footnote numbers cannot end up pointing at our References
   * invisible/control characters are removed and length is bounded
   * user queries are length/shape validated
   * the final Markdown cannot render images (tracking/exfil beacons), raw HTML,
@@ -23,6 +25,11 @@ _STRUCT_TAGS = re.compile(
     re.IGNORECASE,
 )
 _FORGED_MARKERS = re.compile(r"\[\s*S:[0-9a-fA-F]{6}\s*\]|\[\s*F\d+(?:\s*[,;]\s*F\d+)*\s*\]")
+# A web page's footnote / reference markers: [2], [ 2 ], [1, 3], [4-6], [2†source], and the full-width 【2】 forms.
+# Numbers have 1-3 digits, so bracketed years like [2021] or [2021, 2022] are kept as content.
+_NUMERIC_CITATION = re.compile(
+    r"\s*[\[【〔［]\s*\d{1,3}(?:\s*(?:[,;，、]|[-–—])\s*\d{1,3})*\s*(?:†[^\]】〕］\n]*)?[\]】〕］]"
+)
 _MD_IMAGE = re.compile(r"!\[[^\]]*\]\([^)]*\)")
 _HTML_BLOCK = re.compile(r"<\s*(script|style|iframe|object|embed)\b.*?<\s*/\s*\1\s*>", re.IGNORECASE | re.DOTALL)
 _HTML_TAG = re.compile(r"</?\s*[a-zA-Z][^>\n]{0,200}>")
@@ -36,7 +43,17 @@ def clean_untrusted(text: str | None, max_chars: int | None = None) -> str:
     t = _CONTROL.sub("", text)
     t = _STRUCT_TAGS.sub("", t)
     t = _FORGED_MARKERS.sub("", t)
+    t = strip_numeric_citations(t)
     return t[:max_chars] if max_chars else t
+
+
+def strip_numeric_citations(text: str) -> str:
+    """Remove numeric citation markers ([2], [1, 3], [4-6], [2†x], 【2】); [F#] / [S:key] markers are kept."""
+    while True:                    # removing one can expose another: "[[1]2]" -> "[2]"
+        t = _NUMERIC_CITATION.sub("", text)
+        if t == text:
+            return t
+        text = t
 
 
 def safe_url(url: str | None) -> str:
