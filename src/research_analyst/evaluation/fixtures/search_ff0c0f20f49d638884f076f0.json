@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://research.mental-momentum.ai/r/machine-learning-weather-forecasting-ijl0v7",
+  "title": "Machine Learning for Weather Forecasting and Climate Modeling",
+  "snippet": "Machine learning weather models now match or exceed the accuracy of traditional physics-based models for medium-range forecasts while operating thousands of times faster. Pure AI models are not replacing physics-based systems...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://christophegaron.com/articles/research/the-future-of-weather-forecasting-enhancing-accuracy-and-realism-with-a-hybrid-approach-to-atmospheric-modeling/",
+  "title": "The Future of Weather Forecasting: Enhancing Accuracy and...",
+  "snippet": "How does the hybrid model compare to the physics-based model?The hybrid model demonstrates significant improvements in weather forecasting accuracy compared to both the physics-based model and a model based solely on machine learning.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://www.ft.com/content/78d1314b-2879-40cc-bb87-ffad72c8a0f4?syn-25a6b1a6=1",
+  "title": "AI helps to produce breakthrough in weather and climate forecasting",
+  "snippet": "NeuralGCM was much faster than traditional weather and climate forecasting and better than AI-only models at longer-term predictions, they said. \u201cNeuralGCM shows that when we combine AI with physics-based models...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://jurnal.itscience.org/index.php/brilliance/article/download/4983/3789/22796",
+  "title": "Comparative Analysis and Practical Application",
+  "snippet": "How do these models compare to traditional methods in terms of predictive accuracy?and deep learning models using long short-term memory (LSTM) networks. These models were selected based on their established relevance and performance in financial forecasting tasks.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://www.technologyreview.com/2024/07/22/1095184/a-new-weather-prediction-model-from-google-combines-ai-with-traditional-physics/",
+  "title": "Google's new weather prediction system combines AI with traditional...",
+  "snippet": "AI-based models are indeed more compact. Once trained, typically on 40 years of historical weather data from ECMWF, a machine-learning model like Google\u2019s GraphCast can run on less than 5,500 lines of code, compared with the nearly 377,000 lines required for the model from the...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://www.researchgate.net/publication/334717549_Improving_Subseasonal_Forecasting_in_the_Western_US_with_Machine_Learning",
+  "title": "(PDF) Improving Subseasonal Forecasting in the Western U.S. with...",
+  "snippet": "Meanwhile, machine learning (ML)-based forecasts are emerging as promising alternatives to traditional physics-based models, yet they are mostly deterministic, and their potential has not been fully explored beyond the medium-range timeframe.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://easysolar.app/hr/ai-vs-traditional-solar-forecasting-models/",
+  "title": "AI vs. Traditional Solar Forecasting Models",
+  "snippet": "Traditional physics-based models rely on established atmospheric principles, making them reliable during unusual weather events. AI models, while excellent at detecting subtle patterns during normal conditions, sometimes struggle with scenarios outside their training data.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://www.bbc.co.uk/weather/articles/cwy6ykp7049o",
+  "title": "The tech giants use AI but is it any good? - BBC Weather",
+  "snippet": "All machine-learning models can forecast large scale features like high and low pressure six days ahead very well, but they can underperform compared to traditional models at smaller-scales of 1000km or less.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://www.bbc.com/weather/articles/cwy6ykp7049o",
+  "title": "The tech giants use AI but is it any good? - BBC Weather",
+  "snippet": "All machine-learning models can forecast large scale features like high and low pressure six days ahead very well, but they can underperform compared to traditional models at smaller-scales of 1000km or less.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://medium.com/@shwetabhoyar04/can-googles-ai-forecast-model-predict-the-weather-better-than-models-using-math-formulas-b000b87232cd",
+  "title": "Can Google\u2019s AI forecast model predict the weather better... | Medium",
+  "snippet": "Instead of manually defining equations like traditional models, GenCast learns from vast datasets, refining its accuracy over time. This method allows it to generate highly precise short-term and long-term forecasts.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and RLHF?",
+  "url": "https://arxiv.org/pdf/2510.24476",
+  "title": "Mitigating Hallucination in Large Language Models: A ...",
+  "snippet": "Existing hallucination mitigation methods [36, 170] span multiple stages of the LLM lifecycle, including data processing and alignment strategies [55] during pre-training, fine-tuning [136] and reinforcement learning methods based on human feedback and preferences [102], and inference-stage intervention techniques [19] such as Retrieval-Augmented Generation (RAG) [25] and Chain-of-Thought (CoT ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and RLHF?",
+  "url": "https://arxiv.org/pdf/2601.09929",
+  "title": "Hallucination Detection and Mitigation in Large Language Models",
+  "snippet": "Fine-tuning is resource-intensive but provides a deep, systematic correction to a model\u2019s knowledge and behavior, offering a more permanent solution to hallucination than inference-time mitigations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and RLHF?",
+  "url": "https://www.mdpi.com/2227-7390/13/5/856",
+  "title": "Hallucination Mitigation for Retrieval-Augmented Large ... - MDPI",
+  "snippet": "Despite its advantages, limitations within RAG components may cause hallucinations, or more precisely termed confabulations in generated outputs, driving extensive research to address these limitations and mitigate hallucinations. This review focuses on hallucination in retrieval-augmented large language models (LLMs).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and RLHF?",
+  "url": "https://www.kore.ai/blog/large-language-model-hallucination-mitigation-techniques",
+  "title": "Large Language Model Hallucination Mitigation Techniques",
+  "snippet": "Nov 16, 2026 \u00b7 This article reviews a comprehensive survey of more than 32 techniques for reducing hallucination in large language models. It explains the taxonomy, which divides approaches into gradient methods such as fine-tuning and non-gradient methods such as prompt engineering and retrieval-augmented generation, and discusses which combination of techniques offers the best defence in real applications.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and RLHF?",
+  "url": "https://www.researchgate.net/publication/390162371_Mitigating_Hallucinations_in_RAG-Based_AI_AssistantsAdvanced_Techniques_and_Mathematical_Models_for_Reducing_AI-Generated_Misinformation",
+  "title": "(PDF) Mitigating Hallucinations in RAG-Based AI Assistants ...",
+  "snippet": "Mar 25, 2025 \u00b7 Hallucinations are defined as instances where AI systems generate false or fabricated information and is a significant challenge in Retrieval-Augmented Generation (RAG)-based AI assistants.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and RLHF?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S157401372600078X",
+  "title": "Large language models hallucination: A comprehensive survey",
+  "snippet": "Aug 1, 2026 \u00b7 This survey categorizes the model-centric training and adaptation-based approaches for hallucination mitigation into four main strategies: optimizing decoding methods, leveraging knowledge distillation, applying supervised fine-tuning, and adopting self-learning techniques.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and RLHF?",
+  "url": "https://aclanthology.org/2024.emnlp-industry.113/",
+  "title": "RAG-HAT: A Hallucination-Aware Tuning Pipeline for LLM in ...",
+  "snippet": "Nov 29, 2026 \u00b7 The corrected outputs, free of hallucinations, along with the original versions, are used to create a preference dataset for Direct Preference Optimization (DPO) training. The fine-tuning through DPO leads to LLMs that exhibit a reduced rate of hallucinations and deliver improved answer quality.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and RLHF?",
+  "url": "https://www.preprints.org/manuscript/202504.1236/v1/download?ref=promptengineering.org",
+  "title": "A Survey on Hallucination in Large Language and",
+  "snippet": "Mitigation strategies including fine-tuning, RLHF, ad-versarial training, and contrastive learning have shown promise but often introduce new challenges such as overcorrection and reduced model fluency [10,15].",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and RLHF?",
+  "url": "https://arxiv.org/html/2601.09929",
+  "title": "Hallucination Detection and Mitigation in Large Language Models",
+  "snippet": "Large Language Models (LLMs) and Large Reasoning Models (LRMs) offer transformative potential for high-stakes domains like finance and law, but their tendency to hallucinate, generating factually incorrect or unsupported content, poses a critical reliability risk.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and RLHF?",
+  "url": "https://github.com/HSDevCraft/llm-fine-tuning-hands-on",
+  "title": "GitHub - HSDevCraft/llm-fine-tuning-hands-on: This repository...",
+  "snippet": "A comprehensive, production-grade technical guide on fine-tuning large language models and mitigating hallucinations. Built for practitioners \u2014 every section includes working code, trade-off analysis, and real-world context. License: MIT Modules Code Examples Python.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

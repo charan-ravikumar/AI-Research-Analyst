@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://wispaper.ai/en/research/can-fine-tuning-reliably-fix-llm-hallucinations",
+  "title": "Can fine-tuning reliably fix LLM hallucinations?",
+  "snippet": "Fine-tuning alone does not reliably fix LLM hallucinations and can even worsen them. Evidence shows it introduces new factual errors, though targeted methods like retrieval-augmented generation and specialized tuning show promise. Direct answer.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://pub.towardsai.net/beyond-the-hype-how-rag-is-revolutionizing-llm-accuracy-and-combating-hallucinations-61ef5b3e554a",
+  "title": "Beyond the Hype: How RAG is Revolutionizing LLM... | Towards AI",
+  "snippet": "Fine-Tuning (Supervised Fine-Tuning \u2014 SFT). Fine-tuning involves continuing the training of a pre-trained LLM on a smaller, domain-specific dataset (e.g., a corpus of legal cases, medical journals, or company-specific documents).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://www.aiplusinfo.com/blog/retrieval-augmented-generation-vs-fine-tuning/",
+  "title": "Retrieval Augmented Generation vs Fine Tuning",
+  "snippet": "Quick Answers on Retrieval Augmented Generation vs Fine Tuning.No, retrieval reduces hallucinations in most settings but it does not remove them entirely. A Stanford study of legal research tools built on retrieval found hallucination rates between 17 and 33 percent.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://ar5iv.labs.arxiv.org/html/2401.01313",
+  "title": "[2401.01313] A Comprehensive Survey of Hallucination Mitigation...",
+  "snippet": "Retrieval-Augmented Generation (RAG) enhances the responses of LLMs by tapping into external, authoritative knowledge bases rather than relying on potentially outdated training data or the model\u2019s internal knowledge.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://masterainow.com/blog/ai-hallucinations-why-llms-make-things-up-and-how-to-reduce-it",
+  "title": "AI Hallucinations: Why LLMs Make Things Up and How to Reduce It",
+  "snippet": "Does retrieval-augmented generation reduce hallucinations? How can I detect hallucinations in my LLM application? Frequently asked questions.Some studies indicate alignment tuning can also degrade factual accuracy learned in pretraining (\"alignment tax\").",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://davidalami.medium.com/mitigating-llm-hallucinations-ce35c29e3724",
+  "title": "Mitigating LLM Hallucinations. Hallucinations in large... | Medium",
+  "snippet": "5.1 Retrieval-Augmented Generation (RAG) One of the most common strategies to reduce hallucinations is to ground the model\u2019s output in relevant retrieved documents.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://www.emergentmind.com/papers/2401.01313",
+  "title": "Mitigating Hallucinations in LLMs: A Survey",
+  "snippet": "How do retrieval-augmented generation models compare to self-refinement techniques in mitigating hallucinations across different domains? What are the current limitations of using knowledge graphs for hallucination mitigation in large language models?",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://www.youtube.com/watch?v=00Q0G84kq3M",
+  "title": "RAG vs. Fine Tuning - YouTube",
+  "snippet": "Retrieval Augmented Generation.RAG vs Fine-Tuning vs Prompt Engineering: Optimizing AI Models. IBM Technology. 747 \u0445\u0438\u0459. \u043f\u0440\u0435 1 \u0433\u043e\u0434.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://www.linkedin.com/pulse/rag-vs-fine-tuning-understanding-when-how-use-each-balaji-jqryc",
+  "title": "RAG vs Fine-Tuning Understanding When and How to Use Each...",
+  "snippet": "6)Generation: The LLM receives both the query and relevant context to generate a response. Key Insight: In RAG, the LLM doesn't contain information about your entire dataset. It only processes the input query plus the relevant retrieved information to generate outputs.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://mljourney.com/how-to-reduce-hallucination-in-llm-applications-2/",
+  "title": "How to Reduce Hallucination in LLM Applications - ML Journey",
+  "snippet": "Fine-Tuning for Hallucination Reduction.Reducing hallucinations in LLM applications requires a multi-layered defense strategy combining architectural patterns, prompt engineering, validation mechanisms, and continuous monitoring.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

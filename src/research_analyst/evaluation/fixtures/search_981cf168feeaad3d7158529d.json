@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://megagon.ai/faq/llm-research-benchmarks-data-contamination/",
+  "title": "How can LLM benchmarks avoid data contamination? - Megagon",
+  "snippet": "Data contamination inflates LLM benchmark scores. FuncBenchGen generates synthetic evaluation tasks at test time so no fixed test set can leak into training.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://wispaper.ai/en/research/llm-benchmark-gaming-contamination",
+  "title": "Why are large language model benchmarks vulnerable to gaming and...",
+  "snippet": "What is data contamination, and why does it make benchmarks unreliable? How else can benchmarks be gamed, even without direct contamination? Why don't current solutions fully solve the problem?",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://epochs.getmaxim.ai/contam-tackling-data-contamination-in-llm-benchmarks-ccceadf10d5f",
+  "title": "ConTAM: Tackling Data Contamination in LLM Benchmarks",
+  "snippet": "But how do we measure contamination? Does a verbatim match count, or should partial appearances in the training data be considered contamination as well? If an example occurs verbatim once in a 1.4T token training corpus, does this give the model an unfair advantage?",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://research.mental-momentum.ai/r/benchmark-contamination-large-language-ureujs",
+  "title": "Benchmark contamination in large language models",
+  "snippet": "Learn how benchmark contamination and training data leakage in large language models inflate AI test scores, masking the difference between memory and logic.Navigating the LLM Benchmark Boom: A Comprehensive Catalogue.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://scc-comets.com/task-decontamination-for-llm-benchmarks-how-to-stop-training-data-leakage",
+  "title": "Task Decontamination for LLM Benchmarks: How to Stop Training...",
+  "snippet": "Learn how to prevent training data leakage in LLM benchmarks using task decontamination techniques like ConTAM and lm-evaluation-harness to ensure accurate model evaluation.How much can data contamination inflate benchmark scores?",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://tokendyno.com/blog/what-is-llm-benchmarking/",
+  "title": "What Is LLM Benchmarking? Why Speed Metrics Now... \u2014 TokenDyno",
+  "snippet": "How is AI benchmarking different from LLM benchmarking?Why does benchmark contamination matter? Benchmark contamination is when test questions leak into a model\u2019s training data, so the model recalls answers instead of reasoning them out, inflating scores.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://sohum.now/en/blog/benchmarky-llm-ako-citat",
+  "title": "How to Read LLM Benchmarks (and Why MMLU Lies) \u00b7 MP Industrial...",
+  "snippet": "Contamination occurs when a benchmark's test questions appear in a model's training data. The model then \"remembers\" the correct answers rather than deriving them from understanding. The result is an inflated benchmark score that does not reflect actual capabilities.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://candelalabs.tech/blog/llm-benchmarks-goodharts-law",
+  "title": "When scores become the goal: how LLM benchmarks... | Candela Labs",
+  "snippet": "This scenario illustrates data contamination: training on benchmark data to artificially inflate scores. But it's not the only problem. Another issue is cherry-picking results: Labs often report only the benchmark scores where their models perform best.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://benchmarkingagents.com/what-these-benchmarks-miss/",
+  "title": "What LLM Benchmarks Don't Measure - Contamination, Saturation...",
+  "snippet": "A benchmark is a claim, not a fact. That distinction changes how you should read every leaderboard, every model card, and every \u201cState of AI\u201d report. Read them with that framing, and they are useful. Read them as facts, and they will mislead you.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results?",
+  "url": "https://liner.com/review/data-contamination-can-cross-language-barriers",
+  "title": "Data Contamination Can Cross Language Barriers [Quick Review]",
+  "snippet": "RQ5: How does cross-lingual contamination affect the overall multilingual performance of LLMs across different languages? RQ6: Does the language used for cross-lingual contamination influence the transferability and impact on English benchmark performance?",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

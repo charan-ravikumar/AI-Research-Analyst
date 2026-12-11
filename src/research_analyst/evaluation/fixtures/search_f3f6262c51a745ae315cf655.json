@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://www.nvidia.com/en-us/solutions/quantum-computing/nvqlink/",
+  "title": "Scale Quantum Processing Unit Development With NVIDIA NVQLink",
+  "snippet": "Enable low-latency control, quantum error correction, and hybrid quantum workflows.Real-time accelerated computing for every quantum processor.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://arxiv.org/html/2610.40490",
+  "title": "Fast and accurate neural triage decoding of ultra-high-rate quantum...",
+  "snippet": ". (d) Schematic comparison of decoding latency and logical error rate for neural and algorithmic decoders. Logical error rates are expressed on a per-qubit-per-round basis; the arrow indicates the desired direction of improvement.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://interestingengineering.com/science/nvidia-quantum-error-correction-decoding-breakthrough",
+  "title": "NVIDIA develops quantum error-correction decoder with 13...",
+  "snippet": "NVIDIA\u2019s new quantum error-correction algorithm also cut research time from 12 weeks to 45 minutes.Faster decoding tackles errors. Quantum processors are vulnerable to errors that can limit the complexity and duration of computations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://www.techtimes.com/articles/321276/20260722/most-quantum-algorithms-dont-need-supercomputer-next-door-new-study-finds.htm",
+  "title": "Most Quantum Algorithms Don't Need a Supercomputer Next Door...",
+  "snippet": "Quantum error correction decoding is the primary example: for superconducting qubits \u2014 the dominant technology in today's largest systems \u2014 syndrome extraction cycles run every one to ten microseconds, and the classical decoder must complete its correction within that...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
+  "title": "New study improves error correction in quantum systems | MIT News",
+  "snippet": "MIT researchers developed SOGRAND, a scalable decoding technique for quantum error correction that reduced the error rate by three orders of magnitude, compared to traditional techniques, while accelerating the error correction process.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://www.linkedin.com/posts/piotrlewandowski1_quantumcomputing-machinelearning-errorcorrection-activity-7452221333855420416-4xeK",
+  "title": "#quantumcomputing #machinelearning #errorcorrection #nvidia",
+  "snippet": "Ising Decoding handles quantum error correction. The standard decoder in most QEC pipelines today is pyMatching - minimum weight perfect matching, a classical algorithm.The first component does error correction through real-time decoding, using neural networks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://www.thaicert.or.th/en/2026/09/25/ionq-develops-quantum-error-correction-decoder-to-address-processing-bottlenecks/",
+  "title": "IonQ Develops Quantum Error-Correction Decoder to Address...",
+  "snippet": "529/69 Friday, September 25, 2026 IonQ, a developer of quantum computing hardware and software, has successfully developed a quantum error-correction decoder capable of operating in real time on a single standard central processing unit (CPU).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://www.theprotec.com/blog/ionq-real-time-quantum-error-correction-single-cpu/",
+  "title": "IonQ Quantum Computing Breakthrough: Real-Time Error Correction...",
+  "snippet": "How Real-Time Quantum Error Correction Works. The relationship between quantum and classical hardware can be understood as a rapid feedback loop: Encode the state: A logical qubit is distributed across a group of physical qubits using a quantum error-correcting code.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do decoding algorithms and their computational latency affect the real-time implementation of quantum error correction at scale?",
+  "url": "https://huggingface.co/papers/2408.13687.md",
+  "title": "huggingface.co/papers/2408.13687.md",
+  "snippet": "Real-time decoding is particularly challenging for superconducting processors due to their speed. The throughput of transmitting, processing, and decoding the syndrome information in each cycle must keep pace with the fast error correcting cycle time of 1.1 \u00b5s.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

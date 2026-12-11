@@ -324,3 +324,108 @@ never written here.
   18.5 s, synthesizer 16%, searcher 3%, planner 2%.
 - Tests: `tests/unit/test_cortex_client.py` (17), backoff / key tests, cost-latency tests (16). pytest (589 passed), ruff
   and mypy pass.
+
+## Step 16: PR to main; branch subgraph for cheaper crash recovery
+
+**You**
+> open a PR to main
+
+> Make crash recovery cheaper. Today process_sub_question in pipeline/nodes/branch.py runs search, read and synthesize
+> in one node, so a crash redoes the whole branch. Turn each branch into a LangGraph subgraph with search, read and
+> synthesize as separate nodes so each stage is checkpointed, and keep the failure isolation per branch. Then write
+> tests/manual/kill_test.py that starts a worker, kills it at a random stage, lets a new worker resume, and reports
+> tokens spent redoing work. Run it before and after the change and print both numbers. Add tests, then run uv run
+> pytest, uv run ruff check . and uv run mypy, and fix anything that fails.
+
+**Claude**
+- PR #2 (feature/quote-anchored-facts -> main). It builds on PR #1, so it shows #1's commits until #1 is merged.
+- New branch `feature/branch-subgraph`. Checked first that LangGraph 1.2.9 resumes a Send-dispatched subgraph at its
+  last checkpointed node after a crash (a probe graph: the crashed branch re-ran only `read`, not `search`).
+- `pipeline/nodes/branch.py`: each branch is a subgraph `search -> read -> synthesize` (node name unchanged,
+  `process_sub_question`). The Send payload travels in one key (`branch_input`); stage outputs are kept in private
+  keys and only the last node (or a failed stage) writes the keys the parent merges (`BranchOutput`), so nothing is
+  counted twice. A stage that raises ends only its branch with a recorded gap that names the stage; the run still
+  aborts only if every branch failed. Progress counts each stage, and a branch as finished exactly once.
+- `jobs/execution.py`: the resume path reads the subgraph state, so the progress bar also counts the finished stages
+  of an in-flight branch.
+- `tests/manual/kill_test.py` (+ `kill_worker.py`): a real worker process on a local Redis, scripted LLM with a token
+  count per call; one branch hangs at a random stage (search = query rewrite, read, synthesize), the worker gets
+  SIGKILL, a second worker finishes the run. Same seed = same kill points.
+  - Before: 9 kills, all finished; **2228 tokens redoing finished work, 248 per crash** (read 176, synthesize 1524).
+  - After: 9 kills, all finished; **0 tokens redoing finished work**.
+- Tests: `tests/integration/test_branch_subgraph.py` (6): crash in read / synthesize resumes without repeating any
+  search or reading; per-stage failure isolation; branch output carries only its own items; resume progress.
+  pytest (595 passed), ruff and mypy pass.
+
+## Step 17: Final before/after benchmark; README and architecture doc
+
+**User**
+> Run the final benchmark measurement. Use exactly the same 15 queries, frozen fixtures and settings as the baseline
+> run in evaluation/results/, with 3 runs per config and 95% confidence intervals. Re-judge the saved baseline reports
+> with the same judge used now, so before and after are scored by one judge. Write a before/after table to
+> evaluation/RESULTS.md [...] and clearly flag any metric that got worse. Do not change pipeline code in this step.
+
+> (after a question about what "before" means) use 3.5 flash from snowflake and create the baseline again
+
+> Update README.md. Add the before/after results table [...] with confidence intervals, and a short 'what is measured
+> and what is not' section. Fix links to files that don't exist, and create docs/ARCHITECTURE.md with a Mermaid
+> diagram of the pipeline. Remove the old Groq-era numbers or label them as historical. [...]
+
+**Claude**
+- Before = `main` (f113031), run from a git worktree by `scripts/final_benchmark_before.py`. main's Gemini client is
+  pointed at Snowflake AI_COMPLETE, and it reads the same fixture files as the after side; no pipeline code changed.
+  After = this branch (49844f3), run by `evaluation/final_benchmark.py after`. Both sides use the same settings
+  (`cost_baseline`: no review loop, no grounding judge), with `gemini-3.5-flash` for the fast agents and
+  `gemini-3.8-flash` for the writer, both via Snowflake; 15 queries x 3 runs each; 0 failed runs.
+- Both sides are exported as portable records and scored by one module with one judge (`claude-haiku-5-5`).
+  95% CIs come from a cluster bootstrap; Δ CIs are paired by query.
+- Result (RESULTS.md `final-benchmark`), **worse**:
+  - citation coverage −4.3 pp [−7.4, −1.4];
+  - rubric completeness −11.6 pp [−19.8, −4.1];
+  - cost +$0.0126 per report [+0.0078, +0.0171];
+  - P95 latency +17 s, CI includes 0.
+
+  Unsupported claims and mis-attributed citations are lower, but within noise. Quote-verified rate (after only): 99.6%.
+- Likely causes (descriptive, not tested one at a time):
+  - the citation-drift retry makes the writer run twice on almost every report (writer tokens 3.8k → 9.0k);
+  - the quote-anchored Reader extracts fewer facts (19.1 versus 26.5).
+- Caveat: each run's LLM writes its own search queries, so most searches were new and recorded once in the shared
+  fixture store (500 new fixture files are committed). The two sides did not see identical evidence.
+- README:
+  - added the results table with CIs and a "what is measured and what is not" section;
+  - labelled the Groq-era numbers as historical;
+  - corrected "no fallback" (Snowflake failover now exists) and the crash-recovery rows.
+- `docs/ARCHITECTURE.md` was git-ignored: a bare `ARCHITECTURE.md` rule in `.gitignore`, so the README link was
+  broken on GitHub. The rule is now anchored to the repo root (`/ARCHITECTURE.md`), and the doc is committed with a
+  Mermaid diagram and updated layout and failover notes.
+- Tests: `tests/unit/test_final_benchmark.py` (9). pytest (604 passed), ruff and mypy pass.
+
+## Step 18: Snowflake account check; citation-drift retry ablation
+
+**User**
+> check how much of the snowfake free credits are left
+
+> I have changed the snowflake reds, check now / check now
+
+> rerun the benchmark with the citation drift retry off
+
+**Claude**
+- Snowflake checks:
+  - The old account was suspended ("lack of payment method").
+  - The new account first needed a network policy for its PAT, then reported that AI functions are not available
+    for trial accounts. After the user's changes, all four models answer, both directly and through the project's
+    code paths.
+  - The remaining-balance view is still empty (usage views lag on a new account). Usage so far is about 0.30 credits.
+- `final_benchmark after --no-drift-retry`: an evaluation-side patch, so drift never triggers the Writer's retry.
+  Drift is still measured on the final report, and no pipeline code changed.
+  - The run replayed all LLM calls from the earlier after-run's cache (1048 hits, 0 misses, 0 new fixtures), so each
+    report is the Writer's first attempt on identical evidence: a clean pairing.
+- `score` now works for any two record files: roles come from argument order, and it takes `--labels`, `--section`,
+  `--title`, `--intro` and `--skip` (latency is skipped for cache replays).
+- Result: RESULTS.md sections `drift-retry-ablation` and `drift-retry-vs-main`.
+  - **The retry halves drift:** cited sentences flagged as drifted fall from 20.0% to 10.2%.
+  - **It costs:** +$0.0090 per report and −3.6 pp citation coverage, both with CIs that exclude 0.
+  - **Without the retry:** coverage and cost are within noise of `main`.
+  - **Completeness** stays 9.2 pp below `main` (CI excludes 0), so the retry does not explain that drop.
+- README and the final-benchmark notes were updated to match.
+- Tests: 2 new tests. pytest (606 passed), ruff and mypy pass.

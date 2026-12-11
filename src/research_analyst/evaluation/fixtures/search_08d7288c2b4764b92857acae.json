@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results, and how is it detected?",
+  "url": "https://www.bing.com/aclick?ld=e8dtsrxynFTu7Yk0NGTB2_1TVUCUwNhQnWQ5RNN8uo46Hz3sw3lLMxN6B5D45OMI3oY2QgccmknuNg8AaMwfVLTvsf8Vd-RYC1cRDQ3ZziRbagPsRQOlgeeyeUn0_EGydoTipw5RzMO5hjzptgcWxl0xBFO6-jhbbXsF8myEkemZrnxdFPnuoHwRw4rZ7UpCfDHdC_lD9ukzT1-ufTECcfpXVo8IQ&u=aHR0cHMlM2ElMmYlMmZ3d3cuYmFycmFjdWRhLmNvbSUyZnNvbHV0aW9ucyUyZmFpLXNlY3VyaXR5JTJmYXNzZXNzbWVudCUzZnV0bV9zb3VyY2UlM2RtaWNyb3NvZnQlMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkQiUyNTNBREclMjU3Q1RIJTI1M0FBUEFDJTI1N0NSJTI1M0ElMjU3Q1BTJTI1M0FBSVAlMjU3Q1AlMjUzQSUyNTdDUEwlMjUzQU0lMjU3Q0MlMjUzQVMlMjU3Q1RZJTI1M0FQJTI1N0NJQ1AlMjUzQVByb3NwZWN0JTI1N0NMJTI1M0FFTiUyNTdDQSUyNTNBJTI1N0NOJTI1M0ElMjU3Q0NvcmUlMjZ1dG1fY2FtcGFpZ25pZCUzZDQ4ODM1MzE3MyUyNnV0bV9hZGdyb3VwX25hbWUlM2RCJTI1M0FERyUyNTdDVEglMjUzQUFQQUMlMjU3Q1IlMjUzQSUyNTdDUFMlMjUzQUFJUCUyNTdDUCUyNTNBQUlEYXRhUHJvdGVjdGlvbiUyNTdDUEwlMjUzQU0lMjU3Q0MlMjUzQVMlMjU3Q1RZJTI1M0FQJTI1N0NJQ1AlMjUzQVByb3NwZWN0JTI1N0NMJTI1M0FFTiUyNTdDQSUyNTNBSW50ZXJlc3QlMjU3Q04lMjUzQSUyNTdDVCUyNTNBQ29yZSUyNTIwQUklMjUyMERhdGElMjUyMFNlY3VyaXR5JTI1N0MlMjZ1dG1fYWRncm91cCUzZDEyMjgxNTYxMzc0NTA1NDclMjZ1dG1fdGVybSUzZGdlbmVyYXRpdmUlMjUyMEFJJTI1MjBkYXRhJTI1MjBzZWN1cml0eSUyNnV0bV9tYXRjaHR5cGUlM2RwJTI2dXRtX2RldmljZSUzZGMlMjZ1dG1fY29udGVudCUzZDc2NzU5OTAzODc5NDczJTI2dXRtX25ldHdvcmslM2RvJTI2bXNjbGtpZCUzZDNhMmJlYTdjYjYxZjFlOWNiZGM3ODE2NjE1YTg1MjY0JTI2bXNjbGtpZCUzZDNhMmJlYTdjYjYxZjFlOWNiZGM3ODE2NjE1YTg1MjY0JTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkQiUyNTNBREclMjU3Q1RIJTI1M0FBUEFDJTI1N0NSJTI1M0ElMjU3Q1BTJTI1M0FBSVAlMjU3Q1AlMjUzQSUyNTdDUEwlMjUzQU0lMjU3Q0MlMjUzQVMlMjU3Q1RZJTI1M0FQJTI1N0NJQ1AlMjUzQVByb3NwZWN0JTI1N0NMJTI1M0FFTiUyNTdDQSUyNTNBJTI1N0NOJTI1M0ElMjU3Q0NvcmUlMjZ1dG1fdGVybSUzZGdlbmVyYXRpdmUlMjUyMEFJJTI1MjBkYXRhJTI1MjBzZWN1cml0eSUyNnV0bV9jb250ZW50JTNkQiUyNTNBREclMjU3Q1RIJTI1M0FBUEFDJTI1N0NSJTI1M0ElMjU3Q1BTJTI1M0FBSVAlMjU3Q1AlMjUzQUFJRGF0YVByb3RlY3Rpb24lMjU3Q1BMJTI1M0FNJTI1N0NDJTI1M0FTJTI1N0NUWSUyNTNBUCUyNTdDSUNQJTI1M0FQcm9zcGVjdCUyNTdDTCUyNTNBRU4lMjU3Q0ElMjUzQUludGVyZXN0JTI1N0NOJTI1M0ElMjU3Q1QlMjUzQUNvcmUlMjUyMEFJJTI1MjBEYXRhJTI1MjBTZWN1cml0eSUyNTdD&rlid=3a2bea7cb61f1e9cbdc7816615a85264",
+  "title": "Barracuda AI Data Security - Protect Data in AI Tools",
+  "snippet": "Gain visibility, guide users to approved tools, and protect sensitive data in one place. Give employees the freedom to use AI safely. Get a Barracuda AI Data Security demo.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results, and how is it detected?",
+  "url": "https://aclanthology.org/2025.emnlp-main.511/",
+  "title": "Benchmarking Large Language Models Under Data Contamination ...",
+  "snippet": "2 days ago \u00b7 In the era of evaluating large language models (LLMs), data contamination has become an increasingly prominent concern. To address this risk, LLM benchmarking has evolved from a static to a dynamic paradigm. In this work, we conduct an in-depth analysis of existing static and dynamic benchmarks for evaluating LLMs. We first examine methods that enhance static benchmarks and identify their ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results, and how is it detected?",
+  "url": "https://arxiv.org/html/2502.17521v2",
+  "title": "Benchmarking Large Language Models Under Data Contamination ...",
+  "snippet": "Abstract In the era of evaluating large language models (LLMs), data contamination has become an increasingly prominent concern. To address this data contamination risk, LLM benchmarking has evolved from a static to a dynamic paradigm. In this work, we conduct an in-depth analysis of existing static and dynamic benchmarks for evaluating LLMs. We first examine methods that enhance static ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results, and how is it detected?",
+  "url": "https://aclanthology.org/2025.findings-naacl.291/",
+  "title": "Does Data Contamination Detection Work (Well) for",
+  "snippet": "2 days ago \u00b7 Large language models (LLMs) have demonstrated great performance across various benchmarks, showing potential as general-purpose task solvers. However, as LLMs are typically trained on vast amounts of data, a significant concern in their evaluation is data contamination, where overlap between training data and evaluation datasets inflates performance assessments. Multiple approaches have been ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results, and how is it detected?",
+  "url": "https://openreview.net/pdf?id=15fUU2ibHS",
+  "title": "Benchmarking Large Language Models Under Data Contamination ...",
+  "snippet": "To mitigate the risk of data contamination in LLM benchmarking, researchers have proposed several enhancements to static evaluation methods, including data encryption (Jacovi et al., 2023) and post-hoc contamination detection (Shi et al., 2024).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results, and how is it detected?",
+  "url": "https://arxiv.org/html/2411.03923v1",
+  "title": "Evaluation data contamination in LLMs: how do we measure it ...",
+  "snippet": "Perhaps the most direct way to measure the impact of contamination in training data, causal contamination analysis involves specifically training models on contaminated data and measuring the increase in benchmark performance.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results, and how is it detected?",
+  "url": "https://www.researchgate.net/publication/381227505_Benchmark_Data_Contamination_of_Large_Language_Models_A_Survey",
+  "title": "(PDF) Benchmark Data Contamination of Large Language Models ...",
+  "snippet": "Jun 6, 2024 \u00b7 This paper reviews the complex challenge of BDC in LLM evaluation and explores alternative assessment methods to mitigate the risks associated with traditional benchmarks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results, and how is it detected?",
+  "url": "https://dl.acm.org/doi/full/10.1145/3755881.3755901",
+  "title": "CodeCleaner: Mitigating Data Contamination for LLM Benchmarking",
+  "snippet": "Oct 27, 2025 \u00b7 5.3 RQ3: Contamination In Other Languages 5.4 RQ4: Effectiveness of Operators in Java Code 5.5 Impact on LLMs\u2019 Performance 6 Related Work 6.1 Data Contamination in LLM Evaluation 6.2 Detection of Data Contamination 6.3 Mitigation of Data Contamination 7 Threats to Validity 8 Conclusion Acknowledgments References Cited By Index Terms ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results, and how is it detected?",
+  "url": "https://aclanthology.org/2026.gem-main.50/",
+  "title": "Are LLM Benchmarks Already Contaminated? - ACL Anthology",
+  "snippet": "@inproceedings{nourbakhsh-etal-2026-llm, title = \"Are {LLM} Benchmarks Already Contaminated? A Systematic Review of Contamination Detection Methods\", author = \"Nourbakhsh, Erfan and. Sirjani, Mohammad Sadegh and. Mousavi, Amir and.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does data contamination affect the validity of LLM benchmark results, and how is it detected?",
+  "url": "https://www.alphaxiv.org/overview/2503.16402v1",
+  "title": "The Emperor's New Clothes in Benchmarking? A Rigorous... | alphaXiv",
+  "snippet": "Abstract: Benchmark Data Contamination (BDC)-the inclusion of benchmark testing samples in the training set-has raised increasing concerns in Large Language Model (LLM) evaluation, leading to falsely inflated performance estimates and undermining evaluation reliability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]
