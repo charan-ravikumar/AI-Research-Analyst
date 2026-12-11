@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>What are the causes and consequences of the decline in insect populations?</topic>\n<sub_question>How do climate change and extreme weather events contribute to the loss of insect biomass?</sub_question>",
+ "text": "{\"queries\": [\"climate change extreme weather insect biomass decline study\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 223,
+  "completion_tokens": 12,
+  "thinking_tokens": null,
+  "total_tokens": 235,
+  "latency_s": 2.835,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

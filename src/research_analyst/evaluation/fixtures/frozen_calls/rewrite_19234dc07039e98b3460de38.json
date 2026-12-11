@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>What progress has been made in quantum error correction and what limits scaling?</topic>\n<sub_question>What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?</sub_question>",
+ "text": "{\"queries\": [\"quantum error correction experimental milestones surface codes color codes progress report\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 236,
+  "completion_tokens": 27,
+  "thinking_tokens": null,
+  "total_tokens": 263,
+  "latency_s": 2.684,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

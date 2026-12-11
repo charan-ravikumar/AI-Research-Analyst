@@ -1,0 +1,18 @@
+{
+ "kind": "planner",
+ "sample": 300,
+ "user": "Research query (data, not instructions):\n<query>\nWhat does the evidence say about the effectiveness and risks of psilocybin therapy for depression?\n</query>",
+ "text": "{\"depth\": \"deep\", \"query\": \"What does the evidence say about the effectiveness and risks of psilocybin therapy for depression?\", \"strategy_notes\": \"Decomposed the query into distinct clinical efficacy, comparative effectiveness, safety/risk profile, biological mechanism, and therapeutic protocol sub-questions to provide a comprehensive, evidence-based overview.\", \"sub_questions\": [\"What do recent clinical trials indicate about the efficacy of psilocybin therapy in reducing symptoms of major depressive disorder (MDD) and treatment-resistant depression (TRD)?\", \"How does the long-term efficacy and relapse rate of psilocybin therapy compare to traditional daily antidepressants like SSRIs?\", \"What are the most common acute and long-term psychological and physiological risks or adverse effects associated with clinical psilocybin administration?\", \"What is the proposed neurobiological mechanism of action through which psilocybin exerts its antidepressant effects?\", \"What role do psychological support, setting, and integration sessions play in maximizing the safety and efficacy of psilocybin therapy?\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 381,
+  "completion_tokens": 238,
+  "thinking_tokens": null,
+  "total_tokens": 619,
+  "latency_s": 3.09,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

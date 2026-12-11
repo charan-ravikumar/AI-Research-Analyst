@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>How effective is carbon capture and storage as a climate mitigation strategy?</topic>\n<sub_question>What are the current global carbon dioxide capture capacities and how do they compare to global annual emissions?</sub_question>",
+ "text": "{\"queries\": [\"global carbon capture capacity versus annual carbon dioxide emissions statistics\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 226,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 240,
+  "latency_s": 2.231,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

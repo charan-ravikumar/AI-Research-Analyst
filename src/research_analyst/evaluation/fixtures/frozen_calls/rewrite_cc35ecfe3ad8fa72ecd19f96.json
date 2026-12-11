@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>What is known about the effects of microplastics on human health?</topic>\n<sub_question>What epidemiological or clinical evidence currently exists linking microplastic exposure to specific human health outcomes or diseases?</sub_question>",
+ "text": "{\"queries\": [\"microplastics human health outcomes epidemiological clinical studies disease association\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 226,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 240,
+  "latency_s": 2.602,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

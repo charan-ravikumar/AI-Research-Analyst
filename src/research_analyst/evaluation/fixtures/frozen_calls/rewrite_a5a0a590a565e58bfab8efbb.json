@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>What are the prospects and main obstacles for green hydrogen production?</topic>\n<sub_question>How do the levelized costs of green hydrogen compare to grey and blue hydrogen, and what are the main cost drivers?</sub_question>",
+ "text": "{\"queries\": [\"levelized cost comparison green grey blue hydrogen production drivers report\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 230,
+  "completion_tokens": 27,
+  "thinking_tokens": null,
+  "total_tokens": 257,
+  "latency_s": 1.895,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

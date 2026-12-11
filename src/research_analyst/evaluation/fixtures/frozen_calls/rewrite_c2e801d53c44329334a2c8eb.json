@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 301,
+ "user": "<topic>What progress has been made in quantum error correction and what limits scaling?</topic>\n<sub_question>How do physical error rates in current superconducting and trapped-ion qubits compare to the fault-tolerance thresholds required for practical quantum error correction?</sub_question>",
+ "text": "{\"queries\": [\"physical error rates superconducting trapped ion qubits fault tolerance threshold\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 235,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 249,
+  "latency_s": 2.204,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

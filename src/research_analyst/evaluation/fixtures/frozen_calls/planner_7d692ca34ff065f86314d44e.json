@@ -1,0 +1,18 @@
+{
+ "kind": "planner",
+ "sample": 302,
+ "user": "Research query (data, not instructions):\n<query>\nHow are large language models evaluated, and what are the known problems with LLM benchmarks?\n</query>",
+ "text": "{\"depth\": \"deep\", \"query\": \"How are large language models evaluated, and what are the known problems with LLM benchmarks?\", \"strategy_notes\": \"Decomposed the query by separating evaluation methodologies, specific benchmark standards, and the technical, systemic, and human-centric limitations of current LLM assessment practices.\", \"sub_questions\": [\"What are the primary methodologies and frameworks currently used to evaluate large language models?\", \"What are the most widely used standardized benchmarks for LLM performance, and what specific capabilities do they measure?\", \"How does data contamination affect the validity of LLM benchmark results, and how is it detected?\", \"What are the limitations of using LLMs as judges (e.g., GPT-4 evaluation) to assess other models?\", \"How do human evaluation protocols compare to automated benchmarks in terms of reliability, bias, and cost?\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 380,
+  "completion_tokens": 199,
+  "thinking_tokens": null,
+  "total_tokens": 579,
+  "latency_s": 3.277,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

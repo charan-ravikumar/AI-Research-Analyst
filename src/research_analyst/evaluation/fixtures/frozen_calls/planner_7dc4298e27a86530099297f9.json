@@ -1,0 +1,18 @@
+{
+ "kind": "planner",
+ "sample": 302,
+ "user": "Research query (data, not instructions):\n<query>\nHow does mRNA vaccine technology work, and what applications beyond COVID-19 are in development?\n</query>",
+ "text": "{\"depth\": \"deep\", \"query\": \"How does mRNA vaccine technology work, and what applications beyond COVID-19 are in development?\", \"strategy_notes\": \"This query is decomposed by separating the fundamental biological and delivery mechanisms of mRNA technology from its diverse clinical applications in infectious diseases, oncology, and other therapeutic areas.\", \"sub_questions\": [\"What is the biological mechanism of action for mRNA vaccines, including how they enter cells and trigger an immune response?\", \"What are the key technological components of mRNA delivery systems, such as lipid nanoparticles, and why are they necessary?\", \"What infectious diseases, other than COVID-19, currently have mRNA vaccines in clinical trials or development?\", \"How is mRNA technology being applied in the development of personalized cancer immunotherapies?\", \"What are the primary technical and biological challenges in adapting mRNA technology for therapeutic areas like autoimmune diseases and protein replacement therapies?\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 381,
+  "completion_tokens": 205,
+  "thinking_tokens": null,
+  "total_tokens": 586,
+  "latency_s": 3.321,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

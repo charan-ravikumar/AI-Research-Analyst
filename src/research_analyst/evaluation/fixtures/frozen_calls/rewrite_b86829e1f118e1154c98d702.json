@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>What are the causes and consequences of the decline in insect populations?</topic>\n<sub_question>What are the primary anthropogenic drivers of global insect population decline?</sub_question>",
+ "text": "{\"queries\": [\"anthropogenic drivers global insect decline habitat loss pesticide use climate change\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 219,
+  "completion_tokens": 17,
+  "thinking_tokens": null,
+  "total_tokens": 236,
+  "latency_s": 2.944,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

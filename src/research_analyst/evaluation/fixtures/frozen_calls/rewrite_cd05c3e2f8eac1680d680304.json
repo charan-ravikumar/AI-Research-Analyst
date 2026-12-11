@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>How does mRNA vaccine technology work, and what applications beyond COVID-19 are in development?</topic>\n<sub_question>How is mRNA technology being applied in the development of personalized cancer immunotherapies?</sub_question>",
+ "text": "{\"queries\": [\"mrna personalized cancer vaccine clinical trials immunotherapy oncology\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 229,
+  "completion_tokens": 13,
+  "thinking_tokens": null,
+  "total_tokens": 242,
+  "latency_s": 2.006,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

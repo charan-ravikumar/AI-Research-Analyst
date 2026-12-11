@@ -1,0 +1,18 @@
+{
+ "kind": "planner",
+ "sample": 302,
+ "user": "Research query (data, not instructions):\n<query>\nWhat is the current state of CRISPR-based gene therapies in clinical use?\n</query>",
+ "text": "{\"depth\": \"standard\", \"query\": \"What is the current state of CRISPR-based gene therapies in clinical use?\", \"strategy_notes\": \"Decomposed the query by focusing on regulatory approvals, active clinical pipeline, safety/efficacy data, delivery technologies, and clinical adoption barriers.\", \"sub_questions\": [\"Which CRISPR-based gene therapies have received regulatory approval globally as of 2024?\", \"What are the primary clinical indications and target diseases for CRISPR therapies currently in active clinical trials?\", \"What are the key efficacy and safety outcomes, including off-target effects, reported from recent CRISPR clinical trials?\", \"What are the major delivery mechanisms, such as viral vectors or lipid nanoparticles, currently utilized in clinical-stage CRISPR therapies?\", \"What are the primary manufacturing and economic barriers to the widespread clinical adoption of approved CRISPR therapies?\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 377,
+  "completion_tokens": 194,
+  "thinking_tokens": null,
+  "total_tokens": 571,
+  "latency_s": 2.827,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

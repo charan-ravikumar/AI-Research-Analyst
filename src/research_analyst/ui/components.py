@@ -1,6 +1,8 @@
 """Reusable rendering pieces for the results page."""
 from __future__ import annotations
 
+import html
+
 from typing import Any
 
 import streamlit as st
@@ -214,8 +216,8 @@ def render_gaps_and_contradictions(state: dict) -> None:
         )
         for n, o in enumerate(curated["open_questions"]):
             left, right = st.columns([6, 1])
-            left.markdown(f"**{o['text']}**  \n<span style='opacity:.6'>from: {o['sub_question'][:90]}</span>",
-                          unsafe_allow_html=True)
+            left.markdown(f"**{html.escape(o['text'])}**  \n<span style='opacity:.6'>from: "
+                          f"{html.escape(o['sub_question'][:90])}</span>", unsafe_allow_html=True)
             right.button("Research this", key=f"followup_{n}", on_click=start_followup, args=(o["text"],))
 
     if legacy:

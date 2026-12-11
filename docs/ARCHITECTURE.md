@@ -63,17 +63,21 @@ Every node, including each of the three branch stages, is a LangGraph checkpoint
 run resumes at the last finished stage of each branch (`jobs/`, `pipeline/nodes/branch.py`).
 
 ```text
-START -> planner -> plan_approval (human edits sub-questions; interrupt/resume)
+START -> planner -> plan_approval (human edits sub-questions; interrupt/resume; the approved list is capped at
+                   MAX_APPROVED_SUB_QUESTIONS and each one validated, whoever resumes the graph)
       -> fan_out: one Send per sub-question, in parallel
             process_sub_question (failure-isolated subgraph: search -> read -> synthesize, each stage checkpointed)
               Searcher : rewrite query -> DuckDuckGo x2 (+ arXiv) -> RRF fuse -> quality prior + domain
                          preference -> fetch top pages (BM25 passages) -> arXiv PDFs for top papers
-              Reader   : batches of 3 sources, each fact with a verbatim quote checked against the passage it names;
+              Reader   : batches of 3 sources, up to 4 facts per source (several may quote one passage), each with a
+                         verbatim quote checked against the passage it names; a fact whose wording does not match
+                         its quote (word overlap < READER_MIN_CONTENT_OVERLAP) is replaced by the quote;
                          stops early (enough facts / saturated / no more sources)
               Synthesizer : section with inline fact citations [F2] -> stable source markers [S:key]
       -> supervisor (fails clearly only if EVERY branch failed)
       -> debate (opt-in Critic <-> Reviser loop; off by default)
-      -> writer: numbers citations in code, drops invented markers, builds References from cited sources
+      -> writer: numbers citations in code, drops invented markers, builds References from cited sources;
+                 measures citation drift (retry on drift only with WRITER_DRIFT_RETRY, above a rate threshold)
       -> grounding_judge: LLM rates each cited claim against its cited passages (failure-isolated; off with GROUNDING_JUDGE=false)
       -> memory_store (Redis, best effort)
 ```

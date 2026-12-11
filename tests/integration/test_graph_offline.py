@@ -132,6 +132,24 @@ def test_reader_prompt_delimits_untrusted_snippet(run_graph):
     assert "untrusted" in sys_msg["content"].lower()
 
 
+def test_resuming_with_an_oversized_plan_fails_before_any_branch_runs(monkeypatch):
+    from research_analyst.config import settings
+    from research_analyst.pipeline.graph import app
+    searches: list = []
+    monkeypatch.setattr("research_analyst.llm.generate", FakeLLM(N))
+    monkeypatch.setattr("research_analyst.agents.searcher.search_web", make_search(2, calls=searches))
+    cfg = {"configurable": {"thread_id": str(uuid.uuid4())}}
+
+    async def go():
+        assert (await app.ainvoke(initial_state(auto_approve=False), config=cfg)).get("__interrupt__")
+        too_many = [f"Question {i}?" for i in range(settings.max_approved_sub_questions + 1)]
+        await app.ainvoke(Command(resume=too_many), config=cfg)
+
+    with pytest.raises(ValueError, match="Too many sub-questions"):
+        asyncio.run(go())
+    assert searches == []
+
+
 def test_hitl_interrupt_and_resume(monkeypatch):
     from research_analyst.pipeline.graph import app
     monkeypatch.setattr("research_analyst.llm.generate", FakeLLM(N))
@@ -499,7 +517,31 @@ _FIXED = _DRIFTED.replace("- Quantum annealers will replace every classical supe
                           "- Machine learning shortens drug screening for many teams [1].")
 
 
-def test_drifted_citations_trigger_one_writer_retry_with_the_problems(run_graph):
+@pytest.fixture
+def drift_retry_on(monkeypatch):
+    from research_analyst.config import settings
+    monkeypatch.setattr(settings, "writer_drift_retry", True)
+    monkeypatch.setattr(settings, "writer_drift_retry_min_rate", 0.0)
+    return settings
+
+
+def test_drift_retry_is_off_by_default_but_drift_is_still_measured(run_graph):
+    fake, res = _cited_graph(run_graph, lambda p, n: _DRIFTED)
+    assert fake.calls["writer"] == 1
+    stats = res["citation_stats"]
+    assert stats["drift_flagged"] == 1 and stats["drift_rate"] == round(1 / 3, 3)
+
+
+def test_drift_retry_fires_only_above_the_threshold(run_graph, drift_retry_on, monkeypatch):
+    monkeypatch.setattr(drift_retry_on, "writer_drift_retry_min_rate", 0.5)      # 1/3 drifted: below the threshold
+    fake, _ = _cited_graph(run_graph, lambda p, n: _DRIFTED)
+    assert fake.calls["writer"] == 1
+    monkeypatch.setattr(drift_retry_on, "writer_drift_retry_min_rate", 0.3)      # 1/3 drifted: above it
+    fake, _ = _cited_graph(run_graph, lambda p, n: _DRIFTED if n == 1 else _FIXED)
+    assert fake.calls["writer"] == 2
+
+
+def test_drifted_citations_trigger_one_writer_retry_with_the_problems(run_graph, drift_retry_on):
     fake, res = _cited_graph(run_graph, lambda p, n: _DRIFTED if n == 1 else _FIXED)
     assert fake.calls["writer"] == 2
     retry = [p for r, p in fake.prompts if r == "writer"][1][-1]["content"]
@@ -508,7 +550,7 @@ def test_drifted_citations_trigger_one_writer_retry_with_the_problems(run_graph)
     assert stats["drift_rate"] == 0.0 and stats["drift_flagged"] == 0 and stats["drift_checked"] == 3
 
 
-def test_drift_left_after_the_retry_is_flagged_in_citation_stats(run_graph):
+def test_drift_left_after_the_retry_is_flagged_in_citation_stats(run_graph, drift_retry_on):
     fake, res = _cited_graph(run_graph, lambda p, n: _DRIFTED)
     assert fake.calls["writer"] == 2                                  # one retry, then accept and flag
     stats = res["citation_stats"]

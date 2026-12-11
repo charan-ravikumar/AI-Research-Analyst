@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>How effective is carbon capture and storage as a climate mitigation strategy?</topic>\n<sub_question>How secure is long-term geological storage of CO2, and what are the risks of leakage or seismic activity?</sub_question>",
+ "text": "{\"queries\": [\"geological carbon sequestration leakage risks seismic activity long term storage security\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 230,
+  "completion_tokens": 28,
+  "thinking_tokens": null,
+  "total_tokens": 258,
+  "latency_s": 1.706,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

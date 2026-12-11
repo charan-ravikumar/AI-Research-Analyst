@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>What are the main techniques for reducing hallucinations in large language models, and how well do they work?</topic>\n<sub_question>What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?</sub_question>",
+ "text": "{\"queries\": [\"hallucination mitigation trade offs computational overhead llm creativity\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 238,
+  "completion_tokens": 15,
+  "thinking_tokens": null,
+  "total_tokens": 253,
+  "latency_s": 2.463,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

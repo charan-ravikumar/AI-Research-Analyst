@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>What is the current state of CRISPR-based gene therapies in clinical use?</topic>\n<sub_question>What are the primary manufacturing and economic barriers to the widespread clinical adoption of approved CRISPR therapies?</sub_question>",
+ "text": "{\"queries\": [\"CRISPR gene therapy manufacturing scale up cost barriers clinical adoption\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 227,
+  "completion_tokens": 16,
+  "thinking_tokens": null,
+  "total_tokens": 243,
+  "latency_s": 3.202,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "kind": "planner",
+ "sample": 300,
+ "user": "Research query (data, not instructions):\n<query>\nWhat does the evidence say about the effect of remote work on productivity?\n</query>",
+ "text": "{\"depth\": \"deep\", \"query\": \"What does the evidence say about the effect of remote work on productivity?\", \"strategy_notes\": \"I decomposed the query by separating objective performance metrics, subjective psychological factors, collaborative dynamics, organizational moderators, and macroeconomic trends to provide a comprehensive, multi-dimensional analysis.\", \"sub_questions\": [\"How do objective performance metrics compare between fully remote, hybrid, and fully in-office employees in recent empirical studies?\", \"What are the primary self-reported productivity trends and psychological factors influencing remote worker efficiency?\", \"How does remote work impact collaborative productivity, team communication, and innovation within organizations?\", \"What role do managerial practices, technological infrastructure, and company culture play in moderating remote work productivity outcomes?\", \"What do macroeconomic data and industry-specific analyses reveal about the long-term productivity trends of remote-first organizations?\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 376,
+  "completion_tokens": 198,
+  "thinking_tokens": null,
+  "total_tokens": 574,
+  "latency_s": 3.409,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}
