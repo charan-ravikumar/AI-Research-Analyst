@@ -194,3 +194,133 @@ never written here.
 **Claude**
 - Opened https://github.com/charan-ravikumar/Multi-Agent-AI-Research-Analyst/pull/1 from
   `feature/claude-judge-eval-harness` into `main` (merges cleanly; no Claude attribution).
+
+## Step 12: Quote-anchored facts
+
+**You**
+> Add quote-anchored facts. 1) Add a Passage model (id, url, offset, heading, text) and make the searcher keep a list
+> of passages per result instead of one joined string. 2) Change the Reader schema so each fact returns quote and
+> passage_id. 3) In code, keep a fact only if its normalized quote (whitespace, unicode and quote marks normalized)
+> appears in that passage, and log quote_verified_rate per run. 4) Make the grounding judge see only the passages of
+> the cited facts, not the Reader's extracted facts, and judge all claims (remove the 24-claim cap). 5) Highlight the
+> verified quote in the verify panel, keeping all HTML escaped. Keep existing tests passing. Add tests, then run uv run
+> pytest, uv run ruff check . and uv run mypy, and fix anything that fails.
+>
+> (followed by the citation-drift and cost/latency requests, steps 13 and 14)
+
+**Claude**
+- New `models/passage.py` (`Passage`: id = hash of url + offset, url, offset, heading, text). `retrieval/passages.py`
+  gained `passage_spans` / `select_passage_spans` (offset + nearest heading-like line); `split_passages` and
+  `select_passages` return exactly what they did before.
+- `SearchResult.passages` holds the fetched page / arXiv paper passages; the searcher no longer writes a joined
+  `full_text` (which now only holds an arXiv abstract or legacy text). `reader_passages()` falls back to the abstract,
+  then the snippet, as one passage.
+- Reader: sources are shown as `<passage id="P1">…` blocks (passage tags in web text are stripped); the schema is
+  `{passage_id, quote, content, confidence}`. New `grounding/quotes.py` normalises both sides (NFKD, combining marks and
+  zero-width characters dropped, case folded, curly quotes / dashes / ellipsis folded, whitespace collapsed) and keeps a
+  fact only if its quote (at least 15 characters and 3 words) is found in the named passage. Facts store `quote` and
+  `passage_id`. The prompt is registered under a new name, `reader-quote-system`.
+- Quote counts per branch go to state `quote_stats`; the writer adds `quotes`, `quotes_verified` and
+  `quote_verified_rate` to `citation_stats` and logs `quote_verified_rate` for the run.
+- The synthesizer records the passages behind the `[F#]` facts it cites (`cited_passage_ids`). The evidence index
+  carries those passages (or, if none were recorded for a source, the passages of that source's facts); the grounding
+  judge sees only them (up to 3 per claim, best match first), never the extracted facts. The 24-claim cap
+  (`grounding_judge_max_claims`) is removed; every claim is judged.
+- Verify panel: shows the passage behind the claim with the verified quote in `<mark>`; all passage text is escaped.
+  Older saved runs keep the word-overlap highlight.
+- Tests: `tests/unit/test_quote_anchoring.py` (21) plus two graph tests; the fake Reader in `tests/helpers.py` now
+  quotes the passage it names. pytest (545 passed, 92.7% coverage), ruff and mypy pass.
+
+## Step 13: Citation-drift detection
+
+**You**
+> Add citation-drift detection. While numbering citations, record for each draft sentence which [n] markers it
+> carries. After the Writer runs, check each final sentence that has an [n] against the draft sentences that cite the
+> same n, using BM25 or token overlap. If a sentence doesn't match, retry the Writer once with the list of problems,
+> then flag what is left. Add drift_rate to citation_stats. Also add a small script that deliberately swaps markers in
+> saved reports and reports what percent the detector catches. Add tests, then run uv run pytest, uv run ruff check .
+> and uv run mypy, and fix anything that fails.
+
+**Claude**
+- New `grounding/drift.py`: `sentence_citations` indexes every numbered draft sentence with its `[n]` markers (the
+  writer builds it right after `number_citations`); `check_drift` scores each cited final sentence, per `[n]`, by token
+  containment in the best draft sentence citing the same `n` (threshold 0.34; 0.2 per source when a sentence cites
+  several; a number the draft never cited always drifts; sentences under 3 content tokens are skipped).
+- Writer: drift problems join the validation issues, so a drifted report gets the one existing retry with the list
+  ("CITATION DRIFT: ... cites [n], but no draft sentence citing that source says this"). What is left is logged and
+  added to `citation_stats`: `drift_checked`, `drift_flagged`, `drift_rate`, `citation_drift` (the sentences).
+- New `evaluation/citation_drift_eval.py`: swaps one marker per cited sentence in saved gallery reports and counts what
+  the detector flags. Result: **149 of 154 swaps caught (97%)**, 0 of 155 untouched sentences flagged (a floor: the
+  report stands in for its own draft). Table written to `evaluation/RESULTS.md` (`--write`).
+- One existing test's fake writer cited `[1]` on filler sentences the draft never supported; its wording was changed to
+  match the cited claim (the assertions are unchanged).
+- Tests: `tests/unit/test_citation_drift.py` (7) and two writer retry / flag tests in `test_graph_offline.py`.
+  pytest (554 passed, 92.8% coverage), ruff and mypy pass.
+
+## Step 14: Cost and latency per agent
+
+**You**
+> Help me reduce cost and latency. First, from the usage_summary of benchmark runs, report tokens, calls and time per
+> agent. Then add per-agent settings for model and thinking level in config.py. Run the benchmark with cheaper settings
+> for the planner, reader and query rewrite. Keep a change only if rubric completeness stays within 0.05 of the
+> baseline. Write a before/after table (cost per report, P95 latency, completeness) to evaluation/RESULTS.md. Add
+> tests, then run uv run pytest, uv run ruff check . and uv run mypy, and fix anything that fails.
+
+**Claude**
+- Profile (5 saved reports, `agent-profile` section of RESULTS.md): reader 47% of tokens (9.6 calls), synthesizer 27%,
+  writer 17%, searcher 6%, planner 2%. Saved summaries predate per-agent timing, so the time column is empty for them.
+- Config: `AGENT_MODELS` and `AGENT_THINKING_LEVELS` ("agent=value,..."), read by `agent_model()` / `agent_thinking()`.
+  `BaseAgent.llm_generate(role=...)` picks the model and applies the thinking level for that call only (the query
+  rewrite uses role `query_rewrite`). Judges keep the judge model. Documented in `.env.example`; preflight checks the
+  extra models.
+- Harness: configs `cost_baseline`, `cheap_planner`, `cheap_reader`, `cheap_rewrite`, `rules_rewrite`, `cheap_all`;
+  the LLM cache key includes the thinking level. `run_eval` gained `--sample-offset` and `--results-section`, and rows
+  carry per-agent usage.
+- New `evaluation/cost_latency.py`: `profile` (per-agent table) and `compare` (cost per report at list prices, P95
+  latency, completeness, keep flag with the 0.05 rule), both with `--write`.
+- Benchmark: not completed. Every run failed at the writer with Gemini 503 "high demand" on gemini-3.8-flash, so it was
+  stopped to save the free-tier quota. Cheaper models: gemini-3.1-flash-lite also returns 503, gemini-2.5-flash-lite
+  is 404 for this key, and gemini-3.5-flash-lite does no thinking by default (so its thinking level saves nothing).
+  The before/after table is still to be filled by rerunning `run_eval --configs cost_baseline,...` then
+  `cost_latency compare <result> --write`.
+- Tests: `tests/integration/test_cost_latency.py` (11). pytest (565 passed), ruff and mypy pass.
+
+## Step 15: Same Gemini models through Snowflake, retry cooldown, cost/latency results
+
+**You**
+> dont change the model, check if the same model is accessable through snowflake, if yes then continue the work
+
+> try the same model through snowflake if it fails
+
+> there are 2 gemini api keys, use the other one as fallback
+
+> calculate what amount of cool down is required, using the official google docs and continue
+
+**Claude**
+- Snowflake Cortex `AI_COMPLETE` serves `gemini-3.8-flash` and `gemini-3.1-flash-lite` (and 3.5 Flash, 2.5 Flash), but
+  not `gemini-3.5-flash-lite` for this role (422 "not authorized"; an ACCOUNTADMIN grant would enable it).
+- New `llm/cortex_client.py` and `SNOWFLAKE_MODELS`: listed models go through AI_COMPLETE under the same name (the SQL
+  runner is shared with the Claude judge). Structured output works once the schema's `$ref`s are inlined. No thinking
+  setting, no streaming, no tool calls on this route. Gemini free-tier limits are not applied to it.
+- `SNOWFLAKE_FAILOVER` (default on): a Gemini API call that fails after retries (5xx/429/timeouts, open circuit, daily
+  quota) is retried once on the same model through Snowflake; 4xx request errors are not; a model the role may not use
+  is remembered and not tried again.
+- Second key: it was already the fallback (a retry goes to the other key). The log showed both keys failing together,
+  because a 503 "high demand" is the model overloaded for everyone, not one account's limit.
+- Cooldown: from Google's retry strategy (1 s, doubling, jitter, 60 s cap) and our log (31% of attempts 503; the next
+  attempt also failed 38-58% of the time within the old ~15 s of waits; worst spell ~2 min), the waits must total
+  >= 120 s: 1+2+4+8+16+32+60 = 123 s = 8 attempts. `LLM_MAX_RETRIES=8`, `LLM_BACKOFF_INITIAL_SECONDS=1`,
+  `LLM_BACKOFF_MAX_SECONDS=60`; a 503 now always waits (a 429 still switches key at once). The rerun had 7 503s, all
+  recovered, 0 failed branches (it had 7 before). Written to RESULTS.md (`retry-cooldown`).
+- Measurement fixes: AI_COMPLETE counts the response schema as prompt tokens (planner +144, reader +160, rewrite +62,
+  measured), so the comparison removes them for Snowflake-served calls. Latency is the summed LLM-call time (cache
+  replays keep it). A change is kept only if completeness stays within 0.05 AND it is cheaper, or faster at both P95
+  and mean.
+- Result (15 queries x 3 configs, RESULTS.md `cost-latency`): baseline $0.0240 / report, completeness 0.491;
+  cheap_all $0.0242 (+1%), 0.478; cheap_reader $0.0246 (+3%), 0.524. Neither kept. The cheaper model saves on the
+  agents before the writer ($0.0119 -> $0.0106), but it keeps more facts, so the writer on gemini-3.8-flash writes ~13%
+  longer reports ($0.0121 -> $0.0136). The writer is ~50% of the cost: that is the next lever.
+- Per-agent profile (baseline, RESULTS.md `agent-profile`): reader 52% of tokens and 15.9 s of LLM time, writer 28% and
+  18.5 s, synthesizer 16%, searcher 3%, planner 2%.
+- Tests: `tests/unit/test_cortex_client.py` (17), backoff / key tests, cost-latency tests (16). pytest (589 passed), ruff
+  and mypy pass.

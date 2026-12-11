@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://www.abaka.ai/blog/why-coding-benchmarks-fail",
+  "title": "Why Static AI Benchmarks Fail: The Shift to Dynamic Agency",
+  "snippet": "Apr 3, 2026 \u00b7 While benchmarks have been instrumental in the past, they often fail to capture the complexity, adaptability, and real-world performance of modern AI models. This article dives into the reasons why most AI coding benchmarks are outdated, explores the flaws in current testing methodologies, and argues for a shift toward more dynamic, real-world ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://labelstud.io/learning-center/static-vs-dynamic-benchmarks/",
+  "title": "Static vs. dynamic benchmarks: What's the difference?",
+  "snippet": "May 6, 2026 \u00b7 Finding stability in evolving systems The debate between static and dynamic AI benchmarks is largely a false dichotomy set up by theoretical research. In the gritty reality of production pipelines, dropping fixed datasets breaks basic software engineering principles, while blindly trusting them invites catastrophic real-world failure.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://www.technologyreview.com/2026/03/31/1134833/ai-benchmarks-are-broken-heres-what-we-need-instead/",
+  "title": "AI benchmarks are broken. Here\u2019s what we need instead.",
+  "snippet": "Mar 31, 2026 \u00b7 Although researchers and industry have started to improve benchmarking by moving beyond static tests to more dynamic evaluation methods, these innovations resolve only part of the issue.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://www.abaka.ai/blog/rl-env-vs-static-benchmark",
+  "title": "Benchmarks vs. Environments: Scaling Agent Intelligence in AI",
+  "snippet": "Mar 20, 2026 \u00b7 While static benchmarks provide essential performance metrics, they fail to capture the behavioral adaptability required for modern AI agents. Interactive RL environments are necessary to bridge the gap between theoretical scores and real-world autonomy.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://arxiv.org/html/2306.10512v3",
+  "title": "From Static Benchmarks to Adaptive Testing: Psychometrics in ...",
+  "snippet": "Aug 6, 2024 \u00b7 This involves estimating the characteristics and value of each test item in the benchmark and dynamically adjusting items in real-time, tailoring the evaluation based on the model\u2019s ongoing performance instead of relying on a fixed test set.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://appliedalignment.substack.com/p/static-benchmarks-vs-real-world-risk",
+  "title": "Static Benchmarks vs Real-World Risk - by Hamda Aden",
+  "snippet": "Jan 9, 2026 \u00b7 Standardized benchmarks make it easier to compare models across research groups, reproduce results, and track progress over time. But there is also a growing concern that benchmark performance is becoming increasingly disconnected from the thing it is actually supposed to measure: how AI systems behave in the real world. One issue is saturation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://www.unite.ai/beyond-benchmarks-why-ai-evaluation-needs-a-reality-check/",
+  "title": "Beyond Benchmarks: Why AI Evaluation Needs a Reality Check",
+  "snippet": "May 12, 2025 \u00b7 Beyond Benchmarks: A New Approach to AI Evaluation To bridge the gap between benchmark performance and real-world success, a new approach to AI evaluation is emerging. Here are some strategies gaining traction: Human-in-the-Loop Feedback: Instead of relying solely on automated metrics, involve human evaluators in the process.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://www.brizz.ai/blog/agent-evaluations-output-only-checks-fail",
+  "title": "Agent Evaluations: Why Output-Only Checks Fail | Brizz Blog",
+  "snippet": "Why do static benchmarks fail for AI agents? Static benchmarks decay rapidly because they cannot simulate dynamic live environments, unexpected API rate limits, or tool drift.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://revelry.co/insights/artificial-intelligence/why-ai-benchmarks-fail/",
+  "title": "Measuring AI Capability - Why Static Benchmarks Fail \u2014 Revelry",
+  "snippet": "Why Static Benchmarks Fail to Reflect Real AI Performance.Consider how dynamic benchmarking might work in practice: # Traditional static benchmark. static_question = \"What is the capital of France?\" static_answer = \"Paris\" #.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do static benchmarks fail to capture real-world performance and dynamic user interaction?",
+  "url": "https://customaiintegrations.com/chatbench-from-static-benchmarks-to-human-ai-evaluation/",
+  "title": "ChatBench: From Static Benchmarks to Human-AI Evaluation \u2013 Own...",
+  "snippet": "Benchmark Question AI-Alone Performance Isolated, Predictable Path User's Intent User-AI Outcome Real-World, Interactive Path Clarification Correction.This divergence is where static evaluations fail completely. User Interactions vs. Static Benchmarks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -16,7 +16,9 @@ from research_analyst.observability.usage import BudgetExceeded
 
 class GroundingJudgeAgent(BaseAgent):
     """
-    Reads  : final_report, references, search_results, extracted_facts
+    Reads  : final_report, references, search_results, extracted_facts, cited_passage_ids
+    The judge sees, for each cited source, only the passages of the facts the synthesizer cited from it (falling back
+    to the passages of that source's facts) — never the Reader's paraphrased facts.  Every cited claim is judged.
     Writes : claim_verdicts = {"verdicts": {claim_id(str): {verdict, supporting_refs, reason}},
                                "summary": {...counts...}, "judge": {model/status info}}
 
@@ -33,14 +35,15 @@ class GroundingJudgeAgent(BaseAgent):
     async def run(self, state: StateLike) -> dict[str, Any]:
         report = state.get("final_report", "")
         refs = state.get("references", [])
-        claims = extract_claims(report)[: settings.grounding_judge_max_claims]
+        claims = extract_claims(report)                                # every cited claim: no cap
         target = judge_info()                                          # resolved per run (settings may be overridden)
         info: dict[str, Any] = {"model": target["judge_model"], "provider": target["judge_provider"],
                                 "endpoint": target["judge_endpoint"], "status": "ok", "error": ""}
         if not claims or not refs:
             return {"claim_verdicts": {"verdicts": {}, "summary": judge.summarise({}, len(claims)),
                                        "judge": {**info, "status": "skipped"}}}
-        evidence = build_evidence_index(state.get("search_results", []), state.get("extracted_facts", []), refs)
+        evidence = build_evidence_index(state.get("search_results", []), state.get("extracted_facts", []), refs,
+                                        cited_passage_ids=state.get("cited_passage_ids") or None)
         verdicts: dict[int, dict] = {}
         size = max(1, settings.grounding_judge_batch_size)
         for i in range(0, len(claims), size):
@@ -67,6 +70,6 @@ class GroundingJudgeAgent(BaseAgent):
             info["status"] = "failed"
         return {"claim_verdicts": {
             "verdicts": {str(k): v for k, v in verdicts.items()},
-            "summary": judge.summarise(verdicts, len(extract_claims(report))),
+            "summary": judge.summarise(verdicts, len(claims)),
             "judge": info,
         }}

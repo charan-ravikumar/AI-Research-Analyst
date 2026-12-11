@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S1386505626004120",
+  "title": "Privacy, security, and reliability risks of artificial ...",
+  "snippet": "Nov 15, 2026 \u00b7 Abstract Background Artificial intelligence (AI) is increasingly integrated into healthcare information systems, supporting clinical decision-making, imaging analysis, and predictive modeling. While these applications offer operational and clinical benefits, they also introduce emerging risks to patient privacy, data security, and system ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S258975002400061X",
+  "title": "Ethical and regulatory challenges of large language models in ...",
+  "snippet": "Jun 1, 2024 \u00b7 Archetypal discussions on AI ethics in medicine revolves around poor model accuracy for users not represented in the training data, transparency of models and model-building, accountability for model output, potential model bias, and risk for privacy and confidentiality breaches.2, 3 However, these concerns fail to fully capture distinctive ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://www.researchgate.net/publication/394275058_Data_Privacy_and_Security_Concerns_in_AI-Driven_Healthcare",
+  "title": "Data Privacy and Security Concerns in AI-Driven Healthcare",
+  "snippet": "Aug 4, 2025 \u00b7 This paper critically explores the multifaceted issues surrounding data privacy and security in AI-driven healthcare, identifying key risks, legal challenges, and emerging solutions.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12086438/",
+  "title": "Large Language Models in Medicine: Clinical Applications ...",
+  "snippet": "This study presents a comprehensive review of the clinical applications, technical challenges, and ethical considerations associated with using large language models (LLMs) in medicine. A literature survey of peer-reviewed articles, technical ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42628171/",
+  "title": "Privacy, security, and reliability risks of artificial ...",
+  "snippet": "Nov 15, 2026 \u00b7 Background: Artificial intelligence (AI) is increasingly integrated into healthcare information systems, supporting clinical decision-making, imaging analysis, and predictive modeling. While these applications offer operational and clinical benefits, they also introduce emerging risks to patient privacy, data security, and system reliability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://link.springer.com/article/10.1007/s44163-026-02431-5",
+  "title": "Systemic privacy risks of personal data exposure through ...",
+  "snippet": "Oct 8, 2026 \u00b7 Conversational Large Language Model (LLM) agents, deployed quickly, have exposed unprecedented opportunities for personal information, from health data to financial information, to biometric identifiers. This critical enlightenment review investigates general privacy dangers in each of five areas: data leakage and memorization, adversarial extraction and prompt injection, inference and re ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://paperswithcode.co/paper/2411.14487",
+  "title": "Ensuring Safety and Trust: Analyzing the Risks of Large Language...",
+  "snippet": "However, the risks associated with using LLMs in medical applications have not been systematically characterized. We propose using five key principles for safe and trustworthy medical AI: Truthfulness, Resilience, Fairness, Robustness, and Privacy, along with ten specific aspects.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://jaigp.org/paper/86/markdown",
+  "title": "The Paradigm Shift in Health Sciences Literature: Charting the Future...",
+  "snippet": "Large Language Models present a powerful opportunity to optimize health sciences publishing, offering tools to mitigate reviewer burnout, democratize global scientific writing, and synthesize vast amounts of clinical data.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://link.springer.com/article/10.1007/s00404-025-08065-9",
+  "title": "Large language models and women\u2019s health: a digital companion for...",
+  "snippet": "Addressing concerns such as data security, medical accuracy, and the risk of misinterpretation through continuous oversight and development is essential. LLMs serve as a conduit between general health information and personalized care...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main data privacy, security, and confidentiality risks associated with using large language models in medicine?",
+  "url": "https://app.cochat.ai/papers/10.1016/j.nedt.2024.106121",
+  "title": "A scoping review of ChatGPT's role in healthcare education and...",
+  "snippet": "ChatGPT, large language models, healthcare education, medical research, academic writing, AI co-authorship, AI-generated content verification, data security, AI ethics and regulation, nursing education. MeSH terms.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

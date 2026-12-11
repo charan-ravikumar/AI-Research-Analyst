@@ -13,7 +13,8 @@ from research_analyst.retrieval.arxiv import fetch_pdf_text
 from research_analyst.retrieval.arxiv import relevant as arxiv_relevant
 from research_analyst.retrieval.arxiv import search_arxiv
 from research_analyst.retrieval.fetch import fetch_many
-from research_analyst.retrieval.passages import select_passages
+from research_analyst.models.passage import Passage
+from research_analyst.retrieval.passages import select_passage_spans
 from research_analyst.observability.prompt_store import resolve
 from research_analyst.retrieval.query import parse_llm_queries, rewrite_user_prompt, rules_query
 from research_analyst.retrieval.sources import rank_and_diversify, rrf_fuse
@@ -35,8 +36,8 @@ class SearcherAgent(BaseAgent):
        prior, then a per-domain cap so one site cannot supply all the evidence
        (tools/sources.py).  Unscored/low-quality sources sink, they are not removed.
     4. Fetch: the top ``fetch_top_n`` pages (SSRF-guarded, bounded) are reduced to their BM25
-       best passages for the sub-question and stored in ``SearchResult.full_text``; fetch
-       failures silently keep the snippet.
+       best passages for the sub-question, kept as a list of ``Passage`` (offset + heading) in
+       ``SearchResult.passages``; fetch failures silently keep the snippet.
 
     Reads  : state["current_sub_question"], state["query"]
     Writes : state["search_results"], state["failed_sub_questions"] (when zero results)
@@ -147,7 +148,7 @@ class SearcherAgent(BaseAgent):
                 raw, _ = await self.llm_generate(
                     [{"role": "system", "content": resolve("query-rewrite-system").text},
                      {"role": "user", "content": rewrite_user_prompt(sub_question, topic)}],
-                    state=state,
+                    state=state, role="query_rewrite",
                 )
                 extra = parse_llm_queries(raw, sub_question, extra_slots)
             except BudgetExceeded:
@@ -184,10 +185,9 @@ class SearcherAgent(BaseAgent):
         for r in results:
             text = texts.get(r.url)
             if text:
-                passages = select_passages(sub_question, text, k=settings.fetch_passages_per_source,
-                                           max_chars=settings.evidence_chars_per_source)
+                passages = _passages(r.url, sub_question, text)
                 if passages:
-                    r = r.model_copy(update={"full_text": passages})
+                    r = r.model_copy(update={"passages": passages})
                     n_ok += 1
             out.append(r)
         self.log.info(
@@ -210,13 +210,9 @@ class SearcherAgent(BaseAgent):
         for r in results:
             text = pages.get(r.url)
             if text:
-                passages = select_passages(
-                    sub_question, text,
-                    k=settings.fetch_passages_per_source,
-                    max_chars=settings.evidence_chars_per_source,
-                )
+                passages = _passages(r.url, sub_question, text)
                 if passages:
-                    r = r.model_copy(update={"full_text": passages})
+                    r = r.model_copy(update={"passages": passages})
                     n_ok += 1
             enriched.append(r)
         self.log.info(
@@ -228,3 +224,10 @@ class SearcherAgent(BaseAgent):
         return enriched
 
 
+
+
+def _passages(url: str, sub_question: str, text: str) -> list[Passage]:
+    """The page's BM25-best passages for the sub-question, each kept separately with its offset and heading."""
+    spans = select_passage_spans(sub_question, text, k=settings.fetch_passages_per_source,
+                                 max_chars=settings.evidence_chars_per_source)
+    return [Passage.make(url, off, chunk, head) for off, head, chunk in spans]

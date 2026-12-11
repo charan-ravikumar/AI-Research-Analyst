@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://ar5iv.labs.arxiv.org/html/2406.18346",
+  "title": "[2406.18346] AI Alignment through Reinforcement Learning from...",
+  "snippet": "[?] Reinforcement Learning from Human Feedback (RLHF) presents itself as a straightforward method for ensuring Artificial Intelligence (AI) oversight [?] and AI safety through value alignment.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://huggingface.co/blog/rlhf",
+  "title": "Illustrating Reinforcement Learning from Human Feedback (RLHF)",
+  "snippet": "RLHF: Let\u2019s take it step by step. Reinforcement learning from Human Feedback (also referenced as RL from human preferences) is a challenging concept because it involves a multiple-model training process and different stages of deployment.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://areganti.notion.site/Week-3-Fine-Tuning-LLMs-14ca00d3071f4e528a762f41547868ef",
+  "title": "[Week 3] Fine Tuning LLMs | Notion",
+  "snippet": "Instruction Fine-Tuning. Reinforcement Learning from Human Feedback (RLHF).Fine-tuning helps align the model with the distribution of new data, addressing shifts in data characteristics and improving performance on specific tasks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://medium.com/@adnanmasood/beyond-the-shoggoth-a-response-to-the-monster-inside-chatgpt-and-emergent-misalignment-548bc5977dcd",
+  "title": "Beyond the Shoggoth \u2014 A Response to The Monster Inside... | Medium",
+  "snippet": "Safety fine\u2011tuning works. GPT\u20114, after reinforcement learning from human feedback (RLHF), cuts willingness to produce disallowed content by 82 percent compared with GPT\u20113.5 while raising factual accuracy scores across standard truthfulness benchmarks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://towardsai.com/p/l/langchain-101-part-2d-fine-tuning-llms-with-human-feedback",
+  "title": "LangChain 101: Part 2d. Fine-tuning LLMs with Human Feedback",
+  "snippet": "Fine-tuning with reinforcement learning from human feedback (RLHF) is a technique that improves the performance of LLMs by training them on particular datasets of labeled data ranked by human evaluators.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://www.ibm.com/think/topics/fine-tuning",
+  "title": "What is Fine-Tuning? | IBM",
+  "snippet": "Reinforcement learning from human feedback (RLHF).RLHF, also called reinforcement learning from human preferences , helps fine-tune models for qualities that are complex, ill-defined or difficult to specify through discrete examples.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://rlhfbook.com/",
+  "title": "RLHF Book: Reinforcement Learning from Human Feedback and...",
+  "snippet": "The core of the book details every optimization stage in using RLHF, from starting with instruction tuning to training a reward model and finally all of rejection sampling, reinforcement learning, on-policy distillation, and direct alignment algorithms.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://campus.datacamp.com/courses/reinforcement-learning-from-human-feedback-rlhf/gathering-human-feedback?ex=7",
+  "title": "Here is an example of Active learning:",
+  "snippet": "5. Human in the loop systems. This is where active learning becomes valuable. Active learning optimizes the learning process by selecting the samples that will enable our model to learn more efficiently, thereby reducing the labeling effort required.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://www.linkedin.com/posts/vijaysoundaram_fine-tuning-language-models-with-reinforcement-activity-7391562015212912640-JD76",
+  "title": "Fine-Tuning Language Models with Reinforcement Learning...",
+  "snippet": "2. Reinforcement Learning from Human Feedback (RLHF) Human preference data trains a Reward Model (RM), which then guides fine-tuning through PPO. RLHF was key in aligning early LLMs, making outputs more helpful, factual, and instruction-following.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://educator.scholar.wtf/reinforcement-learning-from-human-feedback-rlhf",
+  "title": "Reinforcement Learning from Human Feedback (RLHF)",
+  "snippet": "RLHF stands for Reinforcement Learning from Human Feedback, a training method that uses human preferences to guide an AI model\u2019s behavior.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

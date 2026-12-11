@@ -5,7 +5,7 @@ import re
 import pytest
 
 from research_analyst.evaluation import harness as H
-from tests.helpers import FakeLLM, make_search
+from tests.helpers import FakeLLM, make_search, reader_answer
 
 
 def _points_in(user_msg: str) -> int:
@@ -31,7 +31,7 @@ def _judge_llm(claims_ok=True, provider="other", model="qwen/qwen3.8-27b", cover
 
 def _cited_fake():
     return FakeLLM(4, {
-        "reader": lambda p, n: json.dumps({"facts": [{"source": 1, "content": "Machine learning shortens drug screening.", "confidence": 0.9}]}),
+        "reader": lambda p, n: reader_answer(p, ("Machine learning shortens drug screening.", "P1")),
         "synth": lambda p, n: json.dumps({"synthesis": "Machine learning shortens early drug screening cycles. [F1]", "contradictions": [], "gaps": []}),
         "writer": lambda p, n: ("## Executive Summary\nShort.\n## Key Findings\n- Machine learning shortens early drug screening cycles [1]\n"
                                 "## Detailed Analysis\nMachine learning shortens early drug screening cycles for many teams [1].\n"
@@ -273,7 +273,7 @@ def test_full_run_replays_identically_from_fixtures(monkeypatch, tmp_path):
         first = asyncio.run(H.run_one("What is X?", cfg, generate=_judge_llm()))
     with H.FixtureStore(tmp_path / "fx").install():                # replay-only
         second = asyncio.run(H.run_one("What is X?", cfg, generate=_judge_llm()))
-    ev = lambda r: sorted((x.url, x.full_text) for x in r["state"]["search_results"])  # noqa: E731
+    ev = lambda r: sorted((x.url, [p.text for p in x.passages]) for x in r["state"]["search_results"])  # noqa: E731
     assert live_calls and rec.recorded > 0 and ev(first) == ev(second)
     assert any(t for _, t in ev(first))                            # page text was fetched, recorded and replayed
 

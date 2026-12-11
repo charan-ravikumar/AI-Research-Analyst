@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://cdn.deepseek.com/policies/en-US/model-algorithm-disclosure.html",
+  "title": "Model Mechanism and Training Methods of DeepSeek",
+  "snippet": "Data Used for DeepSeek Model Training. The capabilities of DeepSeek models are built on high-quality, large-scale, and diverse data sources.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://www.linkedin.com/posts/shubhambaid21_why-language-models-hallucinatepdf-activity-7370142182210654208-BwYA",
+  "title": "Why Do Language Models \u201cHallucinate\u201d? | Shubham Baid",
+  "snippet": "Why language models hallucinate and what to do about it (short take) Stop rewarding LLMs for guessing. OpenAI argues hallucinations persist because most training/evals reward confidence and penalize uncertainty\u2014so models learn to bluff.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://onmine.io/unraveling-large-language-model-hallucinations/",
+  "title": "Unraveling Large Language Model Hallucinations \u2013 ONMINE",
+  "snippet": "Large language model hallucinations are inherent consequences of the training pipeline, particularly arising from the supervised fine-tuning stage.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://arxiv.org/pdf/2311.05232",
+  "title": "A Survey on Hallucination in Large Language Models: Principles...",
+  "snippet": "LLMs undergo three primary training stages: pre-training, supervised fine-tuning (SFT), and reinforcement learning from human feedback (RLHF). Analyzing these stages provides insight into hallucination origins in LLMs, as each stage equips the model with specific capabilities.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1874603/full",
+  "title": "Frontiers | Trustworthy and efficient generative AI and large language...",
+  "snippet": "Generative models are trained to predict a distribution of tokens over vast corpora of data, acquiring linguistic and world knowledge to be fine-tuned or prompted to complete tasks. 2.2 Large language models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://openai.com/index/why-language-models-hallucinate/",
+  "title": "Why language models hallucinate | OpenAI",
+  "snippet": "Language models first learn through pretraining, a process of predicting the next word in huge amounts of text. Unlike traditional machine learning problems, there are no \u201ctrue/false\u201d labels attached to each statement.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://www.baeldung.com/cs/llm-fix-hallucinations-why-happen",
+  "title": "Hallucinations in Large Language Models: Causes, Challenges, and...",
+  "snippet": "3.1. Training Data Issues. Large language models analyze vast quantities of textual data. The quality and accuracy of these data aren\u2019t consistent.Some methods can help mitigate hallucinations in large language models. 4.1. Enhancing Training Data Quality.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://gotrendwave.com/videos/how-large-language-models-actually-work",
+  "title": "How Large Language Models Actually Work: An Easy Technical...",
+  "snippet": "How Are LLMs Trained? (Pre-Training vs. Fine-Tuning)Q1: Why do large language models hallucinate?Q2: What is the difference between open-weights and closed models?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://arstechnica.com/information-technology/2023/04/why-ai-chatbots-are-the-ultimate-bs-machines-and-how-people-hope-to-fix-them/",
+  "title": "Why ChatGPT and Bing Chat are so good at making... - Ars Technica",
+  "snippet": "\u201cHallucinations\u201d\u2014a loaded term in AI. AI chatbots such as OpenAI\u2019s ChatGPT rely on a type of AI called a \u201clarge language model\u201d (LLM) to generate their responses.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary data-centric and pre-training methods used to minimize large language model hallucinations?",
+  "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+  "title": "Pretraining Data Can Play a Large Role in Misalignment",
+  "snippet": "Among a larger set of pretraining data, this probe mostly flagged code about shutdowns, watchdogs, and key exfiltration. This suggests that the behavior draws on concepts the model learned from alignment faking text, although it does not demonstrate that this text caused the behavior.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

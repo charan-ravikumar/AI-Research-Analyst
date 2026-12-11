@@ -45,7 +45,10 @@ def configured_models() -> list[str]:
     from research_analyst.llm.judge import judge_target  # noqa: PLC0415
     provider, judge = judge_target()
     extra = (judge,) if provider == "gemini" else ()
-    return list(dict.fromkeys(m for m in (settings.gemini_fast_model, settings.gemini_strong_model, *extra) if m))
+    from research_analyst.config import _pairs  # noqa: PLC0415
+    per_agent = tuple(_pairs(settings.agent_models).values())          # AGENT_MODELS overrides are checked too
+    return list(dict.fromkeys(m for m in (settings.gemini_fast_model, settings.gemini_strong_model, *extra, *per_agent)
+                              if m))
 
 
 def check_models(force: bool = False) -> ModelCheck:
