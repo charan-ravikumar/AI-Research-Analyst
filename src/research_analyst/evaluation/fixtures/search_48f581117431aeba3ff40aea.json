@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://arxiv.org/abs/2401.01313",
+  "title": "[2401.01313] A Comprehensive Survey of Hallucination ...(PDF) Benchmarking Hallucination Mitigation Techniques in ...Hallucination detection, verification, and correction in ...A Comprehensive Survey of Hallucination Mitigation Techniques ...Large language models hallucination: A comprehensive surveyThe rise of hallucination in large language models ... - Springer(PDF) A review of methods for alleviating hallucination ...",
+  "snippet": "Jan 2, 2024 \u00b7 This classification helps distinguish the diverse approaches specifically designed to tackle hallucination issues in LLMs. Additionally, we analyze the challenges and limitations inherent in these techniques, providing a solid foundation for future research in addressing hallucinations and related phenomena within the realm of LLMs. May 4, 2026 \u00b7 Hallucinations defined as factually incorrect or fabricated outputs remain a critical limitation of Large Language Models (LLMs), significantly undermining their reliability in high-stakes ... Sep 1, 2026 \u00b7 Lastly, we highlight important limitations of existing approaches along with potential future research directions, such as scaling verification, multilingual reasoning, real-time verification, and privacy-enhanced trusted artificial intelligence systems. Jan 3, 2024 \u00b7 This classification helps distinguish the diverse approaches specifically designed to tackle hallucination issues in LLMs. Additionally, we analyze the challenges and limitations inherent in these techniques, providing a solid foundation for future research in addressing hallucinations and related phenomena within the realm of LLMs. Aug 1, 2026 \u00b7 Large language models (LLMs) have transformed natural language processing, achieving remarkable performance across diverse tasks. However, their impressive fluency often comes at the cost of producing false or fabricated information, a phenomenon known as hallucination. Hallucination refers to the generation of content by an LLM that is fluent and syntactically correct but factually inaccurate ... Feb 2, 2026 \u00b7 It stands out by comprehensively analysing techniques, datasets, and evaluation metrics used in experimenting with hallucinations. The findings of this SLR provide a roadmap for researchers and practitioners to enhance the reliability of LLMs and guide the development of robust, context-sensitive hallucination solutions. Jul 16, 2024 \u00b7 Third, we critically assess existing detection and evaluation approaches, highlighting limitations of current benchmarks, taxonomic ambiguities, and the lack of mechanism-aware evaluation protocols. Do hallucinations undermine the reliability and trustworthiness of LLMs? Hallucinations undermine the reliability and trustworthiness of LLMs, especially in domains requiring factual accuracy. This survey provides a comprehensive review of research on hallucination in LLMs, with a focus on causes, detection, and mitigation. How to reduce the occurrence of hallucinations in the generated outputs? In terms of hallucination, the techniques aim to reduce the occurrence of hallucinations in the generated outputs by guiding the generation phase towards authentic or context-specific generation Lango and Dusek (2023). The following techniques make use of the decoding strategy: Do large language models exhibit hallucination in abstractive summarization tasks? SynTra: Large language models (LLMs) often exhibit hallucination in abstractive summarization tasks, even when the necessary information is present. Addressing this challenge is difficult due to the intricate evaluation of hallucination during optimization. Can self-learning reduce hallucination in LLMs? Small errors could lead to harm, revealing the LLMs\u2019 lack of actual comprehension despite advances in self-learning. This paper presents a comprehensive survey of over thirty-two techniques developed to mitigate hallucination in LLMs.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://www.researchgate.net/publication/404529430_Benchmarking_Hallucination_Mitigation_Techniques_in_Large_Language_Models_A_Comparative_Study",
+  "title": "(PDF) Benchmarking Hallucination Mitigation Techniques in ...",
+  "snippet": "May 4, 2026 \u00b7 Hallucinations defined as factually incorrect or fabricated outputs remain a critical limitation of Large Language Models (LLMs), significantly undermining their reliability in high-stakes ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2949719126000361",
+  "title": "Hallucination detection, verification, and correction in ...",
+  "snippet": "Sep 1, 2026 \u00b7 Lastly, we highlight important limitations of existing approaches along with potential future research directions, such as scaling verification, multilingual reasoning, real-time verification, and privacy-enhanced trusted artificial intelligence systems.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://arxiv.org/html/2401.01313v2",
+  "title": "A Comprehensive Survey of Hallucination Mitigation Techniques ...",
+  "snippet": "Jan 3, 2024 \u00b7 This classification helps distinguish the diverse approaches specifically designed to tackle hallucination issues in LLMs. Additionally, we analyze the challenges and limitations inherent in these techniques, providing a solid foundation for future research in addressing hallucinations and related phenomena within the realm of LLMs.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S157401372600078X",
+  "title": "Large language models hallucination: A comprehensive survey",
+  "snippet": "Aug 1, 2026 \u00b7 Large language models (LLMs) have transformed natural language processing, achieving remarkable performance across diverse tasks. However, their impressive fluency often comes at the cost of producing false or fabricated information, a phenomenon known as hallucination. Hallucination refers to the generation of content by an LLM that is fluent and syntactically correct but factually inaccurate ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://link.springer.com/article/10.1007/s10586-025-05891-z",
+  "title": "The rise of hallucination in large language models ... - Springer",
+  "snippet": "Feb 2, 2026 \u00b7 It stands out by comprehensively analysing techniques, datasets, and evaluation metrics used in experimenting with hallucinations. The findings of this SLR provide a roadmap for researchers and practitioners to enhance the reliability of LLMs and guide the development of robust, context-sensitive hallucination solutions.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://www.researchgate.net/publication/382296850_A_review_of_methods_for_alleviating_hallucination_issues_in_large_language_models",
+  "title": "(PDF) A review of methods for alleviating hallucination ...",
+  "snippet": "Jul 16, 2024 \u00b7 Third, we critically assess existing detection and evaluation approaches, highlighting limitations of current benchmarks, taxonomic ambiguities, and the lack of mechanism-aware evaluation protocols.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://magnimindacademy.com/blog/how-to-reduce-llm-hallucinations-with-agentic-ai-simple-techniques-for-making-large-language-models-more-reliable",
+  "title": "How to Reduce LLM Hallucinations with Agentic AI...",
+  "snippet": "Techniques to Reduce LLM Hallucinations. Reducing hallucinations in Large Language Models (LLMs) requires a combination of structured reasoning, external verification, and advanced prompting techniques.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://arxiv.org/html/2507.19024",
+  "title": "A Survey of Multimodal Hallucination Evaluation and Detection",
+  "snippet": "Then we provide an overview of existing hallucination evaluation benchmarks for both T2I and I2T tasks, highlighting their construction process, evaluation objectives, and employed metrics.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the current limitations and trade-offs of existing hallucination reduction techniques, particularly regarding computational overhead and model creativity?",
+  "url": "https://www.researchgate.net/publication/396942558_DHCP_Detecting_Hallucinations_by_Cross-modal_Attention_Pattern_in_Large_Vision-Language_Models",
+  "title": "DHCP: Detecting Hallucinations by Cross-modal Attention Pattern in...",
+  "snippet": "The former suffer from high computational overhead and are limited by external resource quality, while the latter capture only limited facets of model uncertainty and fail to sufficiently explore the rich internal signals associated with the diverse failure modes.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

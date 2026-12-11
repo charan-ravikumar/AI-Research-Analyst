@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://www.nature.com/articles/s41588-025-02428-3.pdf",
+  "title": "Measurement and clinical interpretation of CRISPR off-targets",
+  "snippet": "With any new therapy, there is appropriate concern for potential adverse effects. CRISPR and other genetic therapies raise the possibility of genome-related adverse events. As these therapeutics ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2162253125001908",
+  "title": "Off-target effects in CRISPR-Cas genome editing for human ...",
+  "snippet": "Sep 9, 2025 \u00b7 Targeted nucleases, primarily CRISPR-Cas-based systems, have revolutionized genome editing by enabling precise modification of target genes or transcripts. Many pre-clinical and clinical studies leverage this technology to develop treatments for human diseases; however, substantial off-target genotoxicity concerns delay its clinical translation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://www.nature.com/articles/s41588-025-02428-3",
+  "title": "Measurement and clinical interpretation of CRISPR off-targets",
+  "snippet": "Nov 24, 2025 \u00b7 Genome-related adverse events are an inherent risk of CRISPR genetic therapies, including off-target edits.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://link.springer.com/article/10.1007/s43441-022-00481-2",
+  "title": "Analysis of Off-target Effects and Risk Assessment Leading ...",
+  "snippet": "Nov 24, 2022 \u00b7 Objective Concerns about off-target effects (OTEs) of genomic DNA cleavages by gene-editing enzymes have been raised, especially for OTEs that go undetected due to technical limitations. Since no explicit guidelines have been in place for risk assessment of OTEs, the regulatory authorities\u2019 concept of an acceptable evaluation scheme for OTEs in the investigational drug application (IND) has ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41241768/",
+  "title": "Guarding the genome: strategies for off-target detection and ...",
+  "snippet": "Introduction: CRISPR-based genome editing has revolutionized molecular diagnostics and therapeutic applications, offering precise genetic modifications. However, off-target effects remain a significant challenge, potentially leading to unintended mutations and genomic instability. Addressing these concerns is crucial for ensuring the clinical safety and efficacy of CRISPR technologies. Areas ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38390600/",
+  "title": "Beyond the promise: evaluating and mitigating off-target ...",
+  "snippet": "Jan 18, 2024 \u00b7 In recent years, a wide range of methods has been developed to detect unwanted effects of CRISPR-Cas nuclease activity. In this review, we summarize the different methods for off-target assessment, discuss their strengths and limitations, and highlight strategies to improve the safety of CRISPR systems.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12325979/",
+  "title": "The hidden risks of CRISPR/Cas: structural variations and ...",
+  "snippet": "These undervalued genomic alterations raise substantial safety concerns for clinical translation. As more CRISPR-based therapies progress toward the clinic, understanding and mitigating these risks is paramount.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://hal.science/hal-05158475v1/document",
+  "title": "ON-Target Adverse Events of CRISPR-Cas9 Nuclease: More Chaotic...",
+  "snippet": "The holy grail of gene therapy is to correct mutated genes by precise genome editing that respects the endog-enous promoter and its physiological regulation. This is now feasible with engineered DNA endonucleases that.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2023.1292452/full",
+  "title": "Frontiers | Current trends of clinical trials involving CRISPR/Cas...",
+  "snippet": "Among these CRISPR-based clinical trials, genetic disease and non-genetic disease account for 35 and 65%, respectively.High-throughput profiling of off-target DNA cleavage reveals RNA-programmed Cas9 nuclease specificity. Nat Biotechnol.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What safety concerns, such as off-target effects, have been documented in recent clinical trials of CRISPR therapies?",
+  "url": "https://www.researchgate.net/publication/404259492_Deep_learning-driven_prediction_of_on-target_activity_off-target_risk_and_repair_outcomes_in_CRISPRCas9_current_landscape_and_multi-scale_perspectives",
+  "title": "(PDF) Deep learning\u2013driven prediction of on-target activity, off-target...",
+  "snippet": "Achieving high on-target efficiency while minimizing off-target activity is critical for translating CRISPR/Cas9 into reliable experimental and therapeutic applications.Genome-related adverse events are an inherent risk of CRISPR genetic therapies, including off-target edits.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

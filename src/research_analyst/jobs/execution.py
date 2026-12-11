@@ -3,7 +3,8 @@ jobs/execution.py — run ONE stage of a run from wherever its checkpoint says i
 
 The same call handles a first attempt and a redelivery after a crash: the checkpoint, not the job, decides what is
 left to do.  Sub-question branches that finished before a crash are stored as pending writes, so LangGraph does not
-run them again; a branch that was in flight starts over.
+run them again; a branch that was in flight resumes at the stage it was in (each branch is a subgraph whose search,
+read and synthesize stages are checkpointed separately).
 """
 from __future__ import annotations
 
@@ -14,8 +15,7 @@ from langgraph.types import Command
 from research_analyst.jobs import store as S
 from research_analyst.models.research_state import new_research_state
 from research_analyst.observability.progress import progress
-
-_BRANCH_NODE = "process_sub_question"
+from research_analyst.pipeline.nodes.branch import BRANCH_NODE, STAGES
 
 
 class RunStateMissing(RuntimeError):
@@ -32,7 +32,7 @@ async def execute_stage(graph: Any, stage: str, record: dict[str, Any]) -> tuple
     run_id = record["run_id"]
     rounds = int(record.get("review_rounds") or 0)
     cfg = run_config(run_id, rounds)
-    snapshot = await graph.aget_state(cfg)
+    snapshot = await graph.aget_state(cfg, subgraphs=True)        # subgraphs: the in-flight branches' stages too
 
     if stage == S.PLAN:
         if snapshot.interrupts:                       # planned, but the worker died before reporting it
@@ -57,7 +57,12 @@ def _restore_progress(run_id: str, snapshot: Any, n_branches: int, review_rounds
     progress.start(run_id, n_branches, review_rounds)
     if snapshot.interrupts or "plan_approval" in snapshot.next:
         return
-    branches = [t for t in snapshot.tasks if t.name == _BRANCH_NODE]
+    branches = [t for t in snapshot.tasks if t.name == BRANCH_NODE]
     finished = sum(1 for t in branches if t.result is not None) if branches else n_branches
     for _ in range(finished):
         progress.branch(run_id).close("Resumed: reusing finished research")
+    for task in branches:                     # a branch in flight: count the stages its checkpoint already holds
+        values = getattr(task.state, "values", None) if task.result is None else None
+        done = sum(1 for key in ("search_out", "read_out") if values and values.get(key))
+        if done:
+            progress.advance(run_id, "branches", min(done, len(STAGES) - 1), "Resumed: reusing finished stages")

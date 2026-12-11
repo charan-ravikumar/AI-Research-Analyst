@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://wispaper.ai/en/research/can-fine-tuning-reliably-fix-llm-hallucinations",
+  "title": "Can fine-tuning reliably fix LLM hallucinations?",
+  "snippet": "Fine-tuning alone does not reliably fix LLM hallucinations and can even worsen them. Evidence shows it introduces new factual errors, though targeted methods like retrieval-augmented generation and specialized tuning show promise. Direct answer.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://pub.towardsai.net/beyond-the-hype-how-rag-is-revolutionizing-llm-accuracy-and-combating-hallucinations-61ef5b3e554a",
+  "title": "Beyond the Hype: How RAG is Revolutionizing LLM... | Towards AI",
+  "snippet": "Fine-Tuning (Supervised Fine-Tuning \u2014 SFT). Fine-tuning involves continuing the training of a pre-trained LLM on a smaller, domain-specific dataset (e.g., a corpus of legal cases, medical journals, or company-specific documents).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://www.databricks.com/blog/what-is-retrieval-augmented-generation",
+  "title": "What is Retrieval Augmented Generation (RAG)? | Databricks",
+  "snippet": "Retrieval augmented generation (RAG) grounds LLM outputs in external data, reducing hallucinations and enabling accurate, domain-specific AI responses.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://github.com/cognitivetech/llm-research-summaries/blob/main/retrieval-augmented-rag/Self-Improving-Retrieval-Augmented-Generation-for-Adapting-Large-Language-Models-to-Specialized-Domains_2410.17952v1.md",
+  "title": "github.com/cognitivetech/llm-research-summaries/blob/main/retrieval...",
+  "snippet": "Fine-tune LLM on retrieval-related data first. Generate pseudo-labeled tuples by extracting candidate answers from corpus and generating questions conditioned on document and answer. Filter pseudo-labeled examples with round-trip consistency before further fine-tuning the LLM.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://ai.plainenglish.io/rag-vs-fine-tuning-which-one-actually-makes-ai-smarter-19efe30b6f76",
+  "title": "RAG vs Fine-Tuning: Which One Actually Makes AI Smarter?",
+  "snippet": "Retrieval-Augmented Generation (RAG). Fine-Tuning. Both methods help customize AI models, but they work in fundamentally different ways.Fine-tuned LLM for task behavior and tone. RAG pipeline for retrieving relevant knowledge. LLM generates context-aware responses.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://hetsevalia.medium.com/rag-or-fine-tuning-heres-how-to-decide-c3241b9999a3",
+  "title": "RAG or Fine-Tuning? Here\u2019s How to Decide | by Het Sevalia | Medium",
+  "snippet": "\u00b7 Fine-Tune \u2192 changing the model\u2019s behaviour. \u00b7 RAG (Retrieval-Augmented Generation) \u2192 giving the model better context. To relate1. Supervised Fine-Tuning (SFT): Train on input \u2192 ideal output pairs. 2. Instruction tuning: Teach task patterns via structured examples.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://growai.in/rag-vs-fine-tuning-llm-2026/",
+  "title": "RAG vs Fine-Tuning 2026: When to Use Each for LLM... | GrowAI",
+  "snippet": "RAG vs fine-tuning LLM 2026: 70% of Indian enterprise LLM apps use RAG.Direct Answer: If your LLM application needs access to current, company-specific data without retraining the model, use RAG (Retrieval-Augmented Generation).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://liner.com/review/dawn-after-dark-empirical-study-on-factuality-hallucination-in-large",
+  "title": "The Dawn After the Dark: An Empirical Study on Factuality...",
+  "snippet": "The study systematically implements and examines widely used techniques, including RLHF, retrieval augmentation, self-reflexion, advanced decoding, and prompt improvement, to mitigate LLM hallucinations.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://tuananhbui89.github.io/blog/2025/llm-agents-lec03/",
+  "title": "Agent 03 - Stanford Webinar - Agentic AI - A Progression of Language...",
+  "snippet": "Fine-tuning data requirements depend on task complexityRetrieval-augmented generation (RAG) and indexing workflowEvaluating agents: beyond single-shot LLM judgment",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How does Retrieval-Augmented Generation (RAG) compare to supervised fine-tuning (SFT) in terms of reducing factual errors in LLM outputs?",
+  "url": "https://ingramhaus.com/grounding-prompts-in-generative-ai-citing-sources-with-retrieval-augmented-generation",
+  "title": "Grounding Prompts in Generative AI: Citing Sources with...",
+  "snippet": "Learn how grounding prompts with Retrieval-Augmented Generation (RAG) reduces AI hallucinations by 63%. Explore RAG architecture, implementation challenges, and best practices for enterprise accuracy.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://arkangel.ai/resources/blog/large-language-models-in-healthcare-navigating-promise-and-l",
+  "title": "Large Language Models in Healthcare: Navigating... - Arkangel AI",
+  "snippet": "Models such as GPT and related architectures have rapidly moved from experimental demonstrations to pilots in medical applications, including ambient clinical documentation, chart summarization, patient messaging support, and coding assistance.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://gorod.it.com/large-language-models-in-healthcare-transforming-tech/",
+  "title": "Large Language Models in Healthcare: Transforming... - GOROD Home",
+  "snippet": "Large language models trained on clinical data are increasingly reliable for triage.Traditional clinical decision support systems relied on rigid rule engines. LLMs process unstructured data, such as clinical notes, imaging reports, and patient messages, and dynamically surface insights.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://healthtech.garden/topics/digital-health/language-model-use-in-healthcare",
+  "title": "Language Model Use in Healthcare",
+  "snippet": "This approach spans AI-generated clinical documentation, real-time speech-to-text conversion, and multimodal data analysis to enhance diagnostic accuracy and operational efficiency.Large language models and conversational AI in nursing practice: a narrative review of English.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://www.researchgate.net/publication/395464618_Large_language_models_as_mental_health_providers",
+  "title": "(PDF) Large language models as mental health providers",
+  "snippet": "The applications of large language models in mental health: scoping review. J Med Internet Res 2025; 27: e69284.These studies, encompassing applications such as clinical assistance, counseling, therapy, and emotional support, show initial promises.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://link.springer.com/article/10.1007/s11604-024-01712-2",
+  "title": "Structured clinical reasoning prompt enhances LLM\u2019s diagnostic...",
+  "snippet": "Purpose Large Language Models (LLMs) show promise in medical diagnosis, but their performance varies with prompting. Recent studies suggest that modifying prompts may enhance diagnostic capabilities.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://bhakta-works.medium.com/recent-advances-in-medical-language-and-vision-language-models-an-analytical-perspective-87c065471bc0",
+  "title": "Recent Advances in Medical Language and Vision-Language Models...",
+  "snippet": "Advancements in autoregressive large language models (LLMs) and vision-language models (VLMs) have sparked significant interest among medical practitioners due to their potential to transform various aspects of clinical practice, including medical diagnosis...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://www.johnsnowlabs.com/generative-ai-healthcare/",
+  "title": "Generative AI in Healthcare: Use Cases, Benefits, Challenges of GenAI...",
+  "snippet": "This advancement will improve diagnostics, clinical decision support, and medical imaging analysis.What are the applications of Medical Simulations with GenAI. Gen AI-based medical simulations are an effective way to improve and develop healthcare professionals\u2019 skills.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://aclanthology.org/2025.emnlp-industry.127.pdf",
+  "title": "CLARITY: Clinical Assistant for Routing, Inference, and Triage",
+  "snippet": "These models demonstrate potential to improve diagnostic accuracy, optimize clinical workflows, and enhance the overall experi-ence for patients and physicians. Dialog systems powered by LLMs are particularly promising, as they are capable of automating routine tasks...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1775464/full",
+  "title": "Frontiers | Artificial intelligence in the psychologist\u2019s toolkit: Psypilot as.....",
+  "snippet": "AI, artificial intelligence, clinical decision support, large language models, measurement-based care, precision mental health. Citation.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary clinical applications of large language models, such as clinical documentation and diagnostic support?",
+  "url": "https://toloka.ai/blog/history-of-llms/",
+  "title": "History of LLMs: Complete Timeline & Evolution (1950-2026)",
+  "snippet": "Specialized models like MedPaLM are reducing clinical documentation time by 40% in US hospitals. LLMs assist with medical record summarization, diagnostic support, and patient communication. Domain-specific fine-tuning ensures accuracy in high-stakes medical contexts.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

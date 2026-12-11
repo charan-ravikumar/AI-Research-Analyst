@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://hyper.ai/en/news/28124",
+  "title": "Machine Learning vs. Numerical Weather Prediction: How... | HyperAI",
+  "snippet": "Numerical weather forecasting is the mainstream method of weather forecasting. It uses numerical integration to solve the state of the earth system grid by grid, which is a process of deductive reasoning.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.linkedin.com/posts/soranoai_weatherforecasting-artificialintelligence-activity-7353863806424412160-quPK",
+  "title": "AI vs NWP: Can AI Predict Extreme Weather? | SoranoAI... | LinkedIn",
+  "snippet": "Predicting Extreme Weather - AI vs NWP (Numerical Weather Predictions) Here's what energy traders and meteorologists are actually telling us: At SoranoAI, our extensive interviews reveal a critical distinction that cuts through the AI hype...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.academicjobs.com/research-publication-news/physics-models-beat-ai-in-extreme-weather-forecasts-or-academicjobs-17227",
+  "title": "Physics Models Beat AI in Extreme Weather Forecasts",
+  "snippet": "Understanding the Shift in Weather Forecasting Paradigms. Weather forecasting has undergone a remarkable transformation over the past decade, evolving from purely physics-driven simulations to the integration of artificial intelligence technologies.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.futurity.org/extreme-weather-artificial-intelligence-2273862/",
+  "title": "AI learns to predict extreme weather the old-school way - Futurity",
+  "snippet": "machine learning. prediction. weather.Predicting weather patterns. The accuracy of day-to-day weather forecasts has improved steadily since the advent of computer-based numerical weather prediction (NWP) in the 1950s.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.researchgate.net/publication/386098670_Artificial_Intelligence_and_Numerical_Weather_Prediction_Models_A_Technical_Survey",
+  "title": "(PDF) Artificial Intelligence and Numerical Weather Prediction...",
+  "snippet": "Machine learning-enabled weather. forecasting for real-time radioactive transport and contamination prediction.Traditional numerical weather prediction (NWP) models struggle with extreme heat for medium-range and subseasonal-to-seasonal (S2S) timescales.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2023/rise-machine-learning-weather-forecasting",
+  "title": "The rise of machine learning in weather forecasting | ECMWF",
+  "snippet": "ML-based weather prediction models have developed rapidly over the last year with exciting results.Pangu-Weather and FourCastNet were trained to minimise RMSE. Training towards this type of objective can smooth out predictions and it penalises forecasts of extremes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.channelnews.com.au/is-google-set-to-become-the-new-bom-with-better-weather-accuracy/",
+  "title": "Is Google Set To Become The New BOM, With Better Weather...",
+  "snippet": "\u201cTraditionally, weather forecasts have been based on numerical weather prediction (NWP), which relies on physics-based simulations of the atmosphere.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://blog.insightginie.com/physics-based-models-beat-ai-in-extreme-weather-forecasts/",
+  "title": "Physics-Based Models Beat AI in Extreme Weather Forecasts",
+  "snippet": "The Enduring Strength of Numerical Weather Prediction. Despite the hype surrounding generative AI and deep learning, physics-based models remain the gold standard for high-stakes forecasting.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/machine-learning-technology-boosts-analog-weather-forecasting",
+  "title": "Machine learning technology boosts analog weather forecasting",
+  "snippet": "Analog forecasting is an alternative to numerical weathering prediction (NWP), which uses computer models to simulate how initial weather conditions will evolve in the days or weeks ahead.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models in forecasting accuracy for extreme weather events?",
+  "url": "https://gmd.copernicus.org/articles/16/6433/2023/",
+  "title": "GMD - Machine learning for numerical weather and climate...",
+  "snippet": "Machine learning (ML) is increasing in popularity in the field of weather and climate modelling. Applications range from improved solvers and preconditioners, to parameterization scheme emulation and replacement, and more recently even to full ML-based weather and climate...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

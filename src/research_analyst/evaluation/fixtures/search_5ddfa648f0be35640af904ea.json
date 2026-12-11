@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://www.academia.edu/167147195/Quantum_Error_Correction_and_Fault_Tolerant_Quantum_Computing_Principles_Progress_and_Future_Directions",
+  "title": "(PDF) Quantum Error Correction and Fault-Tolerant Quantum...",
+  "snippet": "Quantum Error Correction (QEC) codes (Quantum Error Correction (QEC) Codes [Unpublished pre-doctoral III. technical reports]. Gebze Technical University, Kocaeli, T\u00fcrkiye [319, 461, 481, 482]) aim to preserve the integrity of quantum information by actively detecting and correcting...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://www.linkedin.com/posts/marinivezic_atom-computing-achieves-toric-code-error-activity-7468627115530375168-yNV9",
+  "title": "Atom Computing Achieves Toric Code Error Correction | Marin Ivezic",
+  "snippet": "Every quantum error correction experiment to date has used codes that work on a flat grid. Atom Computing just broke that pattern. Their new paper demonstrates sustained quantum error correction using a toric code on a neutral-atom processor.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://arxiv.org/html/2510.19928v2",
+  "title": "Mind the gaps: The fraught road to quantum advantage",
+  "snippet": "Quantum codes are usefully characterized by the notation.Continuing progress in quantum error correction and fault tolerance will soon enable quantum technology to enter the megaquop regime in which circuits with a million or more two-qubit gates can be executed reliably [12] .",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://www.preprints.org/manuscript/202604.2029",
+  "title": "Information-Theoretic Framework for Quantum State... | Preprints.org",
+  "snippet": "The surface code, as the topological quantum error correcting code most deeply studied at present, has a two-dimensional lattice structure that only requires coupling between nearest-neighbor qubits...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
+  "title": "New study improves error correction in quantum systems | MIT News",
+  "snippet": "Cracking the code. One popular way scientists protect quantum information from errors is to encode it using quantum Tanner codes.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://www.etavrian.com/news/google-dynamic-surface-codes-willow-milestone",
+  "title": "Google tests dynamic surface codes on Willow - what changed inside...",
+  "snippet": "Surface codes are the quantum error correction scheme used in Google's Willow experiments.Google links these surface code advances with recent color code operation and a verifiable quantum advantage experiment on Willow.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://www.kuleui.com/news/bringing-the-magic-google-breaks-open-a-bottleneck-in-quantum-computing-09lr676i",
+  "title": "Google Breaks Open a Major Quantum Computing Bottleneck with...",
+  "snippet": "Additionally, the team successfully switched between quantum error correction methods, grafting states from a distance-3 color code to a distance-5 surface code on the Willow processor. While significant scaling challenges remain, this experimental milestone brings...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://quantumcomputing.stackexchange.com/questions/46442/has-there-been-a-recent-breakthrough-in-experimental-quantum-computing-that-make",
+  "title": "error correction - Has there been a recent breakthrough in...",
+  "snippet": "For example, Google\u2019s Quantum error correction below the surface code threshold demonstrates improving a logical memory by increasing code distance.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://www.eetasia.com/embeddedblog-photonic-quantum-error-correction-breakthrough/",
+  "title": "Photonic Quantum Error Correction Breakthrough - EE Times Asia",
+  "snippet": "Quantum-error-correction (QEC) codes address these challenges by encoding quantum information across multiple physical qubits.Some of the most promising approaches include surface codes, color codes, cat codes, and quantum low-density parity-check (QLDPC) codes.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the most significant experimental milestones achieved in quantum error correction codes, such as surface codes or color codes, over the last five years?",
+  "url": "https://www.itechguides.com/google-demos-next-gen-error-correction-with-willow-quantum-tech-what-the-milestone-really-means/",
+  "title": "Google demos next-gen error correction with Willow quantum tech...",
+  "snippet": "Google did not eliminate quantum errors. Google demonstrated that the measured logical error behavior improved with code distance under the experiment\u2019s particular code, noise conditions, decoder, and operating procedures. How does quantum error correction work?",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

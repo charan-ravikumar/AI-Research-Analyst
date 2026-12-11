@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://grokipedia.com/page/Decoding-time_interventions",
+  "title": "Decoding-time interventions \u2014 Grokipedia",
+  "snippet": "Decoding-time interventions refer to a collection of techniques applied during the inference phase of large language models (LLMs) to mitigate hallucinations\u2014factually incorrect or unsupported outpu",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://arxiv.org/pdf/2509.06982",
+  "title": "CARE: Decoding Time Safety Alignment via Rollback and ...",
+  "snippet": "The framework achieves a superior safety-quality trade-off by using its guard model for precise interventions, its rollback mechanism for timely corrections, and our novel introspection method for effective self-correction.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://ojs.aaai.org/index.php/AAAI/article/view/34751/36906",
+  "title": "Improving Factuality in Large Language Models via Decoding ...",
+  "snippet": "In addition, hallucinations typically exhibit multifaceted patterns in downstream tasks, limiting the model's holistic performance across tasks. In this paper, we propose a Comparator-driven Decoding-Time (CDT) framework to alleviate the response hallucination.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://kili-technology.com/blog/understanding-llm-hallucinations-and-how-to-mitigate-them",
+  "title": "Understanding LLM Hallucinations and how to mitigate them",
+  "snippet": "Explore the phenomenon of Large Language Model (LLM) hallucination in-depth, discovering real-world examples, causes, and mitigation strategies. Understand the potential adverse outcomes in fact-driven fields like law, healthcare, and finance.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://www.voiceflow.com/blog/prevent-llm-hallucinations",
+  "title": "How to Prevent LLM Hallucinations: 5 Proven Strategies",
+  "snippet": "Prevent LLM hallucinations with 5 key strategies. Learn how RAG, human feedback, and guardrails help improve accuracy in large language models.They might present a wrong answer with the same confidence as a correct one. Types of Information That Cause the Most Hallucinations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://www.turing.com/resources/minimize-llm-hallucinations-strategy",
+  "title": "Key Strategies to Minimize LLM Hallucinations: Expert Insights",
+  "snippet": "Discover the latest strategies to address LLM hallucinations effectively, boosting model accuracy and reliability. Our guide provides a detailed approach to overcoming common LLM challenges.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://repositum.tuwien.at/bitstream/20.500.12708/230836/1/Dolci-2026-Reducing+LLM+Hallucinations+with+Knowledge+Graphs+A+Survey-ao.pdf",
+  "title": "Reducing LLM Hallucinations with Knowledge Graphs: A Survey",
+  "snippet": "In this survey, we present a literature review on reducing LLM hallucination with KGs, presenting a comprehensive taxonomy to organize existing methods according to the stage at which the KG intervention occurs: during model training, at inference time, or after generation.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://www.lakera.ai/blog/guide-to-hallucinations-in-large-language-models",
+  "title": "LLM Hallucinations in 2026: How to Understand and Tackle AI\u2019s Most...",
+  "snippet": "Summary & Key Takeaways. LLM hallucinations remain a persistent challenge, but our approach has changed. Classic causes such as noisy data, architectural quirks, and decoding randomness still matter, but the latest research reframes hallucinations as a systemic incentive issue.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://medium.com/@QuarkAndCode/llm-hallucinations-explained-causes-risks-how-to-prevent-them-8040adeb4f8f",
+  "title": "LLM Hallucinations Explained: Causes, Risks & How to... | Medium",
+  "snippet": "At the same time, the very mechanism that enables LLMs to generate creative, fluent text is also what makes hallucinations difficult to eliminate entirely. This article breaks down: what \u201challucination\u201d means in practice, why it happens (from training incentives to architecture and decoding)",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What role do decoding-time interventions and self-correction mechanisms play in minimizing LLM hallucinations?",
+  "url": "https://byaiteam.com/blog/2026/01/08/llm-hallucinations-causes-detection-mitigation/",
+  "title": "LLM Hallucinations: Causes, Detection, Mitigation \u2013 By AI Team",
+  "snippet": "LLM Hallucinations: Causes, Detection, and Mitigation Strategies for Reliable AI. Large Language Models (LLMs) have revolutionized content generation, powering everything from chatbots to automated research tools.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://pplelabs.com/llms-in-hospital-administration/",
+  "title": "LLMs in Hospital Administration: Automating Workflows... - PPLE Labs",
+  "snippet": "Is it safe to use LLMs with sensitive patient data, given HIPAA regulations? Security and compliance are paramount. When deployed correctly, LLMs in Hospital Administration operate within strict, secure environments.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://arkangel.ai/en/resources/blog/large-language-models-in-healthcare-navigating-promise-and-l",
+  "title": "Large Language Models in Healthcare: Navigating... - Arkangel AI",
+  "snippet": "Privacy and security risks include: Inappropriate data sharing with third-party model providers. Insufficient controls over data retention and model training on customer data. Prompt leakage (sensitive data exposed through logs, analytics, or vendor tooling).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://www.radiologytoday.net/llms-pose-potential-cybersecurity-threats-in-radiology/",
+  "title": "LLMs Pose Potential Cybersecurity... - Radiology Today Magazine",
+  "snippet": "LLMs are susceptible to security threats and can be exploited by malicious actors to extract sensitive patient data, manipulate information, or alter outcomes using techniques such as data poisoning or inference attacks.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://www.tonic.ai/blog/demo-fine-tuning-llms-with-tonic-textual",
+  "title": "Learn How to Fine-Tune LLMs with Sensitive Data Using... | Tonic.ai",
+  "snippet": "Fine-tune LLMs on sensitive medical notes using de-identified realistic text while preserving utility for model training. Read the breakdown.Want to make your data usable? Unblock product innovation with safe, high-fidelity data de-identification and synthesis.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://dev.to/beck_moulton/ditch-the-cloud-running-70b-medical-llms-locally-on-your-macbook-with-mlx-5eof",
+  "title": "Ditch the Cloud: Running 70B Medical LLMs Locally... - DEV Community",
+  "snippet": "Moving patient data to the cloud for processing often triggers a nightmare of compliance hurdles.They offer incredible resources on building HIPAA-compliant systems that bridge the gap between edge devices and secure cloud environments.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://www.linkedin.com/posts/jonathanbaraldi_5-critical-risks-when-deploying-llms-in-healthcare-activity-7482822701561344000-MXjW",
+  "title": "5 Critical Risks of Deploying LLMs in Healthcare | Jonathan... | LinkedIn",
+  "snippet": "5 critical risks when deploying LLMs in healthcare. Most teams focus on accuracy metrics and completely miss the real dangers. Here's what keeps CISOs up at night: 1. Hallucinated diagnoses that look confident but contradict clinical guidelines.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://nhsengland.github.io/datascience-pd-newsletter/posts/2026_02/newsletter.html",
+  "title": "Data Science Community for Health and Care Newsletter February...",
+  "snippet": "LLMs provide unprecedented potential for analysing qualitative data at scale, but that potential cannot be achieved with ad-hoc chatbot interactions. We need structured, rigorous and auditable pipelines.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://lmstudio.ai/download",
+  "title": "Download LM Studio and Bionic",
+  "snippet": "Download LM Studio. Experiment with LLMs on your computer. Chat interface and programmable API.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://www.hipaatraining.com/",
+  "title": "HIPAA Training, Certification, and Compliance",
+  "snippet": "Health Insurance Portability and Accountability Act. We are experts in HIPAA and our mission is to make HIPAA training and compliance fast, easy, and painless. Watch Explainer Video.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the data privacy, security, and HIPAA compliance challenges of deploying LLMs with sensitive patient data?",
+  "url": "https://www.google.com/",
+  "title": "Google",
+  "snippet": "privacy Theirs Envision Prescription Glasses, Sunglasses & Contact Lenses...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

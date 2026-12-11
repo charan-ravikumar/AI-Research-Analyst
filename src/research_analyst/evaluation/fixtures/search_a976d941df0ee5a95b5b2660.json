@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://www.researchgate.net/publication/386098670_Artificial_Intelligence_and_Numerical_Weather_Prediction_Models_A_Technical_Survey",
+  "title": "(PDF) Artificial Intelligence and Numerical Weather Prediction...",
+  "snippet": "... Numerical Weather Prediction (NWP) represents the forefront of weather forecasting technology. NWP applies partial differential equations to model atmospheric dynamics based on initial conditions, integrating small-scale processes through physical parameterizations (Waqas et al.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://hyper.ai/en/news/28124",
+  "title": "Machine Learning vs. Numerical Weather Prediction: How... | HyperAI",
+  "snippet": "How accurate are existing machine learning weather forecasts? How will artificial intelligence change weather forecasts? This article compares several data-driven machine learning weather forecast models and looks forward to the future development of weather forecasts.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://deepmind.google/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/",
+  "title": "GraphCast: AI model for faster and more accurate global weather...",
+  "snippet": "Forecasts typically rely on Numerical Weather Prediction (NWP), which begins with carefully defined physics equations, which are then translated into computer algorithms run on supercomputers.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://www.ida.liu.se/~732A64/info/2024/projects/Joel+Oskarsson/mt_proposals_ml_for_weather.pdf",
+  "title": "Master Thesis Project Proposals: Machine Learning for",
+  "snippet": "In weather forecasting this means com-bining a forecast from an NWP system or machine learning model with measurements from weather stations and satellites, in order to get a more accurate estimate of the state of the atmosphere (Kalnay, 2002).",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://arxiv.org/pdf/2505.11750",
+  "title": "Improving Medium Range Severe Weather Prediction through...",
+  "snippet": "AI NWP (Pangu-Weather) versus NWP (GFS) Forecast.Furthermore, AI-driven forecasts, particularly Pangu-Weather initialized from high resolution analysis, exhibit superior performance to GFS in the medium-range, even without explicit convective parameters.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://advance.automator.ai/weather-forecast-for-the-week",
+  "title": "Weather Forecast for the Week Explained Professionally",
+  "snippet": "Accuracy Metrics: Short-Term vs. Extended ForecastsAlgorithms and Numerical Weather Prediction Model ArchitecturesMachine Learning Applications in Weekly Forecasting",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://www.academia.edu/99332119/Study_of_short_term_rain_forecasting_using_machine_learning_based_approach",
+  "title": "(PDF) Study of short term rain forecasting using machine learning...",
+  "snippet": "Machine learning significantly improves short-term rain forecasting accuracy compared to traditional statistical methods. The study achieved rainfall prediction accuracy of 91% using machine learning models during June 2019.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://plus.maths.org/can-artificial-intelligence-help-predict-weather",
+  "title": "Can artificial intelligence help predict the weather? | plus.maths.org",
+  "snippet": "NWP versus ML forecast. Left: The 1-hour prediction using NOAA's NWP forecast (1-hour is the limit of this system). Centre: The ground truth, i.e., what the models were trying to predict. Right: The predictions made by the machine learning model built by the Google Research team.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/machine-learning-technology-boosts-analog-weather-forecasting",
+  "title": "Machine learning technology boosts analog weather forecasting",
+  "snippet": "Analog forecasting is an alternative to numerical weathering prediction (NWP), which uses computer models to simulate how initial weather conditions will evolve in the days or weeks ahead.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do machine learning models compare to traditional physics-based models regarding short-term and long-term forecasting accuracy?",
+  "url": "https://ijsra.net/sites/default/files/fulltext_pdf/IJSRA-2024-1246.pdf",
+  "title": "Accurate weather forecasting with dominant gradient boosting using...",
+  "snippet": "Gradient Boosting \u2013 a weather forecasting perspective in an interdisciplinary landscape involving weather science and machine learning. The current research on ML for weather forecasting has been very useful.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

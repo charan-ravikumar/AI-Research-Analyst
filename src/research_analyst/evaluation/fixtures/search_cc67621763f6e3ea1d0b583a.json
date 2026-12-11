@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary hardware and engineering bottlenecks, such as control wiring and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://www.azoquantum.com/Article.aspx?ArticleID=472",
+  "title": "How Cryogenics is Unlocking Quantum Computing",
+  "snippet": "Although extreme cooling poses monumental engineering challenges as quantum computational networks scale up, the last few years have witnessed remarkable interdisciplinary innovations tackling these cryogenics bottlenecks head-on.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware and engineering bottlenecks, such as control wiring and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://www.linkedin.com/posts/aadil-shaikh-bb466a16_2-cryo-wiring-hyper-scaling-engineering-activity-7410370178385068033-4iyN",
+  "title": "Quantum Computing Hyper-Scaling Challenges: Cryogenic... | LinkedIn",
+  "snippet": "2. CRYO-WIRING HYPER-SCALING: ENGINEERING THE IMPOSSIBLEThe Problem (2025 Reality)Scaling quantum computers beyond 500 qubits collides with two intertwined engineering impossibilities:\ufffd\ufffd\ufffdCryogenic Bottleneck: Dilution refrigerators...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware and engineering bottlenecks, such as control wiring and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://bluefors.com/stories/modularity-at-scale-cryogenic-infrastructure-for-the-next-stage-of-quantum-computing/",
+  "title": "Modularity at Scale: Cryogenic Infrastructure for the... - Bluefors.com",
+  "snippet": "Cooling requirements will also evolve as quantum systems integrate more hardware, control functions, and cryogenic electronics. Different applications may require different combinations of cooling capacity, temperature stages, and thermal integration.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware and engineering bottlenecks, such as control wiring and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://www.kynix.com/Blog/quantum-chips-explained-architecture-modalities-roadmap-fault-tolerance.html",
+  "title": "Quantum Chips Explained: Architecture, Modalities, and the Roadmap...",
+  "snippet": "Quantum Processor Architecture: How Quantum Chips ComputeThe Cryogenic Bottleneck and Control Electronics",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware and engineering bottlenecks, such as control wiring and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://quantumintel.tech/news/emergence-quantum-airtrunk-cryogenic-data-centre-cooling/",
+  "title": "Emergence Quantum Brings Cryo Cooling to... \u2014 quantumintel.tech",
+  "snippet": "What Emergence Quantum Actually Does. Emergence Quantum's core competency is the cryogenic control layer: the hardware that connects quantum processors to room-temperature classical systems. This is a genuine engineering bottleneck in quantum computing...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware and engineering bottlenecks, such as control wiring and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://quantumzeitgeist.com/ludwig-maximilians-quantum-cryogenic-cooling-traps/",
+  "title": "Quantum Cryogenic Cooling Traps Strontium Atoms For 2+ Hours",
+  "snippet": "Cryogenic System Enables 2-Hour Strontium Atom Trapping. A cryogenic neutral-atom platform with full optical access and 2-hour trap lifetime allows for the realization of a new class of quantum computing algorithms and quantum simulation experiments.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware and engineering bottlenecks, such as control wiring and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-forward/understanding-quantum-controls-role-in-scaling-quantum-computing",
+  "title": "Quantum control\u2019s role in scaling quantum computing",
+  "snippet": "Quantum control enables large-scale quantum computing.A superconducting- or spin qubit\u2013based computer, for example, includes physical components such as quantum chips, cryogenics (cooling electronics), and control and readout electronics.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware and engineering bottlenecks, such as control wiring and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://science.report/discover/superconducting-quantum-control-chips-target-cryogenic-bottleneck-88070/",
+  "title": "Superconducting Quantum Control Chips Target Cryogenic...",
+  "snippet": "As quantum processors grow in size, the physical space and cooling power needed for these cables become a major bottleneck, limiting practical system scaling. Superconducting Transistor Integration. S-Transistors is developing integrated circuits based on superconducting...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware and engineering bottlenecks, such as control wiring and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://entangledfuture.com/guides/quantum-computing-supply-chain/",
+  "title": "Quantum Computing Supply Chain 2026 | Vendor Ecosystem and Key...",
+  "snippet": "Quantum supply chain guide 2026: 242 companies across cryogenics, control electronics, lasers, and photonics. Bluefors, TOPTICA, and more.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary hardware and engineering bottlenecks, such as control wiring and cryogenic cooling, that limit the scaling of error-corrected quantum processors?",
+  "url": "https://thequantuminsider.com/2025/10/14/isentroniq-raises-e7-5m-to-fix-quantum-computings-scalabilityproblem/",
+  "title": "Isentroniq Raises \u20ac7.5M to Fix Quantum Computing\u2019s ScalabilityProblem",
+  "snippet": "Isentroniq raised \u20ac7.5M in a pre-seed round led by Heartcore Capital (with OVNI, Kima, IXCORE Group, Better Angle, EPSL VC, plus Bpifrance/France 2030 support) to solve quantum computing\u2019s cryogenic wiring bottleneck.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

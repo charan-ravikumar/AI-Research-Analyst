@@ -1,0 +1,92 @@
+[
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13757853/",
+  "title": "Artificial intelligence hallucinations in large language ...",
+  "snippet": "Abstract Background and objective Generative artificial intelligence (AI) and large language models (LLMs) are increasingly used in medical education and healthcare. Yet AI hallucinations-plausible but inaccurate, unsupported, or fabricated information or citations-may compromise educational integrity, clinical judgment, patient safety, and trust.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://www.nature.com/articles/s41746-025-01670-7",
+  "title": "A framework to assess clinical safety and hallucination rates ...",
+  "snippet": "May 13, 2025 \u00b7 Grading hallucinations and omissions by clinical safety impact Inspired by protocols in medical device certifications, we applied the clinical safety assessment of our framework described in the ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12075489/",
+  "title": "A framework to assess clinical safety and hallucination rates ...Mitigating hallucinations in healthcare AI: a systematic ...Multi-model assurance analysis showing large language models ...Automation Bias in Large Language Model\u2013Assisted Diagnostic ...Hallucinations of Large Language Models in Medical ...",
+  "snippet": "The figure illustrates the number of omitted sentences using different prompts (a) and their respective percentage (b). Grading hallucinations and omissions by clinical safety impact Inspired by protocols in medical device certifications, we applied the clinical safety assessment of our framework described in the methods section. We classified the clinical risk (Major or Minor) and evaluated ... Jun 6, 2026 \u00b7 Background Large language models (LLMs) are increasingly integrated into healthcare applications, but their tendency to generate hallucinations\u2014factually incorrect yet plausible outputs\u2014poses risks to safety and trust. In clinical settings, these failures include fabricated citations, incorrect treatment statements, and inaccurate summaries of patient context, each of which can propagate ... Aug 2, 2025 \u00b7 Background Large language models (LLMs) show promise in clinical contexts but can generate false facts (often referred to as \u201challucinations\u201d). One subset of these errors arises from ... Apr 23, 2026 \u00b7 Abstract Background Large language models (LLMs) have the potential to improve clinical reasoning, but can also hallucinate, generating plausible but false information that risks patient harm. This risk is amplified by automation bias, the tendency to over-rely on automated outputs. Large language models (LLMs) are demonstrating transformative potential in medical informatics, assisting with tasks ranging from diagnostic reasoning to patient communication. However, their propensity to generate confident yet unfounded outputs\u2014termed hallucinations\u2014poses significant risks to patient safety and clinical accountability.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://link.springer.com/article/10.1186/s12913-026-14851-1",
+  "title": "Mitigating hallucinations in healthcare AI: a systematic ...",
+  "snippet": "Jun 6, 2026 \u00b7 Background Large language models (LLMs) are increasingly integrated into healthcare applications, but their tendency to generate hallucinations\u2014factually incorrect yet plausible outputs\u2014poses risks to safety and trust. In clinical settings, these failures include fabricated citations, incorrect treatment statements, and inaccurate summaries of patient context, each of which can propagate ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://www.nature.com/articles/s43856-025-01021-3",
+  "title": "Multi-model assurance analysis showing large language models ...",
+  "snippet": "Aug 2, 2025 \u00b7 Background Large language models (LLMs) show promise in clinical contexts but can generate false facts (often referred to as \u201challucinations\u201d). One subset of these errors arises from ...",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2501001",
+  "title": "Automation Bias in Large Language Model\u2013Assisted Diagnostic ...",
+  "snippet": "Apr 23, 2026 \u00b7 Abstract Background Large language models (LLMs) have the potential to improve clinical reasoning, but can also hallucinate, generating plausible but false information that risks patient harm. This risk is amplified by automation bias, the tendency to over-rely on automated outputs.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://www.itm-conferences.org/articles/itmconf/pdf/2026/04/itmconf_atcids2026_03005.pdf",
+  "title": "Hallucinations of Large Language Models in Medical ...",
+  "snippet": "Large language models (LLMs) are demonstrating transformative potential in medical informatics, assisting with tasks ranging from diagnostic reasoning to patient communication. However, their propensity to generate confident yet unfounded outputs\u2014termed hallucinations\u2014poses significant risks to patient safety and clinical accountability.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://airisk.mit.edu/ai-incidents/1164-google-healthcare-ai-model-med-gemini-allegedly",
+  "title": "Google Healthcare AI Model Med\u2011Gemini Allegedly Produces...",
+  "snippet": "Downplaying Clinical Risks: Google downplayed a critical medical hallucination as a simple misspelling.Novelty: Established threat. Large language model hallucinations and sensitivity to prompt engineering are well-known, established technical limitations. Impact by dimension.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://www.linkedin.com/posts/hertie-institute-for-ai-in-brain-health_evaluating-large-language-models-for-diagnostic-activity-7465724866839842817-gpEM",
+  "title": "Evaluating large language models for diagnostic reasoning from...",
+  "snippet": "Clinical Plausibility in Large Language Model Robustness Testing for Medicine: A Scoping Review - Journal of Medical Systems link.springer.com.Omission and hallucination prevalence of clinical guidelines in diagnostic large language model outputs pmc.ncbi.nlm.nih.gov.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the key patient safety and clinical risks associated with large language model hallucinations and biases in medicine?",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42232526/",
+  "title": "Large Language Model Hallucinations in Spine Surgery...",
+  "snippet": "Abstract. Background and objectives: Large Language Models (LLMs) are increasingly used by healthcare professionals and patients for medical information synthesis. Unfortunately, their tendency to generate fabricated information (\"hallucinations\") poses a significant risk.",
+  "full_text": "",
+  "source_type": "web",
+  "quality": 0.0
+ }
+]
