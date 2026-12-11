@@ -173,7 +173,7 @@ def _live_panel() -> None:
         st.progress(snap["fraction"], text=f"{int(snap['fraction'] * 100)}% — {snap['label']}")
         resumed = f" · attempt {record['attempts'] - 1}" if record["attempts"] > 2 else ""
         st.caption(f"{snap['branches_done']} of {snap['n_branches']} sub-questions researched · "
-                   f"elapsed {mins}:{secs:02d}{resumed} · typically 3–6 minutes · percentage is approximate")
+                   f"elapsed {mins}:{secs:02d}{resumed} · typically 1–2 minutes (3–6 on free-tier keys) · percentage is approximate")
     else:
         st.progress(0.0, text="Starting…")
     if record.get("draft"):

@@ -24,7 +24,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    # ── LLM — Gemini only (no fallback provider) ──────────────────────────────
+    # ── LLM — Gemini models only (Gemini API or Snowflake Cortex) ─────────────
     # Everything goes through the Gemini API.  A failing call is retried (429/5xx) and then raises; there is no
     # second provider to hide an outage.  Keys default to "" so the package imports without credentials.
     gemini_api_key: str = ""

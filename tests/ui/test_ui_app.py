@@ -117,10 +117,10 @@ def test_results_page_lists_claims_and_shows_highlighted_evidence_for_the_select
     assert not at.exception
 
 
-def test_results_page_shows_time_tokens_calls_and_free_tier_cost():
+def test_results_page_shows_time_tokens_calls_and_unpriced_cost():
     at = _done_app(_verify_state())
     metrics = {m.label: m.value for m in at.metric}
-    assert metrics["Tokens"] == "12,345" and metrics["LLM calls"] == "7" and metrics["Cost"].startswith("$0")
+    assert metrics["Tokens"] == "12,345" and metrics["LLM calls"] == "7" and metrics["Cost"] == "not priced"
 
 
 def test_results_page_shows_an_estimate_when_prices_are_configured():
