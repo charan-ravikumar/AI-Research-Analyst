@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://link.springer.com/article/10.1007/s12145-024-01648-1",
+  "title": "Machine learning and deep learning approaches for PM2.5 prediction...",
+  "snippet": "Application of machine learning models for PM2.5 prediction in bengaluru using precursor air pollutants and meteorological data.Weather and the city: machine learning for predicting and attributing fine scale air quality to meteorological and Urban determinants.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://sciup.org/machine-learning-for-weather-forecastingxgboost-vs-svm-vs-random-forest-in-15019013",
+  "title": "Machine Learning for Weather Forecasting: XGBoost vs... - SciUp.org",
+  "snippet": "Each data point includes a date, maximum temperature, and minimum temperature for that particular day. The temperature values, documented in degrees Celsius, were obtained using standard meteorological equipment, ensuring a high degree of accuracy and reliability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://www.youtube.com/watch?v=km95-NMT6lU",
+  "title": "Predict The Weather with Machine Learning: Beginner... - YouTube",
+  "snippet": "In this video, we'll learn how to predict your local weather with machine learning. We'll start by downloading the data, then we'll prepare it for machine learning and try a ridge regression model. This is a beginner-friendly tutorial.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2023/rise-machine-learning-weather-forecasting",
+  "title": "The rise of machine learning in weather forecasting | ECMWF",
+  "snippet": "Machine learning (ML) has been one of the global topics of discussion this year.The IFS is used to create both the training and validation data (ERA5), which is essential for any ML model. Moreover, after training, these models rely on the initial conditions from the IFS.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://insights2techinfo.com/machine-learning-meets-meteorology-a-new-era-in-weather-prediction/",
+  "title": "Machine Learning Meets Meteorology: A New Era in Weather...",
+  "snippet": "Machine learning has significantly advanced the field of meteorology by improving weather forecasting, climate modeling, and extreme weather event prediction.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://bluegen.ai/how-does-data-bias-affect-machine-learning-model-performance/",
+  "title": "Data Bias in Machine Learning: How It Hurts Model Performance",
+  "snippet": "How does data bias affect machine learning model performance?When training data contains biased patterns, models learn and perpetuate these distortions, leading to unreliable predictions and discriminatory results that fail to represent real-world diversity. Want to see this in action?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/machine-learning-technology-boosts-analog-weather-forecasting",
+  "title": "Machine learning technology boosts analog weather forecasting",
+  "snippet": "The machine learning technique takes all the weather variables \u2014 like temperature, pressure and humidity \u2014 and transforms them into a latent space, or a clustered pattern that is helpful for selecting the ideal forecasts and analogs, the scientists said.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://collaborate.princeton.edu/en/publications/training-machine-learning-with-physics-based-simulations-to-predi",
+  "title": "Training machine learning with physics-based simulations to predict...",
+  "snippet": "machine learning. meteorological forcing scenarios. physics-based hydrological model.These characteristics make them complementary to machine learning approaches, which rely on training data quality/quantity but are typically computationally efficient.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://www.thefreelibrary.com/Bias+in+Machine+Learning:+A+Literature+Review.-a0813334685",
+  "title": "Bias in Machine Learning: A Literature Review. - Free Online Library",
+  "snippet": "Bias and unfairness in machine learning models: A systematic review on datasets, tools, fairness metrics, and identification and mitigation methods., 2023, 7,p. 15.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary challenges regarding data quality and bias in training machine learning models for meteorology?",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41930864/",
+  "title": "Effects of meteorological factors on oil content and composition in...",
+  "snippet": "In this study, machine learning models trained on 542 samples were combined with multi-omics profiling from fatty-acid synthesis to oil-body formation.Keywords: Camellia oleifera; Lipid metabolism; Machine learning; Meteorological factors; Multi-omics; Oil biosynthesis.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

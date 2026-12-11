@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://www.sciencetimes.com/articles/61000/20251223/how-ai-used-weather-prediction-smarter-forecasting-through-machine-learning.htm",
+  "title": "How AI Is Used in Weather Prediction: Smarter Forecasting Through...",
+  "snippet": "How Does AI Improve Weather Forecasting? AI meteorology leverages convolutional neural networks and other deep learning architectures to analyze hyperspectral satellite data that reveal cloud microphysics invisible to human eyes.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://arxiv.org/html/2603.19325",
+  "title": "Target Concept Tuning Improves Extreme Weather Forecasting",
+  "snippet": "Concept-Gated Fine-Tuning, AI Weather Forecasting, Interpretability, Tropical Cyclone Forecasting, Sparse Autoencoders.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1908848/full",
+  "title": "Frontiers | Deep learning techniques for extreme rainfall prediction...",
+  "snippet": "Forecasting extreme rainfall remains one of the most complex challenges in operational meteorology.A comprehensive review of machine learning and deep learning approaches for rainfall forecasting: current progress, challenges, and future directions.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://dhaka.ai/ai-and-the-new-era-of-weather-prediction/",
+  "title": "AI and the New Era of Weather Prediction | Dhaka AI",
+  "snippet": "While the potential of AI-infused weather forecasting is undeniable, several challenges and considerations must be addressed as this technology matures and becomes increasingly integrated into operational meteorology.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://www.researchgate.net/publication/360012055_A_Machine_Learning_Tutorial_for_Operational_Meteorology_Part_I_Traditional_Machine_Learning",
+  "title": "(PDF) A Machine Learning Tutorial for Operational Meteorology...",
+  "snippet": "Recently, the use of machine learning in meteorology has increased greatly. While many machine learning methods are not new, university classes on machine learning are largely unavailable to meteorology students and are not required to become a meteorologist.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://hub.edubirdie.com/examples/weather-forecasting-using-machine-learning/",
+  "title": "Advancements in Machine Learning for Weather Forecasting - Free...",
+  "snippet": "As the adoption of machine learning in weather forecasting grows, several challenges must be addressed. One major concern is the interpretability of ML models.Furthermore, the deployment of machine learning in operational forecasting requires robust computational infrastructure.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://link.springer.com/article/10.1007/s41748-026-01194-4",
+  "title": "Toward Operational Heat-Stress Early Warnings in Southern South...",
+  "snippet": "A Hybrid Machine Learning Framework for Operational 24-Hour-Ahead Forecasting of Human Heat Stress in Hyper-Arid Climates: A Case Study of Iraq.After training a machine learning model, SHAP values are calculated as a post hoc interpretability layer.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://www.youngupstarts.com/2024/11/21/ai-in-the-eye-of-the-storm-how-machine-learning-models-are-transforming-hurricane-predictions/",
+  "title": "AI In The Eye Of The Storm: How Machine Learning... - Young Upstarts",
+  "snippet": "NWP models use physics equations to simulate weather, adhering to the rules of atmospheric dynamics but requiring immense computational power. In contrast, AI models recognize patterns implicitly, learning these patterns through extensive training.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://www.academia.edu/121253116/A_Machine_Learning_Tutorial_for_Operational_Meteorology_Part_I_Traditional_Machine_Learning",
+  "title": "(PDF) A Machine Learning Tutorial for Operational Meteorology.",
+  "snippet": "What challenges do meteorologists face with machine learning methodologies?add. Users often perceive ML methods as black boxes, which can create distrust; improving transparency is crucial for user acceptance in operational meteorology.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What challenges do black-box machine learning models present regarding interpretability and trust for operational meteorologists?",
+  "url": "https://theacademic.in/wp-content/uploads/2026/06/153.pdf",
+  "title": "Microsoft Word - 153. Mr. Sukhdeep Singh, Er. Sukhwinder Kaur, Dr....",
+  "snippet": "Weather forecasting is the scientific and computational process of estimating future atmospheric conditions from observations, physical laws and historical patterns.of machine-learning-based weather forecasts in an operational-like context,\" Bulletin of the.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

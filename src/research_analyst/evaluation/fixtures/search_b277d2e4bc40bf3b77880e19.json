@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://www.preprints.org/manuscript/202504.1236/v1",
+  "title": "A Survey on Hallucination in Large Language and... | Preprints.org",
+  "snippet": "Mitigation strategies including fine-tuning, RLHF, adversarial training, and contrastive learning have shown promise but often introduce new challenges such as overcorrection and reduced model fluency [10,15].",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://www.labellerr.com/blog/reinforcement-learning-from-human-feedback/",
+  "title": "LLM Reinforcement Learning: Enhancing AI Performance [Updated]",
+  "snippet": "Explore how LLM reinforcement learning with human feedback (RLHF) fine-tunes large language models, improving natural language responses and optimizing AI behavior through rewards, human input, and iterative learning for enhanced model performance.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://sulbhajain.medium.com/llm-finetuning-with-rlhf-part-2-d2cbc5453762",
+  "title": "LLM finetuning with RLHF \u2014 Part 2 | by Sulbha Jain | Medium",
+  "snippet": "2. Supervised Fine-Tuning (SFT): Fine-tune the pre-trained model with contextual prompts to create the Instruct LLM. Align the model\u2019s responses with user expectations by reducing harmful outputs such as hate speech.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://factually.co/fact-checks/technology/mitigation-strategies-reduce-hallucinations-factual-errors-llms-6c2548",
+  "title": "Which Mitigation Strategies Reduce Hallucinations and ..",
+  "snippet": "\"mitigation strategies for hallucinations in large language models 2024\". Found 14 sources.paths, giving downstream systems signals to verify or hedge outputs [7]. 4. Model-centric training: fine-tuning, RLHF and knowledge retrofitting.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://ai.plainenglish.io/5-strategies-to-enhance-your-llms-performance-2e00bfa04462",
+  "title": "5 Strategies to Enhance Your LLMs Performance! | by Pavan Belagatti",
+  "snippet": "Fine-tuning involves using a Large Language Model as a base and further training it with a domain-based dataset to enhance its performance on specific tasks. Let\u2019s take as an example a model to detect sentiment out of tweets.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://www.linkedin.com/pulse/mastering-llm-fine-tuning-rlhf-game-changer-ai-acharya-pavan-prasanna-7k2lc",
+  "title": "Mastering LLM Fine-Tuning with RLHF: A Game-Changer in AI",
+  "snippet": "Fine-tuning the model to align better with human expectations and values\u2014resulting in responses that feel more intuitive and contextually relevant.. Breaking Down the RLHF Process. The RLHF process is a bit of an AI orchestra, blending human intuitio...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1622292/full",
+  "title": "Frontiers | Survey and analysis of hallucinations in large language...",
+  "snippet": "8 Mitigation strategies and advances. Having identified the dual nature of hallucinations\u2013arising from both prompt design and intrinsic model behavior\u2014this section explores existing and emerging approaches to mitigate hallucinations in Large Language Models (LLMs).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://alatteaday.github.io/papers/2023/04/30/rlhf/",
+  "title": "[Paper] Training language models to follow instructions with human...",
+  "snippet": "Large language models (LLMs) frequently exhibit uninteded behaviors, such as hallucinations, toxic text generation, failing to follow user instructions.Mitigation strategies: Mixing pre-training updates to the PPO fine-tuning (PPO-ptx) reduces performance regressions across all datasets.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://www.artificialintelligenceschool.com/blog/reinforcement-learning-from-human-feedback-rlhf-in-llms",
+  "title": "Reinforcement Learning from Human Feedback (RLHF) in Large...",
+  "snippet": "The fine-tuning process typically involves an iterative loop, where the LLM generates outputs, the reward model evaluates these outputs, and the LLM\u2019s parameters are adjusted based on the reward signal. This loop continues until the LLM achieves the desired level of performance.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the primary methods for fine-tuning models with Reinforcement Learning from Human Feedback (RLHF) to reduce false outputs?",
+  "url": "https://datasciencedojo.com/blog/rlhf-and-dpo-for-finetuning-llms/",
+  "title": "Master finetuning LLMs: Boost AI precision & human alignment",
+  "snippet": "Desired Control Level: RLHF offers more granular control over the fine-tuning process, while DPO provides a direct route to aligning model outputs with user preferences. Evaluate how much control and precision you need in the fine-tuning process. The Future of Finetuning LLMs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://www.linkedin.com/posts/vijayakumar-j_ai-llm-machinelearning-activity-7436840919796051968-D1I7",
+  "title": "Measuring LLM Effectiveness with MMLU, GSM8K, and HumanEval",
+  "snippet": "How Do We Actually Measure If an LLM Is Good? When a new AI model is released, you\u2019ll often see numbers like: MMLU: 86% GSM8K: 92% HumanEval: 78% But what do these actually measure? These three benchmarks have quietly become standard signals of LLM capability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://lumichats.com/glossary/llm-benchmarks-evaluation",
+  "title": "LLM Benchmark Scores: MMLU, HumanEval, GSM8K by Model",
+  "snippet": "LLM Benchmarks \u2014 MMLU, HumanEval, HellaSwag & Real-World Evaluation.How we measure AI performance \u2014 and why benchmark scores don't tell the full story. Category: Model Training & Optimization. Major LLM benchmarks and what they measure.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://www.whalesync.com/blog/the-best-llms-for-content-marketing-websites-and-spreadsheets",
+  "title": "Best LLMs for Content, Websites & Spreadsheets | Whalesync",
+  "snippet": "How do LLM benchmarks actually work? LLM benchmarks evaluate models using structured tests designed to assess performance in a controlled manner.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://llm-stats.com/benchmarks",
+  "title": "AI & LLM Benchmarks 2026: Rankings, Scores & Results",
+  "snippet": "Explore live AI and LLM benchmark rankings across reasoning, coding, math, vision, agents, and tool use. Compare composite indexes first, then open individual evaluations for score provenance, coverage, and methodology.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://www.activepieces.com/blog/reading-ai-model-benchmarks-before-choosing-offline-llms",
+  "title": "Reading AI Model Benchmarks Before Choosing Offline LLMs",
+  "snippet": "How data contamination undermines LLM benchmark leaderboards. Public benchmarks lose their predictive value when the training sets for Large Language Models (LLMs) inadvertently include the very questions and answers used to evaluate them.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://www.analyticsvidhya.com/blog/2025/04/what-are-llm-benchmarks/",
+  "title": "What are LLM Benchmarks? | Analytics Vidhya",
+  "snippet": "Leaderboard Benchmarks vs. Official Benchmarks. LLMs are tested in controlled environments where external biases or additional human intervention do not affect results. This is true for most official benchmarks like MMLU and HumanEval, which assess specific capabilities.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://mcpmarket.com/tools/skills/llm-evaluation-harness",
+  "title": "LM Evaluation Harness | Claude Code Skill for LLM Benchmarking",
+  "snippet": "Run MMLU, GSM8K, and HumanEval benchmarks directly via Claude Code for standardized model quality reporting.Evaluates Large Language Models across 60+ academic benchmarks to measure reasoning, coding, and mathematical capabilities using industry-standard metrics.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://aiadda.online/blog/llm-benchmarks-evaluation",
+  "title": "LLM Benchmarks: MMLU, HumanEval, and How We... | AI Adda",
+  "snippet": "A comprehensive guide to LLM benchmarks including MMLU, HumanEval, HellaSwag, and more.Unlike automated benchmarks, Chatbot Arena uses human evaluation. Users interact with two anonymous models side by side and vote on which response they prefer.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://github.com/deepseek-ai/DeepSeek-LLM",
+  "title": "GitHub - deepseek-ai/DeepSeek-LLM: DeepSeek LLM: Let there be...",
+  "snippet": "MMLU. GSM8K. Human Eval.Chat Model. Never Seen Before Exam. To address data contamination and tuning for specific testsets, we have designed fresh problem sets to assess the capabilities of open-source LLM models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do automated benchmarks like MMLU, GSM8K, and HumanEval assess LLM capabilities?",
+  "url": "https://agentlearn.dev/learn/evals/benchmark-map",
+  "title": "MMLU, GSM8K, HumanEval & beyond | AgentLearn",
+  "snippet": "MMLU, GSM8K, HumanEval & beyond \u2014 A benchmark is a lens on a capability, not a universal intelligence score. Contamination, saturation & leakage \u2014 A system that has seen the answers may look capable without demonstrating generalization.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

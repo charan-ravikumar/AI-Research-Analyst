@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What are the main material-related bottlenecks, such as electrolyte stability and interface resistance, that need to be resolved?",
+  "url": "https://en.wikipedia.org/wiki/Solid-state_electrolyte",
+  "title": "Solid-state electrolyte - Wikipedia",
+  "snippet": "A solid-state electrolyte (SSE) is a solid ionic conductor and electron-insulating material and it is the characteristic component of the solid-state battery.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main material-related bottlenecks, such as electrolyte stability and interface resistance, that need to be resolved?",
+  "url": "https://www.sciencedirect.com/org/science/article/pii/S2516023025002655",
+  "title": "A review of interface optimization strategies for solid ...",
+  "snippet": "This paper focuses on the latest progress in the interface engineering strategies of solid electrolytes and anodes and systematically analyzes the cooperative coupling effect between charge transfer dynamics and mechanical stability at the interface.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main material-related bottlenecks, such as electrolyte stability and interface resistance, that need to be resolved?",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0010854526009112",
+  "title": "Electrolyte and interface engineering in solid-state lithium ...",
+  "snippet": "Electrolyte and interface engineering in solid-state lithium batteries: coordination-chemistry insights into ion transport, interfacial stability, and practical performance",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main material-related bottlenecks, such as electrolyte stability and interface resistance, that need to be resolved?",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/bte2.70137",
+  "title": "Overcoming the Interface Bottleneck in Solid-State Batteries ...",
+  "snippet": "Jul 19, 2026 \u00b7 Solid-state batteries promise greater energy density and safety than lithium-ion cells, yet interface instability remains the central obstacle. This review surveys oxide, sulfide, and halide solid el...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main material-related bottlenecks, such as electrolyte stability and interface resistance, that need to be resolved?",
+  "url": "https://pubs.rsc.org/na/article/7/15/4535/898011/A-review-of-interface-optimization-strategies-for",
+  "title": "A review of interface optimization strategies for solid ...",
+  "snippet": "May 9, 2025 \u00b7 The close contact between the solid electrolyte and the negative electrode material reduces the interface resistance, ensures the smooth transfer of Li +, effectively inhibits the growth of lithium dendrites, and improves the stability and safety of the cycle. 61,62,64 But, most SSEs are difficult to wet and permeate porous electrodes ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main material-related bottlenecks, such as electrolyte stability and interface resistance, that need to be resolved?",
+  "url": "https://www.nature.com/articles/s41578-019-0157-5",
+  "title": "Understanding interface stability in solid-state batteries",
+  "snippet": "Dec 9, 2019 \u00b7 The reliable operation of solid-state batteries requires stable or passivating interfaces between solid components. In this Review, we discuss models for interfacial reactions and relate the ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main material-related bottlenecks, such as electrolyte stability and interface resistance, that need to be resolved?",
+  "url": "https://link.springer.com/article/10.1007/s11581-026-07167-x",
+  "title": "Interfacial problems and optimization strategies at the oxide ...",
+  "snippet": "May 11, 2026 \u00b7 Oxide solid-state electrolytes (OSSEs) are widely regarded as key enabling materials for next-generation all-solid-state lithium batteries (ASSLBs) with high specific energy, owing to their excellent thermal stability, wide electrochemical window, and intrinsic safety. Nevertheless, the intrinsically rigid ceramic nature of OSSEs leads to critical challenges\u2014high interfacial impedance ...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main material-related bottlenecks, such as electrolyte stability and interface resistance, that need to be resolved?",
+  "url": "https://link.springer.com/article/10.1007/s10853-023-08691-1",
+  "title": "Interface regulation strategies toward the challenges faced ...",
+  "snippet": "Jun 29, 2023 \u00b7 However, there are still some challenges hindering their practical application, mainly because of the interface problem between solid electrolytes and cathode materials, which has a significant impact on the electrochemical performance of solid-state batteries.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main material-related bottlenecks, such as electrolyte stability and interface resistance, that need to be resolved?",
+  "url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2018.00616/full",
+  "title": "Frontiers | Interfaces Between Cathode and Electrolyte in Solid State...",
+  "snippet": "In solid state lithium batteries, conventional liquid electrolyte based on flammable carbonate components is replaced by solid electrolyte. Thereby, the safety concern related to thermal runaway and electrolyte combustion is likely to be much mitigated (Zhang et al., 2013).",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the main material-related bottlenecks, such as electrolyte stability and interface resistance, that need to be resolved?",
+  "url": "https://www.researchgate.net/publication/313905164_LiTDI_A_Highly_Efficient_Additive_for_Electrolyte_Stabilization_in_Lithium-Ion_Batteries",
+  "title": "LiTDI: A Highly Efficient Additive for Electrolyte Stabilization in...",
+  "snippet": "The poor stability of LiPF6 based electrolytes has always been a bottleneck for conventional lithium-ion batteries.Electrolyte is the key component dictating lithium battery performance, especially under extreme conditions such as fast cycling and low temperatures.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "sub_question": "What are the potential long-term effects of reduced insect populations on ecosystem services like pollination and nutrient cycling?",
+  "url": "https://arxiv.org/abs/2602.01885v1",
+  "title": "ES-MemEval: Benchmarking Conversational Agents on Personalized Long-Term Emotional Support",
+  "snippet": "[2026] Large Language Models (LLMs) have shown strong potential as conversational agents. Yet, their effectiveness remains limited by deficiencies in robust long-term memory, particularly in complex, long-term web-based services such as online emotional support. However, existing long-term dialogue benchmarks primarily focus on static and explicit fact retrieval, failing to evaluate agents in critical scenarios where user information is dispersed, implicit, and continuously evolving",
+  "full_text": "Large Language Models (LLMs) have shown strong potential as conversational agents. Yet, their effectiveness remains limited by deficiencies in robust long-term memory, particularly in complex, long-term web-based services such as online emotional support. However, existing long-term dialogue benchmarks primarily focus on static and explicit fact retrieval, failing to evaluate agents in critical scenarios where user information is dispersed, implicit, and continuously evolving. To address this gap, we introduce ES-MemEval, a comprehensive benchmark that systematically evaluates five core memory capabilities: information extraction, temporal reasoning, conflict detection, abstention, and user modeling, in long-term emotional support settings, covering question answering, summarization, and dialogue generation tasks. To support the benchmark, we also propose EvoEmo, a multi-session dataset for personalized long-term emotional support that captures fragmented, implicit user disclosures and evolving user states. Extensive experiments on open-source long-context, commercial, and retrieval-augmented (RAG) LLMs show that explicit long-term memory is essential for reducing hallucinations and enabling effective personalization. At the same time, RAG improves factual consistency but struggles with temporal dynamics and evolving user states. These findings highlight both the potential and limitations of current paradigms and motivate more robust integration of memory and retrieval for lo",
+  "passages": [],
+  "source_type": "arxiv",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the potential long-term effects of reduced insect populations on ecosystem services like pollination and nutrient cycling?",
+  "url": "https://arxiv.org/abs/2411.13680v1",
+  "title": "Long-term predictive models for mosquito borne diseases: a narrative review",
+  "snippet": "[2024] In face of climate change and increasing urbanization, the predictive mosquito-borne diseases (MBD) transmission models require constant updates. Thus, is urgent to comprehend the driving forces of this non stationary behavior, observed through spatial and incidence expansion. We observed that temperature is a critical driver in predictive models for MBD transmission, also being consistently used in multiple reviewed papers with considerable incidence predictive capacity. Rai",
+  "full_text": "In face of climate change and increasing urbanization, the predictive mosquito-borne diseases (MBD) transmission models require constant updates. Thus, is urgent to comprehend the driving forces of this non stationary behavior, observed through spatial and incidence expansion. We observed that temperature is a critical driver in predictive models for MBD transmission, also being consistently used in multiple reviewed papers with considerable incidence predictive capacity. Rainfall, however, have more subtle importance as moderate precipitation creates breeding sites for mosquitoes, but excessive rainfall can reduce larvae populations. We highlight the frequent use of mechanistic models, particularly those that integrate temperature-dependent biological parameters of disease transmission in incidence proxies as the Vectorial Capacity (VC) and temperature-based basic reproduction number $R_0(t)$, for example. These models show the importance of climate variables, but the socio-demographic factors are often not considered. This gap is a significant opportunity for future research to incorporate socio-demographic data into long-term predictive models for more comprehensive and reliable forecasts. With this survey, we outline the most promising paths to be followed by long-term MBD transmission research and highlighting the potential facing challenges. Thus, we offer a valuable foundation for enhancing disease forecasting models and supporting more effective public health interven",
+  "passages": [],
+  "source_type": "arxiv",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What are the potential long-term effects of reduced insect populations on ecosystem services like pollination and nutrient cycling?",
+  "url": "https://arxiv.org/abs/1310.0427v2",
+  "title": "Potential multiple steady-states in the long-term carbon cycle",
+  "snippet": "[2013] In our modeling of the long-term carbon cycle we find potential multiple steady-states in Phanerozoic climates. We include the effects of biotic enhancement of weathering on land, organic carbon burial, oxidation of reduced organic carbon in terrestrial sediments and the variation of biotic productivity with temperature, finding a second stable steady-state appearing between 20 and 50 oC. The very warm early Triassic climate as well as an oceanic anoxic event in the late Cret",
+  "full_text": "In our modeling of the long-term carbon cycle we find potential multiple steady-states in Phanerozoic climates. We include the effects of biotic enhancement of weathering on land, organic carbon burial, oxidation of reduced organic carbon in terrestrial sediments and the variation of biotic productivity with temperature, finding a second stable steady-state appearing between 20 and 50 oC. The very warm early Triassic climate as well as an oceanic anoxic event in the late Cretaceous may be the potential candidates for an upper temperature steady-state. Given our results, the anthropogenic driven rise of atmospheric carbon dioxide could potentially push the climate into tipping points to a modestly higher temperature steady-state, instead of relaxing back to pre-anthropogenic conditions.",
+  "passages": [],
+  "source_type": "arxiv",
+  "quality": 0.0
+ }
+]

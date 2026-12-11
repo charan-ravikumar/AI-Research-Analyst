@@ -168,7 +168,7 @@ async def process_sub_question_inner(state: dict, br: Any = None) -> dict:
     # ── Return incremental outputs only (operator.add reducers merge them) ────
     rs = reader_out.get("reader_stats") or {}
     read_note = (f" read={rs['sources_read']}/{rs.get('sources_available', '?')}src in {rs['batches']} call(s)"
-                 f" stop={rs['stopped']}") if rs else ""
+                 f" stop={rs['stopped']} quotes={rs.get('quotes_verified', 0)}/{rs.get('quotes', 0)}") if rs else ""
     n_results  = len(all_new_results)
     n_facts    = len(new_facts)
     n_sections = len(synth_out.get("draft", []))
@@ -185,6 +185,9 @@ async def process_sub_question_inner(state: dict, br: Any = None) -> dict:
         "unresolved_gaps":      synth_out.get("unresolved_gaps", []),
         "gap_items":            synth_out.get("gap_items", []),
         "draft":                synth_out.get("draft", []),
+        "cited_passage_ids":    synth_out.get("cited_passage_ids", []),
+        "quote_stats":          [{"sub_question": sq, "quotes": rs.get("quotes", 0),
+                                  "quotes_verified": rs.get("quotes_verified", 0)}] if rs else [],
         "routing_history":      routing_entries,
     }
     return result

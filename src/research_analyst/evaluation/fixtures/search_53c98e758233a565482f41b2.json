@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://aimultiple.com/ai-hallucination",
+  "title": "HALC-Bench: LLM Hallucination on Long-Context Retrieval Benchmark",
+  "snippet": "Hallucination rates across 26 top models range from 22% to 94% on this benchmark.23. The methodology drives this wide spread.Replaced the entire hallucination benchmark article with HALC-Bench long-context retrieval results, methodology, and nine benchmarked models.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://mbrenndoerfer.com/writing/hallucination-types",
+  "title": "Hallucination Types in Language Models - Interactive",
+  "snippet": "Explains how language models hallucinate: intrinsic and extrinsic hallucination, factual errors, fabrication, and inconsistency with NLI-based detection.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://arxiv.org/pdf/2509.04664",
+  "title": "Why Language Models Hallucinate",
+  "snippet": "Many language-model benchmarks mirror standardized human exams, using binary metrics such as accuracy or pass-rate. Optimizing models for these benchmarks may therefore foster hallucinations.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://www.emergentmind.com/topics/hallucination-benchmarks",
+  "title": "Hallucination Benchmarks Overview",
+  "snippet": "Hallucination benchmarks assess and mitigate ungrounded outputs by evaluating AI models in text, vision, and audio modalities for enhanced reliability.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://www.researchgate.net/publication/390486356_Evaluation_of_Large_Language_Models_Review_of_Metrics_Applications_and_Methodologies",
+  "title": "(PDF) Evaluation of Large Language Models: Review of Metrics...",
+  "snippet": "evaluation metrics based on use case requirements, model characteristics, and desired outcomes. Keywords: large language models; LLM evaluation; generative AI; accuracy metrics; hallucination; bias; domain-speci\ufb01c benchmarks; evaluation metrics.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://medium.com/@meisshaily/understanding-llm-hallucination-benchmarking-516f78609929",
+  "title": "Understanding LLM Hallucination Benchmarking | Medium",
+  "snippet": "LLM hallucination benchmarking reveals how often large language models create false or unsupported content, helping build trust through clear evaluation. How Does LLM Hallucination Benchmarking Help Us Understand AI Trustworthiness?",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://b1key.com/en/blog/llm-hallucination-benchmarks-what-the-data-actually-shows/",
+  "title": "LLM Hallucination Benchmarks: What the Data Actually... | B1KEY",
+  "snippet": "What Hallucination Benchmarks Actually Measure. Most hallucination benchmarks fall into two broad categories: Faithfulness benchmarks measure whether the model's output is consistent with a provided source document.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://www.linkedin.com/pulse/challenge-ai-hallucinations-understanding-measuring-andre-u3vue",
+  "title": "The Challenge of AI Hallucinations: Understanding, Measuring, and...",
+  "snippet": "Binary Hallucination Rate: Percentage of responses containing any hallucinationToken-Level Accuracy: Measures what percentage of generated tokens are factually correct",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://webcite.co/blog/llm-evaluation-benchmarks-beyond-mmlu/",
+  "title": "LLM Benchmarks Beyond MMLU: Evaluation Guide | Webcite Articles",
+  "snippet": "Finally, run custom evaluations on your shortlisted models using your own data. This is where production decisions are made. A model that ranks second on general benchmarks but first on your custom evaluation is the right choice. Repeat the evaluation when models are updated.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "What automated and human evaluation benchmarks are currently used to measure hallucination rates in language models?",
+  "url": "https://github.com/EdinburghNLP/awesome-hallucination-detection",
+  "title": "GitHub - EdinburghNLP/awesome-hallucination-detection: List of...",
+  "snippet": "Teaching Language Models to Hallucinate Less with Synthetic Tasks. Metrics: Hallucination rate in several settings (original, with optimised system message, with full LLM weights, with synthetic data, or with mixtures of synthetic and reference data); BLEU, ROUGE-1, ROUGE-2, ROUGE-L.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]

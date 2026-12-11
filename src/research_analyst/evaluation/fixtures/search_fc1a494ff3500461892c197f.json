@@ -1,0 +1,102 @@
+[
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://arxiv.org/html/2601.17312",
+  "title": "Meta-Judging with Large Language Models: Concepts, Methods, and...",
+  "snippet": "Meta-Evaluation and Benchmarks are central to assessing the reliability of LLM-as-a-Judge systems, typically involving meta-evaluation against human judgments, alongside bias and robustness analyses.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/91f18a1287b398d378ef22505bf41832-Paper-Datasets_and_Benchmarks.pdf",
+  "title": "Judging LLM-as-a-Judge",
+  "snippet": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.We examine the usage and limitations of LLM-as-a-judge, including position, verbosity, and self-enhancement biases, as well as limited reasoning ability, and propose solutions to mitigate some of them.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://leetllm.com/learn/llm-evaluation-benchmarks-limitations",
+  "title": "LLM Benchmarks & Limitations | LeetLLM",
+  "snippet": "LLM Benchmarks & Limitations. A fluent answer from your serving assistant can still drop calibration constraints or invent safe shortcuts. Public leaderboards will not catch application-specific regressions.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://www.alphaxiv.org/abs/2508.03550",
+  "title": "Beyond the Surface: Enhancing LLM-as-a-Judge Alignment... | alphaXiv",
+  "snippet": "However, current LLM-as-a-judge approaches face limitations in aligning with human preferences.This paper is foundational to the \"LLM-as-a-judge\" paradigm, introducing the MT-Bench benchmark and systematically evaluating LLMs as evaluators.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://www.genspark.ai/spark/understanding-the-correlation-between-mt-bench-scores-and-chatbot-arena/2d2d67ac-83ae-489d-8f65-5121e5ce1537",
+  "title": "Understanding the Correlation Between MT-Bench Scores... - Genspark",
+  "snippet": "Benchmark Limitations: Each benchmark has its limitations, but together they provide a comprehensive evaluation framework.human evaluation: While human evaluation is the gold standard, it is slow and costly, making LLM-as-a-judge a viable alternative.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://multilingual.com/magazine/november-2026/llm-evaluation-beyond-benchmarks/",
+  "title": "LLM Evaluation Beyond Benchmarks | MultiLingual",
+  "snippet": "The Limits of Benchmark-Centric Evaluation.The Emergence of LLM-as-a-Judge. In response to the limitations of static metrics \u2014 and the obvious scalability constraints of relying on human reviewers alone \u2014 the AI industry has increasingly adopted a new evaluation approach...",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://www.techinterview.org/post/3233460107/how-to-evaluate-an-llm-benchmarks-human-eval-and-red-teaming/",
+  "title": "How to Evaluate an LLM: Benchmarks, Human Eval, and Red-Teaming",
+  "snippet": "LLM-as-judge limitations: Position bias: judges favor the first option in pairwise comparisons. Verbosity bias: longer answers are rated higher regardless of quality. Self-enhancement bias: GPT-4 rates GPT-4 outputs higher.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://deepchecks.com/what-is-llm-as-a-judge-strategies-impact-and-best-practices/",
+  "title": "What Is LLM As A Judge? Strategies, Impact & Best... | Deepchecks",
+  "snippet": "LLM-as-a-Judge enables scalable, consistent AI evaluation, learn strategies, impact, and best practices for judging model outputs.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://app.cochat.ai/papers/10.48550/arxiv.2411.16594",
+  "title": "From Generation to Judgment: Opportunities and Challenges of...",
+  "snippet": "Benchmarking llm-based relevance judgment meth- ods. arXiv preprint arXiv:2504.12558. \u00b7 arXiv.Mllm-as-a-judge: Assessing multimodal llm-as-a-judge with vision- language benchmark. In Forty-first International Conference on Machine Learning.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ },
+ {
+  "sub_question": "How do human evaluation and LLM-as-a-judge approaches address the gaps in traditional standardized testing?",
+  "url": "https://www.paperpeel.com/paper/2604.18240",
+  "title": "AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware...",
+  "snippet": "In this section, we briefly introduce benchmarks for evaluating LLM-based Judges (\u00a72.1), the development of Agent-as-a-Judge (\u00a72.2), and benchmarks for evaluating Task-Solving Agents (\u00a72.3). Figure 2: Overview of the benchmark and evaluation pipeline.",
+  "full_text": "",
+  "passages": [],
+  "source_type": "web",
+  "quality": 0.0
+ }
+]
