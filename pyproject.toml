@@ -6,9 +6,9 @@ build-backend = "hatchling.build"
 packages = ["src/research_analyst"]
 
 [project]
-name = "multi-agent-ai-research-analyst"
+name = "ai-research-analyst"
 version = "0.1.0"
-description = "LangGraph pipeline that turns a topic into a cited research report (web-search snippets + LLM synthesis)"
+description = "Staged LangGraph pipeline (not an agent swarm) that turns a question into a cited research report: web and arXiv search, BM25 passages, quote-anchored facts, citations built in code"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [

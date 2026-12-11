@@ -16,6 +16,7 @@ from research_analyst.jobs import store as S
 from research_analyst.models.research_state import new_research_state
 from research_analyst.observability.progress import progress
 from research_analyst.pipeline.nodes.branch import BRANCH_NODE, STAGES
+from research_analyst.safety.sanitize import validate_sub_questions
 
 
 class RunStateMissing(RuntimeError):
@@ -46,7 +47,8 @@ async def execute_stage(graph: Any, stage: str, record: dict[str, Any]) -> tuple
         raise RunStateMissing("The saved research plan has expired. Start the research again.")
     if not snapshot.interrupts and not snapshot.next:
         return S.DONE, snapshot.values                # finished, but the worker died before reporting it
-    approved = list(record.get("approved") or [])
+    approved = validate_sub_questions(record.get("approved") or []) if snapshot.interrupts else \
+        list(record.get("approved") or [])
     _restore_progress(run_id, snapshot, len(approved), rounds)
     command: Command | None = Command(resume=approved) if snapshot.interrupts else None
     return S.DONE, await graph.ainvoke(command, config=cfg, durability="sync")

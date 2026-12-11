@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>How effective is carbon capture and storage as a climate mitigation strategy?</topic>\n<sub_question>How do leading climate models (such as IPCC scenarios) project the role of CCS in achieving net-zero targets compared to alternative mitigation strategies?</sub_question>",
+ "text": "{\"queries\": [\"IPCC scenarios carbon capture storage net zero vs alternative mitigation strategies\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 235,
+  "completion_tokens": 16,
+  "thinking_tokens": null,
+  "total_tokens": 251,
+  "latency_s": 1.993,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

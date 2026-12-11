@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 301,
+ "user": "<topic>What is known about the effects of microplastics on human health?</topic>\n<sub_question>What are the primary pathways of human exposure to microplastics, including ingestion, inhalation, and dermal contact?</sub_question>",
+ "text": "{\"queries\": [\"human exposure pathways microplastics ingestion inhalation dermal absorption review\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 228,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 242,
+  "latency_s": 2.37,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

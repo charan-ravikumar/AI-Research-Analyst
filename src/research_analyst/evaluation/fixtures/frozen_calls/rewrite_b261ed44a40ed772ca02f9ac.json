@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>How are large language models evaluated, and what are the known problems with LLM benchmarks?</topic>\n<sub_question>How do human evaluation protocols compare to automated benchmarks in terms of reliability, bias, and cost?</sub_question>",
+ "text": "{\"queries\": [\"human evaluation versus automated benchmarks llm reliability bias cost comparison\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 231,
+  "completion_tokens": 15,
+  "thinking_tokens": null,
+  "total_tokens": 246,
+  "latency_s": 2.569,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

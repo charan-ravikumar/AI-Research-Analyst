@@ -5,7 +5,9 @@ import threading
 
 import streamlit as st
 
+from research_analyst.config import settings
 from research_analyst.observability.progress import progress
+from research_analyst.safety.sanitize import validate_sub_questions
 from research_analyst.ui import components as C
 from research_analyst.ui import queued
 from research_analyst.ui import state as S
@@ -38,7 +40,8 @@ def phase_awaiting_approval() -> None:
     st.divider()
     st.markdown(
         "**Edit the sub-questions** below — one per line.  "
-        "Delete, reorder, or add questions freely before approving."
+        "Delete, reorder, or add questions before approving "
+        f"(at most {settings.max_approved_sub_questions})."
     )
 
     # Pre-populate the textarea on first visit to this phase
@@ -56,9 +59,10 @@ def phase_awaiting_approval() -> None:
     with col_approve:
         if st.button("Approve plan →", type="primary"):
             raw_text = st.session_state.sq_textarea or ""
-            approved = [s.strip() for s in raw_text.split("\n") if s.strip()]
-            if not approved:
-                st.error("Add at least one sub-question before approving.")
+            try:
+                approved = validate_sub_questions(raw_text.split("\n"))
+            except ValueError as exc:
+                st.error(str(exc))
                 return
             start_research(approved)
 

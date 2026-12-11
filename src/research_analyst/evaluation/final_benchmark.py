@@ -9,13 +9,18 @@ evaluation/final_benchmark.py — the final before/after measurement.
 Both sides run the same 15 golden queries x 3 runs with the same settings (``SETTINGS``: the ``cost_baseline`` eval
 config) and the same model calls: the fast agents on gemini-3.5-flash and the writer on gemini-3.8-flash, both served
 through Snowflake Cortex AI_COMPLETE.  Searches and page / arXiv reads go through one shared FixtureStore: a request
-already recorded is replayed, a new one (the LLM wrote a different query) is fetched once and recorded.
+already recorded is replayed, a new one is fetched once and recorded.  The planner and query-rewrite answers are
+shared too (frozen_calls.py: the first side records them, the others replay them), so every side runs the SAME
+searches and reads the same pages: a difference between sides comes from how they use the evidence, not from
+different evidence.
 
 Each report is exported as a PORTABLE record (report text, references, facts, the source text the pipeline had, its
 citation stats and usage, wall time), so both pipeline versions are scored by THIS module with one definition per
 metric and one judge (the current eval judge, ``llm.judge_generate``):
 
-  unsupported claim rate     judge: cited claims (up to 10 per report) whose evidence does not support them / judged
+  unsupported claim rate     judge: cited claims (up to 10 per report) that the TEXT OF THEIR CITED SOURCES (the
+                             passages stored in the record) does not support / judged.  Not the Reader's facts:
+                             judging against them would let a fact that misstates its source pass
   quote-verified fact rate   Reader facts whose quote was found in the passage it names / facts proposed (after only:
                              the before pipeline has no quotes)
   mis-attributed citations   (claim, cited source) pairs where the cited source's text gives weak lexical support
@@ -33,7 +38,6 @@ from __future__ import annotations
 
 import argparse
 import asyncio
-import contextlib
 import json
 import math
 import random
@@ -42,9 +46,7 @@ import time
 import uuid
 from collections.abc import Mapping, Sequence
 from pathlib import Path
-from types import SimpleNamespace
 from typing import Any
-from unittest import mock
 
 from research_analyst.evaluation import harness as H
 from research_analyst.evaluation.cost_latency import LIST_PRICES
@@ -146,8 +148,10 @@ def report_cost(usage: dict) -> float | None:
 
 
 def judge_record(rec: dict, must_cover: Sequence[str], generate: Any = None) -> dict:
+    """The judge sees each cited claim with the text of the sources it cites (``rec["sources"]``: the passages the
+    pipeline had), never the Reader's extracted facts, so a fact that misstates its source cannot hide the error."""
     state = {"query": rec["query"], "final_report": rec["final_report"], "references": rec["references"],
-             "extracted_facts": [SimpleNamespace(**f) for f in rec["facts"]]}
+             "source_texts": {s["url"]: s["text"] for s in rec["sources"]}}
     return H.judge_report(state, generate, must_cover)
 
 
@@ -287,6 +291,9 @@ CONTEXT: list[tuple[str, Any]] = [
     ("writer tokens per report", lambda r: ((r.get("usage") or {}).get("by_agent") or {}).get("writer", {})
      .get("total_tokens", 0)),
     ("total tokens per report", lambda r: (r.get("usage") or {}).get("total_tokens", 0)),
+    ("cited sentences flagged as drifted (%)", lambda r: 100 * ((r.get("citation_stats") or {}).get("drift_rate") or 0)),
+    ("facts whose content was replaced by its quote",
+     lambda r: (r.get("citation_stats") or {}).get("facts_content_replaced", 0)),
 ]
 
 
@@ -352,11 +359,21 @@ def _append(out: Path, rec: dict) -> None:
         fh.write(json.dumps(rec, default=str) + "\n")
 
 
-async def run_after(out: Path, queries: list[dict], samples: Sequence[int], *, drift_retry: bool = True) -> None:
-    """Run the current pipeline.  ``drift_retry=False`` is an ablation: the Writer is told about no citation drift, so
-    drift never triggers its retry (drift is still measured on the final report).  The pipeline code is unchanged."""
+FROZEN = H.FIXTURES / "frozen_calls"     # planner + query-rewrite answers shared by every side (frozen_calls.py)
+
+
+async def run_after(out: Path, queries: list[dict], samples: Sequence[int], *, side: str = "after",
+                    overrides: Mapping[str, Any] | None = None, reader_prompt: str | None = None,
+                    frozen: Path | None = FROZEN) -> None:
+    """Run the current pipeline and append one portable record per run to ``out``.
+
+    ``overrides``: extra settings for this side (e.g. ``writer_drift_retry=True``).  ``reader_prompt``: replace the
+    Reader's system prompt (an ablation of the prompt alone).  ``frozen``: the shared planner / query-rewrite store,
+    so every side runs the same searches (None = sample them freshly)."""
     from research_analyst import llm
     from research_analyst.config import override_settings, settings
+    from research_analyst.evaluation.frozen_calls import FrozenCalls
+    from research_analyst.observability import prompt_store
     from research_analyst.pipeline.graph import app
     from research_analyst.retrieval.arxiv import fetch_pdf_text, search_arxiv
     from research_analyst.retrieval.fetch import fetch_many
@@ -367,14 +384,16 @@ async def run_after(out: Path, queries: list[dict], samples: Sequence[int], *, d
     store = H.FixtureStore(live_search=search_web, live_fetch=fetch_many, live_arxiv=search_arxiv,
                            live_pdf=fetch_pdf_text)
     cached = H.CachedLLM(llm.generate)
-    llm.generate = cached
+    shared = FrozenCalls(cached, frozen) if frozen is not None else None
+    llm.generate = shared or cached
+    if reader_prompt is not None:
+        prompt_store.register("reader-quote-system", reader_prompt)
     done = _done(out)
-    side = "after" if drift_retry else "after_no_drift_retry"
-    no_drift: contextlib.AbstractContextManager[Any] = (mock.patch("research_analyst.agents.writer.drift_problems", lambda *a, **k: [])
-                if not drift_retry else contextlib.nullcontext())
-    with store.install(), no_drift, \
-            override_settings(gemini_fast_model=FAST_MODEL, gemini_strong_model=STRONG_MODEL, **SETTINGS):
+    with store.install(), override_settings(gemini_fast_model=FAST_MODEL, gemini_strong_model=STRONG_MODEL,
+                                            **{**SETTINGS, **(overrides or {})}):
         for sample in samples:
+            if shared is not None:
+                shared.sample = sample
             for q in queries:
                 if (q["id"], sample) in done:
                     continue
@@ -392,9 +411,18 @@ async def run_after(out: Path, queries: list[dict], samples: Sequence[int], *, d
                         rec = {"side": side, "query_id": q["id"], "query": q["query"], "sample": sample,
                                "wall_s": round(time.time() - t0, 2), "error": f"{type(exc).__name__}: {str(exc)[:300]}"}
                 _append(out, rec)
+                frozen_note = (f" | plan/rewrite {shared.recorded} recorded / {shared.replayed} replayed"
+                               if shared is not None else "")
                 print(f"[{side} {q['id']} r{sample}] {rec['wall_s']:.0f}s {rec['error'] or 'ok'} "
                       f"| fixtures {store.recorded} recorded / {store.replayed} replayed "
-                      f"| llm cache {cached.hits} hits / {cached.misses} misses", flush=True)
+                      f"| llm cache {cached.hits} hits / {cached.misses} misses{frozen_note}", flush=True)
+
+
+def _setting_value(raw: str) -> Any:
+    try:
+        return json.loads(raw)
+    except ValueError:
+        return raw
 
 
 # ── scoring ──────────────────────────────────────────────────────────────────
@@ -434,8 +462,12 @@ def main(argv: list[str] | None = None) -> int:
     a_.add_argument("--queries", type=int, default=0, help="first N golden queries (0 = all)")
     a_.add_argument("--repeats", type=int, default=REPEATS)
     a_.add_argument("--sample-offset", type=int, default=SAMPLE_OFFSET)
-    a_.add_argument("--no-drift-retry", action="store_true", help="ablation: citation drift does not trigger the "
-                    "Writer's retry")
+    a_.add_argument("--side", default="after", help="label stored in each record")
+    a_.add_argument("--set", action="append", default=[], metavar="KEY=VALUE",
+                    help="extra setting for this side, JSON value, e.g. writer_drift_retry=true")
+    a_.add_argument("--reader-prompt", type=Path, help="a file whose text replaces the Reader's system prompt")
+    a_.add_argument("--no-frozen", action="store_true", help="sample the plan and query rewrites freshly instead "
+                    "of using the shared store (the sides then search differently)")
     s_ = sub.add_parser("score", help="score both sides with one judge and write the table")
     s_.add_argument("before", type=Path)
     s_.add_argument("after", type=Path)
@@ -454,8 +486,11 @@ def main(argv: list[str] | None = None) -> int:
     if a.cmd == "after":
         golden = H.load_golden()
         queries = golden[: a.queries] if a.queries else golden
-        asyncio.run(run_after(a.out, queries, range(a.sample_offset, a.sample_offset + a.repeats),
-                              drift_retry=not a.no_drift_retry))
+        overrides = {k: _setting_value(v) for k, v in (x.split("=", 1) for x in a.set)}
+        asyncio.run(run_after(a.out, queries, range(a.sample_offset, a.sample_offset + a.repeats), side=a.side,
+                              overrides=overrides,
+                              reader_prompt=a.reader_prompt.read_text("utf-8") if a.reader_prompt else None,
+                              frozen=None if a.no_frozen else FROZEN))
         return 0
     summary, meta, rows = score(a.before, a.after, a.bootstrap)
     meta.update(before_commit=a.before_commit, after_commit=a.after_commit,

@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>How effective are GLP-1 receptor agonists such as semaglutide for weight loss, and what are their risks?</topic>\n<sub_question>What are the most common mild-to-moderate side effects associated with GLP-1 receptor agonists used for weight management?</sub_question>",
+ "text": "{\"queries\": [\"GLP 1 receptor agonist weight loss gastrointestinal adverse events tolerability\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 244,
+  "completion_tokens": 30,
+  "thinking_tokens": null,
+  "total_tokens": 274,
+  "latency_s": 1.957,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

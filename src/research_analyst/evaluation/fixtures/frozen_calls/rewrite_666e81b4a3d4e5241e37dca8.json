@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 301,
+ "user": "<topic>What does the evidence say about the effectiveness and risks of psilocybin therapy for depression?</topic>\n<sub_question>What do clinical trials indicate about the efficacy of psilocybin therapy in reducing symptoms of major depressive disorder (MDD) and treatment-resistant depression (TRD)?</sub_question>",
+ "text": "{\"queries\": [\"psilocybin clinical trials major depressive disorder treatment resistant depression efficacy\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 248,
+  "completion_tokens": 18,
+  "thinking_tokens": null,
+  "total_tokens": 266,
+  "latency_s": 1.803,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

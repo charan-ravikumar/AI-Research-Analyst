@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>What is known about the effects of microplastics on human health?</topic>\n<sub_question>What chemical additives and environmental contaminants adsorbed to microplastics pose potential health risks to humans?</sub_question>",
+ "text": "{\"queries\": [\"microplastics chemical additives adsorbed environmental contaminants human health toxicity\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 224,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 238,
+  "latency_s": 2.824,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

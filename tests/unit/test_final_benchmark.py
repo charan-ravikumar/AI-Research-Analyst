@@ -118,7 +118,72 @@ def test_markdown_custom_labels_title_and_skipped_metric() -> None:
     assert "Reports scored: with retry 8" in md
 
 
-def test_no_drift_retry_patch_target_exists() -> None:
-    """--no-drift-retry patches the name the Writer calls; renaming it there must break this test, not the ablation."""
-    from research_analyst.agents import writer
-    assert callable(writer.drift_problems)
+def test_judge_sees_the_cited_sources_text_not_the_extracted_facts() -> None:
+    rec = _rec("## Findings\nAspirin lowers heart attack risk in adults over fifty [1]. Paris has a tower [2].\n",
+               [(1, "https://a"), (2, "https://b")], {"https://a": PAGE_A, "https://b": PAGE_B},
+               facts=[{"content": "A misleading paraphrase of source one.", "source_url": "https://a", "quote": "",
+                       "passage_id": ""}])
+    seen: list = []
+
+    def judge(messages, **kw):
+        seen.append(messages[1]["content"])
+        return json.dumps({"claims": [{"id": 1, "verdict": "supported"}], "coverage": [], "clarity": 4}), {}
+
+    FB.judge_record(rec, (), judge)
+    claims = seen[0].split("<claims>")[1].split("</claims>")[0]
+    assert "[source 1] " + PAGE_A in claims
+    assert "misleading paraphrase" not in claims
+    assert "## Findings" not in claims                      # headings are not part of a claim
+
+
+def test_long_source_text_is_cut_to_the_passages_that_match_the_claim() -> None:
+    from research_analyst.evaluation import harness as H
+    filler = "\n\n".join(f"Unrelated paragraph {i} about gardening tools and soil." for i in range(80))
+    text = filler + "\n\nAspirin reduces heart attack risk in adults over fifty.\n\n" + filler
+    ev = H.source_evidence("aspirin heart attack risk adults", text, budget=500)
+    assert "Aspirin reduces heart attack risk" in ev and len(ev) <= 600
+
+
+def test_frozen_calls_share_planner_and_rewrite_answers_and_pass_everything_else(tmp_path) -> None:
+    from research_analyst.evaluation.frozen_calls import FrozenCalls
+    calls: list = []
+
+    def inner(prompt, **kw):
+        calls.append(prompt)
+        text = f"answer {len(calls)}"
+        return (text, {"total_tokens": 7}) if kw.get("return_usage") else text
+
+    planner = [{"role": "system", "content": "You are a research planning assistant.\nmore"},
+               {"role": "user", "content": "Query: batteries"}]
+    reader = [{"role": "system", "content": "You are a fact-extraction assistant."},
+              {"role": "user", "content": "x"}]
+    a, b = FrozenCalls(inner, tmp_path), FrozenCalls(inner, tmp_path)     # two sides, one store
+    assert a(planner, return_usage=True) == ("answer 1", {"total_tokens": 7})
+    assert b(planner) == "answer 1" and len(calls) == 1                 # replayed for the other side
+    b.sample = 1
+    assert b(planner) == "answer 2"                                       # another repeat samples its own plan
+    assert a(reader) == "answer 3" and b(reader) == "answer 4"           # not shared: every side calls the model
+    assert (a.recorded, b.replayed, b.recorded) == (1, 1, 1)
+    streamed: list = []
+    a(planner, on_text=streamed.append)
+    assert streamed == ["answer 1"]
+
+
+def test_drift_false_alarm_pairs_and_verdict_counts(monkeypatch) -> None:
+    from research_analyst.evaluation import drift_false_alarms as D
+    rec = _rec("Aspirin cuts heart attacks in older adults [1].", [(1, "https://a"), (2, "https://b")],
+               {"https://a": PAGE_A, "https://b": PAGE_B},
+               citation_stats={"citation_drift": [{"sentence": "Aspirin cuts heart attacks in older adults.",
+                                                   "refs": [1, 3], "scores": {"1": 0.2, "3": 0.0}}]})
+    pairs = D.flagged_pairs([rec, {**rec, "error": "boom"}])
+    assert [(p["ref"], p["score"]) for p in pairs] == [(1, 0.2)]          # [3] has no source text: skipped
+    seen: list = []
+
+    def judge(messages, **kw):
+        seen.append(messages[1]["content"])
+        return json.dumps({"items": [{"id": 1, "verdict": "Supported"}]}), {}
+
+    monkeypatch.setattr("research_analyst.llm.judge_info", lambda: {"judge_model": "claude-haiku-x"})
+    assert D._judge_batch(pairs, judge) == ["supported"]
+    assert PAGE_A in seen[0] and "SENTENCE: Aspirin cuts heart attacks" in seen[0]
+    assert D.wilson(0, 0) is None and D.wilson(5, 10) == (0.2366, 0.7634)

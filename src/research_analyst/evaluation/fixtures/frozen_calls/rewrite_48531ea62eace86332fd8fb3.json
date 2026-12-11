@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 300,
+ "user": "<topic>What is known about the effects of microplastics on human health?</topic>\n<sub_question>What toxicological mechanisms have been identified in laboratory studies regarding how microplastics interact with human cells and tissues?</sub_question>",
+ "text": "{\"queries\": [\"microplastics human cell toxicity mechanisms laboratory studies in vitro\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 228,
+  "completion_tokens": 14,
+  "thinking_tokens": null,
+  "total_tokens": 242,
+  "latency_s": 3.572,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}

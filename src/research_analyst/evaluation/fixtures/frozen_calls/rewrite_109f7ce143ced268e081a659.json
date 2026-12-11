@@ -1,0 +1,18 @@
+{
+ "kind": "rewrite",
+ "sample": 302,
+ "user": "<topic>What are the main techniques for reducing hallucinations in large language models, and how well do they work?</topic>\n<sub_question>What are the primary categories of techniques used to mitigate hallucinations in large language models, such as RAG, fine-tuning, and prompt engineering?</sub_question>",
+ "text": "{\"queries\": [\"large language model hallucination mitigation techniques taxonomy RAG fine tuning prompt engineering\"]}",
+ "usage": {
+  "provider": "gemini",
+  "endpoint": "snowflake-sql",
+  "model": "gemini-3.5-flash",
+  "prompt_tokens": 243,
+  "completion_tokens": 18,
+  "thinking_tokens": null,
+  "total_tokens": 261,
+  "latency_s": 2.394,
+  "finish_reason": null,
+  "key_id": "snowflake"
+ }
+}
