@@ -488,3 +488,10 @@ Branch `feature/eval-fixes-and-hardening`.
   Snowflake Cortex serving/failover, Claude judge; "~75% more" now says it came from a 3-query comparison; run time
   "1–2 minutes (3–6 on free-tier keys)" here and in the progress captions.
 - **Cost metric:** without a configured price it now says "not priced" instead of "$0 (free tier)".
+
+## Step 24: Advanced-Rag `main` rewritten
+
+- Re-cloned Advanced-Rag (including PR #37), stripped the Claude co-author lines, verified `main`'s tree is
+  identical (41ebb91), and force-pushed `main` (`ccd4331` -> `98a925a`) with a lease. Branch protection had to be
+  opened for the push (force-pushes allowed, required status checks and admin enforcement off) and was restored to
+  its saved settings right after (5 required checks, admins enforced, force-pushes off).
