@@ -7,7 +7,7 @@ text.  Design constraints (all enforced here, all tested offline):
   * http/https only; every hop (incl. redirects, max 3) is validated
   * host must resolve ONLY to globally routable IPs (``ipaddress.is_global``, an allow-list: blocks loopback,
     RFC1918, link-local / metadata, CGNAT and every other special-purpose range, including IPv4 addresses embedded
-    in IPv6) — search results are untrusted input
+    in IPv6, NAT64 included) — search results are untrusted input
   * hard timeout, hard byte cap (streamed), HTML content types only
   * bounded concurrency
   * never raises: failures return None and the caller keeps the snippet
@@ -43,8 +43,17 @@ async def _default_resolver(host: str) -> list[str]:
     return sorted({str(i[4][0]) for i in infos})
 
 
+# IPv6 prefixes that carry an IPv4 address in their last 32 bits but have no attribute in ``ipaddress``.  Python calls
+# addresses in both of them global, whatever IPv4 address is inside.
+_NAT64 = ipaddress.IPv6Network("64:ff9b::/96")              # RFC 6052: a NAT64 gateway forwards to the IPv4 address
+_IPV4_COMPATIBLE = ipaddress.IPv6Network("::/96")           # RFC 4291, deprecated: ::a.b.c.d
+
+
 def _embedded_ipv4(a: ipaddress.IPv6Address) -> ipaddress.IPv4Address | None:
-    """The IPv4 address an IPv6 address carries (IPv4-mapped ::ffff:a.b.c.d, 6to4 2002::/16, Teredo), if any."""
+    """The IPv4 address an IPv6 address carries (IPv4-mapped ::ffff:a.b.c.d, NAT64 64:ff9b::/96, IPv4-compatible ::/96,
+    6to4 2002::/16, Teredo), if any."""
+    if a in _NAT64 or a in _IPV4_COMPATIBLE:
+        return ipaddress.IPv4Address(int(a) & 0xFFFFFFFF)
     if a.ipv4_mapped is not None:
         return a.ipv4_mapped
     if a.sixtofour is not None:
