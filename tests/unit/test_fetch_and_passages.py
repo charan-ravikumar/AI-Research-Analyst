@@ -54,6 +54,8 @@ def test_private_ip_refused_and_no_request_made():
     "240.0.0.1", "255.255.255.255", "224.0.0.251", "ff02::1",
     "::ffff:127.0.0.1", "::ffff:169.254.169.254", "::ffff:10.0.0.1",   # IPv4-mapped IPv6
     "2002:7f00:1::",            # 6to4 wrapping 127.0.0.1
+    "64:ff9b::7f00:1", "64:ff9b::a9fe:a9fe", "64:ff9b::a00:1",   # NAT64 wrapping loopback, cloud metadata, RFC 1918
+    "::7f00:1", "::a9fe:a9fe",  # deprecated IPv4-compatible form of the same
     "fc00::1", "fe80::1%en0", "64:ff9b:1::a00:1", "not-an-ip", "",
 ])
 def test_non_public_addresses(ip):
@@ -61,7 +63,8 @@ def test_non_public_addresses(ip):
 
 
 @pytest.mark.parametrize("ip", ["93.184.216.34", "8.8.8.8", "2606:2800:220:1:248:1893:25c8:1946",
-                                "::ffff:93.184.216.34"])
+                                "::ffff:93.184.216.34",
+                                "64:ff9b::5db8:d822"])     # NAT64 wrapping 93.184.216.34
 def test_globally_routable_addresses_are_allowed(ip):
     assert fetch._is_public(ip) is True
 
