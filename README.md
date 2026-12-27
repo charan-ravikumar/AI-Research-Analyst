@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/charan-ravikumar/AI-Research-Analyst/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/charan-ravikumar/AI-Research-Analyst/actions/workflows/ci.yml)
 
+**[Live demo](https://multi-agent-ai-research-analyst-rryumfrhva9kyvwc3csaws.streamlit.app/)** (free hosting: if it is asleep, press the wake-up button and wait about a minute). The Sample reports tab uses no quota.
+
 Ask a research question. The app plans sub-questions for you to edit, searches the web and arXiv in parallel, and writes a report in which every citation is numbered by code and every claim can be opened next to the passage behind it.
 
 It is a fixed LangGraph pipeline of narrow LLM calls, not an agent swarm. The number of calls is known in advance, each stage can be checkpointed and resumed, and a failing sub-question costs one section and not the run.
