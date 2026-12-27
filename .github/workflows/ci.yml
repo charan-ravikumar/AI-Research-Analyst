@@ -2,8 +2,15 @@ name: CI
 
 on:
   push:
-    branches: ["**"]
+    branches: [main]      # branches are checked through their pull request, not twice
   pull_request:
+
+permissions:
+  contents: read
+
+concurrency:              # a newer push to the same branch cancels the older run
+  group: ci-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   test:
@@ -23,6 +30,8 @@ jobs:
         run: uv run ruff check .
       - name: Type check
         run: uv run mypy
+      - name: The published numbers match the saved results
+        run: uv run python -m research_analyst.evaluation.verify_results
       - name: Offline tests (no network, no API keys)
         run: uv run pytest
         env:
