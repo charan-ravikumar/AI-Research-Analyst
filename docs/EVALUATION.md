@@ -3,12 +3,15 @@
 The headline results are in the [README](../README.md#results). This page holds the full before/after comparison, the definitions of the metrics and the
 earlier results. Everything measured is also in [RESULTS.md](../src/research_analyst/evaluation/RESULTS.md).
 
+Commit IDs changed on 27 December 2026, when the history was cleaned up. The saved results keep the IDs from the time of
+each run: `caa57ea` is now `28bd467`, `cfed610` is now `810fc56`, and `7e20d6b` is now `be7d27f`. The code is the same.
+
 ## Results (before / after)
 
 The final benchmark ([RESULTS.md](../src/research_analyst/evaluation/RESULTS.md), section "Final benchmark: before vs
 after (identical evidence)") compares two versions of the pipeline:
-- **before:** the pipeline on `main` before the quote-anchoring work (caa57ea);
-- **after:** the current pipeline with its defaults (cfed610): quote-anchored facts with a fact-wording check,
+- **before:** the pipeline on `main` before the quote-anchoring work (28bd467);
+- **after:** the current pipeline with its defaults (810fc56): quote-anchored facts with a fact-wording check,
   citation drift measured but the drift retry off, per-stage checkpointing.
 
 Both sides ran the same 15 golden queries, 3 times each, with the same settings and models (`gemini-3.5-flash` for
